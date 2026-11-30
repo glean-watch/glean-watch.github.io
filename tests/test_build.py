@@ -225,7 +225,8 @@ class BuildTest(unittest.TestCase):
 
     def test_the_script_loads_on_item_pages_only(self):
         for name, text in self.pages.items():
-            item = bool(re.fullmatch(r"(faces|apps|games)/[^/]+/index\.html", name))
+            item = (bool(re.fullmatch(r"(faces|apps|games)/[^/]+/index\.html", name))
+                    and name.split("/")[1] not in build.FILTERS)  # a filter's page is a list
             self.assertEqual(GALLERY_TAG in text, item, name)
 
     def test_help_privacy_and_404_are_written(self):
@@ -777,6 +778,101 @@ class CategoryTest(unittest.TestCase):
         (self.site / "data" / "faces.json").write_text(json.dumps(data), encoding="utf-8")
         with self.assertRaises(SystemExit):
             build.build(self.site)
+
+
+class FilterTest(unittest.TestCase):
+    """All, Paid and Free trial: the home page's price filters, a page each
+    under /faces/, from the faces' flags (Stjärna paid with a trial, Lykt
+    free), in every language that has a face the filter lists."""
+
+    def setUp(self):
+        self.site, self.data = make_site()
+        self.addCleanup(shutil.rmtree, self.site, ignore_errors=True)
+        self.paths = build.build(self.site)
+        self.pages = pages(self.site)
+
+    def rebuild(self, data):
+        (self.site / "data" / "faces.json").write_text(json.dumps(data), encoding="utf-8")
+        build.build(self.site)
+        self.pages = pages(self.site)
+
+    def filters(self, name):
+        m = re.search(r'<nav class="cats filters" aria-label="By price">(.*?)</nav>',
+                      self.pages[name], re.S)
+        return m.group(1) if m else None
+
+    def test_the_home_page_offers_every_filter(self):
+        nav = self.filters("index.html")
+        self.assertIn('<a href="/" aria-current="page">All</a>', nav)
+        self.assertIn('<a href="/faces/paid/">Paid</a>', nav)
+        self.assertIn('<a href="/faces/trial/">Free trial</a>', nav)
+        self.assertEqual(self.pages["index.html"].count('<li class="card">'), 2)
+
+    def test_the_filter_pages(self):
+        for key, h1 in (("paid", "Paid watch faces"), ("trial", "Watch faces with a free trial")):
+            p = self.pages["faces/%s/index.html" % key]
+            self.assertIn("<h1>%s</h1>" % h1, p)
+            grid = p.split('class="grid"')[1]
+            self.assertIn('href="/faces/stjarna/"', grid)
+            self.assertNotIn('href="/faces/lykt/"', grid)
+            self.assertIn('aria-current="page">%s</a>' % ("Paid" if key == "paid" else "Free trial"),
+                          self.filters("faces/%s/index.html" % key))
+            self.assertIn('<a href="/">All</a>', self.filters("faces/%s/index.html" % key))
+            self.assertIn('<link rel="canonical" href="%sfaces/%s/">' % (build.BASE, key), p)
+            self.assertIn("faces/%s/" % key, self.paths)
+        self.assertIn("<p>1 watch faces you can try free first:", self.pages["faces/trial/index.html"])
+
+    def test_a_category_page_has_no_filters(self):
+        self.addCleanup(setattr, build, "CATEGORY_MIN", build.CATEGORY_MIN)
+        build.CATEGORY_MIN = 1
+        build.build(self.site)
+        self.pages = pages(self.site)
+        self.assertIsNone(self.filters("faces/fun/index.html"))
+
+    def test_a_filter_of_every_face_or_none_has_no_page(self):
+        data = json.loads(json.dumps(self.data))
+        for f in data["faces"]:
+            f["paid"], f["trial"] = True, False
+        self.rebuild(data)
+        self.assertFalse((self.site / "faces" / "paid").exists())
+        self.assertFalse((self.site / "faces" / "trial").exists())
+        self.assertIsNone(self.filters("index.html"))
+        self.assertNotIn("/faces/paid/", (self.site / "sitemap.xml").read_text(encoding="utf-8"))
+
+    def test_a_translated_filter(self):
+        data = json.loads(json.dumps(self.data))
+        data["faces"][1]["paid"] = data["faces"][1]["trial"] = True  # Lykt, translated
+        data["faces"][0]["paid"] = data["faces"][0]["trial"] = False
+        with_german(self.site)
+        de_words = dict(DE, stjarna={"name": "Stjärna", "subtitle": "Sterne", "full": ["Sterne."]})
+        (self.site / "data" / "tr" / "de.json").write_text(json.dumps(de_words), encoding="utf-8")
+        data["faces"][0]["paid"] = True  # every German face paid, Lykt alone with a trial
+        self.rebuild(data)
+        de = self.pages["de/faces/trial/index.html"]
+        self.assertIn("<h1>Zifferblätter zum kostenlosen Testen</h1>", de)
+        self.assertIn('href="/de/faces/lykt/"', de)
+        self.assertIn('<a href="/de/faces/trial/" aria-current="page">Gratis testen</a>', de)
+        self.assertIn('hreflang="de" href="%sde/faces/trial/">' % build.BASE,
+                      self.pages["faces/trial/index.html"])
+        self.assertNotIn('href="/de/faces/stjarna/"', de.split('class="grid"')[1])
+        # Every face is paid, so no Paid page in either language.
+        self.assertNotIn("de/faces/paid/index.html", self.pages)
+        self.assertNotIn("faces/paid/index.html", self.pages)
+
+    def test_a_face_or_category_cannot_take_a_filters_folder(self):
+        for field, value in (("slug", "trial"), ("category", "Paid")):
+            data = json.loads(json.dumps(self.data))
+            data["faces"][1][field] = value
+            (self.site / "data" / "faces.json").write_text(json.dumps(data), encoding="utf-8")
+            self.addCleanup(setattr, build, "CATEGORY_MIN", build.CATEGORY_MIN)
+            build.CATEGORY_MIN = 1
+            with self.assertRaises(SystemExit, msg=field):
+                build.build(self.site)
+
+    def test_internal_links_resolve(self):
+        for name, text in self.pages.items():
+            for url in re.findall(r'(?:href|src)="(/[^"]*)"', text):
+                self.assertTrue(resolve(self.site, url.split("#")[0]).exists(), (name, url))
 
 
 class WordsTest(unittest.TestCase):

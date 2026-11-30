@@ -72,6 +72,8 @@
   <url><loc>https://glean-watch.github.io/apps/stargazing/</loc><image:image><image:loc>https://glean-watch.github.io/img/stargazing/01_hero.jpg</image:loc></image:image><image:image><image:loc>https://glean-watch.github.io/img/stargazing/02_verdicts.jpg</image:loc></image:image><image:image><image:loc>https://glean-watch.github.io/img/stargazing/03_timeline.jpg</image:loc></image:image><image:image><image:loc>https://glean-watch.github.io/img/stargazing/04_glance.jpg</image:loc></image:image><image:image><image:loc>https://glean-watch.github.io/img/stargazing/05_devices.jpg</image:loc></image:image></url>
   <url><loc>https://glean-watch.github.io/games/</loc></url>
   <url><loc>https://glean-watch.github.io/games/ring-match/</loc><image:image><image:loc>https://glean-watch.github.io/img/ring-match/01_hero.jpg</image:loc></image:image><image:image><image:loc>https://glean-watch.github.io/img/ring-match/02_features.jpg</image:loc></image:image><image:image><image:loc>https://glean-watch.github.io/img/ring-match/03_daily.jpg</image:loc></image:image><image:image><image:loc>https://glean-watch.github.io/img/ring-match/04_devices.jpg</image:loc></image:image><image:image><image:loc>https://glean-watch.github.io/img/ring-match/05_steps.jpg</image:loc></image:image></url>
+  <url><loc>https://glean-watch.github.io/faces/paid/</loc></url>
+  <url><loc>https://glean-watch.github.io/faces/trial/</loc></url>
   <url><loc>https://glean-watch.github.io/faces/digital/</loc></url>
   <url><loc>https://glean-watch.github.io/faces/fun/</loc></url>
   <url><loc>https://glean-watch.github.io/faces/nature/</loc></url>
@@ -152,6 +154,8 @@
   <url><loc>https://glean-watch.github.io/pl/apps/stargazing/</loc></url>
   <url><loc>https://glean-watch.github.io/pl/games/</loc></url>
   <url><loc>https://glean-watch.github.io/pl/games/ring-match/</loc></url>
+  <url><loc>https://glean-watch.github.io/pl/faces/paid/</loc></url>
+  <url><loc>https://glean-watch.github.io/pl/faces/trial/</loc></url>
   <url><loc>https://glean-watch.github.io/pl/faces/digital/</loc></url>
   <url><loc>https://glean-watch.github.io/pl/faces/fun/</loc></url>
   <url><loc>https://glean-watch.github.io/pl/faces/nature/</loc></url>
@@ -232,6 +236,8 @@
   <url><loc>https://glean-watch.github.io/de/apps/stargazing/</loc></url>
   <url><loc>https://glean-watch.github.io/de/games/</loc></url>
   <url><loc>https://glean-watch.github.io/de/games/ring-match/</loc></url>
+  <url><loc>https://glean-watch.github.io/de/faces/paid/</loc></url>
+  <url><loc>https://glean-watch.github.io/de/faces/trial/</loc></url>
   <url><loc>https://glean-watch.github.io/de/faces/digital/</loc></url>
   <url><loc>https://glean-watch.github.io/de/faces/fun/</loc></url>
   <url><loc>https://glean-watch.github.io/de/faces/nature/</loc></url>
@@ -312,6 +318,8 @@
   <url><loc>https://glean-watch.github.io/fr/apps/stargazing/</loc></url>
   <url><loc>https://glean-watch.github.io/fr/games/</loc></url>
   <url><loc>https://glean-watch.github.io/fr/games/ring-match/</loc></url>
+  <url><loc>https://glean-watch.github.io/fr/faces/paid/</loc></url>
+  <url><loc>https://glean-watch.github.io/fr/faces/trial/</loc></url>
   <url><loc>https://glean-watch.github.io/fr/faces/digital/</loc></url>
   <url><loc>https://glean-watch.github.io/fr/faces/fun/</loc></url>
   <url><loc>https://glean-watch.github.io/fr/faces/nature/</loc></url>
@@ -392,6 +400,8 @@
   <url><loc>https://glean-watch.github.io/es/apps/stargazing/</loc></url>
   <url><loc>https://glean-watch.github.io/es/games/</loc></url>
   <url><loc>https://glean-watch.github.io/es/games/ring-match/</loc></url>
+  <url><loc>https://glean-watch.github.io/es/faces/paid/</loc></url>
+  <url><loc>https://glean-watch.github.io/es/faces/trial/</loc></url>
   <url><loc>https://glean-watch.github.io/es/faces/digital/</loc></url>
   <url><loc>https://glean-watch.github.io/es/faces/fun/</loc></url>
   <url><loc>https://glean-watch.github.io/es/faces/nature/</loc></url>
@@ -472,6 +482,8 @@
   <url><loc>https://glean-watch.github.io/it/apps/stargazing/</loc></url>
   <url><loc>https://glean-watch.github.io/it/games/</loc></url>
   <url><loc>https://glean-watch.github.io/it/games/ring-match/</loc></url>
+  <url><loc>https://glean-watch.github.io/it/faces/paid/</loc></url>
+  <url><loc>https://glean-watch.github.io/it/faces/trial/</loc></url>
   <url><loc>https://glean-watch.github.io/it/faces/digital/</loc></url>
   <url><loc>https://glean-watch.github.io/it/faces/fun/</loc></url>
   <url><loc>https://glean-watch.github.io/it/faces/nature/</loc></url>
@@ -552,6 +564,8 @@
   <url><loc>https://glean-watch.github.io/nl/apps/stargazing/</loc></url>
   <url><loc>https://glean-watch.github.io/nl/games/</loc></url>
   <url><loc>https://glean-watch.github.io/nl/games/ring-match/</loc></url>
+  <url><loc>https://glean-watch.github.io/nl/faces/paid/</loc></url>
+  <url><loc>https://glean-watch.github.io/nl/faces/trial/</loc></url>
   <url><loc>https://glean-watch.github.io/nl/faces/digital/</loc></url>
   <url><loc>https://glean-watch.github.io/nl/faces/fun/</loc></url>
   <url><loc>https://glean-watch.github.io/nl/faces/nature/</loc></url>
@@ -632,6 +646,8 @@
   <url><loc>https://glean-watch.github.io/pt/apps/stargazing/</loc></url>
   <url><loc>https://glean-watch.github.io/pt/games/</loc></url>
   <url><loc>https://glean-watch.github.io/pt/games/ring-match/</loc></url>
+  <url><loc>https://glean-watch.github.io/pt/faces/paid/</loc></url>
+  <url><loc>https://glean-watch.github.io/pt/faces/trial/</loc></url>
   <url><loc>https://glean-watch.github.io/pt/faces/digital/</loc></url>
   <url><loc>https://glean-watch.github.io/pt/faces/fun/</loc></url>
   <url><loc>https://glean-watch.github.io/pt/faces/nature/</loc></url>
@@ -712,6 +728,8 @@
   <url><loc>https://glean-watch.github.io/sk/apps/stargazing/</loc></url>
   <url><loc>https://glean-watch.github.io/sk/games/</loc></url>
   <url><loc>https://glean-watch.github.io/sk/games/ring-match/</loc></url>
+  <url><loc>https://glean-watch.github.io/sk/faces/paid/</loc></url>
+  <url><loc>https://glean-watch.github.io/sk/faces/trial/</loc></url>
   <url><loc>https://glean-watch.github.io/sk/faces/digital/</loc></url>
   <url><loc>https://glean-watch.github.io/sk/faces/fun/</loc></url>
   <url><loc>https://glean-watch.github.io/sk/faces/nature/</loc></url>
@@ -792,6 +810,8 @@
   <url><loc>https://glean-watch.github.io/cs/apps/stargazing/</loc></url>
   <url><loc>https://glean-watch.github.io/cs/games/</loc></url>
   <url><loc>https://glean-watch.github.io/cs/games/ring-match/</loc></url>
+  <url><loc>https://glean-watch.github.io/cs/faces/paid/</loc></url>
+  <url><loc>https://glean-watch.github.io/cs/faces/trial/</loc></url>
   <url><loc>https://glean-watch.github.io/cs/faces/digital/</loc></url>
   <url><loc>https://glean-watch.github.io/cs/faces/fun/</loc></url>
   <url><loc>https://glean-watch.github.io/cs/faces/nature/</loc></url>

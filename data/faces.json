@@ -85,6 +85,8 @@
         "w": 1440,
         "h": 720
       },
+      "paid": true,
+      "trial": true,
       "watches": [
         {
           "line": "fēnix",
@@ -203,6 +205,7 @@
         {
           "line": "Instinct",
           "names": [
+            "Instinct® 3 Solar 45mm / 50mm",
             "Instinct® E 40mm",
             "Instinct® E 45mm"
           ]
@@ -306,6 +309,8 @@
         "w": 1440,
         "h": 720
       },
+      "paid": true,
+      "trial": true,
       "watches": [
         {
           "line": "fēnix",
@@ -424,6 +429,7 @@
         {
           "line": "Instinct",
           "names": [
+            "Instinct® 3 Solar 45mm / 50mm",
             "Instinct® E 40mm",
             "Instinct® E 45mm"
           ]
@@ -533,6 +539,8 @@
         "w": 1440,
         "h": 720
       },
+      "paid": true,
+      "trial": true,
       "watches": [
         {
           "line": "fēnix",
@@ -651,6 +659,7 @@
         {
           "line": "Instinct",
           "names": [
+            "Instinct® 3 Solar 45mm / 50mm",
             "Instinct® E 40mm",
             "Instinct® E 45mm"
           ]
@@ -772,6 +781,8 @@
         "w": 1440,
         "h": 720
       },
+      "paid": true,
+      "trial": true,
       "watches": [
         {
           "line": "fēnix",
@@ -991,6 +1002,8 @@
         "w": 1440,
         "h": 720
       },
+      "paid": true,
+      "trial": false,
       "watches": [
         {
           "line": "fēnix",
@@ -1222,6 +1235,8 @@
         "w": 1440,
         "h": 720
       },
+      "paid": true,
+      "trial": false,
       "watches": [
         {
           "line": "fēnix",
@@ -1453,6 +1468,8 @@
         "w": 1440,
         "h": 720
       },
+      "paid": true,
+      "trial": false,
       "watches": [
         {
           "line": "fēnix",
@@ -1685,6 +1702,8 @@
         "w": 1440,
         "h": 720
       },
+      "paid": true,
+      "trial": false,
       "watches": [
         {
           "line": "fēnix",
@@ -1904,6 +1923,8 @@
         "w": 1440,
         "h": 720
       },
+      "paid": true,
+      "trial": false,
       "watches": [
         {
           "line": "fēnix",
@@ -2131,6 +2152,8 @@
         "w": 1440,
         "h": 720
       },
+      "paid": true,
+      "trial": false,
       "watches": [
         {
           "line": "fēnix",
@@ -2358,6 +2381,8 @@
         "w": 1440,
         "h": 720
       },
+      "paid": true,
+      "trial": false,
       "watches": [
         {
           "line": "fēnix",
@@ -2585,6 +2610,8 @@
         "w": 1440,
         "h": 720
       },
+      "paid": true,
+      "trial": false,
       "watches": [
         {
           "line": "fēnix",
@@ -2804,6 +2831,8 @@
         "w": 1440,
         "h": 720
       },
+      "paid": true,
+      "trial": false,
       "watches": [
         {
           "line": "fēnix",
@@ -3040,6 +3069,8 @@
         "w": 1440,
         "h": 720
       },
+      "paid": true,
+      "trial": false,
       "watches": [
         {
           "line": "fēnix",
@@ -3276,6 +3307,8 @@
         "w": 1440,
         "h": 720
       },
+      "paid": true,
+      "trial": false,
       "watches": [
         {
           "line": "fēnix",
@@ -3508,6 +3541,8 @@
         "w": 1440,
         "h": 720
       },
+      "paid": true,
+      "trial": false,
       "watches": [
         {
           "line": "fēnix",
@@ -3725,6 +3760,8 @@
         "w": 1440,
         "h": 720
       },
+      "paid": true,
+      "trial": false,
       "watches": [
         {
           "line": "fēnix",
@@ -3947,6 +3984,8 @@
         "w": 1440,
         "h": 720
       },
+      "paid": true,
+      "trial": false,
       "watches": [
         {
           "line": "fēnix",
@@ -4177,6 +4216,8 @@
         "w": 1440,
         "h": 720
       },
+      "paid": true,
+      "trial": false,
       "watches": [
         {
           "line": "fēnix",
@@ -4409,6 +4450,8 @@
         "w": 1440,
         "h": 720
       },
+      "paid": true,
+      "trial": false,
       "watches": [
         {
           "line": "fēnix",
@@ -4640,6 +4683,8 @@
         "w": 1440,
         "h": 720
       },
+      "paid": true,
+      "trial": false,
       "watches": [
         {
           "line": "fēnix",
@@ -4885,6 +4930,8 @@
         "w": 1440,
         "h": 720
       },
+      "paid": true,
+      "trial": false,
       "watches": [
         {
           "line": "fēnix",
@@ -5094,6 +5141,8 @@
         "w": 1440,
         "h": 720
       },
+      "paid": true,
+      "trial": false,
       "watches": [
         {
           "line": "fēnix",
@@ -5306,6 +5355,8 @@
         "w": 1440,
         "h": 720
       },
+      "paid": true,
+      "trial": false,
       "watches": [
         {
           "line": "fēnix",
@@ -5524,6 +5575,8 @@
         "w": 1440,
         "h": 720
       },
+      "paid": true,
+      "trial": false,
       "watches": [
         {
           "line": "fēnix",
@@ -5734,7 +5787,9 @@
         "file": "img/vila/hero_1440x720.jpg",
         "w": 1440,
         "h": 720
-      }
+      },
+      "paid": false,
+      "trial": false
     },
     {
       "slug": "sida",
@@ -5816,7 +5871,9 @@
         "file": "img/sida/hero_1440x720.jpg",
         "w": 1440,
         "h": 720
-      }
+      },
+      "paid": false,
+      "trial": false
     },
     {
       "slug": "vik",
@@ -5909,6 +5966,8 @@
         "w": 1440,
         "h": 720
       },
+      "paid": true,
+      "trial": false,
       "watches": [
         {
           "line": "fēnix",
@@ -6118,6 +6177,8 @@
         "w": 1440,
         "h": 720
       },
+      "paid": true,
+      "trial": false,
       "watches": [
         {
           "line": "fēnix",
@@ -6346,6 +6407,8 @@
         "w": 1440,
         "h": 720
       },
+      "paid": true,
+      "trial": false,
       "watches": [
         {
           "line": "fēnix",
@@ -6556,6 +6619,8 @@
         "w": 1440,
         "h": 720
       },
+      "paid": true,
+      "trial": false,
       "watches": [
         {
           "line": "fēnix",
@@ -6775,6 +6840,8 @@
         "w": 1440,
         "h": 720
       },
+      "paid": true,
+      "trial": false,
       "watches": [
         {
           "line": "fēnix",
@@ -6990,6 +7057,8 @@
         "w": 1440,
         "h": 720
       },
+      "paid": true,
+      "trial": false,
       "watches": [
         {
           "line": "fēnix",
@@ -7213,6 +7282,8 @@
         "w": 1440,
         "h": 720
       },
+      "paid": true,
+      "trial": false,
       "watches": [
         {
           "line": "fēnix",
@@ -7436,6 +7507,8 @@
         "w": 1440,
         "h": 720
       },
+      "paid": true,
+      "trial": false,
       "watches": [
         {
           "line": "fēnix",
@@ -7659,6 +7732,8 @@
         "w": 1440,
         "h": 720
       },
+      "paid": true,
+      "trial": false,
       "watches": [
         {
           "line": "fēnix",
@@ -7879,6 +7954,8 @@
         "w": 1440,
         "h": 720
       },
+      "paid": true,
+      "trial": false,
       "watches": [
         {
           "line": "fēnix",
@@ -8091,6 +8168,8 @@
         "w": 1440,
         "h": 720
       },
+      "paid": true,
+      "trial": false,
       "watches": [
         {
           "line": "fēnix",
@@ -8311,6 +8390,8 @@
         "w": 1440,
         "h": 720
       },
+      "paid": true,
+      "trial": false,
       "watches": [
         {
           "line": "fēnix",
@@ -8527,6 +8608,8 @@
         "w": 1440,
         "h": 720
       },
+      "paid": true,
+      "trial": false,
       "watches": [
         {
           "line": "fēnix",
@@ -8759,6 +8842,8 @@
         "w": 1440,
         "h": 720
       },
+      "paid": true,
+      "trial": false,
       "watches": [
         {
           "line": "fēnix",
@@ -8965,6 +9050,8 @@
         "w": 1440,
         "h": 720
       },
+      "paid": true,
+      "trial": false,
       "watches": [
         {
           "line": "fēnix",
@@ -9189,6 +9276,8 @@
         "w": 1440,
         "h": 720
       },
+      "paid": true,
+      "trial": false,
       "watches": [
         {
           "line": "fēnix",
@@ -9422,6 +9511,8 @@
         "w": 1440,
         "h": 720
       },
+      "paid": true,
+      "trial": false,
       "watches": [
         {
           "line": "fēnix",
@@ -9646,6 +9737,8 @@
         "w": 1440,
         "h": 720
       },
+      "paid": true,
+      "trial": false,
       "watches": [
         {
           "line": "fēnix",
@@ -9867,6 +9960,8 @@
         "w": 1440,
         "h": 720
       },
+      "paid": true,
+      "trial": false,
       "watches": [
         {
           "line": "fēnix",
@@ -10096,6 +10191,8 @@
         "w": 1440,
         "h": 720
       },
+      "paid": true,
+      "trial": false,
       "watches": [
         {
           "line": "fēnix",
@@ -10316,6 +10413,8 @@
         "w": 1440,
         "h": 720
       },
+      "paid": true,
+      "trial": false,
       "watches": [
         {
           "line": "fēnix",
@@ -10541,6 +10640,8 @@
         "w": 1440,
         "h": 720
       },
+      "paid": true,
+      "trial": false,
       "watches": [
         {
           "line": "fēnix",
@@ -10745,7 +10846,9 @@
         "file": "img/fjaril/hero_1440x720.jpg",
         "w": 1440,
         "h": 720
-      }
+      },
+      "paid": false,
+      "trial": false
     },
     {
       "slug": "krans",
@@ -10838,6 +10941,8 @@
         "w": 1440,
         "h": 720
       },
+      "paid": true,
+      "trial": false,
       "watches": [
         {
           "line": "fēnix",
@@ -11058,6 +11163,8 @@
         "w": 1440,
         "h": 720
       },
+      "paid": true,
+      "trial": false,
       "watches": [
         {
           "line": "fēnix",
@@ -11264,6 +11371,8 @@
         "w": 1440,
         "h": 720
       },
+      "paid": true,
+      "trial": false,
       "watches": [
         {
           "line": "fēnix",
@@ -11473,7 +11582,9 @@
         "file": "img/lykt/hero_1440x720.jpg",
         "w": 1440,
         "h": 720
-      }
+      },
+      "paid": false,
+      "trial": false
     },
     {
       "slug": "dimma",
@@ -11553,6 +11664,8 @@
         "w": 1440,
         "h": 720
       },
+      "paid": false,
+      "trial": false,
       "watches": [
         {
           "line": "fēnix",
@@ -11760,6 +11873,8 @@
         "w": 1440,
         "h": 720
       },
+      "paid": false,
+      "trial": false,
       "watches": [
         {
           "line": "fēnix",
@@ -11976,6 +12091,8 @@
         "w": 1440,
         "h": 720
       },
+      "paid": true,
+      "trial": false,
       "watches": [
         {
           "line": "fēnix",
@@ -12186,6 +12303,8 @@
         "w": 1440,
         "h": 720
       },
+      "paid": true,
+      "trial": false,
       "watches": [
         {
           "line": "fēnix",
@@ -12396,6 +12515,8 @@
         "w": 1440,
         "h": 720
       },
+      "paid": true,
+      "trial": false,
       "watches": [
         {
           "line": "fēnix",
@@ -12610,6 +12731,8 @@
         "w": 1440,
         "h": 720
       },
+      "paid": true,
+      "trial": false,
       "watches": [
         {
           "line": "fēnix",
@@ -12837,6 +12960,8 @@
         "w": 1440,
         "h": 720
       },
+      "paid": true,
+      "trial": false,
       "watches": [
         {
           "line": "fēnix",
@@ -13060,6 +13185,8 @@
         "w": 1440,
         "h": 720
       },
+      "paid": true,
+      "trial": false,
       "watches": [
         {
           "line": "fēnix",
@@ -13288,6 +13415,8 @@
         "w": 1440,
         "h": 720
       },
+      "paid": true,
+      "trial": false,
       "watches": [
         {
           "line": "fēnix",
@@ -13508,6 +13637,8 @@
         "w": 1440,
         "h": 720
       },
+      "paid": true,
+      "trial": false,
       "watches": [
         {
           "line": "fēnix",
@@ -13732,6 +13863,8 @@
         "w": 1440,
         "h": 720
       },
+      "paid": true,
+      "trial": false,
       "watches": [
         {
           "line": "fēnix",
@@ -13940,6 +14073,8 @@
         "w": 1440,
         "h": 720
       },
+      "paid": true,
+      "trial": false,
       "watches": [
         {
           "line": "fēnix",

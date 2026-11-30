@@ -15,7 +15,10 @@ are on the way, and names nothing. An app or game also carries its kind
 ("Data field") and its own watches; a face carries its own watches only
 when it runs on fewer than the help page lists. A face category with at
 least CATEGORY_MIN faces has its own page, /faces/<category>/, linked from
-the home page and from its faces.
+the home page and from its faces. The home page also filters by price:
+All, Paid (/faces/paid/) and Free trial (/faces/trial/), from each face's
+"paid" and "trial" flags; a filter that would list no face, or every face,
+has no page.
 
 Each language of i18n.py beyond English has the same pages under /<code>/
 (/de/, /de/faces/gren/), for the items data/tr/<code>.json translates:
@@ -64,6 +67,9 @@ VERIFY = {"google-site-verification": "4PEZzT9MYKGHM9pmV8waqmkdYDirJownE4EssRq56
 SAME_AS = ("https://www.facebook.com/gleanwatchfaces", "https://www.instagram.com/gleanwatchfaces/",
            "https://ko-fi.com/glean")
 RELATED = 3  # the "more" cards under an item, one row of the grid
+# The price filters beside All, by folder under /faces/: the face's flag of
+# the same name. Their folders are taken: no face or category may use them.
+FILTERS = ("paid", "trial")
 DESCRIPTION_MAX = 160  # a translated page's description, cut at a word
 
 
@@ -332,6 +338,60 @@ def cat_records(data, name, lang):
     return [f for f in items(data, "faces", lang) if f["category"] == name]
 
 
+def filter_records(data, key, lang="en"):
+    """The faces a price filter lists: those whose `key` flag is true."""
+    return [f for f in items(data, "faces", lang) if f.get(key)]
+
+
+def filters(data, lang="en"):
+    """The price filters with a page in `lang`: each lists some faces, and
+    fewer than all (every face paid needs no Paid page)."""
+    every = len(items(data, "faces", lang))
+    return [k for k in FILTERS if 0 < len(filter_records(data, k, lang)) < every]
+
+
+def filter_path(lang, key):
+    return "%sfaces/%s/" % (pre(lang), key)
+
+
+def filter_nav(data, lang, current=None):
+    """All, Paid, Free trial: the home page and each filter's page, the one
+    showing marked. Nothing while no filter has a page."""
+    keys = filters(data, lang)
+    if not keys:
+        return ""
+    hrefs = [(None, pre(lang), "filter_all")] + [(k, filter_path(lang, k), "filter_" + k) for k in keys]
+    links = "\n".join('  <a href="/%s"%s>%s</a>'
+                      % (href, ' aria-current="page"' if k == current else "", esc(i18n.t(lang, word)))
+                      for k, href, word in hrefs)
+    # Its own line above the styles; without it, nothing, not even a blank line.
+    return ('<nav class="cats filters" aria-label="%s">\n%s\n</nav>\n'
+            % (esc(i18n.t(lang, "filter_by")), links))
+
+
+def filter_langs(data, key):
+    return {lang: filter_path(lang, key) for lang in i18n.CODES if key in filters(data, lang)}
+
+
+def filter_page(site, data, key, lang="en"):
+    """The faces one price filter lists, with All and the other filter a
+    click away, and the styles below."""
+    records = filter_records(data, key, lang)
+    words = {"n": len(records), "lines": lines_named(data)}
+    heading, line = i18n.t(lang, key + "_h1"), i18n.t(lang, key + "_line", **words)
+    title = i18n.t(lang, key + "_title")
+    path = filter_path(lang, key)
+    crumbs = jsonld([{"@type": "BreadcrumbList", "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": i18n.t(lang, "faces"), "item": BASE + pre(lang)},
+        {"@type": "ListItem", "position": 2, "name": i18n.t(lang, "filter_" + key), "item": BASE + path}]}])
+    main = template(site, "section").substitute(
+        heading=esc(heading), line="<p>%s</p>" % esc(line), filters=filter_nav(data, lang, key),
+        cats=cat_nav(data, lang), grid=grid("faces", records, lang=lang))
+    return page(site, "faces", title, line, path, records[0]["hero"]["file"], main,
+                legal=legal_line(data), head=crumbs, lang=lang, alternates=filter_langs(data, key),
+                tabs=tab_hrefs(data, lang), data=data)
+
+
 def section_langs(data, section):
     """{code: path} of a section's tab in every language that has it."""
     out = {"en": TAB[section]}
@@ -361,6 +421,7 @@ def section_page(site, data, section, lang="en"):
     if records:
         main = template(site, "section").substitute(
             heading=esc(heading), line=("<p>%s</p>" % esc(line)) if line else "",
+            filters=filter_nav(data, lang) if section == "faces" else "",
             cats=cat_nav(data, lang) if section == "faces" else "",
             grid=grid(section, records, lang=lang))
     else:
@@ -389,7 +450,8 @@ def category_page(site, data, slug, name, lang="en"):
         {"@type": "ListItem", "position": 1, "name": i18n.t(lang, "faces"), "item": BASE + pre(lang)},
         {"@type": "ListItem", "position": 2, "name": cat, "item": BASE + path}]}])
     main = template(site, "section").substitute(
-        heading=esc(heading), line="<p>%s</p>" % esc(line), cats=cat_nav(data, lang, slug),
+        heading=esc(heading), line="<p>%s</p>" % esc(line), filters="",
+        cats=cat_nav(data, lang, slug),
         grid=grid("faces", records, lang=lang))
     return page(site, "faces", title, description, path, records[0]["hero"]["file"], main,
                 legal=legal_line(data), head=crumbs, lang=lang, alternates=cat_langs(data, slug, name),
@@ -644,6 +706,11 @@ def check(site, data):
     for slug, name in categories(data):
         if slug in seen:
             raise SystemExit("build: the category %s and a face share the folder %r" % (name, slug))
+        if slug in FILTERS:
+            raise SystemExit("build: the category %s would take the %s filter's folder" % (name, slug))
+    for key in FILTERS:
+        if key in seen:
+            raise SystemExit("build: a slug %r would take the %s filter's folder" % (key, key))
     for lang, words in data["tr"].items():
         if lang not in i18n.CODES[1:]:
             raise SystemExit("build: data/tr/%s.json is in a language i18n.py has no words for" % lang)
@@ -691,7 +758,8 @@ def build(site=HERE):
         for section in SECTIONS:
             records = items(data, section, lang)
             if lang == "en":
-                keep = {r["slug"] for r in records} | ({s for s, _ in cats} if section == "faces" else set())
+                keep = {r["slug"] for r in records} | ({s for s, _ in cats} | set(filters(data))
+                                                       if section == "faces" else set())
                 _prune(site / section, keep)
             elif not records:
                 continue
@@ -703,6 +771,10 @@ def build(site=HERE):
                 paths.append(p)
                 if lang == "en":
                     images[p] = [s["file"] for s in r["images"]]
+        for key in filters(data, lang):
+            p = filter_path(lang, key)
+            _write(site / p / "index.html", filter_page(site, data, key, lang))
+            paths.append(p)
         for slug, name in cats:
             if cat_records(data, name, lang):
                 p = cat_path(lang, slug)
