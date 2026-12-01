@@ -1,0 +1,803 @@
+{
+  "siffra": {
+    "name": "Siffra",
+    "subtitle": "Stora siffror, lättläst",
+    "full": [
+      "Läs tiden på armlängds avstånd, utan glasögon: timmar över minuter, så stora som den runda skärmen rymmer. Två mätare, två värden, fem teman och ett rött nattläge.",
+      "URTAVLAN",
+      "• Tiden i kraftiga siffror, timmar över minuter",
+      "• En mätare längs var sida: batteri och steg från början",
+      "• Eller våningar, aktiva minuter, Body Battery eller stress",
+      "• Två värden under tiden: puls och väder från början",
+      "• Eller någon av 20 källor, från Pulse Ox till sömnpoäng",
+      "• Datumet överst, på klockans språk",
+      "NATTRÖTT",
+      "• Hela urtavlan blir dovt röd från solnedgång till soluppgång, eller alltid",
+      "• För stjärnskådning, ett nattskift eller ett mörkt sovrum",
+      "GÖR DEN TILL DIN",
+      "• 5 teman: Klassisk, Korall, Mint, Himmel, Mono",
+      "• 12 eller 24 timmar, °C eller °F, sekunder på eller av",
+      "PÅ DIN KLOCKA",
+      "• Håll på en mätare eller ett värde för att öppna det i sin helhet på klockan",
+      "• Håll på datumet för att öppna din kalender",
+      "• Alltid på behåller de stora siffrorna, tunnare ritade",
+      "• På MIP-skärmar fortsätter sekunderna när handleden är nere"
+    ]
+  },
+  "flyg": {
+    "name": "Flyg",
+    "subtitle": "Pilothöjdmätare, flygcockpit",
+    "full": [
+      "Pilothöjdmätare som urtavla: urtavlan från ett flygplans höjdmätare på din handled, med breda vita visare och en orange markör som vandrar runt kanten med sekunderna.",
+      "URTAVLAN",
+      "• Femtio streck och siffrorna 0 till 9 runt kanten",
+      "• Breda vita visare för timmar och minuter",
+      "• En referensmarkör som vandrar runt kanten med sekunderna",
+      "• Två svarta fönster på var sida om navet, som på instrumentet",
+      "• Höjd till vänster, lufttryck till höger",
+      "• Under navet: veckodagen, dagen och ett värde du väljer",
+      "• Varje fönster tar vilken som helst av 20 källor, från steg till sömnpoäng",
+      "GÖR DEN TILL DIN",
+      "• 3 urtavlor: svart, grafit, oliv",
+      "• Markören i orange, gult eller vitt",
+      "• °C eller °F, eller som klockan är inställd",
+      "PÅ SVARTVITA KLOCKOR",
+      "• Höjdmätaren bredvid det runda fönstret, som blir höjdtrumman",
+      "• Ljust på svart, eller mörkt på ljust",
+      "PÅ DIN KLOCKA",
+      "• Håll på ett fönster för att öppna det i sin helhet på klockan",
+      "• Håll på datumraden för att öppna din kalender",
+      "• På AMOLED visar alltid på siffrorna och visarna i grått",
+      "• På MIP-skärmar fortsätter markören att vandra när handleden är nere"
+    ]
+  },
+  "gitter": {
+    "name": "Gitter",
+    "subtitle": "Schweiziskt rutnät, minimal, stor tid",
+    "full": [
+      "Minimalistisk urtavla i schweiziskt rutnät: internationell typografisk stil på din handled, timmarna över minuterna i en mycket kraftig grotesk.",
+      "RUTNÄTET",
+      "• Ett rutnät med sex kolumner, minuterna i din accentfärg",
+      "• Veckodagen och datumet i översta raden, på klockans språk",
+      "• Sekunderna som tickar i accentens kvadrat bredvid dem",
+      "• Tre värden i rutnätets celler, vart och ett med namnet över värdet",
+      "• Steg, puls och batteri från början",
+      "• Eller någon av 20 källor, från vädret till sömnpoäng",
+      "GÖR DEN TILL DIN",
+      "• Papper eller svart, och 6 accenter: röd, blå, orange, grön, magenta, blågrön",
+      "• 12 eller 24 timmar, °C eller °F",
+      "PÅ SVARTVITA KLOCKOR",
+      "• Minuterna urtagna ur ett svart block, sekunderna ur det runda fönstret",
+      "• Mörkt på ljust, eller ljust på svart",
+      "PÅ DIN KLOCKA",
+      "• Håll på ett värde för att öppna det i sin helhet på klockan",
+      "• Håll på datumet för att öppna din kalender",
+      "• På AMOLED visar alltid på timmarna i grått och minuterna i din accent",
+      "• På MIP-skärmar fortsätter sekunderna när handleden är nere"
+    ]
+  },
+  "kol": {
+    "name": "Kol",
+    "subtitle": "Taktisk kolfiberdata, stor tid",
+    "full": [
+      "Taktisk kolfiberurtavla med en mycket stor tid och de data du kollar hela dagen, byggd för runda klockor och för svartvita.",
+      "URTAVLAN",
+      "• En enorm vit tid på vävd kolfiber, sekunderna bredvid",
+      "• Två bågar runt kanten: puls och Body Battery från början",
+      "• Två värden på var sida om datumet, på klockans språk",
+      "• Ytterligare tre värden under tiden, och en målstapel för steg",
+      "• Varje värde från 20 källor, från vädret till sömnpoäng",
+      "• Varje båge tar puls eller vilken källa som helst med ett mål",
+      "PÅ SVARTVITA KLOCKOR",
+      "• En panel gjord för skärmen med ett runt fönster",
+      "• Puls på en ring i fönstret, datumet och en Body Battery-stapel bredvid",
+      "• Ett band av kolfiberkypert, den stora tiden med sina sekunder",
+      "• En stegstapel och tre värden med sina etiketter, mörkt på ljust eller ljust på svart",
+      "GÖR DEN TILL DIN",
+      "• 6 färgställningar: Signal, Glöd, Toxic, Arktis, Ranger, Grafit",
+      "• 12 eller 24 timmar, °C eller °F",
+      "PÅ DIN KLOCKA",
+      "• Håll på ett värde eller en båge för att öppna det i sin helhet på klockan",
+      "• Håll på datumet för att öppna din kalender",
+      "• På AMOLED visar alltid på tiden och datumet i grått",
+      "• På MIP-skärmar fortsätter sekunderna när handleden är nere"
+    ]
+  },
+  "glob": {
+    "name": "Glob",
+    "subtitle": "Snöglob med julnedräkning, jul",
+    "full": [
+      "Snöglob-urtavla med julnedräkning: en snöig stuga, en frostig gran och tomtens släde under virvlande glitter, bakom en stor, lättläst tid.",
+      "I GLOBEN",
+      "• En liten snöig stuga med varma fönster och en frostig julgran",
+      "• Tomtens lilla släde, med guldglitter och julljus som virvlar ovanför",
+      "• Inget ritas över stugan",
+      "URTAVLAN",
+      "• Tiden högt uppe i glittret, i mjuka, rundade siffror",
+      "• Timmarna i vitt, minuterna i temats färg, var och en med mörk kontur",
+      "• Datumet på klockans språk, med sekunderna bredvid",
+      "• Batteri och aviseringar överst",
+      "• Två värden i snön: en nedräkning till jul och puls från början",
+      "• Eller någon av 20 källor, från vädret till sömnpoäng",
+      "• En målstapel: steg, våningar, intensitetsminuter, Body Battery, batteri eller stress",
+      "GÖR DEN TILL DIN",
+      "• 4 teman: Guld, Röd, Grön, Is, eller en enkel svart urtavla",
+      "• 12 eller 24 timmar, °C eller °F",
+      "PÅ DIN KLOCKA",
+      "• Håll på ett värde eller målstapeln för att öppna det i sin helhet på klockan",
+      "• Håll på datumet eller nedräkningen för att öppna din kalender",
+      "• Alltid på behåller tiden i samma storlek, tunnare ritad, på svart",
+      "• På MIP-skärmar fortsätter sekunderna när handleden är nere"
+    ]
+  },
+  "julnatt": {
+    "name": "Julnatt",
+    "subtitle": "Julgran med nedräkning, stora siffror",
+    "full": [
+      "Julgransurtavla med stora siffror och julnedräkning: ett snöigt torg på julafton, en jättelik julgran som glöder av gyllene ljus, gamla hus med varma fönster runt omkring, bakom en stor, lättläst tid, datumet och de data du kollar varje dag.",
+      "Tiden står på en enda rad, så bred som den runda skärmen tillåter, i smala siffror gjorda för att läsas med en blick: timmarna vita, kolonet och minuterna i temats färg. Varje siffra ritas över en mörk kontur, så att den förblir skarp mot ljusen och snön.",
+      "Ovanför tiden datumet på klockans eget språk med sekunderna tickande bredvid, och batteri och aviseringar överst. Under den två värden i rundade brickor: en nedräkning till jul, ett litet paket och dagarna som återstår, och din puls från början. Eller välj vädret, dagens högsta och lägsta, steg, Body Battery, stress, kalorier, distans, våningar, soluppgång och solnedgång, höjd, VO2 max, sömnpoäng och mer, tjugo källor i allt. En kort stapel fylls när du når ditt stegmål, eller våningar, intensitetsminuter, Body Battery, batteri eller stress.",
+      "Fyra teman från natten: Guld, Röd, Grön och Is, eller stäng av bilden för en enkel svart urtavla. 12- eller 24-timmarstid eller som klockan är inställd. På MIP-skärmar fortsätter sekunderna med handleden nere; alltid på-läget behåller tiden i samma storlek i en lätt vikt, på svart.",
+      "Tryck och håll på ett värde eller målstapeln för att öppna dess översikt på klockan, på datumet eller nedräkningen för din kalender. Temperaturen följer klockan, eller välj °C eller °F."
+    ]
+  },
+  "snemand": {
+    "name": "Snemand",
+    "subtitle": "Snögubbe med julnedräkning, vinter",
+    "full": [
+      "Snögubbsurtavla för vintern och helgerna, med julnedräkning: en snögubbsfamilj står i snön nere till höger på din urtavla, en lång snögubbe i hög hatt mellan två små i röda stickade mössor och halsdukar, bredvid en stor, tydlig tid och de data du kollar varje dag.",
+      "Tiden står i kraftiga kursiva siffror med sekunderna bredvid, minuterna i temats färg, och datumet under den på klockans eget språk. Varje linje ritas över en mörk kontur, så att den förblir skarp bredvid bilden.",
+      "Fyra värden, var och en med sin ikon: vädret och puls överst, steg och en nedräkning till jul nedanför från början, ett litet paket och dagarna som återstår. Räkna ner till juldagen, julafton eller nyårsafton, eller sätt vilken som helst av tjugo källor i dess ställe: Body Battery, stress, kalorier, distans, våningar, soluppgång och solnedgång, höjd, dagens högsta och lägsta, VO2 max, sömnpoäng och mer. En mätare längs vänsterkanten fylls med Body Battery, steg eller ett annat mål.",
+      "Tre teman, Is, Röd och Vit, eller dölj snögubbarna för en enkel svart urtavla. 12- eller 24-timmarstid eller som klockan är inställd, med eller utan inledande nolla. På MIP-skärmar fortsätter sekunderna med handleden nere; i alltid på-läget står en dämpad linjeteckning av snögubben kvar bredvid tiden.",
+      "Tryck och håll på ett värde eller mätaren för att öppna dess översikt på klockan, på datumet eller nedräkningen för din kalender. Temperaturen följer klockan, eller välj °C eller °F."
+    ]
+  },
+  "tomte": {
+    "name": "Tomte",
+    "subtitle": "Jultomte med julnedräkning, jul",
+    "full": [
+      "Jultomte-urtavla med julnedräkning: en glad tomte skrattar nere till höger på din urtavla, rosenkindad under sin röda luva, bredvid en stor, tydlig tid och de data du kollar varje dag.",
+      "Tiden står i kraftiga kursiva siffror med sekunderna bredvid, minuterna i temats färg, och datumet under den på klockans eget språk. Varje linje ritas över en mörk kontur, så att den förblir skarp bredvid bilden.",
+      "Fyra värden, var och en med sin ikon: vädret och puls överst, steg och en nedräkning till jul nedanför från början, ett litet paket och dagarna som återstår. Räkna ner till juldagen, julafton eller nyårsafton, eller sätt vilken som helst av tjugo källor i dess ställe: Body Battery, stress, kalorier, distans, våningar, soluppgång och solnedgång, höjd, dagens högsta och lägsta, VO2 max, sömnpoäng och mer. En mätare längs vänsterkanten fylls med Body Battery, steg eller ett annat mål.",
+      "Tre teman, Röd, Guld och Grön, eller dölj tomten för en enkel svart urtavla. 12- eller 24-timmarstid eller som klockan är inställd, med eller utan inledande nolla. På MIP-skärmar fortsätter sekunderna med handleden nere; i alltid på-läget står en dämpad linjeteckning av tomtens luva kvar bredvid tiden.",
+      "Tryck och håll på ett värde eller mätaren för att öppna dess översikt på klockan, på datumet eller nedräkningen för din kalender. Temperaturen följer klockan, eller välj °C eller °F."
+    ]
+  },
+  "knut": {
+    "name": "Knut",
+    "subtitle": "Dataurtavla, stor tid, mätare och vecka",
+    "full": [
+      "Dataurtavla med stora, lättlästa siffror: allt du kollar under en dag på en urtavla, upplagt som en instrumentpanel och omknutet med en flätad snodd vid kanten.",
+      "En stor tid i skarpa, kantiga siffror, med ISO-veckonumret till vänster och sekunderna tickande till höger. Ovanför igår, i dag och i morgon, i dag inramad i temats färg; under den månaden och året, eller några egna ord.",
+      "Sex värden, var och en med sin ikon, var och en ditt val bland tjugo källor: steg, puls och vädret från början, Body Battery, kalorier och våningar nedanför, eller distans, intensitetsminuter, stress, dagens högsta och lägsta, soluppgång och solnedgång, höjd, lufttryck, aviseringar, andning, Pulse Ox, återhämtningstid, VO2 max och sömnpoäng. Två mätare innanför snodden fylls med dina mål: steg överst med procenten bredvid, batteriet nederst, eller våningar, intensitetsminuter, Body Battery, stress, återhämtning eller sömnpoäng.",
+      "Åtta teman: Blågrön, Lime, Bärnsten, Korall, Violett, Is, Ros och Stål. Timmarna och minuterna var för sig i vitt, temafärgen, grått eller mörkgrått. 12- eller 24-timmarstid eller som klockan är inställd; temperaturer som klockan är inställd, eller °C eller °F. Stäng av snodden för en enkel svart urtavla.",
+      "Alltid på i tre nivåer: bara tiden, tiden med datum och batteri, eller även värdena, alltid under en tiondel av skärmen tänd. På MIP-skärmar fortsätter sekunderna med handleden nere.",
+      "Tryck och håll på ett värde eller en mätare för att öppna dess översikt på klockan, eller på dagarna för din kalender."
+    ]
+  },
+  "norrsken": {
+    "name": "Norrsken",
+    "subtitle": "Norrsken och polarljus, stora siffror",
+    "full": [
+      "Norrskensurtavla med stora siffror: norrskenet som glöder grönt och violett över snöiga fjälltoppar, bakom en stor, lättläst tid, datumet och de data du kollar varje dag.",
+      "Tiden står på en enda rad, så bred som den runda skärmen tillåter, i smala siffror gjorda för att läsas med en blick: timmarna vita, kolonet och minuterna i temats färg. Varje siffra ritas över en mörk kontur, så att den förblir skarp mot den ljusaste ljusridån.",
+      "Ovanför tiden datumet på klockans eget språk med sekunderna tickande bredvid, och batteri och aviseringar överst. Under den två värden i rundade brickor, var och en med sin ikon: puls och steg från början, eller vädret, dagens högsta och lägsta, Body Battery, stress, kalorier, distans, våningar, soluppgång och solnedgång, höjd, VO2 max, sömnpoäng och mer, tjugo källor i allt. En kort stapel fylls när du når ditt stegmål, eller våningar, intensitetsminuter, Body Battery, batteri eller stress.",
+      "Fyra teman från natthimlen: Norrskensgrön, Violett, Is och Snö, eller stäng av norrskenet för en enkel svart urtavla. 12- eller 24-timmarstid eller som klockan är inställd. På MIP-skärmar fortsätter sekunderna med handleden nere; alltid på-läget behåller tiden i samma storlek i en lätt vikt, på svart.",
+      "Tryck och håll på ett värde eller målstapeln för att öppna dess översikt på klockan, eller på datumet för din kalender. Temperaturen följer klockan, eller välj °C eller °F."
+    ]
+  },
+  "ormbunke": {
+    "name": "Ormbunke",
+    "subtitle": "Fraktal ormbunke i grönt ljus",
+    "full": [
+      "Ormbunke är en fraktal ormbunke av grönt ljus, varje blad gjort av småblad som upprepas och krymper mot spetsen, med en ren kolumn för dagen bredvid.",
+      "Tiden i stora kursiva siffror, minuterna i temats färg och sekunderna bredvid. Ovanför två värden, under datumet på klockans språk och två värden till. Alla fyra väljer du bland tjugo källor: puls, steg, kalorier, Body Battery, vädret, dagens högsta och lägsta, soluppgång och solnedgång, höjd, VO2 max, sömnpoäng och mer, eller inget. Längs vänsterkanten fylls en mätare med ditt Body Battery, eller steg, stress, återhämtning, sömnpoäng eller batteriet. Batteri och aviseringar överst.",
+      "Varje linje börjar vid en kant och ritas över en mörk kontur, så att ormbunken aldrig skymmer siffrorna, vad du än väljer att visa.",
+      "Tre teman som passar ormbunken: Ormbunke, Mossa och Pollen, eller stäng av ormbunken för en enkel svart urtavla. Tiden i 12-timmars eller 24-timmars eller som klockan är inställd, med eller utan inledande nolla. Sekunderna kan döljas, och på MIP-skärmar fortsätter de med handleden nere. Alltid på-läget ritar ormbunken i fina linjer, med tiden och datumet.",
+      "Tryck och håll på ett värde eller mätaren för att öppna dess översikt på klockan, eller på datumet för din kalender. Temperaturen följer klockan, eller välj °C eller °F."
+    ]
+  },
+  "dyning": {
+    "name": "Dyning",
+    "subtitle": "Fraktalvåg i turkost ljus",
+    "full": [
+      "Dyning är en brytande våg av turkost ljus, vars kam rullar över i fraktalt skum och stänk, med en ren kolumn för dagen bredvid.",
+      "Tiden i stora kursiva siffror, minuterna i temats färg och sekunderna bredvid. Ovanför två värden, under datumet på klockans språk och två värden till. Alla fyra väljer du bland tjugo källor: puls, steg, kalorier, Body Battery, vädret, dagens högsta och lägsta, soluppgång och solnedgång, höjd, VO2 max, sömnpoäng och mer, eller inget. Längs vänsterkanten fylls en mätare med ditt Body Battery, eller steg, stress, återhämtning, sömnpoäng eller batteriet. Batteri och aviseringar överst.",
+      "Varje linje börjar vid en kant och ritas över en mörk kontur, så att vågen aldrig skymmer siffrorna, vad du än väljer att visa.",
+      "Tre teman som passar vågen: Surf, Is och Skum, eller stäng av vågen för en enkel svart urtavla. Tiden i 12-timmars eller 24-timmars eller som klockan är inställd, med eller utan inledande nolla. Sekunderna kan döljas, och på MIP-skärmar fortsätter de med handleden nere. Alltid på-läget ritar vågen i fina linjer, med tiden och datumet.",
+      "Tryck och håll på ett värde eller mätaren för att öppna dess översikt på klockan, eller på datumet för din kalender. Temperaturen följer klockan, eller välj °C eller °F."
+    ]
+  },
+  "gren": {
+    "name": "Gren",
+    "subtitle": "Fraktalträd i glödljus",
+    "full": [
+      "Gren är ett fraktalträd av glödljus, vars grenar delar sig om och om igen i fina glödande kvistar, med en ren kolumn för dagen bredvid.",
+      "Tiden i stora kursiva siffror, minuterna i temats färg och sekunderna bredvid. Ovanför två värden, under datumet på klockans språk och två värden till. Alla fyra väljer du bland tjugo källor: puls, steg, kalorier, Body Battery, vädret, dagens högsta och lägsta, soluppgång och solnedgång, höjd, VO2 max, sömnpoäng och mer, eller inget. Längs vänsterkanten fylls en mätare med ditt Body Battery, eller steg, stress, återhämtning, sömnpoäng eller batteriet. Batteri och aviseringar överst.",
+      "Varje linje börjar vid en kant och ritas över en mörk kontur, så att trädet aldrig skymmer siffrorna, vad du än väljer att visa.",
+      "Tre teman som passar trädet: Glöd, Bärnsten och Aska, eller stäng av trädet för en enkel svart urtavla. Tiden i 12-timmars eller 24-timmars eller som klockan är inställd, med eller utan inledande nolla. Sekunderna kan döljas, och på MIP-skärmar fortsätter de med handleden nere. Alltid på-läget ritar trädet i fina linjer, med tiden och datumet.",
+      "Tryck och håll på ett värde eller mätaren för att öppna dess översikt på klockan, eller på datumet för din kalender. Temperaturen följer klockan, eller välj °C eller °F."
+    ]
+  },
+  "dag": {
+    "name": "Dag",
+    "subtitle": "Dagklocka, lättläst",
+    "full": [
+      "Dag är en dagklocka: den talar inte bara om vad klockan är, utan vilken dag det är och vilken del av dagen du är i. Mitt på urtavlan, så stort som den runda skärmen rymmer, veckodagen utskriven: ONSDAG. Under den, i temats färg, MORGON, EFTERMIDDAG, KVÄLL eller NATT.",
+      "Ovanför dem tiden, i stora siffror i vägskyltarnas stil; under dem datumet med året, i stor tydlig stil, och ett värde med sin ikon: vädret från början, eller puls, steg, Body Battery, soluppgång och solnedgång eller någon av tjugo källor, bland dem VO2 max och sömnpoäng, eller inget. Batteri och aviseringar överst.",
+      "Dagen och datumet är på klockans språk, och dagens delar finns på engelska, polska, tyska, franska, spanska, italienska, nederländska, portugisiska, slovakiska och tjeckiska (på en svensk klocka visas de på engelska). Morgon varar från fem till middag, eftermiddag till fem, kväll till nio och natt till morgonen.",
+      "Allt är stort, enkelt och med hög kontrast, för den som vill veta dagen med en blick, och för den som ställer in en klocka åt en förälder eller en mor- eller farförälder. Sex teman i vägskyltarnas färger: Gul, Grön, Blå, Orange, Vit och Papper, mörka bokstäver på ljus botten för den som läser bättre så. Tiden i 12-timmars eller 24-timmars eller som klockan är inställd, med eller utan inledande nolla, sekunderna bredvid, eller dold för en urtavla som bara visar dagen. På MIP-skärmar fortsätter sekunderna med handleden nere. Alltid på-läget behåller dagen, dagens del och tiden.",
+      "Tryck och håll på värdet för att öppna dess översikt på klockan, eller på dagen eller datumet för din kalender. Temperaturen följer klockan, eller välj °C eller °F."
+    ]
+  },
+  "visare": {
+    "name": "Visare",
+    "subtitle": "Analog med stora siffror, lättläst",
+    "full": [
+      "Visare är en analog urtavla gjord för att läsas utan glasögon. Tolv stora siffror i vägskyltarnas stil står runt urtavlan, vitt på svart, så stora som den runda skärmen rymmer dem, med sextio minutmarkeringar vid kanten.",
+      "De två visarna kan inte förväxlas. Timvisaren är kort, bred och vit; minutvisaren är lång, smalare och i temats färg. Var och en har en tunn kontur i urtavlans färg, så att den syns tydligt var den än korsar en siffra eller ett värde. En smal sekundvisare med rund motvikt tickar eller sveper, eller är avstängd; på MIP-skärmar fortsätter den med handleden nere. Slå på adaptiva visare så öppnar sig en visare till en kontur där den korsar ett värde, så att inget någonsin döljs.",
+      "Innanför siffrorna dag och datum på klockans eget språk ovanför mitten, och två värden med sina ikoner, ett ovanför mitten och ett under: puls och batteri från början, eller steg, vädret, Body Battery, soluppgång och solnedgång eller någon av tjugo källor, bland dem VO2 max och sömnpoäng, eller inget. En liten digital tid kan stå under dem, i 12-timmars eller 24-timmars eller som klockan är inställd, med eller utan inledande nolla.",
+      "Vill du ha en lugnare urtavla? Visa bara 12, 3, 6 och 9 med kraftiga streck emellan, eller streck runt om. Sex teman i vägskyltarnas färger: Gul, Grön, Blå, Orange, Vit och Papper, svarta siffror på ljus urtavla för den som läser bättre så. Alltid på-läget behåller siffrorna och båda visarna i full storlek i en lätt vikt.",
+      "Tryck och håll på ett värde för att öppna dess översikt på klockan, eller på datumet för din kalender. Temperaturen följer klockan, eller välj °C eller °F."
+    ]
+  },
+  "tavla": {
+    "name": "Tavla",
+    "subtitle": "Stor tid och data, lättläst",
+    "full": [
+      "Tavla är en tavla för din handled, gjord för att läsas på armlängds avstånd utan glasögon. Tiden står på en rad i smala siffror i vägskyltarnas stil, text gjord för att läsas på avstånd. Timmarna är vita, kolonet och minuterna i temats färg.",
+      "Under tiden sitter fyra värden på fyra rutor, var och en med sin ikon och ett stort värde: puls, steg, vädret och Body Battery från början, eller någon av tjugo källor, bland dem VO2 max och sömnpoäng, eller inget. Ett värde med ett mål, som steg, våningar eller intensitetsminuter, får en stapel under värdet som fylls allt eftersom. Varje ruta är så bred som den runda skärmen tillåter, och ett stort tal förblir stort: över tiotusen står det 18.5k i stället för att krympa.",
+      "Runt kanten fylls en ring medurs från tolv när dina steg når sitt mål, eller våningar, intensitetsminuter, Body Battery, batteri, stress, återhämtningstid eller sömnpoäng, så att du ser hur dagen går utan att läsa en enda siffra. Batteri och aviseringar överst, datumet på klockans eget språk längst ner.",
+      "Sex teman i vägskyltarnas färger: Gul, Grön, Blå, Orange, Vit och Papper, mörka siffror på ljus botten för den som läser bättre så. Tiden i 12-timmars eller 24-timmars eller som klockan är inställd, med eller utan inledande nolla, och sekunderna bredvid minuterna, som fortsätter med handleden nere på MIP-skärmar. Alltid på-läget behåller tiden i samma storlek i en lätt vikt, med datumet.",
+      "Tryck och håll på en ruta för att öppna dess översikt på klockan, på tiden eller ringen för ringens, eller på datumet för din kalender. Temperaturen följer klockan, eller välj °C eller °F."
+    ]
+  },
+  "prognos": {
+    "name": "Prognos",
+    "subtitle": "Dataurtavla med väderhorisont",
+    "full": [
+      "I Prognos är landskapet prognosen. Över urtavlans nedre halva står en kulle, och dess kam är temperaturen för de kommande tolv timmarna från klockans väder: den varmaste timmen högst, den kallaste lägst. Under kammen står temperaturen och timmen tre, sex och nio timmar framåt, och korta regnstrimmor faller över de timmar som troligen blir blöta.",
+      "Ovanför, på himlen: datumet och din status, en stor tid med sekunderna bredvid, tre värden med sina ikoner (puls, steg och Body Battery som standard) och två till (dagens högsta och lägsta och nästa soluppgång eller solnedgång). Varje värde kan visa vilken som helst av tjugo källor, bland dem VO2 max och sömnpoäng, eller inget.",
+      "Prognosen kommer från telefonens senaste vädersynkronisering; tills det finns en är kullen en platt horisont utan text, aldrig en gissning.",
+      "Gör den till din: fem teman (Skymning, Natt, Gryning, Storm och Mono), regn på eller av, 12- eller 24-timmarstid eller som klockan är inställd, inledande nolla, sekunderna samt datum och status på eller av. På MIP-skärmar är varje tema ritat för 64 färger och sekunderna fortsätter med handleden nere. Alltid på-läget behåller tiden, kammens linje och datumet.",
+      "Tryck och håll på ett värde för att öppna dess översikt på klockan, på datumet för din kalender, eller på kullen för vädret. Temperaturen följer klockan, eller välj °C eller °F."
+    ]
+  },
+  "ruta": {
+    "name": "Ruta",
+    "subtitle": "Dataurtavla med stora rutor",
+    "full": [
+      "Ruta är byggd för att läsas med en blick, på armlängds avstånd. Urtavlan är platta färgrutor åtskilda av tunna svarta linjer, och varje ruta rymmer en sak i siffror så stora som rutan tillåter, satta i ett högt, smalt typsnitt.",
+      "Överst datumet och din status. Under det har tiden en egen ruta, med sekunderna bredvid och en stapel under som fylls med dina steg (eller Body Battery, intensitetsminuter, våningar, stress, batteri, återhämtningstid eller sömnpoäng). Nedanför tre rutor med en ikon över ett stort värde (steg, puls och Body Battery som standard) och två till med en ikon bredvid (vädret och nästa soluppgång eller solnedgång). Varje ruta kan visa vilken som helst av tjugo källor, bland dem VO2 max och sömnpoäng, eller inget.",
+      "Gör den till din: fem teman (Pop, Pastell, Mono, Natt med mörka rutor och färgade siffror, och Sport i svart och signalgult), 12- eller 24-timmarstid eller som klockan är inställd, inledande nolla, sekunderna samt datum och status på eller av. På MIP-skärmar är varje ruta en av skärmens egna 64 färger, så inget ditras, och sekunderna fortsätter med handleden nere. Alltid på-läget behåller tiden, datumet och stapeln.",
+      "Tryck och håll på en ruta för att öppna dess översikt på klockan, på tiden för stapelns, eller på datumet för din kalender. Temperaturen följer klockan, eller välj °C eller °F."
+    ]
+  },
+  "dygn": {
+    "name": "Dygn",
+    "subtitle": "Dataurtavla med dagsljusring",
+    "full": [
+      "Dygn visar hela dygnet med en blick. Runt kanten löper en 24-timmarsring med middag överst: natten är mörk, dagens dagsljus lyser varmt från soluppgång via middag till solnedgång, en ljus linje täcker det dagsljus som redan gått, och solen (månen efter mörkrets inbrott) står vid tiden just nu.",
+      "Bakgrunden är himlen, färgad efter var solen verkligen står: natt, gryning, dag och skymning, med ett mjukt sken runt solen. I mitten en stor tid med sekunderna bredvid, datumet och din status, vädret och dagens högsta och lägsta, tre värden med sina ikoner (puls, steg och Body Battery som standard), och dagens soluppgång och solnedgång längst ner. Varje värde kan visa vilken som helst av tjugo källor, bland dem VO2 max och sömnpoäng, eller inget; nederkanten kan i stället visa återstående dagsljus.",
+      "Soltiderna kommer från klockans väderplats eller din senaste aktivitet; utan någon av dem ritas ringen släckt, aldrig en gissning.",
+      "Gör den till din: fem teman (Himmel, som följer solen, Natt, Gryning, Skymning och Mono), 12- eller 24-timmarstid eller som klockan är inställd, inledande nolla, sekunderna samt datum och status på eller av. På MIP-skärmar är varje himmel ritad för 64 färger och sekunderna fortsätter med handleden nere. Alltid på-läget behåller ringen, solen och tiden.",
+      "Tryck och håll på ett värde för att öppna dess översikt på klockan, på datumet för din kalender, eller på ringen för soluppgång och solnedgång. Temperaturen följer klockan, eller välj °C eller °F."
+    ]
+  },
+  "karta": {
+    "name": "Karta",
+    "subtitle": "Dataurtavla med terrängkarta",
+    "full": [
+      "Karta lägger en hel dags data på din handled och håller varje siffra lättläst. Bakgrunden är en topografisk karta om natten: höjdkurvor runt två toppar, svaga under texten och starkare ute vid kanten, med var fjärde linje som en stödkurva.",
+      "Över kartan står en stor tid, med sekunderna bredvid, och under den fyra värden i två kolumner, var och en en färgad ikon och ett stort värde: puls, Body Battery, steg och nästa soluppgång eller solnedgång som standard. Ytterligare två sitter på översta raden (höjd och lufttryck), och ett längst ner (vädret), med batteri och aviseringar bredvid datumet. Vart och ett av de sju kan visa vilken som helst av tjugo källor, bland dem VO2 max och sömnpoäng, eller inget.",
+      "Runt kanten fylls en båge från klockan tolv med dina steg, med en prick i spetsen; slut ringen vid ditt mål. Den kan i stället följa Body Battery, intensitetsminuter, våningar, stress, batteri, återhämtningstid eller sömnpoäng.",
+      "Gör den till din: fem teman (Skog, Glaciär, Öken, Natt och Skiffer), fyra kartor (Toppar, Kam, Dal och Kust) eller ingen, 12- eller 24-timmarstid eller som klockan är inställd, inledande nolla, sekunderna på eller av, och datum och status på eller av. På MIP-skärmar är varje tema ritat för 64 färger och sekunderna fortsätter med handleden nere. Alltid på-läget behåller tiden, datumet och mätaren.",
+      "Tryck och håll på ett värde för att öppna dess översikt på klockan, på datumet för din kalender, eller på kanten för mätarens. Temperaturen följer klockan, eller välj °C eller °F."
+    ]
+  },
+  "frost": {
+    "name": "Frost",
+    "subtitle": "Analog vinter med snöflinga",
+    "full": [
+      "Frost är en analog urtavla för hela vintern, inte bara för julen. Urtavlan är en isruta, djup vid kanten och ljusare i mitten, med frost som kryper in från glaset, och timmarna är markerade med små sexarmade kristaller.",
+      "I mitten växer en snöflinga under dagen. Dess sex armar sträcker sig ut allt eftersom dina steg blir fler, sidogrenar spirar när de passerar, och vid målet lyser varje spets. Välj Body Battery, intensitetsminuter, våningar, stress eller batteri att låta den växa med i stället.",
+      "Fyra värden sitter i diagonalerna, en ikon över varje värde: puls, vädret, Body Battery och nästa soluppgång eller solnedgång som standard, eller någon av arton källor, eller inget. Dag och datum väntar i ett fönster klockan tre, på klockans eget språk, och batteri och aviseringar under tolv. Lägg till en liten digital tid ovanför sex, i 12-timmars eller 24-timmars eller som klockan är inställd.",
+      "Lansettvisarna är konturerade för att synas över allt, med en islinje längs mitten, och en sekundvisare med en snöflinga som motvikt kan ticka eller svepa; på klockor med MIP-skärm fortsätter den att ticka med handleden nere.",
+      "Gör den till din: fem urtavlor (Glaciär, Midnatt, Norrsken, Silver och Ros), kristaller, arabiska eller romerska siffror vid kvartarna (satta i Cinzel), full, lätt eller ingen frost på kanten, och visare i silver, is eller accentfärg. På MIP-skärmar är varje urtavla ritad för 64 färger. Alltid på-läget behåller kristallerna, snöflingan och visarna i kontur.",
+      "Tryck och håll på ett värde för att öppna dess översikt på klockan, eller på datumet för din kalender. Temperaturen följer klockan, eller välj °C eller °F.",
+      "Visarna kan öppna sig till en kontur där de korsar ett värde eller ett fönster, så att inget döljs under dem."
+    ]
+  },
+  "kofta": {
+    "name": "Kofta",
+    "subtitle": "Jultröja",
+    "full": [
+      "Kofta klär din klocka i en jultröja. Hela urtavlan är en Fair Isle-stickning, varje maska ett litet V, från den ribbade halsringningen överst till fållen längst ner, och tiden är stickad rakt in i den i stora, grova maskor.",
+      "Över bröstet löper en bård av renar, och den stickar sig själv under dagen: maska för maska, varv för varv nerifrån, allt eftersom dina steg blir fler. Ostickade maskor väntar i ett svagt garn, så att du ser hur långt det är kvar; nå ditt mål så är bården klar. Välj Body Battery, intensitetsminuter, våningar, stress eller batteri att sticka med i stället.",
+      "Under tiden datumet på klockans eget språk med batteri och aviseringar, sedan tre värden, en ikon över varje värde: puls, vädret och Body Battery som standard, eller någon av arton källor, eller inget.",
+      "Gör den till din: fem tröjor (klassisk röd, skogsgrön, nordisk marin, havre, och en ful, med flit), fem mönster (renar, snöflingor, granar, hjärtan eller stjärnor), stickade maskor eller ett platt diagram, en sicksack vid fållen eller slät resår. Tiden i 12-timmars eller 24-timmars eller som klockan är inställd, med eller utan inledande nolla. Sekunderna tickar i slutet av raden under den, eller stäng av dem.",
+      "På MIP-skärmar är varje tröja stickad i 64 färger. Alltid på-läget behåller bara den stickade tiden, som sina maskor.",
+      "Tryck och håll på ett värde för att öppna dess översikt på klockan, eller på datumet för din kalender. Temperaturen följer klockan, eller välj °C eller °F."
+    ]
+  },
+  "gran": {
+    "name": "Gran",
+    "subtitle": "Julgran med nedräkning",
+    "full": [
+      "Gran är en julgran en snöig natt, och varje ljus i den betyder något. Tjugofyra kulor hänger i girlangen, och de tänds en efter en allt eftersom dina steg blir fler, från den lägsta grenen mot toppen. Nå ditt mål så tänds stjärnan. Välj Body Battery, intensitetsminuter, våningar, stress eller batteri i stället, så följer granen det.",
+      "Under granen, bredvid paketen, dagarna kvar till juldagen, eller till julafton eller nyårsafton om du hellre vill. På själva dagen tar en stjärna sifferns plats. Bredvid den hur långt ljusen har kommit.",
+      "Fyra värden står på var sida om granen, en ikon över varje värde: puls, vädret, Body Battery och nästa soluppgång eller solnedgång som standard, eller någon av arton källor, eller inget. Datumet, på klockans eget språk, sitter överst med batteri och aviseringar.",
+      "Gör den till din: fem teman (Midnatt, Snöfall, Nordisk, Guld och Polkagris), fyra ljusfärger (flerfärgad, varmvit, guld eller blå), fallande snö lätt eller tät eller ingen, snö på grenarna eller inte. Tiden är satt i Fraunces, en mjuk sagoboksantikva, i 12-timmars eller 24-timmars eller som klockan är inställd, med eller utan inledande nolla. Sekunderna står små bredvid, eller stäng av dem.",
+      "På MIP-skärmar är varje tema ritat för 64 färger. Alltid på-läget behåller tiden, granen i kontur och bara de kulor som är tända, så att mätaren fortfarande syns med handleden nere.",
+      "Tryck och håll på ett värde för att öppna dess översikt på klockan, eller på datumet för din kalender. Temperaturen följer klockan, eller välj °C eller °F."
+    ]
+  },
+  "lage": {
+    "name": "Lage Pro",
+    "subtitle": "Datapanel",
+    "full": [
+      "De flesta dataurtavlor visar dig siffror och låter dig själv bedöma dem. Är en vilopuls på 62 bra? Ligger 3 400 steg klockan två på eftermiddagen i fas? Lage visar samma rikedom av data och ger varje värde ett omdöme.",
+      "Tiden står i mitten i stora smala siffror, timmarna i silver över minuterna i temats färg. Till vänster din kropp: Body Battery, stress och puls, var och en med en pil och hur långt den har rört sig de senaste tre timmarna, med sin linje ritad under, grön när nivån är bra och korallröd när den inte är det. Till höger dina mål: steg, intensitetsminuter och våningar, var och en med en stapel och ett vitt streck där du borde vara nu, så \"+840\" betyder före och \"-1.2k\" efter. Din dag löper från din egen väckningstid till din sovtid, och intensitetsminuter räknas över veckan, så som Garmin räknar dem.",
+      "Under tiden ett diagram över de senaste 4, 12 eller 24 timmarna av puls, Body Battery, stress, lufttryck eller höjd, med högsta och lägsta. Under det vädret just nu och när regnet kommer, eller nästa soluppgång eller solnedgång. Batteri och aviseringar och datumet på klockans språk sitter överst. Sekunderna står små under minuterna, och ett streck på kanten tänds för varje sekund medan du tittar; en inställning stänger av båda.",
+      "Varje värde tar vilken som helst av tjugo källor: sömnpoäng, Pulse Ox, återhämtningstid, VO2 max, andning, kalorier, distans och mer. Tryck och håll på ett värde på en pekskärm för att öppna klockans egen skärm för det. Fem teman: Glaciär, Guld, Violett, Hav och Silver. Alltid på-läget behåller tiden i full storlek i en lätt vikt."
+    ]
+  },
+  "rad": {
+    "name": "Rad",
+    "subtitle": "Stor tid och data",
+    "full": [
+      "Rad sätter tiden på en enda rad, så bred som den runda skärmen tillåter på den höjden, i smala siffror i vägskyltarnas stil: text gjord för att läsas på avstånd och i fart. Timmarna är vita, kolonet och minuterna i temats färg.",
+      "Runt den är också det du kollar varje dag stort. Datumet står ovanför tiden på klockans eget språk, batteri och aviseringar ovanför det. Under tiden står två värden i rundade brickor, var och en med sin ikon: puls och steg från början, eller vädret, Body Battery, kalorier, distans, soluppgång och solnedgång eller någon av tjugo källor. Brickorna anpassar sin storlek efter innehållet. Under dem fylls en kort stapel när dina steg når sitt mål, eller våningar, intensitetsminuter, Body Battery, batteri eller stress.",
+      "Sex teman i vägskyltarnas färger: Gul, Grön, Blå, Orange, Vit och Papper, mörka siffror på vit botten för den som läser bättre så. 12- och 24-timmarstid, utan inledande nolla i 12-timmarsläget. Alltid på-läget behåller tiden i samma storlek i en lätt vikt."
+    ]
+  },
+  "stor": {
+    "name": "Stor",
+    "subtitle": "Extra stora siffror",
+    "full": [
+      "Stor sätter tiden i de största siffror en rund skärm kan rymma: timmarna på en rad, minuterna på nästa, var och en nästan en tredjedel av skärmens höjd. Kraftiga, öppna siffror i en modern grotesk, vitt på svart, med minuterna i en färg du väljer, lästa med en blick tvärs över ett rum, i bilen eller först på morgonen innan glasögonen är på.",
+      "Allt annat håller sig undan. En tunn stapel mellan de två raderna fylls när dina steg når sitt mål, så att framstegen inte behöver läsas alls; den kan i stället följa våningar, intensitetsminuter, Body Battery, batteri eller stress, eller stängas av. Batteri och aviseringar sitter överst. Datumet står längst ner på klockans eget språk, eller sätt ett värde där i stället: puls, vädret, steg eller någon av tjugo källor.",
+      "Sex teman: Korall, Bärnsten, Mint, Himmel, Mono och Papper, mörka siffror på vit botten för den som läser bättre så, och för en ljus dag på en MIP-skärm. 12- och 24-timmarstid, utan inledande nolla i 12-timmarsläget. Alltid på-läget behåller samma siffror i samma storlek i en hårfin vikt, stora nog att läsa i mörkret."
+    ]
+  },
+  "vila": {
+    "name": "Vila",
+    "subtitle": "Viloskärm i e-bläck",
+    "full": [
+      "Vila är skärmen en e-bläckläsare visar medan den vilar: ett kopparstick i ett enda bläck på papper, och tiden i en boktypsantikva ovanför. Sticket är ett timglas, varje del ritad i linjer så som en gravör skulle skära den: två plattor konturerade och skuggade, svarvade stolpar skrafferade längs ena sidan, glaset i fina konturer med sin skuggning, och sanden i tät skraffering.",
+      "Sanden är dina framsteg. På morgonen fyller den den övre kolven; allt eftersom dina steg fyller sitt mål rinner den ner i den nedre, en tunn stråle som faller mellan dem, tills den övre är tom och en hög står i den nedre kolven. Den kan i stället följa våningar, intensitetsminuter, Body Battery, batteri eller stress.",
+      "Tiden står stort i EB Garamond, med datumet under på klockans eget språk och batteri och aviseringar ovanför. Två värden står på var sida om timglasets midja, puls och vädret från början, eller någon av femton källor.",
+      "Fem papper: Papper, Varmt ljus, Sepia, Natt (vita linjer på svart) och Indigo. En MIP-skärm är redan reflekterande, precis som e-bläck. Alltid på-läget behåller tiden och timglasets kontur."
+    ]
+  },
+  "sida": {
+    "name": "Sida",
+    "subtitle": "Läsplattesida",
+    "full": [
+      "Sida läses som sidan i en e-bläckläsare. I mitten, satt i Literata på centrerade rader, skrivs tiden ut som en mening: \"It is eight minutes past ten in the morning.\" \"It is a quarter to noon.\" \"It is midnight.\" Raderna bryts efter den runda skärmen, varje minut på dygnet.",
+      "Runt sidan läsarens egna detaljer. Överst batteri och aviseringar, sedan datumet som löpande sidhuvud, på klockans eget språk. Längst ner två värden, steg och puls från början, eller någon av femton källor; under dem en hårfin förloppsstapel med kapitelmarkeringar som fylls med ditt stegmål (eller våningar, intensitetsminuter, Body Battery, batteri eller stress); och en sista rad som läses som årets sida, \"Page 276 of 365\", eller tiden i siffror, eller minuterna som återstår av timmen.",
+      "Fem sidor: Papper, Varmt ljus (en bärnstensfärgad ton, som en läsares frontljus på natten), Sepia, Skiffer och Mörk. En MIP-skärm är redan reflekterande, precis som e-bläck. Alltid på-läget behåller meningen, dämpad, på svart. Meningen är på engelska."
+    ]
+  },
+  "vik": {
+    "name": "Vik",
+    "subtitle": "Nordisk vik i skymning",
+    "full": [
+      "Vik är en vik långt i norr vid dagens slut. Avlägsna fjäll står i dis med dimma vid sina fötter, de närmaste kullarna är mörka, vattnet ligger stilla med ljusstrimmor på, och över hela himlen breder världsträdets grenar ut sig, en nyans ljusare än skymningen.",
+      "På vattnet ror ett långskepp med randigt segel och sköldar längs sidan från västra stranden till den östra allt eftersom dina steg fyller sitt mål: det ger sig av på morgonen och når land vid målet. Det kan i stället följa våningar, intensitetsminuter, Body Battery, batteri eller stress.",
+      "Tiden står över himlen i Kurale, en antikva med handhuggen kant, datumet under den på klockans eget språk och batteri och aviseringar ovanför. Två värden sitter på vattnet, var och en vilken som helst av femton källor, puls och vädret från början. Längs botten en röd hälsostapel och en gul uthållighetsstapel, Body Battery och batteri som standard.",
+      "Fem teman: Äng, Natt, Dimma, Glöd och Frost. På MIP-skärmar ditras himlen i de 64 färgerna. Alltid på-läget behåller tiden, stranden och långskeppet som fina linjer.",
+      "Tryck och håll på ett värde eller en stapel för att öppna klockans egen översikt för det, på långskeppet för dess mål, på datumet för din kalender. Sekunderna tickar på en skylt efter datumet, eller stäng av dem. Temperaturen följer klockan, eller välj °C eller °F."
+    ]
+  },
+  "skold": {
+    "name": "Sköld",
+    "subtitle": "Analog vikingasköld",
+    "full": [
+      "Sköld är en rund sköld, gjord för att passa en rund klocka. Sju bräder av mörkt trä med ådring, kvistar och skarvar; en järnkant vars läpp fångar ljuset; ett nithuvud vid varje timme; en järnbuckla i mitten; och två stålvisare, var och en ett blad konturerat i svart.",
+      "I kanten är den äldre futharkens 24 runor graverade, i sin ordning, var och en ritad med de raka streck den höggs med. De är dina framsteg: en efter en glöder de som glöd allt eftersom dina steg fyller sitt mål, medurs från tolv, tills hela kanten brinner. De kan i stället följa våningar, intensitetsminuter, Body Battery, batteri eller stress.",
+      "Tre värden är snidade i bräderna klockan nio, tre och sex, var och en vilken som helst av femton källor: puls, vädret och Body Battery från början, eller steg, kalorier, distans, våningar, intensitetsminuter, stress, lufttryck, höjd, nästa soluppgång eller solnedgång, aviseringar eller batteri. Datumet, på klockans eget språk, samt batteri och aviseringar sitter under tolv.",
+      "Fem färger: Ek (bart trä), Blod, Korp, Frost (med isigt sken) och Mossa, var och en målad på vartannat bräde. Alltid på-läget behåller de tända runorna som fina linjer, visarnas konturer och bucklan.",
+      "Tryck och håll på ett värde för att öppna klockans egen översikt för det, på runkanten för dess mål, på datumet för din kalender. En sekundvisare i accentfärgen, eller stäng av den. Temperaturen följer klockan, eller välj °C eller °F."
+    ]
+  },
+  "stad": {
+    "name": "Stad",
+    "subtitle": "Stadskarta, HUD",
+    "full": [
+      "Stad gör din klocka till head-up-displayen i ett open world-spel. Hela urtavlan är en karta över en påhittad stad: kvarter mellan breda gator, en park, en boulevard, en motorväg som svänger runt västra sidan, en strand och havet.",
+      "Ovanpå den allt du behöver, konturerat i svart så att det syns på vilken gata som helst. Fem stjärnor överst fylls med din stress. Tiden står i mitten i Big Shoulders Display, med dina steg under som kontanter: 8 420 steg är $8,420. Två bågar längs botten är din hälsa och rustning, Body Battery och batteri som standard. Spelarens pil står under mitten och vrider sig för att peka på minuten, och två prickar på kartan bär vilket värde du vill.",
+      "Varje mätare kan ändras: stjärnorna och staplarna följer steg, våningar, intensitetsminuter, Body Battery, batteri eller stress; kontanterna är steg, kalorier, våningar eller intensitetsminuter; prickarna tar vilken som helst av femton källor, vädret och puls från början. Datumet är på klockans eget språk, med batteri och aviseringar under pilen.",
+      "Fem teman: Gata, Natt, Solnedgång, Atlas (en ljus karta) och Mono. Alltid på-läget behåller tiden i en lätt skärning och pilens kontur.",
+      "Tryck och håll på en prick, kontanterna, stjärnorna eller en stapel för att öppna klockans egen översikt för det den visar, på datumet för din kalender. Sekunderna tickar på en skylt bredvid tiden, eller stäng av dem. Temperaturen följer klockan, eller välj °C eller °F."
+    ]
+  },
+  "kust": {
+    "name": "Kust",
+    "subtitle": "Neonsolnedgång vid kusten",
+    "full": [
+      "Kust lägger en neonkust på din handled. Himlen går från violett via rosa till orange, en randig sol vilar på horisonten, havet ligger mörkt under den med solen bruten över vattnet, och två palmer lutar sig in från kanten.",
+      "Tiden glöder överst i Tilt Neon, en ljus kärna i ett färgat sken, som en skylt på ett strandhotell. Solen är dina framsteg: den står fri från havet på morgonen och sjunker ner i det allt eftersom dina steg fyller sitt mål, tills bara toppen är kvar ovanför vattnet. Den kan i stället följa våningar, intensitetsminuter, Body Battery, batteri eller stress.",
+      "Tre värden står på havet som neonskyltar, var och en vilken som helst av femton källor: puls, steg och vädret från början, eller kalorier, distans, våningar, intensitetsminuter, Body Battery, stress, lufttryck, höjd, nästa soluppgång eller solnedgång, aviseringar eller batteri. Datumet sitter ovanför tiden på klockans eget språk, under batteri och aviseringar.",
+      "Fem teman: Solnedgång, Skymning, Midnatt, Flamingo och Tropik. På MIP-skärmar ditras himlen i de 64 färgerna. Alltid på-läget behåller tiden i sin glödfärg, horisonten och solens kontur.",
+      "Tryck och håll på en skylt för att öppna klockans egen översikt för den, på solnedgången för dess mål, på datumet för din kalender. Sekunderna glöder små på havet, eller stäng av dem. Temperaturen följer klockan, eller välj °C eller °F."
+    ]
+  },
+  "dack": {
+    "name": "Däck",
+    "subtitle": "Analog racingdäck",
+    "full": [
+      "Däck är en analog urtavla ritad som ett racinghjul sett från sidan. Däcket når ut till glasets kant, och dess färgade band fylls från klockan tolv allt eftersom dina steg fyller sitt mål; det kan i stället följa våningar, intensitetsminuter, Body Battery, batteri eller stress. Datumet, på klockans eget språk, är präglat i sidoväggen klockan sex.",
+      "Innanför fälgen är navkapseln urtavlan: timmarkeringar, två visare med kontur så att de syns över allt, och en sexkantig centrumlåsmutter omgiven av gummiblandningens färg. Tre värden sitter klockan nio, tre och sex, var och en vilken som helst av femton källor: puls, vädret och Body Battery från början, eller steg, kalorier, distans, våningar, intensitetsminuter, stress, lufttryck, höjd, nästa soluppgång eller solnedgång, aviseringar eller batteri. Batteri och aviseringar sitter klockan tolv.",
+      "De fem temana är de fem gummiblandningarna: Soft (röd), Medium (gul), Hard (vit), Intermediate (grön) och Wet (blå). Alltid på-läget behåller det tända bandet som en hårfin linje, timmarkeringarna och visarnas konturer.",
+      "Tryck och håll på ett värde för att öppna klockans egen översikt för det, på bandet för dess mål, på datumet för din kalender. En sekundvisare i gummiblandningens färg, eller stäng av den. Temperaturen följer klockan, eller välj °C eller °F."
+    ]
+  },
+  "bana": {
+    "name": "Bana",
+    "subtitle": "Bankarta",
+    "full": [
+      "Bana ritar en racerbana runt din urtavla, med en lång raksträcka överst, S-kurvor ner längs höger sida, en chikan längs botten och curbar i kurvorna. En bil kör ett varv i timmen: den står på den rutiga linjen överst vid varje hel timme, en fjärdedel runt vid kvart över, och varvet hittills lyser bakom den. Banan är påhittad, ingen verklig bana.",
+      "Tiden står på innerplanen i Tomorrow, med tre värden under, var och en vilken som helst av femton källor: puls, steg och vädret från början, eller kalorier, distans, våningar, intensitetsminuter, Body Battery, stress, lufttryck, höjd, nästa soluppgång eller solnedgång, aviseringar eller batteri. När ett värde blir långt går hela raden ner en storlek tillsammans. Batteri och aviseringar sitter ovanför banan, och datumet, på klockans eget språk, under den.",
+      "Fem teman: Natt, Gräs, Dag (ljust), Neon och Mono. Alltid på-läget behåller banan som en hårfin linje, bilen och tiden i en lätt skärning.",
+      "Tryck och håll på ett värde för att öppna klockans egen översikt för det, på datumet för din kalender. Sekunderna tickar efter datumet, eller stäng av dem. Temperaturen följer klockan, eller välj °C eller °F."
+    ]
+  },
+  "varv": {
+    "name": "Varv",
+    "subtitle": "Tidtagningsskärm",
+    "full": [
+      "Varv läses som tidtagningsskärmen i en racingsändning. Tiden står på en lutad panel i Exo 2 Italic, med en rand i temats färg i slutet. Ovanför den varvet: dagens nummer i året över årets dagar, LAP 276/365 den tredje oktober.",
+      "Under tiden tre sektorer, en för vart och ett av dina mål: steg, våningar och intensitetsminuter som standard. En sektor blir lila när målet är nått, grön medan du ligger före takten som når det klockan tio på kvällen, och gul när du ligger efter; intensitetsminuter fördelas över veckan. Varje sektors ikon, i samma färg, sitter över dess värde. Ytterligare två värden nedanför är vilken som helst av femton källor: puls och vädret från början, eller kalorier, distans, våningar, Body Battery, stress, lufttryck, höjd, nästa soluppgång eller solnedgång, aviseringar eller batteri. Datumet, på klockans eget språk, sitter på en lutad etikett längst ner.",
+      "Fem teman: Studio, Kol, Dag (ljust), Blågrön och Neon. Alltid på-läget behåller tiden i en lätt skärning och sektorerna som konturer i sina färger.",
+      "Tryck och håll på en sektor för att öppna klockans egen översikt för dess mål, på ett värde för dess eget, på datumet för din kalender. Sekunderna tickar på datumetiketten, eller stäng av dem. Temperaturen följer klockan, eller välj °C eller °F."
+    ]
+  },
+  "ratt": {
+    "name": "Ratt",
+    "subtitle": "Racingratt, instrumentpanel",
+    "full": [
+      "Ratt lägger mitten av en racingratt på din handled. Överst tänds femton växlingslampor, fem gröna, fem röda och fem blå, en efter en allt eftersom dina steg fyller sitt mål; vid målet lyser alla femton. De kan i stället följa våningar, intensitetsminuter, Body Battery, batteri eller stress.",
+      "I mitten sitter instrumentskärmen: tiden stort i Oxanium, med två värden ovanför och två under, åtskilda av hårfina linjer som på en riktig instrumentpanel. Varje värde är vilken som helst av femton källor: puls, vädret, steg och Body Battery från början, eller kalorier, distans, våningar, intensitetsminuter, stress, lufttryck, höjd, nästa soluppgång eller solnedgång, aviseringar eller batteri. Runt skärmen kolfiberväv och greppens gummi, sydd i temats färg. Under skärmen datumet på klockans eget språk, sedan batteri och aviseringar.",
+      "Fem teman: Kol, Volt, Kobolt, Glöd och Mono, som tänder växlingslamporna i vitt. På MIP-skärmar ritas kolfibern som skraffering i de 64 färgerna. Alltid på-läget behåller tiden i en lätt skärning och de tända växlingslamporna som ringar.",
+      "Tryck och håll på ett värde för att öppna klockans egen översikt för det, på växlingslamporna för deras mål, på datumet för din kalender. Sekunderna tickar på en liten skärm efter datumet, eller stäng av dem. Temperaturen följer klockan, eller välj °C eller °F."
+    ]
+  },
+  "glimt": {
+    "name": "Glimt",
+    "subtitle": "Hälsning i gradient",
+    "full": [
+      "Glimt hälsar på dig. God morgon, god eftermiddag, god kväll eller god natt, beroende på timmen, och under den tiden i Plus Jakarta Sans, båda i en gradient som går från blått via violett till rosa.",
+      "Runt kanten fyller dina steg en båge i samma gradient från klockan tolv, lite mer av färgen syns medan du går; den kan i stället följa våningar, intensitetsminuter, Body Battery eller batteri. Fyra värden sitter i rundade brickor, var och en vilken som helst av femton källor: puls, steg, Body Battery och vädret från början, eller kalorier, distans, våningar, intensitetsminuter, stress, lufttryck, höjd, nästa soluppgång eller solnedgång, aviseringar eller batteri. Datumet, på klockans eget språk, sitter i en kapsel längst ner med ett litet glitter bredvid.",
+      "Fem teman: Natt, Dag (ljust), Norrsken, Solnedgång och Frost, vart och ett med sin egen gradient. På MIP-skärmar ritas gradienten i tre steg ur de 64 färgerna. Alltid på-läget behåller tiden i en mjuk, dämpad gradient. Hälsningen kan stängas av.",
+      "Tryck och håll på ett värde för att öppna klockans egen översikt för det, på kanten för dess mål, på datumet för din kalender. Sekunderna står små bredvid tiden, eller stäng av dem. Temperaturen följer klockan, eller välj °C eller °F."
+    ]
+  },
+  "kod": {
+    "name": "Kod",
+    "subtitle": "Minuten som en diff",
+    "full": [
+      "Kod visar tiden så som en utvecklare läser ändringar: som en diff. Under ett hunk-huvud med datumet tas minuten som just gått bort på en röd rad och den aktuella läggs till på en grön, större, i Geist Mono. Den följer din inställning för 12 eller 24 timmar, så vid hel timme tar 11:00 bort 10:59.",
+      "Nedanför tre punktrader, var och en vilken som helst av femton källor: puls, steg och vädret från början, eller kalorier, distans, våningar, intensitetsminuter, Body Battery, stress, lufttryck, höjd, nästa soluppgång eller solnedgång, aviseringar eller batteri. En källa med ett mål får en statistik med fem celler av plus- och minustecken, och dess punkt blir grön när målet är nått.",
+      "Under en prompt med stadig markör läses ditt Body Battery som den kontext du har kvar: eller batteri, steg, våningar, intensitetsminuter eller stress, eller ingenting. Batteri och aviseringar sitter överst.",
+      "Fem teman: Grafit, Papper (en ljus editor), Midnatt, Mono och Neon. På MIP-skärmar är varje tema ritat för 64 färger. Alltid på-läget behåller den tillagda minuten och prompten.",
+      "Tryck och håll på en rad för att öppna klockans egen översikt för den, på kvarvarande kontext för dess källas, på hunk-huvudet för din kalender. Sekunderna tickar vid prompten, eller stäng av dem. Temperaturen följer klockan, eller välj °C eller °F."
+    ]
+  },
+  "tanke": {
+    "name": "Tanke",
+    "subtitle": "Tänkande terminal",
+    "full": [
+      "Tanke är en terminalsession på din handled, en där något alltid tänker. Tiden sitter i en rundad ruta med datumet, i Red Hat Mono, på varmt svart med en terrakottaaccent.",
+      "Under den snurrar en asteriskspinner en bildruta i minuten bredvid ett verb: Pondering, Brewing, Noodling, Percolating, tjugofyra av dem, ett nytt varje minut och aldrig samma två gånger i rad.",
+      "Dina mål hänger under den som en att göra-lista. Varje rad är en kryssruta, en ikon, dina framsteg och målet klockan håller: steg, våningar och veckans intensitetsminuter från början, eller Body Battery, batteri eller stress. Ett mål du når bockas av och stryks över; det första som fortfarande är öppet är det som pågår. Längst ner en promptruta med stadig markör, och batteri och aviseringar överst.",
+      "Fem teman: Lera, Elfenben (en ljus terminal), Salvia, Iris och Mono. På MIP-skärmar är varje tema ritat för 64 färger. Alltid på-läget behåller tiden och tankeraden. Markören blinkar inte, eftersom en blinkning skulle väcka klockan varje sekund.",
+      "Tryck och håll på en att göra-rad för att öppna klockans egen översikt för den, på rutan runt tiden för din kalender. Sekunderna tickar vid prompten, eller stäng av dem."
+    ]
+  },
+  "horisont": {
+    "name": "Horisont",
+    "subtitle": "Planethorisont, minimalistisk",
+    "full": [
+      "Horisont lägger kanten av en värld på din handled. En mörk planet stiger från urtavlans nederkant och dess horisont är en tunn ljuslinje som glöder mot den svarta rymden och ett stänk av stjärnor.",
+      "Horisonten är dina framsteg. Den tänds från vänster allt eftersom dina steg blir fler, med sken och allt, och en bländning i den främre kanten som solen som går upp över en planet sedd från omloppsbana. Nå ditt mål så lyser den från ände till ände. Den kan i stället följa våningar, intensitetsminuter, Body Battery eller batteri.",
+      "Ovanför den tiden i Unbounded, ett brett och kraftigt typsnitt, med datumet på klockans eget språk samt batteri och aviseringar. På planetens mörka sida tre värden du väljer bland femton: puls, Body Battery och vädret från början, eller steg, kalorier, distans, våningar, intensitetsminuter, stress, lufttryck, höjd, nästa soluppgång eller solnedgång, aviseringar eller batteri.",
+      "Fem teman: Tomrum, svart och vitt, och Sol, Is, Nebulosa och Mars, som färgar ljuset. På MIP-skärmar är varje tema ritat för 64 färger. Alltid på-läget behåller tiden och den tända horisonten som en hårfin linje.",
+      "Tryck och håll på ett värde för att öppna klockans egen översikt för det, på horisonten för dess mål, på datumet för din kalender. Sekunderna står små under tiden, eller stäng av dem. Temperaturen följer klockan, eller välj °C eller °F."
+    ]
+  },
+  "logg": {
+    "name": "Logg",
+    "subtitle": "Terminalavläsning av data",
+    "full": [
+      "Logg gör din klocka till en terminal. Sju rader löper nerför en kolumn, var och en med en nyckel på tre bokstäver, ett värde och något att läsa det mot: en stapel med tio celler för allt som har ett mål, som fylls allt eftersom, eller de senaste två timmarna som en minikurva för puls, lufttryck och höjd.",
+      "Varje rad kan visa vilken som helst av femton källor: puls, steg, Body Battery, stress, lufttryck, höjd, vädret, kalorier, distans, våningar, intensitetsminuter, nästa soluppgång eller solnedgång, aviseringar eller batteri, eller ingenting alls. Lägre rader har färre celler, så att inget hamnar utanför den runda skärmen.",
+      "Ovanför dem tiden i JetBrains Mono, dagen på klockans eget språk med datumet skrivet enligt ISO 8601, och batteri och aviseringar. Under dem en prompt och en stadig blockmarkör; den blinkar inte, eftersom en blinkning skulle väcka klockan varje sekund.",
+      "Fem teman: Fosfor, Bärnsten, Is, Papper och Plasma. På MIP-skärmar är varje tema ritat för 64 färger. Alltid på-läget behåller tiden och prompten.",
+      "Tryck och håll på en rad för att öppna klockans egen översikt för dess värde, på datumet för din kalender. Sekunderna står små bredvid tiden, eller stäng av dem. Temperaturen följer klockan, eller välj °C eller °F."
+    ]
+  },
+  "matare": {
+    "name": "Mätare",
+    "subtitle": "Instrumentpanel, kronograf",
+    "full": [
+      "Mätare är en analog urtavla byggd som en instrumentpanel. Tre mätare sitter klockan nio, tre och sex, var och en med egen skala, en fylld båge, en nål, en ikon och värdet: Body Battery, steg och intensitetsminuter som standard, eller stress, sömnpoäng, återhämtningstid, batteri och våningar. En nål går från tomt till ett mål eller en full skala, så en mätare betyder alltid något.",
+      "Fyra värden sitter i hörnen, en ikon över sitt värde, från tjugo källor: puls, vädret, kalorier och nästa soluppgång eller solnedgång som standard, eller Body Battery, stress, dagens högsta och lägsta, andning, Pulse Ox, återhämtningstid, VO2 max, sömnpoäng, steg, distans, höjd, lufttryck, aviseringar och mer. Klockan tolv batteri och aviseringar, och dag och datum i ett fönster, på klockans eget språk. VO2 max och sömnpoäng visas på klockor som rapporterar dem.",
+      "Tryck och håll på en mätare eller ett värde för att öppna klockans egen översikt för det: Body Battery, stress, puls, steg, vädret och resten. Håll på datumet för din kalender. På klockor med pekskärm och aktuell programvara.",
+      "Tim- och minutvisarna är konturerade i urtavlans färg så att de syns tydligt över en mätare. Slå på adaptiva visare så öppnar sig en visare till en kontur där den korsar en mätare eller ett värde, så att nålen och siffran under syns igenom. Visarna finns i temats färg, dess accent eller självlysande, med kraftig kontur för mer kontrast, och en sekundvisare kan ticka eller svepa. En minutskala löper runt kanten. Alla siffror är satta i Saira.",
+      "Fem teman: Kol, Stål, Marin, Racing och Arktis, en vit urtavla. På MIP-skärmar är varje tema ritat för 64 färger. Alltid på-läget behåller visarna i kontur, timmarkeringarna och datumet."
+    ]
+  },
+  "vecka": {
+    "name": "Vecka",
+    "subtitle": "Veckans aktivitetsdiagram",
+    "full": [
+      "Vecka visar din vecka så som klockan har registrerat den: sju staplar, en per dag, från den första veckodag klockan är inställd på. En dag som nådde sitt mål lyser i accentfärgen, en dag som inte räckte till är dämpad, och i dag är ljus och växer fortfarande. En streckad linje markerar målet.",
+      "De dagar som ännu inte kommit visar förra veckans samma dagar i kontur, så det finns alltid något att slå. Under staplarna står varje dags initial på klockans språk; under dem veckans summa, dagsgenomsnittet och hur många dagar som nått sitt mål hittills.",
+      "Ovanför diagrammet dagens siffra mot sitt mål, tiden i Space Grotesk och datumet med ISO-veckonumret. Runt kanten dina intensitetsminuter för veckan mot Garmins veckomål, med siffran där ringen börjar. Batteri och aviseringar sitter överst.",
+      "Staplarna kan visa steg, kalorier, distans, våningar eller dagens intensitetsminuter. Fem teman: Bläck, Korall, Skog, Mono och Papper. På MIP-skärmar är varje tema ritat för 64 färger. Alltid på-läget behåller tiden och veckans staplar i kontur.",
+      "Tryck och håll på ringen för att öppna klockans egen översikt för intensitetsminuter, på veckan för dess måtts, på datumet för din kalender. Sekunderna tickar bredvid tiden, eller stäng av dem."
+    ]
+  },
+  "kurva": {
+    "name": "Kurva",
+    "subtitle": "Diagram över sensorhistorik",
+    "full": [
+      "Kurva lägger historiken som klockan har registrerat hela tiden på urtavlan. Fyra rader, en sensor var: dess ikon, dess värde nu, dess senaste timmar ritade som en yta under en linje, och periodens högsta och lägsta.",
+      "Alla diagram står i samma kolumner, så alla fyra delar samma klocka. En morgonlöptur är en topp i pulsen, ett steg ner i Body Battery och ett glapp i stressen, ovanför varandra. Där klockan inte gjorde någon mätning lämnar diagrammet ett glapp; det ritar aldrig en gissning som en nolla.",
+      "Varje rad kan visa puls, Body Battery, stress, lufttryck eller höjd, och diagrammen sträcker sig 2, 4, 8 eller 12 timmar bakåt. Ytterligare två värden sitter längst ner, från femton källor: steg, kalorier, distans, våningar, intensitetsminuter, vädret, nästa soluppgång eller solnedgång och mer. Tiden står stort i Inter Tight, med datumet på klockans eget språk, och batteri och aviseringar överst.",
+      "Varje sensor behåller sin egen färg i varje rad. Fem teman: Natt, Skiffer, Papper, Mono och Bärnsten. På MIP-skärmar är varje tema ritat för 64 färger. Alltid på-läget behåller tiden och de fyra linjerna.",
+      "Tryck och håll på ett diagram för att öppna klockans egen översikt för dess sensor, på ett värde för dess källas, på datumet för din kalender. Sekunderna tickar bredvid tiden, eller stäng av dem. Temperaturen följer klockan, eller välj °C eller °F."
+    ]
+  },
+  "klotter": {
+    "name": "Klotter",
+    "subtitle": "Klotterblock",
+    "full": [
+      "Klotter är en sida ur ett skolblock på din klocka: rutat papper, en röd marginallinje, en smiley och en spiral klottrade i hörnen, och tiden skriven stort med märkpenna över en gul överstrykning.",
+      "Under tiden finns tre klotter, ritade med penna, och de är dina mål. Stjärnan är dina steg, blixten ditt Body Battery och lågan dina intensitetsminuter. Var och en färgläggs med märkpenna nerifrån och upp allt eftersom målet fylls, och när ett mål är nått blir klottret ett klistermärke: helt ifyllt, med vit kant och ett litet glitter. Varje klotters värde står skrivet under det.",
+      "Datumet står ovanför tiden på klockans eget språk, understruket för hand, med batteri och aviseringar överst.",
+      "Fem papper: ett vitt block med blå penna, brunt kraftpapper med svart märkpenna, en svart tavla, en ritning och en midnattssida med neonpennor. Varje klotter kan följa steg, Body Battery, intensitetsminuter, våningar, batteri eller stress.",
+      "På MIP-skärmar är blocket vitt papper, som läses bäst i solljus, och varje sida är ritad för 64 färger. Alltid på-läget behåller de tre klottrens konturer och tiden.",
+      "Tryck och håll på ett klotter för att öppna klockans egen översikt för det det mäter, på datumet för din kalender. Sekunderna tickar små under klottren, eller stäng av dem."
+    ]
+  },
+  "hoppa": {
+    "name": "Hoppa",
+    "subtitle": "Pixelplattformsspel",
+    "full": [
+      "Hoppa gör din dag till en bana i ett pixelspel. Urtavlans nederkant är banan: gräs över tegel, en kulle, en rad guldmynt och en flagga längst bort. Hjälten är en rödbrun katt i röd halsduk, och den springer på dina steg. Varje morgon börjar den till vänster; när du går springer den åt höger och plockar varje mynt den passerar, och när stegmålet är nått når den flaggan, flaggan hissas och katten hoppar.",
+      "Ovanför banan är fem hjärtan ditt Body Battery, som ett spels hälsomätare, och fylls ett halvt hjärta i taget. Tiden är ritad i stora pixelsiffror, byggda block för block för varje skärm så att de förblir knivskarpa, med en skugga som ett spels poäng har. Två värden sitter under, puls och steg från början, och datum och batteri överst.",
+      "Fem världar: en äng under blå himmel, en stjärnklar natt, en öken i solnedgång, snö och lava. Katten kan springa på steg, Body Battery, intensitetsminuter, våningar eller batteri, och hjärtana kan visa alla utom stress.",
+      "På MIP-skärmar är varje värld ritad i platt pixelkonst med 64 färger, så som en spelkonsol skulle rita den. Alltid på-läget behåller siffrorna som prickar, marklinjen, kattens kontur och flaggstången.",
+      "Tryck och håll på ett värde för att öppna klockans egen översikt för det, på hjärtana för deras, på banan för kattens lopp, på datumet för din kalender. Sekunderna tickar i slutet av datumraden, eller stäng av dem. Temperaturen följer klockan, eller välj °C eller °F."
+    ]
+  },
+  "raket": {
+    "name": "Raket",
+    "subtitle": "Raket till månen",
+    "full": [
+      "Raket är ett rymduppdrag på din klocka. Jorden ligger nere till vänster på urtavlan och månen uppe till höger, och en liten raket flyger mellan dem längs kanten: den färden är ditt stegmål. Varje morgon väntar raketen på startplattan; när du går klättrar den över urtavlans topp, med ett spår av rökpuffar bakom sig och en prickad bana framför, och när målet är nått landar den bredvid månen i ett gnistregn.",
+      "Månen är ritad i sin verkliga fas, i kväll, uträknad på klockan. Stjärnor och en planet med ringar fyller resten av himlen.",
+      "Tiden står stort i Bungee, ett kraftigt skylttypsnitt, med datumet ovanför på klockans eget språk. Två värden sitter under tiden, puls och steg från början, sedan batteri och aviseringar.",
+      "Fem uppdrag: klassisk marinblå med röd raket, retroturkos, galaxviolett, Marsrost och nattsvart. Raketen kan i stället flyga på steg, Body Battery, intensitetsminuter, våningar eller batteri.",
+      "På MIP-skärmar är varje uppdrag ritat för 64 färger; på AMOLED är allt kantutjämnat. Alltid på-läget behåller banan framåt som prickar, raketens kontur, jorden och månen, och tiden.",
+      "Tryck och håll på ett värde för att öppna klockans egen översikt för det, på himlen för färdens mål, på datumet för din kalender. Sekunderna tickar små bland stjärnorna längst ner, eller stäng av dem. Temperaturen följer klockan, eller välj °C eller °F."
+    ]
+  },
+  "kompis": {
+    "name": "Kompis",
+    "subtitle": "Fickhusdjur",
+    "full": [
+      "Kompis är en liten rund varelse med spetsiga öron och ett skott på huvudet, och den bor på din klocka. Fem hjärtan sitter under den, och de är ditt stegmål: varje hjärta är en femtedel av målet och fylls ett halvt hjärta i taget. När alla fem är fulla slänger Kompis upp armarna och konfetti faller.",
+      "Humöret är ditt Body Battery. Utvilad studsar den med ögonen hårt slutna och munnen vidöppen; under dagen är den glad, sedan trött med tunga ögonlock, och utmattad med en svettdroppe när ditt batteri tar slut. Vid sänggåendet somnar den, från sovtiden i din Garmin-profil till din väckningstid, och vaknar med dig. Sömnen kan stängas av.",
+      "Tiden står stort i Baloo 2, ett runt och vänligt typsnitt, med datumet ovanför på klockans eget språk. Två värden sitter bredvid husdjuret, puls och steg från början, och batteri och aviseringar längst ner.",
+      "Fem färger på Kompis: mint, persika, bär, himmel och citron. Hjärtana kan i stället fyllas med steg, Body Battery, intensitetsminuter, våningar eller batteri, och humöret kan följa alla utom stress.",
+      "På MIP-skärmar är Kompis ritad för 64 färger; på AMOLED är den kantutjämnad. Alltid på-läget visar Kompis sovande, som en fin kontur, och tiden.",
+      "Tryck och håll på ett värde för att öppna klockans egen översikt för det, på husdjuret för humörets, på hjärtana för deras, på datumet för din kalender. Sekunderna tickar i slutet av datumraden, eller stäng av dem. Temperaturen följer klockan, eller välj °C eller °F."
+    ]
+  },
+  "parla": {
+    "name": "Pärla",
+    "subtitle": "Pärlemor och roséguld",
+    "full": [
+      "Pärla är en dressklocka för varje dag. Urtavlan är av pärlemor, dess nacre lagd i mjuka ringar av pärla, rosa och ljusblått; runt den löper en minutring i roséguld, med en slipad sten vid varje timme och en krona av tre vid tolv. Visarna är dauphine, fasetterade längs ryggen så att ena sidan fångar ljuset och den andra faller i skugga, och de vrider sig kring en pärla infattad i roséguld.",
+      "Klockan sex för en underurtavla en pärla längs sin båge mot ditt stegmål, med antalet i mitten; klockan tre rymmer ett litet fönster pulsen, eller valfritt värde. Under kronan datumet på klockans eget språk, samt batteri och aviseringar.",
+      "Fem urtavlor: pärla, rosa, champagne med gult guld, en svart tahitipärla och safir med vitt guld. Underurtavlan kan följa steg, Body Battery, stress, intensitetsminuter, våningar eller batteri.",
+      "Texten är satt i Cormorant Garamond. På MIP-skärmar ritas de ljusa urtavlorna som rena vita, rosa och krämfärgade plattor som läses bäst i solljus; på AMOLED är pärlemorn och visarna kantutjämnade. Alltid på-läget behåller visarna och en sten vid varje kvart.",
+      "Tryck och håll på fönstret för att öppna klockans egen översikt för dess värde, på underurtavlan för dess mål, på datumet för din kalender. En sekundnål i accentfärgen, eller stäng av den. Temperaturen följer klockan, eller välj °C eller °F."
+    ]
+  },
+  "stjarna": {
+    "name": "Stjärna",
+    "subtitle": "Stjärntecken",
+    "full": [
+      "Stjärna sätter ditt stjärntecken på himlen. Stjärnbilden är ritad efter de verkliga stjärnorna, var och en på sin rätta plats och med sin rätta ljusstyrka, under en fin zodiakring där ditt teckens tolftedel är framhävd. Tecknet följer solen genom året, eller behåll ditt eget året runt i inställningarna.",
+      "Stjärnorna är ditt Body Battery. Utvilad är hela figuren tänd och sammanbunden i guld; när dagen förbrukar din energi dämpas stjärnorna en efter en, i den ordning figuren är ritad. De ljusaste stjärnorna är störst, och den allra ljusaste bär en liten glimt.",
+      "Bredvid datumet, på klockans eget språk, visar månen sin verkliga fas, från en skära till full och tillbaka. Batteri och aviseringar sitter under, tiden i Josefin Sans, och två värden längst ner: puls och steg från början.",
+      "Fem himlar: midnattsblått och guld, ametist, rosenträ, onyx och silver, och lagun. Stjärnorna kan följa Body Battery, steg, stress, intensitetsminuter, våningar eller batteri.",
+      "På MIP-skärmar är varje himmel ritad för 64 färger; på AMOLED är stjärnorna kantutjämnade. Alltid på-läget behåller figurens linjer, dess tända stjärnor, månens upplysta kant och tiden.",
+      "Tryck och håll på ett värde för att öppna klockans egen översikt för det, på stjärnbilden för dess mätares, på datumet för din kalender. Sekunderna står små bredvid tiden, eller stäng av dem. Temperaturen följer klockan, eller välj °C eller °F."
+    ]
+  },
+  "fjaril": {
+    "name": "Fjäril",
+    "subtitle": "Fjäril i blyglas",
+    "full": [
+      "Fjäril är en fjäril över tiden, med vingar gjorda som blyglas: rutor av färg mellan mörka ådror, vita prickar längs kanten. Rutorna är ditt Body Battery. Utvilad är varje ruta tänd; när dagen förbrukar din energi slocknar de från framvingarnas spetsar och nedåt, likadant på båda sidor, tills bara glaset närmast kroppen fortfarande lyser. Du läser det med en blick.",
+      "Tiden står stort i Quicksand, ett mjukt rundat typsnitt. Under den delar datumet, på klockans eget språk, rad med batteri och aviseringar, och tre värden sitter längst ner: puls, steg och stress från början.",
+      "Fem fjärilar: monarkens orange, morphons blå, ros, lila och makaonens citrin, var och en på en mörk urtavla i en färg som vingen inte har. Vingarna kan följa Body Battery, steg, stress, intensitetsminuter, våningar eller batteri.",
+      "På MIP-skärmar är varje fjäril ritad för 64 färger; på AMOLED är varje ruta kantutjämnad. Alltid på-läget behåller vingarnas kontur, de tända rutorna som fina konturer och tiden."
+    ]
+  },
+  "krans": {
+    "name": "Krans",
+    "subtitle": "Blomsterkrans",
+    "full": [
+      "Krans är en krans av blommor runt klockans kant. En ranka av blad bär tolv blommor, en för varje timme: rosor klockan tolv, tre, sex och nio, mindre blommor mellan dem. De är ditt stegmål. Varje morgon börjar kransen i knopp; när du går slår blommorna ut en efter en, medurs från tolv, och kransen står i full blom när målet är nått.",
+      "Inne i kransen står tiden stort i Bodoni Moda, en klassisk antikva med hög kontrast, med datumet ovanför på klockans eget språk. Tre värden sitter under tiden, puls, steg och Body Battery från början, och batteri och aviseringar längst ner.",
+      "Fem kransar: rosa rosor på plommon, gammelrosa på elfenben, vita rosor på salvia, champagne på midnattsblått och en klar blandning av ängsblommor. Blommorna kan i stället följa steg, Body Battery, intensitetsminuter, våningar eller batteri.",
+      "På MIP-skärmar är varje krans ritad för 64 färger, och elfenben blir en vit urtavla som läses bäst i solljus; på AMOLED är varje kronblad kantutjämnat. Alltid på-läget behåller rankan, de öppna blommorna som fina konturer och tiden.",
+      "Tryck och håll på ett värde för att öppna klockans egen översikt för det, på kransen för dess mätares, på datumet för din kalender. Sekunderna tickar i slutet av datumraden, eller stäng av dem. Temperaturen följer klockan, eller välj °C eller °F."
+    ]
+  },
+  "lov": {
+    "name": "Löv",
+    "subtitle": "Höstlöv",
+    "full": [
+      "Löv är en lönngren över en höstlig himmel. Löven är ditt Body Battery: utvilad sitter alla arton kvar på grenen i rött, orange och guld; när dagen förbrukar din energi faller de från spetsarna och inåt, och varje löv som faller seglar ner till kullen nedanför. Du läser det med en blick, och en liten förklaring under säger vad löven mäter och hur långt det har kommit.",
+      "Kullen rymmer fyra värden: stress, puls, vädret och nästa soluppgång eller solnedgång, vart och ett märkt med sin ikon. Batteri och aviseringar sitter med datumet överst.",
+      "Himlen följer solen: en disig gryning, en krispigt blå dag, en bärnstensfärgad skymning och en stjärnklar natt, när löven får månskenets färger. Eller behåll en av fem himlar: gryning, dag, skymning, natt eller gyllene.",
+      "Siffrorna är Fraunces, en mjuk antikva. På MIP-skärmar är varje himmel ritad för 64 färger, handditrad; på AMOLED är den en mjuk gradient. Alltid på-läget behåller grenen, dess löv och tiden.",
+      "Tryck och håll på ett värde för att öppna klockans egen översikt för det, på förklaringen för mätarens, på datumet för din kalender. Sekunderna tickar i slutet av förklaringen, eller stäng av dem. Temperaturen följer klockan, eller välj °C eller °F."
+    ]
+  },
+  "natt": {
+    "name": "Natt",
+    "subtitle": "Gotisk måne",
+    "full": [
+      "Natt är en gotisk urtavla för långa nätter. Benvita visare sveper över en mörk platta: en kort timvisare med en spade, en lång minutvisare med en fladdermus som motvikt. XII, III och IX är satta i fraktur, de andra timmarna är smala lansettmarkeringar, och klockan sex visar ett halvrunt fönster natthimlen med månen i sin verkliga fas, från en skära till full och tillbaka.",
+      "Under XII datumet, på klockans eget språk, samt batteri och aviseringar; ovanför fönstret ett värde, puls från början.",
+      "Fem plattor: ben på svart, blod, glöd, ametist och silver. Halloween skapade den, och den är tänkt att bäras långt efteråt.",
+      "Siffrorna och datumet är Grenze Gotisch, en fraktur. På MIP-skärmar är varje platta ritad för 64 färger; på AMOLED är visarna kantutjämnade. Alltid på-läget behåller visarna, tre streck och månens upplysta kant.",
+      "Tryck och håll på värdet för att öppna klockans egen översikt för det, på datumet för din kalender. En sekundnål i accentfärgen, eller stäng av den. Temperaturen följer klockan, eller välj °C eller °F."
+    ]
+  },
+  "lykt": {
+    "name": "Lykt",
+    "subtitle": "Halloweenlykta",
+    "full": [
+      "Lykt är en pumpalykta, och klockan är ljuset inuti den. Tiden är flinet: siffrorna är tänderna som lämnats kvar, mörka mot ljuset. Varje öga rymmer ett värde, puls och steg från början, och näsan är ditt Body Battery: ljuset fyller den nerifrån, en mörk näsa när du är slut och en näsa full av ljus när du är utvilad. Batteri och aviseringar sitter under locket; datumet står på skalet under flinet.",
+      "Fem pumpor: klassisk orange, en vit spökpumpa med kallt blått sken, glödröd, giftgrön och en svart midnattspumpa med orange sken.",
+      "Siffrorna är Oswald, höga och smala som utskurna tänder. På MIP-skärmar är varje pumpa ritad för 64 färger; på AMOLED är skenet starkast i mitten. Alltid på-läget behåller de utskurna konturerna, ljusets nivå och tiden, tända i mörkret."
+    ]
+  },
+  "dimma": {
+    "name": "Dimma",
+    "subtitle": "Halloween kyrkogård",
+    "full": [
+      "Dimma är en kyrkogård på en kulle om natten. En kal ek lutar sig över sju gravstenar, fladdermöss korsar månen och en dimbank ligger över gravarna. Dimman är ditt Body Battery: när du är dränerad sväljer den varje sten; när du återhämtar dig lättar den, tills den ligger vid foten av kullen och varje grav står fri. En liten förklaring under säger vad dimman mäter och hur långt den har lättat.",
+      "Förgrunden rymmer fyra värden: steg, puls, vädret och nästa soluppgång eller solnedgång, vart och ett märkt med sin ikon. Batteri och aviseringar sitter med datumet överst.",
+      "Välj natten: en klar natt, en blodmåne, spöktimmen, dimma eller den blå timmen. Månen visar sin verkliga fas.",
+      "Siffrorna är Creepster, de droppande bokstäverna från en gammal skräckfilmsaffisch. På MIP-skärmar är varje himmel ritad för 64 färger, handditrad; på AMOLED är den en mjuk gradient. Alltid på-läget behåller tiden, kullen, månens upplysta kant och dimmans toppar."
+    ]
+  },
+  "pumpa": {
+    "name": "Pumpa",
+    "subtitle": "Halloween pumpaland",
+    "full": [
+      "Pumpa är ett pumpaland i slutet av en oktoberdag. Sju pumpor ligger på fältet under ett snett staket och en skördemåne, och de tänds en efter en allt eftersom dina steg blir fler: ett utskuret ansikte för varje sjundedel av ditt mål, och en pöl av levande ljus på marken under. En liten förklaring under säger vad lyktorna räknar och hur långt du har kommit.",
+      "Förgrunden rymmer fyra värden: puls, Body Battery, vädret och nästa soluppgång eller solnedgång, vart och ett märkt med sin ikon. Batteri och aviseringar sitter med datumet överst.",
+      "Behåll landet i skymning, eller välj frost, skördeguld, natt eller en blodmåne, eller låt himlen följa solen. Månen visar sin verkliga fas.",
+      "Siffrorna är Jolly Lodger, en lekfull spöktypsnitt. På MIP-skärmar är varje himmel ritad för 64 färger, handditrad; på AMOLED är den en mjuk gradient. Alltid på-läget behåller tiden, en linje mark och de tända ansiktena, glödande i mörkret."
+    ]
+  },
+  "eng": {
+    "name": "Eng",
+    "subtitle": "Lavendelfält, naturlandskap",
+    "full": [
+      "Eng är en lavendeläng som sträcker sig mot kullarna. Blomningen är ditt Body Battery: utvilad blommar raderna ända bort till horisonten; när dagen förbrukar din energi drar sig färgen tillbaka nerför fältet och raderna blir knoppar igen. Du läser det som ett riktigt fält, och en liten förklaring under säger vad blomningen mäter och hur långt den har kommit.",
+      "Förgrunden rymmer fyra värden för en lugnare dag: stress, puls, vädret och nästa soluppgång eller solnedgång, vart och ett märkt med sin ikon. Batteri och aviseringar sitter med datumet överst.",
+      "Himlen följer solen: gryning efter soluppgången, en klarblå dag, lavendeltimmen före solnedgången och en natt med eldflugor över fältet. Eller behåll en av fem himlar: gryning, dag, skymning, natt eller gyllene.",
+      "Siffrorna är Fraunces, en mjuk antikva. På MIP-skärmar är varje himmel ritad för 64 färger, handditrad; på AMOLED är den en mjuk gradient. Alltid på-läget behåller ängens krön, blomningens kant och tiden.",
+      "Tryck och håll på ett värde för att öppna klockans egen översikt för det, på förklaringen för mätarens, på datumet för din kalender. Sekunderna tickar i slutet av förklaringen, eller stäng av dem. Temperaturen följer klockan, eller välj °C eller °F."
+    ]
+  },
+  "blom": {
+    "name": "Blom",
+    "subtitle": "Körsbärsblom, sakuralandskap",
+    "full": [
+      "Blom är en gren av körsbärsblom tvärs över himlen. Blommorna är ditt Body Battery: utvilad är alla arton öppna; när dagen förbrukar din energi sluter de sig från spetsarna och inåt, och varje blomma som sluter sig låter ett kronblad falla ner i gräset. Du läser det med en blick, och en liten förklaring under säger vad blommorna mäter och hur långt det har kommit.",
+      "Trädgården rymmer fyra värden för en lugnare dag: stress, puls, vädret och nästa soluppgång eller solnedgång, vart och ett märkt med sin ikon. Batteri och aviseringar sitter med datumet överst.",
+      "Himlen följer solen: gryning efter soluppgången, en mjukt blå dag, skymning före solnedgången och en stjärnklar natt efter den, när blommorna blir silver. Eller behåll en av fem himlar: gryning, dag, skymning, natt eller rodnad.",
+      "Siffrorna är Fraunces, en mjuk antikva. På MIP-skärmar är varje himmel ritad för 64 färger, handditrad; på AMOLED är den en mjuk gradient. Alltid på-läget behåller grenen, dess öppna blommor och tiden.",
+      "Tryck och håll på ett värde för att öppna klockans egen översikt för det, på förklaringen för mätarens, på datumet för din kalender. Sekunderna tickar i slutet av förklaringen, eller stäng av dem. Temperaturen följer klockan, eller välj °C eller °F."
+    ]
+  },
+  "hav": {
+    "name": "Hav",
+    "subtitle": "Havsstrand och tidvattenlandskap",
+    "full": [
+      "Hav är en vik vid dagens kant. Tidvattnet på stranden är ditt Body Battery: efter en god natt står havet uppe vid foten av dynen; när dagen förbrukar din energi drar vattnet sig tillbaka och sanden breder ut sig. Du läser det som en riktig strand, och en liten förklaring under säger vad tidvattnet mäter och hur långt det har kommit in.",
+      "Dynen rymmer fyra värden för en lugnare dag: stress, puls, vädret och nästa soluppgång eller solnedgång, vart och ett märkt med sin ikon. Batteri och aviseringar sitter med datumet överst.",
+      "Himlen följer solen: gryning efter soluppgången, en mjukt blå dag, skymning före solnedgången, och efter mörkrets inbrott Måne, månen över vattnet i sin verkliga fas med sin ljusgata på havet. Eller behåll en av fem himlar: gryning, dag, skymning, Måne eller pärla.",
+      "Siffrorna är Fraunces, en mjuk antikva. På MIP-skärmar är varje himmel ritad för 64 färger, handditrad; på AMOLED är den en mjuk gradient. Alltid på-läget behåller horisonten, tidvattenlinjen och tiden.",
+      "Tryck och håll på ett värde för att öppna klockans egen översikt för det, på förklaringen för mätarens, på datumet för din kalender. Sekunderna tickar i slutet av förklaringen, eller stäng av dem. Temperaturen följer klockan, eller välj °C eller °F."
+    ]
+  },
+  "fjell": {
+    "name": "Fjell",
+    "subtitle": "Fjällandskap, stegmål med snö",
+    "full": [
+      "Vid frukost är topparna kal sten. Allt eftersom ditt stegmål fylls kryper snögränsen nerför berget; ett uppnått mål är en fjällkedja under full snö. Du läser det som ett riktigt fjäll, efter hur långt ner det vita når, och en liten förklaring under säger vad snön mäter och hur långt du har kommit.",
+      "Dalen rymmer de fyra värden en dag ute frågar efter: höjd, puls, vädret och nästa soluppgång eller solnedgång, vart och ett märkt med sin ikon. Batteri och aviseringar sitter med datumet överst.",
+      "Himlen följer solen: gryning efter soluppgången, blått genom dagen, skymning före solnedgången och en stjärnklar natt efter den. Eller behåll en av sex himlar: skymning, gryning, dag, natt, alpglöd eller en arktisk himmel med norrsken lågt över kammen.",
+      "På MIP-skärmar är varje himmel ritad för 64 färger, ditrad för hand i stället för avrundad; på AMOLED är den en mjuk gradient. Alltid på-läget behåller siluetten och tiden, med 3 % av pixlarna tända.",
+      "Tryck och håll på ett värde för att öppna klockans egen översikt för det, på förklaringen för mätarens, på datumet för din kalender. Sekunderna tickar i slutet av förklaringen, eller stäng av dem. Temperaturen följer klockan, eller välj °C eller °F."
+    ]
+  },
+  "klar": {
+    "name": "Klar",
+    "subtitle": "Stora staplade siffror, lättläst",
+    "full": [
+      "Klar staplar timmarna över minuterna så att siffrorna kan bli dubbelt så höga som en enda rad tillåter: kraftiga, tydliga siffror du kan läsa på armlängds avstånd, i rörelse, utan glasögon.",
+      "Färga minuterna i en av fem färger, eller håll stapeln i en färg. På var sida om tiden ett värde var, märkt med sin ikon: steg och puls från början, eller någon av femton källor. Batteri och aviseringar överst, datum och väder nederst, och inget annat.",
+      "På MIP-skärmar är Klar svart på vitt: en reflekterande skärm läses bäst med ljus bakgrund i dagsljus. På AMOLED är den vit på svart. Vill du ha det tvärtom? Inställningen Bakgrund vänder på det. Alltid på-läget behåller stapeln, mindre, med 4 % av pixlarna tända.",
+      "Tryck och håll på ett sidovärde för att öppna klockans egen översikt för det, på datumet för din kalender. Sekunderna tickar i slutet av datumraden, eller stäng av dem. Temperaturen följer klockan, eller välj °C eller °F."
+    ]
+  },
+  "artefact": {
+    "name": "Artefact",
+    "subtitle": "Nixierörsklocka, vintage retro",
+    "full": [
+      "Fyra nixierör står i sina socklar i ett svarvat mässingshölje. Varje siffra är böjd tråd som glöder utåt från katoden, med de nio släckta katoderna synliga bakom, precis som inne i ett riktigt rör. Neonkolonet mellan dem pulserar varje sekund.",
+      "Under rören en fungerande VU-mätare: en bakbelyst skala från 0 till 100 med röd zon och en nål som följer ditt stegmål, eller Body Battery, stress, våningar, intensitetsminuter eller batteri. På var sida tänds fyra neonlampor när telefonen är ansluten, meddelanden väntar, ett larm är ställt eller stör ej är på. Datumet är graverat på en mässingsplakett ovanför rören, och en andra plakett nedanför bär det värde du väljer: batteri, puls, väder, solnedgång och mer.",
+      "Fem rörfärger (neonorange, magiskt öga-grön, argonblå, violett och vit) och tre höljen (mässing, svärtat stål och koppar), valda var för sig. Alltid på-läget behåller siffrorna som tunn tråd, med 1 % av pixlarna tända.",
+      "Tryck och håll på mätaren för att öppna klockans egen översikt för dess källa, på den nedre plaketten för dess värde, på datumet för din kalender. Sekunderna är graverade på den nedre plaketten, eller stäng av dem. Temperaturen följer klockan, eller välj °C eller °F."
+    ]
+  },
+  "ringar": {
+    "name": "Ringar",
+    "subtitle": "Aktivitetsringar, stor tid",
+    "full": [
+      "Tre målringar ramar in en stor, lugn tid. Välj vad varje ring följer: steg, intensitetsminuter, våningar, Body Battery, stress eller batteri. Varje ring är märkt: dess ikon och värde står i ringens egen färg strax under tiden, så du vet alltid vilken ring som är vilken.",
+      "Över tiden: datumet och vädret från din telefon. Under: batteri, samt aviseringar, stör ej och larm, som bara visas när de har något att säga.",
+      "Åtta färgteman, från nordiskt lugn till Vivid. Alltid på-läget är utformat för skärmen, inte bara nedtonat: dina framsteg och tiden, med 8 % av pixlarna tända.",
+      "Siffrorna är ritade för varje skärmstorlek, aldrig skalade.",
+      "Ringförklaringen kan visa egna värden: puls, vädret, sömnpoäng eller någon annan källa, så att den kompletterar ringarna i stället för att upprepa dem. Tryck och håll på en ring eller ett värde i förklaringen för att öppna klockans egen översikt för det, på datumet för din kalender. Sekunderna står små under tiden, eller stäng av dem. Temperaturen följer klockan, eller välj °C eller °F."
+    ]
+  },
+  "datum": {
+    "name": "Datum",
+    "subtitle": "12 datafält, stor tydlig tid",
+    "full": [
+      "Allt med en blick, och inget som bara pyntar. En stor, smal tid, timmar i vitt och minuter i din accentfärg, med datum och levande sekunder under. Runt den sex datafält du väljer, vart och ett märkt med sin ikon, och två mätare i kanten för steg, batteri, Body Battery, våningar, intensitetsminuter eller stress, med sina värden under varje båge.",
+      "Väder och nästa soluppgång eller solnedgång finns bland källorna. Batteri, aviseringar, stör ej och larm sitter längst ner och visas bara när de har något att säga.",
+      "Sex accentfärger. Alltid på-läget behåller tiden och datumet.",
+      "Siffrorna är skurna för varje skärmstorlek, aldrig skalade.",
+      "Tryck och håll på ett fält eller en kantmätare för att öppna klockans egen översikt för den, på datumet för din kalender. Temperaturen följer klockan, eller välj °C eller °F."
+    ]
+  },
+  "blackline": {
+    "name": "Blackline",
+    "subtitle": "Taktisk kompass & 6 datafält",
+    "full": [
+      "En instrumenturtavla. Ett levande kursband överst, en sjusegments stencilavläsning skuren ur polygoner och sex datafält du väljer själv, vart och ett märkt med sin ikon: puls, steg, höjd, Body Battery, väder, nästa soluppgång eller solnedgång och mer.",
+      "Längs den nedre kanten löper en dagsljusbåge från soluppgång till solnedgång som fylls under dagen, så att du med en blick ser hur mycket ljus som återstår. Under avläsningarna: batteri, samt aviseringar, stör ej och larm, som bara visas när de har något att säga.",
+      "De släckta segmenten ritas svagt, så som en riktig display visar dem. Sex avläsningsfärger, bland dem mörkerseendegrönt och ett rött som bevarar ditt mörkerseende. Alltid på-läget behåller bara avläsningen och datumet.",
+      "Varje avläsningsfärg är handjusterad för MIP-skärmar och satt i full färg på AMOLED.",
+      "Tryck och håll på ett fält för att öppna klockans egen översikt för det, på datumet för din kalender. Sekunderna tickar efter datumet, eller stäng av dem. Temperaturen följer klockan, eller välj °C eller °F."
+    ]
+  },
+  "atelier": {
+    "name": "Atelier",
+    "subtitle": "Klassisk analog klädsam klocka",
+    "full": [
+      "En dressklocka, ritad för en smartklocka. En solstrålsguillocherad urtavla, applicerade rodiumindex på en järnvägsskala, polerade dauphinevisare och tre register: dina steg (eller valfritt mål) klockan nio, en gångreserv för batteriet klockan tre och små sekunder som sveper klockan sex.",
+      "Under tolv står ditt namn eller dina initialer i graverade versaler, och ett dag- och datumfönster med fasad ram.",
+      "Sex urtavlefärger: Midnatt, Skiffer, Champagne, Racinggrön, Lax och Glaciär. Alltid på-läget behåller visarna och fyra index, i kontur, med 1 % av pixlarna tända.",
+      "På MIP-skärmar är varje färg vald bland de 64 som skärmen kan visa; på AMOLED är det full färg.",
+      "Tryck och håll på ett register för att öppna klockans egen översikt för det det mäter, på datumfönstret för din kalender."
+    ]
+  }
+}

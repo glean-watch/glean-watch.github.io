@@ -887,7 +887,8 @@ class WordsTest(unittest.TestCase):
 
     def test_the_languages_are_the_listings(self):
         # The store's listing languages, as the main repo's languages.py names them.
-        self.assertEqual(build.i18n.CODES[1:], ("pl", "de", "fr", "es", "it", "nl", "pt", "sk", "cs"))
+        self.assertEqual(build.i18n.CODES[1:], ("pl", "de", "fr", "es", "it", "nl", "pt", "sk", "cs",
+                                               "sv", "zh-cn", "zh-tw"))
 
 
 class PaletteTest(unittest.TestCase):
