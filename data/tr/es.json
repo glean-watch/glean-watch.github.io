@@ -1,4 +1,15 @@
 {
+  "siffra": {
+    "name": "Siffra",
+    "subtitle": "Números grandes, fácil de leer",
+    "full": [
+      "Siffra es la hora en su versión más grande: las horas sobre los minutos, en cifras gruesas tan altas como permite la pantalla redonda, las horas en blanco y los minutos en el color de tu tema, legibles a la distancia del brazo y sin gafas.",
+      "A cada lado de la esfera corre un indicador: al principio la batería a la izquierda y tu objetivo de pasos a la derecha, o pisos, minutos de actividad, Body Battery o estrés. Bajo la hora, dos datos con su icono, al principio la frecuencia cardiaca y el tiempo, o cualquiera de veinte fuentes: pasos, calorías, distancia, amanecer y atardecer, Pulse Ox, VO2 máx., puntuación de sueño y más. Encima, la fecha en el idioma de tu reloj, cualquier dato o nada.",
+      "El rojo nocturno pasa toda la esfera a rojos tenues del atardecer al amanecer, o siempre: la hora sigue grande y tus ojos siguen acostumbrados a la oscuridad, para mirar las estrellas, un turno de noche o un dormitorio a oscuras. El atardecer es el de tu reloj, para el lugar del que viene su tiempo.",
+      "Cinco temas: Clásico blanco y amarillo, Coral, Menta, Cielo y Mono. La hora en 12 o 24 horas o como esté el reloj, los segundos al lado u ocultos, y en las pantallas MIP los segundos siguen con la muñeca bajada. El modo siempre activo mantiene las cifras grandes en un trazo fino.",
+      "Mantén pulsado un indicador o un dato para abrir su vista en el reloj, o la fecha para tu calendario. Temperaturas como en el reloj, o elige °C o °F."
+    ]
+  },
   "flyg": {
     "name": "Flyg",
     "subtitle": "Altímetro de piloto, esfera de cabina",
@@ -643,7 +654,7 @@
     "full": [
       "Klar apila las horas sobre los minutos para que las cifras puedan ser el doble de altas de lo que permite una sola línea: dígitos gruesos y claros que puedes leer con el brazo extendido, en movimiento y sin gafas.",
       "Colorea los minutos con uno de cinco colores o deja todo en uno solo. A cada lado de la hora, un dato con su icono: pasos y frecuencia cardiaca para empezar, o cualquiera de quince fuentes. Batería y avisos arriba, fecha y tiempo abajo, y nada más.",
-      "En las pantallas memory-in-pixel, Klar es negro sobre blanco: una pantalla reflectante se lee mejor de día con un fondo claro. En AMOLED es blanco sobre negro. El modo Siempre activado mantiene las cifras, más pequeñas, con un 4 % de píxeles encendidos.",
+      "En las pantallas memory-in-pixel, Klar es negro sobre blanco: una pantalla reflectante se lee mejor de día con un fondo claro. En AMOLED es blanco sobre negro. ¿Lo prefieres al revés? El ajuste Fondo lo invierte. El modo Siempre activado mantiene las cifras, más pequeñas, con un 4 % de píxeles encendidos.",
       "Mantén pulsado un dato lateral para abrir su vista rápida en el reloj y la fecha para el calendario. Los segundos avanzan al final de la línea de la fecha, o desactívalos. Las temperaturas siguen al reloj, o elige °C o °F."
     ]
   },

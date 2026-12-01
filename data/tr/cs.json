@@ -1,4 +1,15 @@
 {
+  "siffra": {
+    "name": "Siffra",
+    "subtitle": "Velké číslice, snadno čitelné",
+    "full": [
+      "Siffra je čas v největší podobě: hodiny nad minutami, tlustými číslicemi tak vysokými, jak dovolí kulatý displej, bílé hodiny a minuty v barvě tvého motivu, čitelné na délku paže a bez brýlí.",
+      "Po obou stranách ciferníku běží ukazatel: na začátek baterie vlevo a tvůj cíl kroků vpravo, nebo patra, minuty aktivity, Body Battery či stres. Pod časem dva údaje s ikonou, na začátek tepová frekvence a počasí, nebo kterýkoli z dvaceti zdrojů: kroky, kalorie, vzdálenost, východ a západ slunce, Pulse Ox, VO2 max, skóre spánku a další. Nad ním datum v jazyce tvých hodinek, libovolný údaj nebo nic.",
+      "Noční červená změní celý ciferník na tlumené červené od západu do východu slunce nebo stále: čas zůstane velký a oči si zachovají zvyk na tmu, při pozorování hvězd, na noční směně nebo v tmavé ložnici. Západ slunce je ten z tvých hodinek, pro místo, odkud pochází jejich počasí.",
+      "Pět motivů: Klasický bílý se žlutou, Korál, Máta, Obloha a Mono. Čas ve 12- nebo 24hodinovém formátu nebo podle hodinek, sekundy vedle nebo skryté, a na displejích MIP sekundy běží i se spuštěným zápěstím. Režim Vždy zapnuto ponechá velké číslice v tenkém řezu.",
+      "Podrž ukazatel nebo údaj a otevřeš jeho přehled v hodinkách, nebo datum pro kalendář. Teplota podle hodinek, nebo zvol °C či °F."
+    ]
+  },
   "flyg": {
     "name": "Flyg",
     "subtitle": "Výškoměr pilota, kokpitový ciferník",
@@ -642,7 +653,7 @@
     "full": [
       "Klar skládá hodiny nad minuty, takže číslice můžou být dvakrát vyšší, než dovolí jeden řádek: tučné, jasné číslice, které přečteš na délku paže, v pohybu i bez brýlí.",
       "Minuty obarvi jednou z pěti barev, nebo nech všechno v jedné. Po obou stranách času po jednom údaji, označeném ikonou: na začátek kroky a srdeční tep, nebo kterýkoli z patnácti zdrojů. Baterie a upozornění nahoře, datum a počasí dole a nic jiného.",
-      "Na displejích memory-in-pixel je Klar černý na bílém: odrazivý displej se za denního světla nejlépe čte na světlém pozadí. Na AMOLED je bílý na černém. Režim Vždy zapnuto ponechá číslice, menší, při 4 % rozsvícených pixelů.",
+      "Na displejích memory-in-pixel je Klar černý na bílém: odrazivý displej se za denního světla nejlépe čte na světlém pozadí. Na AMOLED je bílý na černém. Chcete to obráceně? Nastavení Pozadí to otočí. Režim Vždy zapnuto ponechá číslice, menší, při 4 % rozsvícených pixelů.",
       "Podrž boční údaj a otevře se jeho přehled v hodinkách, datum otevře kalendář. Sekundy tikají na konci řádku s datem, nebo je vypni. Teploty se řídí hodinkami, nebo si vyber °C či °F."
     ]
   },

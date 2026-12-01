@@ -1,4 +1,15 @@
 {
+  "siffra": {
+    "name": "Siffra",
+    "subtitle": "Grote cijfers, goed leesbaar",
+    "full": [
+      "Siffra is de tijd op zijn grootst: de uren boven de minuten, in dikke cijfers zo hoog als het ronde scherm toelaat, witte uren en minuten in de kleur van je thema, leesbaar op armlengte en zonder bril.",
+      "Langs beide kanten van het glas loopt een meter: om te beginnen links de batterij en rechts je stappendoel, of verdiepingen, actieve minuten, Body Battery of stress. Onder de tijd twee waarden met hun pictogram, om te beginnen hartslag en het weer, of een van twintig bronnen: stappen, calorieën, afstand, zonsopkomst en zonsondergang, Pulse Ox, VO2 max, slaapscore en meer. Erboven de datum in de taal van je horloge, een waarde naar keuze of niets.",
+      "Nachtrood zet de hele wijzerplaat van zonsondergang tot zonsopkomst, of altijd, in gedempt rood: de tijd blijft groot en je ogen blijven aan het donker gewend, voor sterrenkijken, een nachtdienst of een donkere slaapkamer. De zonsondergang is die van je horloge, voor de plek waar zijn weer vandaan komt.",
+      "Vijf thema's: Klassiek wit en geel, Koraal, Munt, Lucht en Mono. De tijd in 12- of 24-uursnotatie of zoals je horloge is ingesteld, de seconden ernaast of verborgen, en op MIP-schermen lopen de seconden door met je pols omlaag. De always-on-modus houdt de grote cijfers in een lichte snede.",
+      "Houd een meter of waarde ingedrukt om zijn glance op je horloge te openen, of de datum voor je agenda. Temperaturen zoals op je horloge, of kies °C of °F."
+    ]
+  },
   "flyg": {
     "name": "Flyg",
     "subtitle": "Hoogtemeter voor piloten, cockpitplaat",
@@ -642,7 +653,7 @@
     "full": [
       "Klar stapelt de uren boven de minuten, zodat de cijfers twee keer zo hoog kunnen zijn als één regel toelaat: zware, duidelijke cijfers die je op armlengte leest, onderweg, zonder bril.",
       "Kleur de minuten in een van vijf kleuren, of houd de stapel in één kleur. Aan weerszijden van de tijd elk één waarde, gemarkeerd met een pictogram: stappen en hartslag om mee te beginnen, of een van vijftien bronnen. Batterij en meldingen bovenaan, datum en weer onderaan, en verder niets.",
-      "Op memory-in-pixel-schermen is Klar zwart op wit: een reflecterend scherm leest bij daglicht het best met een lichte achtergrond. Op AMOLED is het wit op zwart. De always-on-modus houdt de stapel over, kleiner, met 4% van de pixels aan.",
+      "Op memory-in-pixel-schermen is Klar zwart op wit: een reflecterend scherm leest bij daglicht het best met een lichte achtergrond. Op AMOLED is het wit op zwart. Liever andersom? De instelling Achtergrond draait het om. De always-on-modus houdt de stapel over, kleiner, met 4% van de pixels aan.",
       "Houd een zijwaarde ingedrukt om het eigen overzicht van je horloge ervoor te openen, de datum voor je agenda. De seconden tikken aan het eind van de datumregel, of zet ze uit. Temperaturen volgen je horloge, of kies °C of °F."
     ]
   },

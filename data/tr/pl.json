@@ -1,4 +1,15 @@
 {
+  "siffra": {
+    "name": "Siffra",
+    "subtitle": "Duże cyfry, czytelna tarcza",
+    "full": [
+      "Siffra to czas w największym wydaniu: godziny nad minutami, grubymi cyframi tak wysokimi, jak pozwala okrągły ekran, białe godziny i minuty w kolorze Twojego motywu, czytelne z odległości ręki i bez okularów.",
+      "Po obu stronach tarczy biegnie wskaźnik: na początek bateria po lewej i cel kroków po prawej, a do wyboru piętra, minuty aktywności, Body Battery lub stres. Pod godziną dwa odczyty z ikonami, na początek tętno i pogoda, a do wyboru dowolne z dwudziestu źródeł: kroki, kalorie, dystans, wschód i zachód słońca, Pulse Ox, VO2 max, ocena snu i inne. Nad nią data w języku Twojego zegarka, dowolny odczyt albo nic.",
+      "Nocna czerwień zmienia całą tarczę w przygaszone czerwienie od zachodu do wschodu słońca albo na stałe: czas zostaje duży, a oczy nie tracą przyzwyczajenia do ciemności, do oglądania gwiazd, na nocną zmianę albo w ciemnej sypialni. Zachód słońca to ten z Twojego zegarka, dla miejsca, z którego pochodzi jego pogoda.",
+      "Pięć motywów: Klasyczny biały z żółtym, Koral, Mięta, Błękit i Mono. Czas 12- lub 24-godzinny albo jak w zegarku, sekundy obok albo ukryte, a na ekranach MIP sekundy biegną także przy opuszczonym nadgarstku. W trybie Zawsze włączony zostają duże cyfry w lekkim kroju.",
+      "Przytrzymaj wskaźnik lub odczyt, by otworzyć jego podgląd w zegarku, albo datę, by otworzyć kalendarz. Temperatura jak w zegarku albo w °C lub °F."
+    ]
+  },
   "flyg": {
     "name": "Flyg",
     "subtitle": "Wysokościomierz pilota, lotnicza tarcza",
@@ -643,7 +654,7 @@
     "full": [
       "Klar układa godziny nad minutami, dzięki czemu cyfry mogą być dwa razy wyższe, niż pozwala jeden wiersz: grube, wyraźne cyfry, które przeczytasz z odległości wyciągniętej ręki, w ruchu i bez okularów.",
       "Pokoloruj minuty jednym z pięciu kolorów albo zostaw całość w jednym. Po obu stronach godziny po jednym polu danych, każde ze swoją ikoną: na początek kroki i tętno, a do wyboru piętnaście źródeł. Bateria i powiadomienia u góry, data i pogoda na dole, i nic więcej.",
-      "Na ekranach memory-in-pixel Klar jest czarny na białym: ekran odbijający światło najlepiej czyta się w dzień na jasnym tle. Na AMOLED jest biały na czarnym. Tryb Zawsze włączony zostawia mniejsze cyfry przy 4% zapalonych pikseli.",
+      "Na ekranach memory-in-pixel Klar jest czarny na białym: ekran odbijający światło najlepiej czyta się w dzień na jasnym tle. Na AMOLED jest biały na czarnym. Wolisz odwrotnie? Zmień to w ustawieniu Tło. Tryb Zawsze włączony zostawia mniejsze cyfry przy 4% zapalonych pikseli.",
       "Przytrzymaj boczny odczyt, aby otworzyć jego podgląd w zegarku, a datę, aby otworzyć kalendarz. Sekundy tykają na końcu linii daty, można je wyłączyć. Temperatura jak w zegarku albo w °C lub °F."
     ]
   },

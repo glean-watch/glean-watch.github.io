@@ -1,4 +1,15 @@
 {
+  "siffra": {
+    "name": "Siffra",
+    "subtitle": "Grands chiffres, lisible",
+    "full": [
+      "Siffra, c'est l'heure en grand : les heures au-dessus des minutes, en chiffres épais aussi hauts que l'écran rond le permet, les heures en blanc et les minutes dans la couleur de votre thème, lisibles à bout de bras et sans lunettes.",
+      "De chaque côté du cadran court une jauge : au départ la batterie à gauche et votre objectif de pas à droite, ou les étages, les minutes d'activité, la Body Battery ou le stress. Sous l'heure, deux données avec leur icône, au départ la fréquence cardiaque et la météo, ou l'une des vingt sources : pas, calories, distance, lever et coucher du soleil, Pulse Ox, VO2 max, score de sommeil et plus. Au-dessus, la date dans la langue de votre montre, une donnée au choix ou rien.",
+      "Le rouge de nuit passe tout le cadran en rouges atténués du coucher au lever du soleil, ou en permanence : l'heure reste grande et vos yeux restent habitués à l'obscurité, pour observer les étoiles, travailler de nuit ou dans une chambre sombre. Le coucher du soleil est celui de votre montre, pour le lieu d'où vient sa météo.",
+      "Cinq thèmes : Classique blanc et jaune, Corail, Menthe, Ciel et Mono. L'heure en 12 h ou 24 h ou selon votre montre, les secondes à côté ou masquées, et sur les écrans MIP les secondes continuent poignet baissé. Le mode toujours activé garde les grands chiffres dans une graisse légère.",
+      "Maintenez une jauge ou une donnée pour ouvrir son aperçu sur la montre, ou la date pour votre calendrier. Températures selon votre montre, ou en °C ou en °F."
+    ]
+  },
   "flyg": {
     "name": "Flyg",
     "subtitle": "Altimètre de pilote, cadran de cockpit",
@@ -643,7 +654,7 @@
     "full": [
       "Klar superpose les heures aux minutes pour que les chiffres puissent être deux fois plus grands qu'une seule ligne ne le permet : des chiffres épais et nets, lisibles à bout de bras, en mouvement, sans lunettes.",
       "Colorez les minutes dans l'une des cinq couleurs, ou gardez tout d'une seule couleur. De chaque côté de l'heure, une donnée avec son icône : pas et fréquence cardiaque pour commencer, ou l'une des quinze sources. Batterie et alertes en haut, date et météo en bas, et rien d'autre.",
-      "Sur les écrans memory-in-pixel, Klar est noir sur blanc : un écran réflectif se lit mieux sur fond clair en plein jour. Sur AMOLED, il est blanc sur noir. Le mode Toujours activé garde les chiffres, plus petits, avec 4 % des pixels allumés.",
+      "Sur les écrans memory-in-pixel, Klar est noir sur blanc : un écran réflectif se lit mieux sur fond clair en plein jour. Sur AMOLED, il est blanc sur noir. Vous préférez l'inverse ? Le réglage Fond l'inverse. Le mode Toujours activé garde les chiffres, plus petits, avec 4 % des pixels allumés.",
       "Un appui long sur une donnée latérale ouvre son aperçu sur la montre, sur la date votre calendrier. Les secondes défilent au bout de la ligne de date, ou désactivez-les. Les températures suivent la montre, ou choisissez °C ou °F."
     ]
   },

@@ -1,4 +1,15 @@
 {
+  "siffra": {
+    "name": "Siffra",
+    "subtitle": "Numeri grandi, facile da leggere",
+    "full": [
+      "Siffra è l'ora nella sua forma più grande: le ore sopra i minuti, in cifre spesse alte quanto permette lo schermo rotondo, le ore in bianco e i minuti nel colore del tuo tema, leggibili a distanza di braccio e senza occhiali.",
+      "Su ciascun lato del quadrante corre un indicatore: all'inizio la batteria a sinistra e il tuo obiettivo di passi a destra, oppure piani, minuti di attività, Body Battery o stress. Sotto l'ora, due dati con la loro icona, all'inizio la frequenza cardiaca e il meteo, oppure una delle venti fonti: passi, calorie, distanza, alba e tramonto, Pulse Ox, VO2 max, punteggio del sonno e altro. Sopra, la data nella lingua del tuo orologio, un dato a scelta o niente.",
+      "Il rosso notturno porta tutto il quadrante a rossi tenui dal tramonto all'alba, o sempre: l'ora resta grande e gli occhi restano abituati al buio, per guardare le stelle, un turno di notte o una camera buia. Il tramonto è quello del tuo orologio, per il luogo da cui arriva il suo meteo.",
+      "Cinque temi: Classico bianco e giallo, Corallo, Menta, Cielo e Mono. L'ora in formato 12 o 24 ore o come impostato sull'orologio, i secondi accanto o nascosti, e sugli schermi MIP i secondi continuano anche a polso abbassato. La modalità sempre attiva mantiene le cifre grandi in un tratto leggero.",
+      "Tieni premuto un indicatore o un dato per aprirne il glance sull'orologio, o la data per il calendario. Temperature come sull'orologio, oppure in °C o °F."
+    ]
+  },
   "flyg": {
     "name": "Flyg",
     "subtitle": "Altimetro da pilota, quadrante cockpit",
@@ -642,7 +653,7 @@
     "full": [
       "Klar impila le ore sopra i minuti, così le cifre possono essere alte il doppio di quanto permetta una riga sola: cifre grosse e nitide che leggi a un braccio di distanza, in movimento, senza occhiali.",
       "Colora i minuti in uno di cinque colori, oppure tieni tutto in un colore. Ai lati dell'ora, un dato per parte, segnato dalla sua icona: passi e frequenza cardiaca per iniziare, oppure una qualsiasi di quindici fonti. Batteria e avvisi in alto, data e meteo in basso, e nient'altro.",
-      "Sugli schermi memory-in-pixel Klar è nero su bianco: uno schermo riflettente si legge meglio con uno sfondo chiaro alla luce del giorno. Su AMOLED è bianco su nero. La modalità sempre attiva mantiene le cifre impilate, più piccole, con il 4% dei pixel accesi.",
+      "Sugli schermi memory-in-pixel Klar è nero su bianco: uno schermo riflettente si legge meglio con uno sfondo chiaro alla luce del giorno. Su AMOLED è bianco su nero. Lo preferisci al contrario? L'impostazione Sfondo lo inverte. La modalità sempre attiva mantiene le cifre impilate, più piccole, con il 4% dei pixel accesi.",
       "Tieni premuto un dato laterale per aprire il riepilogo dell'orologio per quel dato, la data per il calendario. I secondi scorrono in fondo alla riga della data, oppure disattivali. Le temperature seguono l'orologio, oppure scegli °C o °F."
     ]
   },

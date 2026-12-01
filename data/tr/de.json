@@ -1,4 +1,15 @@
 {
+  "siffra": {
+    "name": "Siffra",
+    "subtitle": "Große Ziffern, gut lesbar",
+    "full": [
+      "Siffra ist die Uhrzeit in ihrer größten Form: die Stunden über den Minuten, in kräftigen Ziffern so hoch, wie der runde Bildschirm es zulässt, weiße Stunden und Minuten in der Farbe deines Themas, lesbar auf Armlänge und ohne Brille.",
+      "An beiden Seiten des Glases läuft eine Anzeige: zu Beginn links der Akku und rechts dein Schrittziel, oder Etagen, Aktivitätsminuten, Body Battery oder Stress. Unter der Uhrzeit zwei Werte mit Symbol, zu Beginn Herzfrequenz und Wetter, oder eine von zwanzig Quellen: Schritte, Kalorien, Distanz, Sonnenauf- und -untergang, Pulse Ox, VO2max, Schlafwert und mehr. Darüber das Datum in der Sprache deiner Uhr, ein beliebiger Wert oder nichts.",
+      "Nachtrot taucht das ganze Zifferblatt von Sonnenuntergang bis Sonnenaufgang oder immer in gedämpftes Rot: Die Uhrzeit bleibt groß, und deine Augen bleiben an die Dunkelheit gewöhnt, beim Sternegucken, in der Nachtschicht oder im dunklen Schlafzimmer. Der Sonnenuntergang ist der deiner Uhr, für den Ort, von dem ihr Wetter stammt.",
+      "Fünf Themen: Klassisch Weiß und Gelb, Koralle, Minze, Himmel und Mono. Die Uhrzeit im 12- oder 24-Stunden-Format oder wie an der Uhr eingestellt, die Sekunden daneben oder ausgeblendet, und auf MIP-Bildschirmen laufen die Sekunden auch bei gesenktem Handgelenk weiter. Der Always-on-Modus behält die großen Ziffern in einem leichten Schnitt.",
+      "Halte eine Anzeige oder einen Wert gedrückt, um seinen Glance auf der Uhr zu öffnen, oder das Datum für deinen Kalender. Temperaturen wie an der Uhr, oder wähle °C oder °F."
+    ]
+  },
   "flyg": {
     "name": "Flyg",
     "subtitle": "Piloten-Höhenmesser, Cockpit-Zifferblatt",
@@ -643,7 +654,7 @@
     "full": [
       "Klar stapelt die Stunden über die Minuten, damit die Ziffern doppelt so hoch sein können, wie eine einzelne Zeile erlaubt: kräftige, klare Ziffern, die du auf Armlänge, in Bewegung und ohne Brille lesen kannst.",
       "Färbe die Minuten in einer von fünf Farben oder halte alles einfarbig. Links und rechts der Uhrzeit je ein Datenfeld mit seinem Symbol: zu Beginn Schritte und Herzfrequenz, wahlweise eine von fünfzehn Quellen. Akku und Benachrichtigungen oben, Datum und Wetter unten, und sonst nichts.",
-      "Auf Memory-in-Pixel-Displays ist Klar schwarz auf weiß: Ein reflektierendes Display liest sich bei Tageslicht am besten auf hellem Grund. Auf AMOLED ist es weiß auf schwarz. Der Modus Immer an zeigt die Ziffern kleiner, bei 4 % beleuchteten Pixeln.",
+      "Auf Memory-in-Pixel-Displays ist Klar schwarz auf weiß: Ein reflektierendes Display liest sich bei Tageslicht am besten auf hellem Grund. Auf AMOLED ist es weiß auf schwarz. Lieber umgekehrt? Die Einstellung Hintergrund dreht es um. Der Modus Immer an zeigt die Ziffern kleiner, bei 4 % beleuchteten Pixeln.",
       "Halte einen seitlichen Wert gedrückt, um seinen Glance auf der Uhr zu öffnen, das Datum für den Kalender. Die Sekunden laufen am Ende der Datumszeile mit, oder schalte sie aus. Temperaturen wie auf der Uhr eingestellt, oder wähle °C oder °F."
     ]
   },

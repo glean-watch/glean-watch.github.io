@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url><loc>https://glean-watch.github.io/</loc></url>
+  <url><loc>https://glean-watch.github.io/faces/siffra/</loc><image:image><image:loc>https://glean-watch.github.io/img/siffra/01_hero.jpg</image:loc></image:image><image:image><image:loc>https://glean-watch.github.io/img/siffra/02_features.jpg</image:loc></image:image><image:image><image:loc>https://glean-watch.github.io/img/siffra/03_themes.jpg</image:loc></image:image><image:image><image:loc>https://glean-watch.github.io/img/siffra/04_devices.jpg</image:loc></image:image><image:image><image:loc>https://glean-watch.github.io/img/siffra/05_detail.jpg</image:loc></image:image></url>
   <url><loc>https://glean-watch.github.io/faces/flyg/</loc><image:image><image:loc>https://glean-watch.github.io/img/flyg/01_hero.jpg</image:loc></image:image><image:image><image:loc>https://glean-watch.github.io/img/flyg/02_features.jpg</image:loc></image:image><image:image><image:loc>https://glean-watch.github.io/img/flyg/03_themes.jpg</image:loc></image:image><image:image><image:loc>https://glean-watch.github.io/img/flyg/04_devices.jpg</image:loc></image:image><image:image><image:loc>https://glean-watch.github.io/img/flyg/05_detail.jpg</image:loc></image:image></url>
   <url><loc>https://glean-watch.github.io/faces/gitter/</loc><image:image><image:loc>https://glean-watch.github.io/img/gitter/01_hero.jpg</image:loc></image:image><image:image><image:loc>https://glean-watch.github.io/img/gitter/02_features.jpg</image:loc></image:image><image:image><image:loc>https://glean-watch.github.io/img/gitter/03_themes.jpg</image:loc></image:image><image:image><image:loc>https://glean-watch.github.io/img/gitter/04_devices.jpg</image:loc></image:image><image:image><image:loc>https://glean-watch.github.io/img/gitter/05_detail.jpg</image:loc></image:image></url>
   <url><loc>https://glean-watch.github.io/faces/kol/</loc><image:image><image:loc>https://glean-watch.github.io/img/kol/01_hero.jpg</image:loc></image:image><image:image><image:loc>https://glean-watch.github.io/img/kol/02_features.jpg</image:loc></image:image><image:image><image:loc>https://glean-watch.github.io/img/kol/03_themes.jpg</image:loc></image:image><image:image><image:loc>https://glean-watch.github.io/img/kol/04_devices.jpg</image:loc></image:image><image:image><image:loc>https://glean-watch.github.io/img/kol/05_detail.jpg</image:loc></image:image></url>
@@ -83,7 +84,9 @@
   <url><loc>https://glean-watch.github.io/faces/stylish/</loc></url>
   <url><loc>https://glean-watch.github.io/faces/fantasy/</loc></url>
   <url><loc>https://glean-watch.github.io/faces/retro/</loc></url>
+  <url><loc>https://glean-watch.github.io/faces/utility/</loc></url>
   <url><loc>https://glean-watch.github.io/pl/</loc></url>
+  <url><loc>https://glean-watch.github.io/pl/faces/siffra/</loc></url>
   <url><loc>https://glean-watch.github.io/pl/faces/flyg/</loc></url>
   <url><loc>https://glean-watch.github.io/pl/faces/gitter/</loc></url>
   <url><loc>https://glean-watch.github.io/pl/faces/kol/</loc></url>
@@ -165,7 +168,9 @@
   <url><loc>https://glean-watch.github.io/pl/faces/stylish/</loc></url>
   <url><loc>https://glean-watch.github.io/pl/faces/fantasy/</loc></url>
   <url><loc>https://glean-watch.github.io/pl/faces/retro/</loc></url>
+  <url><loc>https://glean-watch.github.io/pl/faces/utility/</loc></url>
   <url><loc>https://glean-watch.github.io/de/</loc></url>
+  <url><loc>https://glean-watch.github.io/de/faces/siffra/</loc></url>
   <url><loc>https://glean-watch.github.io/de/faces/flyg/</loc></url>
   <url><loc>https://glean-watch.github.io/de/faces/gitter/</loc></url>
   <url><loc>https://glean-watch.github.io/de/faces/kol/</loc></url>
@@ -247,7 +252,9 @@
   <url><loc>https://glean-watch.github.io/de/faces/stylish/</loc></url>
   <url><loc>https://glean-watch.github.io/de/faces/fantasy/</loc></url>
   <url><loc>https://glean-watch.github.io/de/faces/retro/</loc></url>
+  <url><loc>https://glean-watch.github.io/de/faces/utility/</loc></url>
   <url><loc>https://glean-watch.github.io/fr/</loc></url>
+  <url><loc>https://glean-watch.github.io/fr/faces/siffra/</loc></url>
   <url><loc>https://glean-watch.github.io/fr/faces/flyg/</loc></url>
   <url><loc>https://glean-watch.github.io/fr/faces/gitter/</loc></url>
   <url><loc>https://glean-watch.github.io/fr/faces/kol/</loc></url>
@@ -329,7 +336,9 @@
   <url><loc>https://glean-watch.github.io/fr/faces/stylish/</loc></url>
   <url><loc>https://glean-watch.github.io/fr/faces/fantasy/</loc></url>
   <url><loc>https://glean-watch.github.io/fr/faces/retro/</loc></url>
+  <url><loc>https://glean-watch.github.io/fr/faces/utility/</loc></url>
   <url><loc>https://glean-watch.github.io/es/</loc></url>
+  <url><loc>https://glean-watch.github.io/es/faces/siffra/</loc></url>
   <url><loc>https://glean-watch.github.io/es/faces/flyg/</loc></url>
   <url><loc>https://glean-watch.github.io/es/faces/gitter/</loc></url>
   <url><loc>https://glean-watch.github.io/es/faces/kol/</loc></url>
@@ -411,7 +420,9 @@
   <url><loc>https://glean-watch.github.io/es/faces/stylish/</loc></url>
   <url><loc>https://glean-watch.github.io/es/faces/fantasy/</loc></url>
   <url><loc>https://glean-watch.github.io/es/faces/retro/</loc></url>
+  <url><loc>https://glean-watch.github.io/es/faces/utility/</loc></url>
   <url><loc>https://glean-watch.github.io/it/</loc></url>
+  <url><loc>https://glean-watch.github.io/it/faces/siffra/</loc></url>
   <url><loc>https://glean-watch.github.io/it/faces/flyg/</loc></url>
   <url><loc>https://glean-watch.github.io/it/faces/gitter/</loc></url>
   <url><loc>https://glean-watch.github.io/it/faces/kol/</loc></url>
@@ -493,7 +504,9 @@
   <url><loc>https://glean-watch.github.io/it/faces/stylish/</loc></url>
   <url><loc>https://glean-watch.github.io/it/faces/fantasy/</loc></url>
   <url><loc>https://glean-watch.github.io/it/faces/retro/</loc></url>
+  <url><loc>https://glean-watch.github.io/it/faces/utility/</loc></url>
   <url><loc>https://glean-watch.github.io/nl/</loc></url>
+  <url><loc>https://glean-watch.github.io/nl/faces/siffra/</loc></url>
   <url><loc>https://glean-watch.github.io/nl/faces/flyg/</loc></url>
   <url><loc>https://glean-watch.github.io/nl/faces/gitter/</loc></url>
   <url><loc>https://glean-watch.github.io/nl/faces/kol/</loc></url>
@@ -575,7 +588,9 @@
   <url><loc>https://glean-watch.github.io/nl/faces/stylish/</loc></url>
   <url><loc>https://glean-watch.github.io/nl/faces/fantasy/</loc></url>
   <url><loc>https://glean-watch.github.io/nl/faces/retro/</loc></url>
+  <url><loc>https://glean-watch.github.io/nl/faces/utility/</loc></url>
   <url><loc>https://glean-watch.github.io/pt/</loc></url>
+  <url><loc>https://glean-watch.github.io/pt/faces/siffra/</loc></url>
   <url><loc>https://glean-watch.github.io/pt/faces/flyg/</loc></url>
   <url><loc>https://glean-watch.github.io/pt/faces/gitter/</loc></url>
   <url><loc>https://glean-watch.github.io/pt/faces/kol/</loc></url>
@@ -657,7 +672,9 @@
   <url><loc>https://glean-watch.github.io/pt/faces/stylish/</loc></url>
   <url><loc>https://glean-watch.github.io/pt/faces/fantasy/</loc></url>
   <url><loc>https://glean-watch.github.io/pt/faces/retro/</loc></url>
+  <url><loc>https://glean-watch.github.io/pt/faces/utility/</loc></url>
   <url><loc>https://glean-watch.github.io/sk/</loc></url>
+  <url><loc>https://glean-watch.github.io/sk/faces/siffra/</loc></url>
   <url><loc>https://glean-watch.github.io/sk/faces/flyg/</loc></url>
   <url><loc>https://glean-watch.github.io/sk/faces/gitter/</loc></url>
   <url><loc>https://glean-watch.github.io/sk/faces/kol/</loc></url>
@@ -739,7 +756,9 @@
   <url><loc>https://glean-watch.github.io/sk/faces/stylish/</loc></url>
   <url><loc>https://glean-watch.github.io/sk/faces/fantasy/</loc></url>
   <url><loc>https://glean-watch.github.io/sk/faces/retro/</loc></url>
+  <url><loc>https://glean-watch.github.io/sk/faces/utility/</loc></url>
   <url><loc>https://glean-watch.github.io/cs/</loc></url>
+  <url><loc>https://glean-watch.github.io/cs/faces/siffra/</loc></url>
   <url><loc>https://glean-watch.github.io/cs/faces/flyg/</loc></url>
   <url><loc>https://glean-watch.github.io/cs/faces/gitter/</loc></url>
   <url><loc>https://glean-watch.github.io/cs/faces/kol/</loc></url>
@@ -821,6 +840,7 @@
   <url><loc>https://glean-watch.github.io/cs/faces/stylish/</loc></url>
   <url><loc>https://glean-watch.github.io/cs/faces/fantasy/</loc></url>
   <url><loc>https://glean-watch.github.io/cs/faces/retro/</loc></url>
+  <url><loc>https://glean-watch.github.io/cs/faces/utility/</loc></url>
   <url><loc>https://glean-watch.github.io/help/</loc></url>
   <url><loc>https://glean-watch.github.io/privacy/</loc></url>
   <url><loc>https://glean-watch.github.io/unlock/</loc></url>
