@@ -885,6 +885,16 @@ class WordsTest(unittest.TestCase):
         for english, words in build.i18n.WORD.items():
             self.assertEqual(len(words), len(build.i18n.CODES) - 1, english)
 
+    def test_the_switchers_list_languages_a_to_z(self):
+        names = [build.i18n.NAME[c] for c in build.i18n.A_TO_Z]
+        self.assertEqual(names, ["Čeština", "Deutsch", "English", "Español", "Français", "Italiano",
+                                 "Nederlands", "Polski", "Português", "Slovenčina", "Svenska",
+                                 "简体中文", "繁體中文"])
+        self.assertEqual(set(build.i18n.A_TO_Z), set(build.i18n.CODES))
+        line = build.language_line("en", {c: build.pre(c) for c in build.i18n.CODES})
+        shown = re.findall(r'hreflang="([^"]+)"', line)
+        self.assertEqual(shown, list(build.i18n.A_TO_Z))
+
     def test_the_languages_are_the_listings(self):
         # The store's listing languages, as the main repo's languages.py names them.
         self.assertEqual(build.i18n.CODES[1:], ("pl", "de", "fr", "es", "it", "nl", "pt", "sk", "cs",

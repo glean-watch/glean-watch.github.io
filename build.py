@@ -113,7 +113,7 @@ def language_line(lang, alternates):
     links = " · ".join(
         '<a href="/%s" hreflang="%s" lang="%s"%s>%s</a>'
         % (esc(alternates[c]), c, c, ' aria-current="page"' if c == lang else "", esc(i18n.NAME[c]))
-        for c in i18n.CODES if c in alternates)
+        for c in i18n.A_TO_Z if c in alternates)
     return '\n  <nav class="langs" aria-label="%s">%s</nav>' % (esc(i18n.t(lang, "language")), links)
 
 
@@ -126,7 +126,7 @@ def homes(data):
     """The languages with a home page: English, and each with a face in it."""
     if data is None:
         return ("en",)
-    return tuple(c for c in i18n.CODES if c == "en" or items(data, "faces", c))
+    return tuple(c for c in i18n.A_TO_Z if c == "en" or items(data, "faces", c))
 
 
 def language_menu(lang, alternates, data):

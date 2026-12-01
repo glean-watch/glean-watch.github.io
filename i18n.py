@@ -11,12 +11,27 @@ Slovak agree a noun with its number, and "Works on N watches" is written
 with the locative plural ("na 67 zegarkach"), the same for every N over 1.
 """
 
+import unicodedata
+
 CODES = ("en", "pl", "de", "fr", "es", "it", "nl", "pt", "sk", "cs", "sv", "zh-cn", "zh-tw")
 
 # The language's own name, for the switcher in the footer.
 NAME = {"en": "English", "pl": "Polski", "de": "Deutsch", "fr": "Français", "es": "Español",
         "it": "Italiano", "nl": "Nederlands", "pt": "Português", "sk": "Slovenčina",
         "cs": "Čeština", "sv": "Svenska", "zh-cn": "简体中文", "zh-tw": "繁體中文"}
+
+
+def _a_to_z(code):
+    """A language's place in the switchers: its own name, accents dropped
+    (Čeština among the Cs), Latin letters before Chinese."""
+    plain = "".join(ch for ch in unicodedata.normalize("NFD", NAME[code])
+                    if not unicodedata.combining(ch))
+    return plain.casefold()
+
+
+# The footer's links and the header's menu list the languages A to Z by
+# their own names; CODES keeps the order the languages were added in.
+A_TO_Z = tuple(sorted(CODES, key=_a_to_z))
 
 T = {
     "en": {
