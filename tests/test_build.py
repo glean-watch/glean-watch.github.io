@@ -304,13 +304,28 @@ class BuildTest(unittest.TestCase):
         self.assertIn('<meta name="robots" content="noindex">', self.pages["404.html"])
         self.assertNotIn('content="noindex"', self.pages["index.html"])
 
+    def test_the_sitemap_index(self):
+        index = (self.site / "sitemap-index.xml").read_text(encoding="utf-8")
+        names = re.findall(r"<loc>https://glean-watch\.github\.io/([^<]+)</loc>", index)
+        self.assertIn("sitemap-en.xml", names)
+        pages = set()
+        for n in names:
+            pages |= set(re.findall(r"<url><loc>([^<]+)</loc>",
+                                    (self.site / n).read_text(encoding="utf-8")))
+        whole = re.findall(r"<url><loc>([^<]+)</loc>",
+                           (self.site / "sitemap.xml").read_text(encoding="utf-8"))
+        self.assertEqual(pages, set(whole))
+        self.assertIn("Sitemap: https://glean-watch.github.io/sitemap-index.xml",
+                      (self.site / "robots.txt").read_text(encoding="utf-8"))
+
     def test_the_indexnow_key_is_served(self):
         self.assertEqual((self.site / (build.INDEXNOW + ".txt")).read_text(encoding="utf-8"),
                          build.INDEXNOW)
 
     def test_robots_points_at_the_sitemap(self):
         self.assertEqual((self.site / "robots.txt").read_text(encoding="utf-8"),
-                         "User-agent: *\nAllow: /\nSitemap: %ssitemap.xml\n" % build.BASE)
+                         "User-agent: *\nAllow: /\nSitemap: %ssitemap-index.xml\nSitemap: %ssitemap.xml\n"
+                         % (build.BASE, build.BASE))
 
     def test_a_removed_face_leaves_the_sitemap(self):
         data = dict(self.data, faces=self.data["faces"][:1])

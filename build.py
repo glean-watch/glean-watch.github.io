@@ -753,7 +753,25 @@ def sitemap(paths, images=None):
             'xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n%s</urlset>\n' % urls)
 
 
-ROBOTS = "User-agent: *\nAllow: /\nSitemap: %ssitemap.xml\n" % BASE
+def sitemap_index(names):
+    """The index of the per-language sitemaps. Search Console kept saying
+    it could not fetch sitemap.xml, valid and served 200 (Nov 2026), so each
+    language also has its own, smaller one under a name it had not seen."""
+    entries = "".join("  <sitemap><loc>%s</loc></sitemap>\n" % esc(BASE + n) for n in names)
+    return ('<?xml version="1.0" encoding="UTF-8"?>\n'
+            '<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n%s</sitemapindex>\n'
+            % entries)
+
+
+def lang_of(path):
+    """The language a page's path is in: its first folder when that is a
+    language's code, else English."""
+    first = path.split("/", 1)[0]
+    return first if first in i18n.CODES[1:] else "en"
+
+
+ROBOTS = ("User-agent: *\nAllow: /\nSitemap: %ssitemap-index.xml\nSitemap: %ssitemap.xml\n"
+          % (BASE, BASE))
 
 
 def check(site, data):
@@ -893,6 +911,15 @@ def build(site=HERE):
         elif (site / name).exists():
             shutil.rmtree(site / name)
     _write(site / "sitemap.xml", sitemap(paths, images))
+    for old in site.glob("sitemap-*.xml"):
+        old.unlink()
+    names = []
+    for lang in i18n.CODES:
+        mine = [p for p in paths if lang_of(p) == lang]
+        if mine:
+            names.append("sitemap-%s.xml" % lang)
+            _write(site / names[-1], sitemap(mine, images))
+    _write(site / "sitemap-index.xml", sitemap_index(names))
     _write(site / "robots.txt", ROBOTS)
     _write(site / (INDEXNOW + ".txt"), INDEXNOW)
     return paths
