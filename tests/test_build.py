@@ -155,7 +155,7 @@ class BuildTest(unittest.TestCase):
     def test_the_home_page(self):
         home = self.pages["index.html"]
         self.assertIn("<title>Garmin Watch Faces, Apps and Games · Glean</title>", home)
-        self.assertIn("<h1>Watch faces worth a second look.</h1>", home)
+        self.assertIn("<h1>Garmin watch faces worth a second look.</h1>", home)
         # The words a search matches: the count and the watches' lines.
         self.assertIn("<p>2 watch faces for Garmin fēnix, Venu and more, on the Connect IQ Store.</p>", home)
         self.assertIn('content="2 watch faces for Garmin fēnix, Venu and more:', home)
@@ -303,6 +303,10 @@ class BuildTest(unittest.TestCase):
     def test_the_404_is_not_indexed(self):
         self.assertIn('<meta name="robots" content="noindex">', self.pages["404.html"])
         self.assertNotIn('content="noindex"', self.pages["index.html"])
+
+    def test_the_indexnow_key_is_served(self):
+        self.assertEqual((self.site / (build.INDEXNOW + ".txt")).read_text(encoding="utf-8"),
+                         build.INDEXNOW)
 
     def test_robots_points_at_the_sitemap(self):
         self.assertEqual((self.site / "robots.txt").read_text(encoding="utf-8"),
@@ -690,7 +694,7 @@ class LanguagesTest(unittest.TestCase):
 
     def test_the_translated_home_lists_what_it_has(self):
         home = self.pages["de/index.html"]
-        self.assertIn("<h1>Zifferblätter, die einen zweiten Blick wert sind.</h1>", home)
+        self.assertIn("<h1>Garmin-Zifferblätter, die einen zweiten Blick wert sind.</h1>", home)
         self.assertIn('href="/de/faces/lykt/"', home)
         self.assertNotIn("stjarna", home.split("<main")[1].split("</main>")[0])
         self.assertIn('<span class="cat">Lustig</span>', home)
@@ -761,9 +765,12 @@ class CategoryTest(unittest.TestCase):
 
     def test_the_home_page_and_the_face_link_it(self):
         self.assertIn('<a href="/faces/fun/">Fun</a>', self.pages["index.html"])
-        self.assertIn('<p class="cat"><a href="/faces/fun/">Fun</a></p>',
+        # Lykt, a Jack-o'-Lantern, is in the Halloween theme too.
+        self.assertIn('<p class="cat"><a href="/faces/fun/">Fun</a> · '
+                      '<a href="/faces/halloween/">Halloween</a></p>',
                       self.pages["faces/lykt/index.html"])
-        self.assertIn('<p class="cat"><a href="/de/faces/fun/">Lustig</a></p>',
+        self.assertIn('<p class="cat"><a href="/de/faces/fun/">Lustig</a> · '
+                      '<a href="/de/faces/halloween/">Halloween</a></p>',
                       self.pages["de/faces/lykt/index.html"])
 
     def test_a_thin_category_has_no_page(self):
@@ -775,6 +782,65 @@ class CategoryTest(unittest.TestCase):
     def test_a_category_cannot_take_a_faces_folder(self):
         data = json.loads((self.site / "data" / "faces.json").read_text(encoding="utf-8"))
         data["faces"][1]["category"] = "Stjarna"
+        (self.site / "data" / "faces.json").write_text(json.dumps(data), encoding="utf-8")
+        with self.assertRaises(SystemExit):
+            build.build(self.site)
+
+
+class ThemeTest(unittest.TestCase):
+    """Themes: faces from any style that match a theme's words in their
+    English name and subtitle, or list its watch line, a page each under
+    /faces/ once CATEGORY_MIN faces are in it, and fewer than all."""
+
+    def setUp(self):
+        self.old, build.CATEGORY_MIN = build.CATEGORY_MIN, 1
+        self.addCleanup(setattr, build, "CATEGORY_MIN", self.old)
+        self.site, self.data = make_site()
+        self.addCleanup(shutil.rmtree, self.site, ignore_errors=True)
+        with_german(self.site)
+        self.paths = build.build(self.site)
+        self.pages = pages(self.site)
+
+    def rebuild(self, data):
+        (self.site / "data" / "faces.json").write_text(json.dumps(data), encoding="utf-8")
+        self.paths = build.build(self.site)
+        self.pages = pages(self.site)
+
+    def test_the_theme_page(self):
+        p = self.pages["faces/halloween/index.html"]
+        self.assertIn("<title>Halloween Garmin Watch Faces · Glean</title>", p)
+        self.assertIn("<h1>Halloween watch faces</h1>", p)
+        self.assertIn('href="/faces/lykt/"', p)
+        self.assertNotIn('href="/faces/stjarna/"', p.split('class="grid"')[1])
+        self.assertIn('<a href="/faces/halloween/" aria-current="page">Halloween</a>', p)
+        self.assertIn("faces/halloween/", self.paths)
+        self.assertIn("<h1>Zifferblätter: Halloween</h1>", self.pages["de/faces/halloween/index.html"])
+
+    def test_the_home_page_links_it(self):
+        self.assertIn('<nav class="cats themes" aria-label="By theme">', self.pages["index.html"])
+        self.assertIn('<a href="/faces/halloween/">Halloween</a>', self.pages["index.html"])
+
+    def test_a_watch_line_makes_a_theme(self):
+        data = json.loads((self.site / "data" / "faces.json").read_text(encoding="utf-8"))
+        data["faces"][0]["watches"] = [{"line": "Instinct", "names": ["Instinct® E 45mm"]}]
+        self.rebuild(data)
+        p = self.pages["faces/instinct/index.html"]
+        self.assertIn('href="/faces/stjarna/"', p)
+        self.assertNotIn('href="/faces/lykt/"', p.split('class="grid"')[1])
+
+    def test_a_theme_of_every_face_or_too_few_has_no_page(self):
+        build.CATEGORY_MIN = 2
+        build.build(self.site)
+        self.assertFalse((self.site / "faces" / "halloween").exists())
+        build.CATEGORY_MIN = 1
+        data = json.loads((self.site / "data" / "faces.json").read_text(encoding="utf-8"))
+        data["faces"][0]["subtitle"] = "Halloween Stars"
+        self.rebuild(data)
+        self.assertFalse((self.site / "faces" / "halloween").exists())
+
+    def test_a_theme_cannot_take_a_faces_folder(self):
+        data = json.loads((self.site / "data" / "faces.json").read_text(encoding="utf-8"))
+        data["faces"][0]["slug"] = "halloween"
         (self.site / "data" / "faces.json").write_text(json.dumps(data), encoding="utf-8")
         with self.assertRaises(SystemExit):
             build.build(self.site)

@@ -63,6 +63,10 @@ CATEGORY_MIN = 3
 # its value is filled in (Search Console, Bing Webmaster Tools). The values
 # are public by design: each only proves who may read the site's reports.
 VERIFY = {"google-site-verification": "4PEZzT9MYKGHM9pmV8waqmkdYDirJownE4EssRq56Mc", "msvalidate.01": ""}
+# IndexNow (Bing, Yandex, Seznam, Naver): the key is public by design, served
+# as /<key>.txt holding itself, which proves the site is ours when a ping
+# names a changed page.
+INDEXNOW = "59d1a24d1982fd245712b913e5b60469"
 # Glean elsewhere, for the structured data's sameAs.
 SAME_AS = ("https://www.facebook.com/gleanwatchfaces", "https://www.instagram.com/gleanwatchfaces/",
            "https://ko-fi.com/glean")
@@ -70,6 +74,19 @@ RELATED = 3  # the "more" cards under an item, one row of the grid
 # The price filters beside All, by folder under /faces/: the face's flag of
 # the same name. Their folders are taken: no face or category may use them.
 FILTERS = ("paid", "trial")
+# Themes: faces from any style that people look for together ("christmas
+# garmin watch face", "garmin instinct watch faces"). A face is in one when
+# its English name and subtitle match the words, or it lists the watch line
+# among its own watches. A theme's page is /faces/<slug>/, as a category's,
+# when it has at least CATEGORY_MIN faces; its words are i18n's theme_<slug>,
+# theme_<slug>_title and theme_<slug>_line.
+THEMES = (
+    ("christmas", re.compile(r"\b(christmas|xmas)\b", re.I), None),
+    ("big-numbers", re.compile(r"\b(big|large|huge)\b|\beasy read\b", re.I), None),
+    ("data", re.compile(r"\bdata\b", re.I), None),
+    ("instinct", None, "Instinct"),
+    ("halloween", re.compile(r"\bhalloween\b|\bjack-o'-lantern\b", re.I), None),
+)
 DESCRIPTION_MAX = 160  # a translated page's description, cut at a word
 
 
@@ -386,10 +403,77 @@ def filter_page(site, data, key, lang="en"):
         {"@type": "ListItem", "position": 2, "name": i18n.t(lang, "filter_" + key), "item": BASE + path}]}])
     main = template(site, "section").substitute(
         heading=esc(heading), line="<p>%s</p>" % esc(line), filters=filter_nav(data, lang, key),
-        cats=cat_nav(data, lang), grid=grid("faces", records, lang=lang))
+        cats=navs(cat_nav(data, lang), theme_nav(data, lang)), grid=grid("faces", records, lang=lang))
     return page(site, "faces", title, line, path, records[0]["hero"]["file"], main,
                 legal=legal_line(data), head=crumbs, lang=lang, alternates=filter_langs(data, key),
                 tabs=tab_hrefs(data, lang), data=data)
+
+
+def theme_slugs(data, words, line):
+    """The faces in a theme, by slug: those whose English name and subtitle
+    match its words, or that list its watch line among their own watches."""
+    out = set()
+    for f in data["faces"]:
+        if words is not None and words.search("%s %s" % (f["name"], f["subtitle"])):
+            out.add(f["slug"])
+        elif line is not None and any(w["line"] == line for w in f.get("watches") or []):
+            out.add(f["slug"])
+    return out
+
+
+def themes(data):
+    """[(slug, {face slugs})] of the themes with a page: at least
+    CATEGORY_MIN faces, and fewer than all of them."""
+    every = len(data["faces"])
+    out = []
+    for slug, words, line in THEMES:
+        members = theme_slugs(data, words, line)
+        if CATEGORY_MIN <= len(members) < every:
+            out.append((slug, members))
+    return out
+
+
+def theme_records(data, members, lang):
+    return [f for f in items(data, "faces", lang) if f["slug"] in members]
+
+
+def theme_nav(data, lang, current=None):
+    """The links to every theme page with faces in `lang`."""
+    found = [s for s, m in themes(data) if theme_records(data, m, lang)]
+    if not found:
+        return ""
+    links = "\n".join('  <a href="/%s"%s>%s</a>'
+                      % (cat_path(lang, s), ' aria-current="page"' if s == current else "",
+                         esc(i18n.t(lang, "theme_" + s))) for s in found)
+    return '<nav class="cats themes" aria-label="%s">\n%s\n</nav>' % (esc(i18n.t(lang, "by_theme")), links)
+
+
+def navs(*parts):
+    return "\n".join(p for p in parts if p)
+
+
+def theme_langs(data, slug, members):
+    return {lang: cat_path(lang, slug) for lang in i18n.CODES if theme_records(data, members, lang)}
+
+
+def theme_page(site, data, slug, members, lang="en"):
+    """A theme's faces, from every style: Christmas, big numbers, Instinct."""
+    records = theme_records(data, members, lang)
+    name = i18n.t(lang, "theme_" + slug)
+    words = {"n": len(records), "lines": lines_named(data)}
+    heading = i18n.t(lang, "cat_h1", cat=name, lcat=name.lower(), **words)
+    line = i18n.t(lang, "theme_%s_line" % slug, **words)
+    path = cat_path(lang, slug)
+    crumbs = jsonld([{"@type": "BreadcrumbList", "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": i18n.t(lang, "faces"), "item": BASE + pre(lang)},
+        {"@type": "ListItem", "position": 2, "name": name, "item": BASE + path}]}])
+    main = template(site, "section").substitute(
+        heading=esc(heading), line="<p>%s</p>" % esc(line), filters="",
+        cats=navs(theme_nav(data, lang, slug), cat_nav(data, lang)),
+        grid=grid("faces", records, lang=lang))
+    return page(site, "faces", i18n.t(lang, "theme_%s_title" % slug), line, path,
+                records[0]["hero"]["file"], main, legal=legal_line(data), head=crumbs, lang=lang,
+                alternates=theme_langs(data, slug, members), tabs=tab_hrefs(data, lang), data=data)
 
 
 def section_langs(data, section):
@@ -422,7 +506,7 @@ def section_page(site, data, section, lang="en"):
         main = template(site, "section").substitute(
             heading=esc(heading), line=("<p>%s</p>" % esc(line)) if line else "",
             filters=filter_nav(data, lang) if section == "faces" else "",
-            cats=cat_nav(data, lang) if section == "faces" else "",
+            cats=navs(cat_nav(data, lang), theme_nav(data, lang)) if section == "faces" else "",
             grid=grid(section, records, lang=lang))
     else:
         description = "Glean's first %s for Garmin watches are on their way." % section
@@ -451,7 +535,7 @@ def category_page(site, data, slug, name, lang="en"):
         {"@type": "ListItem", "position": 2, "name": cat, "item": BASE + path}]}])
     main = template(site, "section").substitute(
         heading=esc(heading), line="<p>%s</p>" % esc(line), filters="",
-        cats=cat_nav(data, lang, slug),
+        cats=navs(cat_nav(data, lang, slug), theme_nav(data, lang)),
         grid=grid("faces", records, lang=lang))
     return page(site, "faces", title, description, path, records[0]["hero"]["file"], main,
                 legal=legal_line(data), head=crumbs, lang=lang, alternates=cat_langs(data, slug, name),
@@ -598,6 +682,9 @@ def item_page(site, data, section, item, lang="en"):
     lab = esc(label(section, item, lang))
     if section == "faces" and item["category"] in cats and cat_records(data, item["category"], lang):
         lab = '<a href="/%s">%s</a>' % (cat_path(lang, cats[item["category"]]), lab)
+    if section == "faces":  # and the themes it is in: "Fun · Christmas"
+        lab = " · ".join([lab] + ['<a href="/%s">%s</a>' % (cat_path(lang, s), esc(i18n.t(lang, "theme_" + s)))
+                                  for s, m in themes(data) if item["slug"] in m])
     main = template(site, "item").substitute(
         section_href="/" + pre(lang) + TAB[section], all=esc(i18n.t(lang, "all_" + section)),
         name=esc(item["name"]), label=lab,
@@ -708,6 +795,10 @@ def check(site, data):
             raise SystemExit("build: the category %s and a face share the folder %r" % (name, slug))
         if slug in FILTERS:
             raise SystemExit("build: the category %s would take the %s filter's folder" % (name, slug))
+    cat_names = {s for s, _ in categories(data)}
+    for slug, _ in themes(data):
+        if slug in seen or slug in cat_names or slug in FILTERS:
+            raise SystemExit("build: the theme %r would take a face's, category's or filter's folder" % slug)
     for key in FILTERS:
         if key in seen:
             raise SystemExit("build: a slug %r would take the %s filter's folder" % (key, key))
@@ -759,6 +850,7 @@ def build(site=HERE):
             records = items(data, section, lang)
             if lang == "en":
                 keep = {r["slug"] for r in records} | ({s for s, _ in cats} | set(filters(data))
+                                                       | {s for s, _ in themes(data)}
                                                        if section == "faces" else set())
                 _prune(site / section, keep)
             elif not records:
@@ -780,6 +872,11 @@ def build(site=HERE):
                 p = cat_path(lang, slug)
                 _write(site / p / "index.html", category_page(site, data, slug, name, lang))
                 paths.append(p)
+        for slug, members in themes(data):
+            if theme_records(data, members, lang):
+                p = cat_path(lang, slug)
+                _write(site / p / "index.html", theme_page(site, data, slug, members, lang))
+                paths.append(p)
     _write(site / "help" / "index.html", help_page(site, data))
     _write(site / "privacy" / "index.html", privacy_page(site, data))
     _write(site / "404.html", not_found(site, data))
@@ -797,6 +894,7 @@ def build(site=HERE):
             shutil.rmtree(site / name)
     _write(site / "sitemap.xml", sitemap(paths, images))
     _write(site / "robots.txt", ROBOTS)
+    _write(site / (INDEXNOW + ".txt"), INDEXNOW)
     return paths
 
 
