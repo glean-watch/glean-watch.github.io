@@ -791,6 +791,18 @@
       "Podrž počítadlo a otevře se přehled hodinek pro to, co měří, okénko data otevře kalendář."
     ]
   },
+  "ljus": {
+    "name": "Ljus",
+    "subtitle": "Zlatá a modrá hodinka",
+    "full": [
+      "Ljus je světlo, podle kterého fotograf plánuje, na vašem zápěstí. Přehled odpočítává čas do další zlaté nebo modré hodinky; otevřete ho a uvidíte světlo celého dne.",
+      "Zlatá hodinka trvá, dokud je slunce mezi 6 stupni nad obzorem a 4 pod ním, modrá hodinka od 4 do 6 stupňů pod obzorem, ráno i večer. První stránka odpočítává čas do další, nebo do jejího konce, dokud trvá, s jejími časy a modrou (nebo zlatou) hodinkou, která následuje. Po obvodu dnešní den v barvách od půlnoci do půlnoci: noc, modrá, zlatá a den, s červenou tečkou pro teď.",
+      "Šipka kompasu ukazuje, kde slunce vyjde nebo zapadne, s azimutem („Západ 236° JZ“). Na hodinkách s kompasem se šipka otáčí se zápěstím: držte ho vodorovně a otáčejte se, dokud šipka neukazuje dopředu, tam slunce zapadne.",
+      "Dnes i zítra mají svou stránku: ranní modrou a zlatou hodinku, východ slunce a jeho azimut, večerní zlatou a modrou hodinku, západ a jeho azimut a délku dne. Měsíc má vlastní stránku: fázi tak, jak ji vidíte z vaší polokoule, kolik je osvětleno, kdy znovu vyjde nebo zapadne, a šipku kompasu k němu.",
+      "Vše se počítá v hodinkách, pro místo, kde jste: bez telefonu, bez připojení, bez předpovědi ke stažení. Místo pochází z počasí v hodinkách nebo z poslední aktivity, jinak z jednoho určení polohy GPS. Časy sedí s astronomickou ročenkou na minutu, od rovníku po polární kruh, včetně půlnočního slunce a polární noci. Bez reklam, bez předplatného.",
+      "Anglicky, polsky, německy, francouzsky, španělsky, italsky, nizozemsky, portugalsky, slovensky a česky."
+    ]
+  },
   "one-more-step": {
     "name": "One More Step",
     "subtitle": "Úspěchy: cesta kolem světa",

@@ -792,6 +792,18 @@
       "Mantén pulsada una subesfera para abrir en el reloj la vista rápida de lo que mide y la ventana de la fecha para el calendario."
     ]
   },
+  "ljus": {
+    "name": "Ljus",
+    "subtitle": "Hora dorada y hora azul",
+    "full": [
+      "Ljus es la luz con la que un fotógrafo planifica, en tu muñeca. El glance cuenta hacia atrás hasta la próxima hora dorada o azul; ábrelo para ver la luz de todo el día.",
+      "La hora dorada dura mientras el sol está entre 6 grados sobre el horizonte y 4 por debajo, la hora azul de 4 a 6 grados por debajo, por la mañana y por la tarde. La primera página cuenta hasta la siguiente, o hasta su final mientras dura, con sus horas y la hora azul (o dorada) que la sigue. Alrededor del borde, el día de hoy en color de medianoche a medianoche: noche, azul, oro y día, con un punto rojo para ahora.",
+      "Una flecha de brújula señala dónde saldrá o se pondrá el sol, con su acimut («Puesta 236° SO»). En un reloj con brújula, la flecha gira con la muñeca: mantenla horizontal y gira hasta que la flecha apunte al frente; allí se pone el sol.",
+      "Hoy y mañana tienen su página: la hora azul y dorada de la mañana, la salida del sol y su acimut, la hora dorada y azul de la tarde, la puesta y su acimut, y la duración del día. La luna tiene su propia página: su fase tal como se ve desde tu hemisferio, cuánto está iluminada, cuándo sale o se pone de nuevo y una flecha de brújula hacia ella.",
+      "Todo se calcula en el reloj, para donde estés: sin teléfono, sin conexión, sin previsión que descargar. El lugar viene del tiempo del reloj o de tu última actividad, y si no, de una posición GPS. Las horas coinciden al minuto con el almanaque astronómico, del ecuador al círculo polar, con sol de medianoche y noche polar. Sin anuncios ni suscripción.",
+      "En inglés, polaco, alemán, francés, español, italiano, neerlandés, portugués, eslovaco y checo."
+    ]
+  },
   "one-more-step": {
     "name": "One More Step",
     "subtitle": "Logros: la vuelta al mundo",

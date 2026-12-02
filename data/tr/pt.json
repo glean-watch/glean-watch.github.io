@@ -791,6 +791,18 @@
       "Toque e segure um contador para abrir o resumo do próprio relógio para o que ele mede, e a janela da data para o calendário."
     ]
   },
+  "ljus": {
+    "name": "Ljus",
+    "subtitle": "Hora dourada e hora azul",
+    "full": [
+      "Ljus é a luz com que um fotógrafo planeia, no seu pulso. O glance faz a contagem decrescente até à próxima hora dourada ou azul; abra-o para ver a luz do dia inteiro.",
+      "A hora dourada dura enquanto o sol está entre 6 graus acima do horizonte e 4 abaixo, a hora azul de 4 a 6 graus abaixo, de manhã e ao fim do dia. A primeira página conta até à próxima, ou até ao seu fim enquanto dura, com os horários e a hora azul (ou dourada) que se segue. À volta do mostrador, o dia de hoje a cores, de meia-noite a meia-noite: noite, azul, dourado e dia, com um ponto vermelho para agora.",
+      "Uma seta de bússola mostra onde o sol vai nascer ou pôr-se, com o azimute («Pôr do sol 236° SO»). Num relógio com bússola, a seta roda com o pulso: mantenha-o na horizontal e rode até a seta apontar em frente; é ali que o sol se põe.",
+      "Hoje e amanhã têm uma página cada: a hora azul e dourada da manhã, o nascer do sol e o seu azimute, a hora dourada e azul do fim do dia, o pôr do sol e o seu azimute, e a duração do dia. A lua tem a sua própria página: a fase tal como se vê do seu hemisfério, quanto está iluminada, quando volta a nascer ou a pôr-se e uma seta de bússola na sua direção.",
+      "Tudo é calculado no relógio, para onde estiver: sem telemóvel, sem ligação, sem previsão para descarregar. O local vem da meteorologia do relógio ou da última atividade, senão de uma posição GPS. Os horários batem certo ao minuto com o almanaque astronómico, do equador ao círculo polar, com sol da meia-noite e noite polar. Sem anúncios, sem subscrição.",
+      "Em inglês, polaco, alemão, francês, espanhol, italiano, neerlandês, português, eslovaco e checo."
+    ]
+  },
   "one-more-step": {
     "name": "One More Step",
     "subtitle": "Conquistas: volta ao mundo",

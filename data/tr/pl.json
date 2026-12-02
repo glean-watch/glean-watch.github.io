@@ -792,6 +792,18 @@
       "Przytrzymaj licznik, aby otworzyć w zegarku podgląd tego, co mierzy, a okienko daty, aby otworzyć kalendarz."
     ]
   },
+  "ljus": {
+    "name": "Ljus",
+    "subtitle": "Złota i niebieska godzina",
+    "full": [
+      "Ljus to światło, według którego fotograf planuje zdjęcia, na Twoim nadgarstku. Podgląd odlicza czas do następnej złotej lub niebieskiej godziny; otwórz go, by zobaczyć światło całego dnia.",
+      "Złota godzina trwa, gdy słońce jest między 6 stopniami nad horyzontem a 4 pod nim, niebieska od 4 do 6 stopni pod horyzontem, rano i wieczorem. Pierwsza strona odlicza czas do następnej z nich albo do jej końca, gdy trwa, z jej godzinami i niebieską (lub złotą) godziną, która przychodzi po niej. Na obwodzie dzisiejszy dzień w kolorach od północy do północy: noc, niebieska, złota i dzień, z czerwoną kropką w miejscu teraz.",
+      "Strzałka kompasu wskazuje, gdzie słońce wzejdzie lub zajdzie, z azymutem („Zachód 236° SW”). Na zegarku z kompasem strzałka obraca się razem z nadgarstkiem: trzymaj go poziomo i obracaj się, aż strzałka wskaże przed siebie, a tam właśnie zajdzie słońce.",
+      "Dziś i jutro mają po stronie: poranna niebieska i złota godzina, wschód słońca i jego azymut, wieczorna złota i niebieska godzina, zachód i jego azymut oraz długość dnia. Księżyc ma własną stronę: fazę taką, jak widać ją z Twojej półkuli, oświetloną część, najbliższy wschód lub zachód i strzałkę kompasu w jego stronę.",
+      "Wszystko liczy zegarek, dla miejsca, w którym jesteś: bez telefonu, bez połączenia, bez prognozy do pobrania. Miejsce pochodzi z pogody w zegarku lub z ostatniej aktywności, a w razie potrzeby z jednego pomiaru GPS. Godziny zgadzają się z almanachem astronomicznym co do minuty, od równika po koło podbiegunowe, z białymi nocami i nocą polarną. Bez reklam, bez subskrypcji.",
+      "Po angielsku, polsku, niemiecku, francusku, hiszpańsku, włosku, niderlandzku, portugalsku, słowacku i czesku."
+    ]
+  },
   "one-more-step": {
     "name": "One More Step",
     "subtitle": "Osiągnięcia: obejdź świat",

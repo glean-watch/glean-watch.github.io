@@ -792,6 +792,18 @@
       "Un appui long sur un compteur ouvre sur la montre l'aperçu de ce qu'il mesure, sur le guichet de date votre calendrier."
     ]
   },
+  "ljus": {
+    "name": "Ljus",
+    "subtitle": "Heure dorée et heure bleue",
+    "full": [
+      "Ljus, c'est la lumière qu'un photographe prépare, à votre poignet. Le glance compte à rebours jusqu'à la prochaine heure dorée ou bleue ; ouvrez-le pour la lumière de toute la journée.",
+      "L'heure dorée dure tant que le soleil est entre 6 degrés au-dessus de l'horizon et 4 au-dessous, l'heure bleue de 4 à 6 degrés au-dessous, le matin et le soir. La première page compte à rebours jusqu'à la prochaine, ou jusqu'à sa fin tant qu'elle dure, avec ses horaires et l'heure bleue (ou dorée) qui la suit. Sur le pourtour, la journée en couleur de minuit à minuit : nuit, bleu, or et jour, un point rouge pour maintenant.",
+      "Une flèche de boussole indique où le soleil se lèvera ou se couchera, avec son azimut (« Coucher 236° SO »). Sur une montre avec boussole, la flèche tourne avec le poignet : tenez-le à plat et tournez jusqu'à ce que la flèche pointe devant vous, le soleil se couche là.",
+      "Aujourd'hui et demain ont chacun leur page : l'heure bleue et l'heure dorée du matin, le lever et son azimut, l'heure dorée et l'heure bleue du soir, le coucher et son azimut, et la durée du jour. La lune a sa propre page : sa phase telle qu'on la voit de votre hémisphère, sa part éclairée, son prochain lever ou coucher, et une flèche de boussole vers elle.",
+      "Tout est calculé sur la montre, pour l'endroit où vous êtes : ni téléphone, ni connexion, ni prévision à télécharger. Le lieu vient de la météo de la montre ou de votre dernière activité, sinon d'une position GPS. Les horaires suivent l'almanach astronomique à la minute, de l'équateur au cercle polaire, soleil de minuit et nuit polaire compris. Sans publicité, sans abonnement.",
+      "En anglais, polonais, allemand, français, espagnol, italien, néerlandais, portugais, slovaque et tchèque."
+    ]
+  },
   "one-more-step": {
     "name": "One More Step",
     "subtitle": "Succès : le tour du monde",

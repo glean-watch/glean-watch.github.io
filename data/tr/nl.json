@@ -791,6 +791,18 @@
       "Houd een teller ingedrukt om het eigen overzicht van je horloge te openen voor wat hij meet, het datumvenster voor je agenda."
     ]
   },
+  "ljus": {
+    "name": "Ljus",
+    "subtitle": "Gouden uur en blauw uur",
+    "full": [
+      "Ljus is het licht waarop een fotograaf plant, om je pols. De glance telt af naar het volgende gouden of blauwe uur; open hem voor het licht van de hele dag.",
+      "Het gouden uur duurt zolang de zon tussen 6 graden boven en 4 graden onder de horizon staat, het blauwe uur van 4 tot 6 graden eronder, 's ochtends en 's avonds. De eerste pagina telt af naar het volgende, of naar het einde zolang het duurt, met de tijden en het blauwe (of gouden) uur dat volgt. Langs de rand de dag van vandaag in kleur, van middernacht tot middernacht: nacht, blauw, goud en dag, met een rode stip voor nu.",
+      "Een kompaspijl wijst waar de zon opkomt of ondergaat, met de richting (\"Ondergang 236° ZW\"). Op een horloge met kompas draait de pijl mee met je pols: houd hem vlak en draai tot de pijl recht vooruit wijst, daar gaat de zon onder.",
+      "Vandaag en morgen hebben elk een pagina: het blauwe en gouden uur van de ochtend, zonsopkomst en de richting, het gouden en blauwe uur van de avond, zonsondergang en de richting, en de lengte van de dag. De maan heeft een eigen pagina: de fase zoals je die op jouw halfrond ziet, hoeveel er verlicht is, wanneer hij opkomt of ondergaat, en een kompaspijl ernaartoe.",
+      "Alles wordt op het horloge berekend, voor waar je bent: geen telefoon, geen verbinding, geen voorspelling om op te halen. De plek komt van het weer op het horloge of je laatste activiteit, anders van een GPS-bepaling. De tijden kloppen op de minuut met de astronomische almanak, van de evenaar tot de poolcirkel, middernachtzon en poolnacht inbegrepen. Geen advertenties, geen abonnement.",
+      "In het Engels, Pools, Duits, Frans, Spaans, Italiaans, Nederlands, Portugees, Slowaaks en Tsjechisch."
+    ]
+  },
   "one-more-step": {
     "name": "One More Step",
     "subtitle": "Prestaties: de wereld rond",

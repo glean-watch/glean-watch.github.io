@@ -791,6 +791,18 @@
       "Tieni premuto un contatore per aprire il riepilogo dell'orologio per ciò che misura, la finestrella della data per il calendario."
     ]
   },
+  "ljus": {
+    "name": "Ljus",
+    "subtitle": "Ora d'oro e ora blu",
+    "full": [
+      "Ljus è la luce con cui un fotografo pianifica, al tuo polso. Il glance conta alla rovescia fino alla prossima ora d'oro o blu; aprilo per la luce di tutta la giornata.",
+      "L'ora d'oro dura finché il sole è tra 6 gradi sopra l'orizzonte e 4 sotto, l'ora blu da 4 a 6 gradi sotto, al mattino e alla sera. La prima pagina conta alla rovescia fino alla prossima, o fino alla sua fine mentre dura, con i suoi orari e l'ora blu (o d'oro) che la segue. Lungo il bordo, la giornata di oggi a colori da mezzanotte a mezzanotte: notte, blu, oro e giorno, con un punto rosso per adesso.",
+      "Una freccia di bussola indica dove sorgerà o tramonterà il sole, con il suo azimut («Tramonto 236° SO»). Su un orologio con bussola la freccia gira con il polso: tienilo in piano e girati finché la freccia punta davanti a te, lì tramonta il sole.",
+      "Oggi e domani hanno ciascuno una pagina: l'ora blu e d'oro del mattino, l'alba e il suo azimut, l'ora d'oro e blu della sera, il tramonto e il suo azimut, e la durata del giorno. La luna ha una pagina tutta sua: la fase come appare dal tuo emisfero, quanto è illuminata, quando sorge o tramonta di nuovo e una freccia di bussola verso di lei.",
+      "Tutto è calcolato sull'orologio, per dove ti trovi: niente telefono, niente connessione, nessuna previsione da scaricare. Il luogo viene dal meteo dell'orologio o dall'ultima attività, altrimenti da una posizione GPS. Gli orari coincidono al minuto con l'almanacco astronomico, dall'equatore al circolo polare, sole di mezzanotte e notte polare compresi. Niente pubblicità, nessun abbonamento.",
+      "In inglese, polacco, tedesco, francese, spagnolo, italiano, olandese, portoghese, slovacco e ceco."
+    ]
+  },
   "one-more-step": {
     "name": "One More Step",
     "subtitle": "Traguardi: il giro del mondo",

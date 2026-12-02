@@ -69,6 +69,7 @@
   <url><loc>https://glean-watch.github.io/faces/blackline/</loc><image:image><image:loc>https://glean-watch.github.io/img/blackline/01_hero.jpg</image:loc></image:image><image:image><image:loc>https://glean-watch.github.io/img/blackline/02_features.jpg</image:loc></image:image><image:image><image:loc>https://glean-watch.github.io/img/blackline/03_themes.jpg</image:loc></image:image><image:image><image:loc>https://glean-watch.github.io/img/blackline/04_devices.jpg</image:loc></image:image><image:image><image:loc>https://glean-watch.github.io/img/blackline/05_detail.jpg</image:loc></image:image></url>
   <url><loc>https://glean-watch.github.io/faces/atelier/</loc><image:image><image:loc>https://glean-watch.github.io/img/atelier/01_hero.jpg</image:loc></image:image><image:image><image:loc>https://glean-watch.github.io/img/atelier/02_features.jpg</image:loc></image:image><image:image><image:loc>https://glean-watch.github.io/img/atelier/03_themes.jpg</image:loc></image:image><image:image><image:loc>https://glean-watch.github.io/img/atelier/04_devices.jpg</image:loc></image:image><image:image><image:loc>https://glean-watch.github.io/img/atelier/05_detail.jpg</image:loc></image:image></url>
   <url><loc>https://glean-watch.github.io/apps/</loc></url>
+  <url><loc>https://glean-watch.github.io/apps/ljus/</loc><image:image><image:loc>https://glean-watch.github.io/img/ljus/01_hero.jpg</image:loc></image:image><image:image><image:loc>https://glean-watch.github.io/img/ljus/02_day.jpg</image:loc></image:image><image:image><image:loc>https://glean-watch.github.io/img/ljus/03_moon.jpg</image:loc></image:image><image:image><image:loc>https://glean-watch.github.io/img/ljus/04_glance.jpg</image:loc></image:image><image:image><image:loc>https://glean-watch.github.io/img/ljus/05_devices.jpg</image:loc></image:image></url>
   <url><loc>https://glean-watch.github.io/apps/one-more-step/</loc><image:image><image:loc>https://glean-watch.github.io/img/one-more-step/01_hero.jpg</image:loc></image:image><image:image><image:loc>https://glean-watch.github.io/img/one-more-step/02_features.jpg</image:loc></image:image><image:image><image:loc>https://glean-watch.github.io/img/one-more-step/03_goals.jpg</image:loc></image:image><image:image><image:loc>https://glean-watch.github.io/img/one-more-step/04_devices.jpg</image:loc></image:image><image:image><image:loc>https://glean-watch.github.io/img/one-more-step/05_glance.jpg</image:loc></image:image></url>
   <url><loc>https://glean-watch.github.io/apps/stargazing/</loc><image:image><image:loc>https://glean-watch.github.io/img/stargazing/01_hero.jpg</image:loc></image:image><image:image><image:loc>https://glean-watch.github.io/img/stargazing/02_verdicts.jpg</image:loc></image:image><image:image><image:loc>https://glean-watch.github.io/img/stargazing/03_timeline.jpg</image:loc></image:image><image:image><image:loc>https://glean-watch.github.io/img/stargazing/04_glance.jpg</image:loc></image:image><image:image><image:loc>https://glean-watch.github.io/img/stargazing/05_devices.jpg</image:loc></image:image></url>
   <url><loc>https://glean-watch.github.io/games/</loc></url>
@@ -153,6 +154,7 @@
   <url><loc>https://glean-watch.github.io/pl/faces/blackline/</loc></url>
   <url><loc>https://glean-watch.github.io/pl/faces/atelier/</loc></url>
   <url><loc>https://glean-watch.github.io/pl/apps/</loc></url>
+  <url><loc>https://glean-watch.github.io/pl/apps/ljus/</loc></url>
   <url><loc>https://glean-watch.github.io/pl/apps/one-more-step/</loc></url>
   <url><loc>https://glean-watch.github.io/pl/apps/stargazing/</loc></url>
   <url><loc>https://glean-watch.github.io/pl/games/</loc></url>
@@ -237,6 +239,7 @@
   <url><loc>https://glean-watch.github.io/de/faces/blackline/</loc></url>
   <url><loc>https://glean-watch.github.io/de/faces/atelier/</loc></url>
   <url><loc>https://glean-watch.github.io/de/apps/</loc></url>
+  <url><loc>https://glean-watch.github.io/de/apps/ljus/</loc></url>
   <url><loc>https://glean-watch.github.io/de/apps/one-more-step/</loc></url>
   <url><loc>https://glean-watch.github.io/de/apps/stargazing/</loc></url>
   <url><loc>https://glean-watch.github.io/de/games/</loc></url>
@@ -321,6 +324,7 @@
   <url><loc>https://glean-watch.github.io/fr/faces/blackline/</loc></url>
   <url><loc>https://glean-watch.github.io/fr/faces/atelier/</loc></url>
   <url><loc>https://glean-watch.github.io/fr/apps/</loc></url>
+  <url><loc>https://glean-watch.github.io/fr/apps/ljus/</loc></url>
   <url><loc>https://glean-watch.github.io/fr/apps/one-more-step/</loc></url>
   <url><loc>https://glean-watch.github.io/fr/apps/stargazing/</loc></url>
   <url><loc>https://glean-watch.github.io/fr/games/</loc></url>
@@ -405,6 +409,7 @@
   <url><loc>https://glean-watch.github.io/es/faces/blackline/</loc></url>
   <url><loc>https://glean-watch.github.io/es/faces/atelier/</loc></url>
   <url><loc>https://glean-watch.github.io/es/apps/</loc></url>
+  <url><loc>https://glean-watch.github.io/es/apps/ljus/</loc></url>
   <url><loc>https://glean-watch.github.io/es/apps/one-more-step/</loc></url>
   <url><loc>https://glean-watch.github.io/es/apps/stargazing/</loc></url>
   <url><loc>https://glean-watch.github.io/es/games/</loc></url>
@@ -489,6 +494,7 @@
   <url><loc>https://glean-watch.github.io/it/faces/blackline/</loc></url>
   <url><loc>https://glean-watch.github.io/it/faces/atelier/</loc></url>
   <url><loc>https://glean-watch.github.io/it/apps/</loc></url>
+  <url><loc>https://glean-watch.github.io/it/apps/ljus/</loc></url>
   <url><loc>https://glean-watch.github.io/it/apps/one-more-step/</loc></url>
   <url><loc>https://glean-watch.github.io/it/apps/stargazing/</loc></url>
   <url><loc>https://glean-watch.github.io/it/games/</loc></url>
@@ -573,6 +579,7 @@
   <url><loc>https://glean-watch.github.io/nl/faces/blackline/</loc></url>
   <url><loc>https://glean-watch.github.io/nl/faces/atelier/</loc></url>
   <url><loc>https://glean-watch.github.io/nl/apps/</loc></url>
+  <url><loc>https://glean-watch.github.io/nl/apps/ljus/</loc></url>
   <url><loc>https://glean-watch.github.io/nl/apps/one-more-step/</loc></url>
   <url><loc>https://glean-watch.github.io/nl/apps/stargazing/</loc></url>
   <url><loc>https://glean-watch.github.io/nl/games/</loc></url>
@@ -657,6 +664,7 @@
   <url><loc>https://glean-watch.github.io/pt/faces/blackline/</loc></url>
   <url><loc>https://glean-watch.github.io/pt/faces/atelier/</loc></url>
   <url><loc>https://glean-watch.github.io/pt/apps/</loc></url>
+  <url><loc>https://glean-watch.github.io/pt/apps/ljus/</loc></url>
   <url><loc>https://glean-watch.github.io/pt/apps/one-more-step/</loc></url>
   <url><loc>https://glean-watch.github.io/pt/apps/stargazing/</loc></url>
   <url><loc>https://glean-watch.github.io/pt/games/</loc></url>
@@ -741,6 +749,7 @@
   <url><loc>https://glean-watch.github.io/sk/faces/blackline/</loc></url>
   <url><loc>https://glean-watch.github.io/sk/faces/atelier/</loc></url>
   <url><loc>https://glean-watch.github.io/sk/apps/</loc></url>
+  <url><loc>https://glean-watch.github.io/sk/apps/ljus/</loc></url>
   <url><loc>https://glean-watch.github.io/sk/apps/one-more-step/</loc></url>
   <url><loc>https://glean-watch.github.io/sk/apps/stargazing/</loc></url>
   <url><loc>https://glean-watch.github.io/sk/games/</loc></url>
@@ -825,6 +834,7 @@
   <url><loc>https://glean-watch.github.io/cs/faces/blackline/</loc></url>
   <url><loc>https://glean-watch.github.io/cs/faces/atelier/</loc></url>
   <url><loc>https://glean-watch.github.io/cs/apps/</loc></url>
+  <url><loc>https://glean-watch.github.io/cs/apps/ljus/</loc></url>
   <url><loc>https://glean-watch.github.io/cs/apps/one-more-step/</loc></url>
   <url><loc>https://glean-watch.github.io/cs/apps/stargazing/</loc></url>
   <url><loc>https://glean-watch.github.io/cs/games/</loc></url>
