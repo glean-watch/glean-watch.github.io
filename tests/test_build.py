@@ -861,6 +861,81 @@ class ThemeTest(unittest.TestCase):
             build.build(self.site)
 
 
+def write_words(site, lang, pages_):
+    """words/<lang>.py holding `pages_` as its PAGES."""
+    (site / "words").mkdir(exist_ok=True)
+    (site / "words" / (lang + ".py")).write_text("PAGES = %r\n" % (pages_,), encoding="utf-8")
+
+
+class GuideTest(unittest.TestCase):
+    """A list page's own words, from words/<code>.py, under its grid: its
+    headings and paragraphs, links to faces and pages the language has,
+    the rest escaped; a link or a page the language lacks stops the build."""
+
+    def setUp(self):
+        self.old, build.CATEGORY_MIN = build.CATEGORY_MIN, 1
+        self.addCleanup(setattr, build, "CATEGORY_MIN", self.old)
+        self.site, self.data = make_site()
+        self.addCleanup(shutil.rmtree, self.site, ignore_errors=True)
+        with_german(self.site)
+
+    def name(self, slug):
+        return next(f["name"] for f in self.data["faces"] if f["slug"] == slug)
+
+    def guide(self, name):
+        build.build(self.site)
+        m = re.search(r'<section class="prose guide">\n(.*?)\n</section>', pages(self.site)[name], re.S)
+        return m and m.group(1)
+
+    def test_the_words_under_the_grid(self):
+        write_words(self.site, "en", {"halloween": "## Carved <b>\n\n[[lykt]] has {n} &\n[[fun|more fun]]. "
+                                                   "[[help#install|Install]]."})
+        self.assertEqual(self.guide("faces/halloween/index.html"),
+                         '<h2>Carved &lt;b&gt;</h2>\n<p><a href="/faces/lykt/">%s</a> has 1 &amp; '
+                         % build.esc(self.name("lykt")) +
+                         '<a href="/faces/fun/">more fun</a>. <a href="/help/#install">Install</a>.</p>')
+        p = pages(self.site)["faces/halloween/index.html"]
+        self.assertLess(p.index('class="grid"'), p.index('class="prose guide"'))
+
+    def test_a_page_without_words_has_none(self):
+        write_words(self.site, "en", {"halloween": "Pumpkins."})
+        self.assertIsNone(self.guide("faces/fun/index.html"))
+        self.assertIsNone(self.guide("de/faces/halloween/index.html"))
+        self.assertNotIn("guide", pages(self.site)["index.html"])
+
+    def test_a_language_links_its_own_pages(self):
+        write_words(self.site, "de", {"fun": "[[lykt]] und [[halloween|Halloween]]."})
+        self.assertEqual(self.guide("de/faces/fun/index.html"),
+                         '<p><a href="/de/faces/lykt/">%s</a> und ' % build.esc(DE["lykt"]["name"]) +
+                         '<a href="/de/faces/halloween/">Halloween</a>.</p>')
+
+    def test_a_link_the_language_lacks_stops_the_build(self):
+        for words in ("[[stjarna]]", "[[nowhere]]", "[[fun]]", "[[unlock|codes]]"):
+            write_words(self.site, "de", {"fun": words})
+            with self.assertRaises(SystemExit, msg=words):
+                build.build(self.site)
+
+    def test_words_for_a_page_the_language_lacks_stop_the_build(self):
+        write_words(self.site, "de", {"stylish": "Stil."})
+        with self.assertRaises(SystemExit):
+            build.build(self.site)
+
+
+class SiteWordsTest(unittest.TestCase):
+    """The real site: every list page, in every language, has its own words,
+    and every link in them is one the language has."""
+
+    def test_every_list_page_has_its_words(self):
+        data = build.load(SITE)
+        build.check(SITE, data)
+        missing = []
+        for lang in build.i18n.CODES:
+            for slug in build.list_pages(data, lang):
+                if not build.guide(data, slug, lang, 1):
+                    missing.append("%s/%s" % (lang, slug))
+        self.assertEqual(missing, [])
+
+
 class FilterTest(unittest.TestCase):
     """All, Paid and Free trial: the home page's price filters, a page each
     under /faces/, from the faces' flags (Stjärna paid with a trial, Lykt

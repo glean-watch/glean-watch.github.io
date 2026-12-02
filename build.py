@@ -31,8 +31,14 @@ When faces.json carries an "unlock" block (the export writes it once a
 trial edition sells through Paddle), the site also gets /unlock/, where a
 code for a face's trial edition is bought, and the terms and refund pages
 Paddle's review asks for, linked from every page's footer.
+
+Every list page beyond the tabs (a category's, a theme's, a price
+filter's) ends, under its grid, with a few paragraphs of its own: what
+someone searching for those faces wants to know, in each language's own
+words, from words/<code>.py (see guide()).
 """
 import html
+import importlib.util
 import json
 import re
 import shutil
@@ -88,6 +94,12 @@ THEMES = (
     ("halloween", re.compile(r"\bhalloween\b|\bjack-o'-lantern\b", re.I), None),
 )
 DESCRIPTION_MAX = 160  # a translated page's description, cut at a word
+# A list page's guide: words/<code>.py's PAGES, {page slug: text}. The text
+# is blocks split by blank lines: "## " opens a heading, anything else is a
+# paragraph. [[target]] or [[target|words]] is a link: a face's slug (its
+# name the default words), another list page's slug, help or help#anchor,
+# unlock. {n} is the page's count of faces. Everything else is escaped.
+LINK = re.compile(r"\[\[([a-z0-9#-]+)(?:\|([^\]]+))?\]\]")
 
 
 def esc(s):
@@ -101,6 +113,12 @@ def load(site):
     tr_dir = site / "data" / "tr"
     data["tr"] = ({f.stem: json.loads(f.read_text(encoding="utf-8"))
                    for f in sorted(tr_dir.glob("*.json"))} if tr_dir.exists() else {})
+    data["words"] = {}
+    for f in sorted((site / "words").glob("*.py")):
+        spec = importlib.util.spec_from_file_location("words_" + f.stem.replace("-", "_"), f)
+        mod = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(mod)
+        data["words"][f.stem] = mod.PAGES
     return data
 
 
@@ -403,7 +421,8 @@ def filter_page(site, data, key, lang="en"):
         {"@type": "ListItem", "position": 2, "name": i18n.t(lang, "filter_" + key), "item": BASE + path}]}])
     main = template(site, "section").substitute(
         heading=esc(heading), line="<p>%s</p>" % esc(line), filters=filter_nav(data, lang, key),
-        cats=navs(cat_nav(data, lang), theme_nav(data, lang)), grid=grid("faces", records, lang=lang))
+        cats=navs(cat_nav(data, lang), theme_nav(data, lang)), grid=grid("faces", records, lang=lang),
+        guide=guide(data, key, lang, len(records)))
     return page(site, "faces", title, line, path, records[0]["hero"]["file"], main,
                 legal=legal_line(data), head=crumbs, lang=lang, alternates=filter_langs(data, key),
                 tabs=tab_hrefs(data, lang), data=data)
@@ -470,7 +489,7 @@ def theme_page(site, data, slug, members, lang="en"):
     main = template(site, "section").substitute(
         heading=esc(heading), line="<p>%s</p>" % esc(line), filters="",
         cats=navs(theme_nav(data, lang, slug), cat_nav(data, lang)),
-        grid=grid("faces", records, lang=lang))
+        grid=grid("faces", records, lang=lang), guide=guide(data, slug, lang, len(records)))
     return page(site, "faces", i18n.t(lang, "theme_%s_title" % slug), line, path,
                 records[0]["hero"]["file"], main, legal=legal_line(data), head=crumbs, lang=lang,
                 alternates=theme_langs(data, slug, members), tabs=tab_hrefs(data, lang), data=data)
@@ -507,7 +526,7 @@ def section_page(site, data, section, lang="en"):
             heading=esc(heading), line=("<p>%s</p>" % esc(line)) if line else "",
             filters=filter_nav(data, lang) if section == "faces" else "",
             cats=navs(cat_nav(data, lang), theme_nav(data, lang)) if section == "faces" else "",
-            grid=grid(section, records, lang=lang))
+            grid=grid(section, records, lang=lang), guide="")
     else:
         description = "Glean's first %s for Garmin watches are on their way." % section
         main = template(site, "soon").substitute(heading=esc(heading), soon=soon(section))
@@ -536,10 +555,55 @@ def category_page(site, data, slug, name, lang="en"):
     main = template(site, "section").substitute(
         heading=esc(heading), line="<p>%s</p>" % esc(line), filters="",
         cats=navs(cat_nav(data, lang, slug), theme_nav(data, lang)),
-        grid=grid("faces", records, lang=lang))
+        grid=grid("faces", records, lang=lang), guide=guide(data, slug, lang, len(records)))
     return page(site, "faces", title, description, path, records[0]["hero"]["file"], main,
                 legal=legal_line(data), head=crumbs, lang=lang, alternates=cat_langs(data, slug, name),
                 tabs=tab_hrefs(data, lang), data=data)
+
+
+def list_pages(data, lang):
+    """The slugs of the list pages `lang` has: categories, themes, filters."""
+    out = [s for s, c in categories(data) if cat_records(data, c, lang)]
+    out += [s for s, m in themes(data) if theme_records(data, m, lang)]
+    return out + list(filters(data, lang))
+
+
+def guide(data, slug, lang, n):
+    """A list page's own words under its grid, or nothing while it has none.
+    A link to a face or page the language does not have stops the build."""
+    text = data.get("words", {}).get(lang, {}).get(slug)
+    if not text:
+        return ""
+    faces = {f["slug"]: f["name"] for f in items(data, "faces", lang)}
+    pages = set(list_pages(data, lang))
+
+    def link(target, words):
+        if target in faces:
+            href, words = cat_path(lang, target), words or faces[target]
+        elif target in pages and words:
+            href = cat_path(lang, target)
+        elif (target == "help" or target.startswith("help#")) and words:
+            href = target.replace("help", "help/", 1)
+        elif target == "unlock" and words and "unlock" in data:
+            href = "unlock/"
+        else:
+            raise SystemExit("build: words/%s.py's %s links %r, which /%s does not have%s"
+                             % (lang, slug, target, pre(lang), "" if words else " (or gives no words)"))
+        return '<a href="/%s">%s</a>' % (esc(href), esc(words))
+
+    out = []
+    for block in re.split(r"\n\s*\n", text.strip()):
+        block = " ".join(block.split()).replace("{n}", str(n))
+        tag = "p"
+        if block.startswith("## "):
+            tag, block = "h2", block[3:]
+        # LINK.split gives text, target, words, text, ...: the text escaped,
+        # each link built from its own escaped parts.
+        parts = LINK.split(block)
+        html_ = "".join(esc(parts[i]) if i % 3 == 0 else link(parts[i], parts[i + 1]) if i % 3 == 1 else ""
+                        for i in range(len(parts)))
+        out.append("<%s>%s</%s>" % (tag, html_, tag))
+    return '\n<section class="prose guide">\n%s\n</section>' % "\n".join(out)
 
 
 def watch_count(lines):
@@ -829,6 +893,14 @@ def check(site, data):
                                  % (lang, slug))
             if not w["full"]:
                 raise SystemExit("build: data/tr/%s.json has no description for %s" % (lang, slug))
+    for lang, pages in data.get("words", {}).items():
+        if lang not in i18n.CODES:
+            raise SystemExit("build: words/%s.py is in a language i18n.py has no words for" % lang)
+        have = set(list_pages(data, lang))
+        for slug in pages:
+            if slug not in have:
+                raise SystemExit("build: words/%s.py has words for %r, a page /%s does not have"
+                                 % (lang, slug, pre(lang)))
     # A section commented out, a draft, is no section.
     privacy = re.sub(r"<!--.*?-->", "", (Path(site) / "templates" / "privacy.html")
                      .read_text(encoding="utf-8"), flags=re.S)

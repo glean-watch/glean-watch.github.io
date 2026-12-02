@@ -125,6 +125,8 @@ details.works .watches { margin-top: .25rem; }
 .thumb[aria-current="true"] { border-color: var(--ink); opacity: 1; }
 
 .face-text, .prose { max-width: 70ch; padding-bottom: 3rem; }
+.guide { border-top: 1px solid var(--rule); padding-top: .5rem; }
+.guide h2:first-child { margin-top: 1.5rem; }
 .lead { font: 400 1.3rem/1.45 var(--display); color: var(--ink); }
 .settings { width: 100%; border-collapse: collapse; font-size: .95rem; }
 .settings th, .settings td { text-align: left; vertical-align: top; padding: .55rem 0; border-top: 1px solid var(--rule); }
