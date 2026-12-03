@@ -802,9 +802,27 @@ def privacy_page(site, data):
                 legal_line(data), data=data)
 
 
+# The 404 page's script while the site sells codes: a trial's locked dial
+# shows a QR code for /U/<FACE>/<WATCH ID>, which no page answers, and
+# assets/u.js sends it on to the unlock page with both filled in.
+U_JS = '<script src="/assets/u.js"></script>'
+
+
 def not_found(site, data):
     return page(site, None, "Not found · Glean", "This page does not exist.", "404.html",
-                data["faces"][0]["hero"]["file"], template(site, "404").substitute(), "", legal_line(data),
+                data["faces"][0]["hero"]["file"], template(site, "404").substitute(),
+                U_JS if "unlock" in data else "", legal_line(data),
+                '<meta name="robots" content="noindex">', data=data)
+
+
+def short_page(site, data):
+    """/u/, the short link a trial's locked dial writes under its QR code:
+    straight on to the unlock page. Not in the sitemap."""
+    main = ('<section class="intro">\n  <p><a href="/unlock/">Unlock a trial</a></p>\n'
+            '</section>\n')
+    return page(site, None, "Unlock a trial · Glean", "Glean's unlock page.", "u/",
+                data["faces"][0]["hero"]["file"], main, "", legal_line(data),
+                '<meta http-equiv="refresh" content="0; url=/unlock/">\n'
                 '<meta name="robots" content="noindex">', data=data)
 
 
@@ -987,6 +1005,10 @@ def build(site=HERE):
             paths.append(name + "/")
         elif (site / name).exists():
             shutil.rmtree(site / name)
+    if "unlock" in data:
+        _write(site / "u" / "index.html", short_page(site, data))
+    elif (site / "u").exists():
+        shutil.rmtree(site / "u")
     _write(site / "sitemap.xml", sitemap(paths, images))
     for old in site.glob("sitemap-*.xml"):
         old.unlink()

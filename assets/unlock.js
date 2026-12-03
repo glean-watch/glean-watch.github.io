@@ -53,6 +53,13 @@
   // A face's page links here as /unlock/?face=<slug>: that face is chosen.
   var asked = (/[?&]face=([a-z0-9-]+)/.exec(location.search) || [])[1];
   if (asked) choose(asked); else showPick(); // a menu the browser restored
+  // A trial's QR code comes here (through /U/<face>/<id> and the 404 page)
+  // as ?face=<slug>&w=<watch id>: the ID is filled in too, nothing to type.
+  var given = normalize((/[?&]w=([0-9A-Za-z-]+)/.exec(location.search) || [])[1]);
+  if (/^[0-9A-HJKMNP-TV-Z]{8}$/.test(given)) {
+    watch.value = pretty(given);
+    if (chosen()) say("Your face and watch ID are filled in from the watch. Check the picture, then continue.");
+  }
   face.addEventListener("change", function () {
     showPick();
     box.hidden = true;

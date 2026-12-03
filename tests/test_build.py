@@ -600,6 +600,27 @@ class UnlockTest(unittest.TestCase):
         self.assertIn('data-sub="%s"' % build.esc(f["subtitle"]), u)
         self.assertIn('id="unlock-pick"', u)
 
+    def test_the_short_link_and_the_qr_codes_address(self):
+        """A trial's locked dial writes /u under its QR code and the code
+        holds /U/<FACE>/<ID>: /u/ sends on to the unlock page, the 404 page
+        carries the script that reads the other; neither while nothing sells."""
+        site, data = make_site()
+        self.addCleanup(shutil.rmtree, site, ignore_errors=True)
+        build.build(site)
+        self.assertFalse((site / "u").exists())
+        self.assertNotIn(build.U_JS, pages(site)["404.html"])
+        (site / "data" / "faces.json").write_text(json.dumps(self.unlock(data)), encoding="utf-8")
+        paths = build.build(site)
+        got = pages(site)
+        self.assertIn('http-equiv="refresh" content="0; url=/unlock/"', got["u/index.html"])
+        self.assertIn('name="robots" content="noindex"', got["u/index.html"])
+        self.assertNotIn("u/", paths, "not in the sitemap")
+        self.assertIn(build.U_JS, got["404.html"])
+        self.assertTrue((Path(build.__file__).parent / "assets" / "u.js").exists())
+        (site / "data" / "faces.json").write_text(json.dumps(data), encoding="utf-8")
+        build.build(site)
+        self.assertFalse((site / "u").exists())
+
     def test_no_trial_on_the_store_yet(self):
         site, data = make_site()
         self.addCleanup(shutil.rmtree, site, ignore_errors=True)
