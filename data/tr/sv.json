@@ -821,5 +821,56 @@
       "På MIP-skärmar är varje färg vald bland de 64 som skärmen kan visa; på AMOLED är det full färg.",
       "Tryck och håll på ett register för att öppna klockans egen översikt för det det mäter, på datumfönstret för din kalender."
     ]
+  },
+  "ljus": {
+    "name": "Ljus",
+    "subtitle": "Gyllene timmen och blå timmen",
+    "full": [
+      "Ljus är ljuset som fotografer planerar efter, på handleden. Översikten räknar ner till nästa gyllene eller blå timme; öppna den för hela dagens ljus.",
+      "Gyllene timmen varar medan solen står mellan 6 grader över horisonten och 4 under, blå timmen från 4 till 6 under, morgon och kväll. Första sidan räknar ner till nästa, eller till dess slut medan den pågår, med dess tider och den blå (eller gyllene) timme som följer. Runt kanten dagen i färg, från midnatt till midnatt: natt, blått, guld och dag, med en röd prick för nu.",
+      "En kompasspil pekar dit solen går upp eller ner, med dess bäring (\"Sunset 236° SW\"). På en klocka med kompass vrider sig pilen med handleden: håll den plant och vänd dig tills pilen pekar rakt fram, där går solen ner.",
+      "Idag och imorgon har var sin sida: morgonens blå och gyllene timme, soluppgången och dess bäring, kvällens gyllene och blå timme, solnedgången och dess bäring, och dagens längd. Månen har en egen sida: dess fas som den ser ut från ditt halvklot, hur mycket som är upplyst, när den går upp eller ner härnäst, och en kompasspil mot den.",
+      "Allt räknas ut på klockan, för där du är: ingen telefon, ingen uppkoppling, ingen prognos att hämta. Platsen kommer från klockans väder eller din senaste aktivitet, annars från en GPS-positionering. Tiderna stämmer på minuten mot den astronomiska almanackan, från ekvatorn till polcirkeln, midnattssol och polarnatt inräknade. Ingen reklam, ingen prenumeration.",
+      "På engelska, polska, tyska, franska, spanska, italienska, nederländska, portugisiska, slovakiska och tjeckiska (på en klocka inställd på svenska visas Ljus på engelska)."
+    ]
+  },
+  "one-more-step": {
+    "name": "One More Step",
+    "subtitle": "Gå jorden runt: utmärkelser",
+    "full": [
+      "One More Step lägger ihop sträckan som klockan mäter varje dag till en resa runt ekvatorn: 40 075 km (24 901 mi). Resan börjar första gången du öppnar appen. När ett varv är klart börjar nästa; ingenting nollställs någonsin.",
+      "Översikten visar ditt varv och hur långt in i det du är. Appen visar sträckan som återstår som en ring runt skärmens kant, och månaden då du kommer runt i din takt hittills. Detaljerna visar din totala sträcka, dina varv, din genomsnittsdag, startdatumet och hur långt det är till nästa mål.",
+      "Längs vägen väntar 33 berömda sträckor, från Golden Gate-bron (2,7 km) första dagen till Suezkanalen, Jakobsleden, Nilen och hela Kinesiska muren, och vidare till Vernes tjugotusen mil under havet: två gånger runt jorden. När din totala sträcka når en av dem öppnas appen med ett kort som säger det: \"You've travelled the Suez Canal, 193 km\". Från detaljerna, svep uppåt eller tryck nedåt för hela listan: vad du har klarat, vad som kommer härnäst och hur långt, och vad som fortfarande ligger framför dig.",
+      "Den räknar den dagliga sträcka som klockan redan räknar ut från dina steg. Inspelade promenader och löprundor ingår i den, så ingenting räknas två gånger, och bara det du går från första gången du öppnar appen räknas. Ankomsttiden behöver först en hel dag; tills dess står det \"ETA calculating\" och hur många timmar som återstår. Sträckan visas i km eller mi, som klockan är inställd.",
+      "Klockan sparar 7 dagars historik, och appen läser den var 6:e timme. Kan den inte det på mer än 7 dagar (klockan avstängd) går de dagarna förlorade; ingenting gissas i deras ställe. Bara steg räknas: cykling och simning gör det inte. Tar du bort appen raderas resan; klockappar har ingen säkerhetskopia. Allt stannar på klockan: inget konto, ingen telefonapp, ingenting skickas någonstans.",
+      "Ett varv med 7 km om dagen tar ungefär 15 år. Ringen är den långa blicken, målen veckorna och månaderna däremellan, och dagens promenad den korta.",
+      "På engelska, polska, tyska, franska, spanska, italienska, nederländska, portugisiska, slovakiska och tjeckiska (på en klocka inställd på svenska visas appen på engelska)."
+    ]
+  },
+  "stargazing": {
+    "name": "Stargazing Forecast",
+    "subtitle": "Natthimlen",
+    "full": [
+      "Stargazing Forecast svarar på en fråga: är det värt att gå ut i natt, och när? Garmins väder säger \"delvis molnigt\". En observatör behöver mer: är det mörkt, är månen i vägen, är luften klar och stilla, och under vilka timmar stämmer allt detta?",
+      "Översikten ger utlåtandet för din favorithimmel: Go, Maybe eller Stay in (gå ut, kanske, stanna inne), och det bästa fönstret. Det är det utlåtande appen senast räknade fram, och den säger när om det var timmar sedan: att öppna appen gör det aktuellt. Öppna appen för i natt och de två följande nätterna, var och en med tre utlåtanden sida vid sida:",
+      "Deep sky: galaxer, nebulosor och stjärnfält. Kräver astronomiskt mörker, månen nere eller smal, en klar och genomskinlig himmel.",
+      "Milky Way, Vintergatan: samma förhållanden, och dessutom Vintergatans centrum över horisonten.",
+      "Planets, planeter: klar och stilla luft. Månen spelar knappt någon roll, så även en ljus natt kan vara bra.",
+      "En tidslinje löper från skymning till gryning med molnen, månen och de mörka timmarna, och det bästa fönstret för varje läge markerat. Detaljsidan lägger till månens upp- och nedgång och dess fas, temperaturen, vinden och om det troligen bildas dagg på optiken.",
+      "Himlen räknas ut på klockan: solen, månen och Vintergatans centrum för där du är. Vädret kommer från en prognosmodell för din plats, hämtad via telefonen var tredje timme, och den senaste prognosen sparas, så appen är aldrig tom när den väl har laddat.",
+      "Den är försiktig med avsikt. Ett \"Go\" kräver minst en timme med goda förhållanden; när prognosen saknas, är gammal eller ofullständig säger appen det och gissar inte. Midnattssol, polarnatt och ett Vintergatans centrum som aldrig går upp redovisas som det de är.",
+      "Kräver telefonanslutning för prognosen. Platsen tas från klockans väder och, när klockan inte känner till någon plats, från en GPS-positionering. Ingen reklam, ingen prenumeration. På engelska, polska, tyska, franska, spanska, italienska, nederländska, portugisiska, slovakiska och tjeckiska (på en klocka inställd på svenska visas appen på engelska).",
+      "Forecast: 7Timer!"
+    ]
+  },
+  "ring-match": {
+    "name": "Gem Crush",
+    "subtitle": "Pusselspel",
+    "full": [
+      "Gem Crush är ett tre-i-rad-pussel gjort för en rund klocka. Ädelstenarna ligger på fyra ringar runt mitten av urtavlan, och ett drag vrider en ring, med fingret eller med knapparna. Ställ tre likadana i rad, runt en ring eller rakt ut från mitten, så försvinner de; stenarna utanför faller in, och varje kaskad ger fler poäng än den förra. Fyra i rad lämnar en sten som rensar hela sin eker, fem en sten som rensar hela sin ring.",
+      "Dina promenader driver spelet. Varje 1 000 steg du tar i dag är en laddning, upp till tio om dagen, och en laddning rensar en hel ring på en gång. Promenaden till busshållplatsen gör väntan där roligare.",
+      "En bräda om dagen, samma för alla, med 25 drag och en svit att hålla vid liv. Fritt spel bredvid: 30 drag per runda, så många rundor du vill. En runda tar en minut eller två och stannar när du gör det: stäng den mitt i ett drag så finns den kvar när du kommer tillbaka.",
+      "Inga liv, ingen energi, ingen reklam, inget att köpa i spelet. Fem stenformer, var och en i sin färg, så att brädan går att läsa i solljus och för färgblinda spelare. En vibration när en kaskad fortsätter i kedja. På engelska, polska, tyska, franska, spanska, italienska, nederländska, portugisiska, slovakiska och tjeckiska (på en klocka inställd på svenska visas spelet på engelska)."
+    ]
   }
 }
