@@ -157,6 +157,13 @@ details.works .watches { margin-top: .25rem; }
 .unlock button:disabled { opacity: .5; cursor: default; }
 .unlock .status { margin: .25rem 0 0; color: var(--ink); }
 .unlock .status:empty { display: none; }
+.unlock .pick { display: flex; align-items: center; gap: .9rem; margin: .5rem 0 0; padding: .6rem; background: var(--paper); border: 1px solid var(--rule); border-radius: 10px; }
+.unlock .pick[hidden] { display: none; }
+.unlock .pick img { flex: none; width: 96px; height: 96px; border-radius: 50%; background: #1f1c18; }
+.unlock .pick figcaption { display: grid; gap: .1rem; line-height: 1.3; }
+.unlock .pick strong { color: var(--ink); font: 600 1.15rem/1.2 var(--display); }
+.unlock .pick span { color: var(--muted); font-size: .9rem; }
+.unlock .pick .check { margin-top: .25rem; font-size: .8rem; }
 .unlock .code { margin-top: .5rem; padding-top: .75rem; border-top: 1px solid var(--rule); }
 .unlock .code p { margin: .25rem 0; }
 .the-code { font: 600 2rem/1.2 var(--display); letter-spacing: .12em; color: var(--ink); user-select: all; }

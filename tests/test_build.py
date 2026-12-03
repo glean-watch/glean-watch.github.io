@@ -581,6 +581,25 @@ class UnlockTest(unittest.TestCase):
         build.build(site)
         self.assertFalse((site / "unlock").exists())
 
+    def test_no_face_is_chosen_for_the_buyer(self):
+        """The menu once started on its first face, and a Siffra buyer paid
+        for Glob: it starts on a choice that cannot be bought, and every face
+        carries its picture and subtitle for the preview beside the menu."""
+        site, data = make_site()
+        self.addCleanup(shutil.rmtree, site, ignore_errors=True)
+        (site / "data" / "faces.json").write_text(json.dumps(self.unlock(data)), encoding="utf-8")
+        build.build(site)
+        u = pages(site)["unlock/index.html"]
+        first = re.search(r"<select[^>]*>\s*(<option[^>]*>)", u).group(1)
+        self.assertIn('value=""', first)
+        self.assertIn("selected", first)
+        self.assertIn("disabled", first)
+        self.assertNotIn("data-price", first)
+        f = data["faces"][0]
+        self.assertIn('data-img="/%s"' % f["icon"]["file"], u)
+        self.assertIn('data-sub="%s"' % build.esc(f["subtitle"]), u)
+        self.assertIn('id="unlock-pick"', u)
+
     def test_no_trial_on_the_store_yet(self):
         site, data = make_site()
         self.addCleanup(shutil.rmtree, site, ignore_errors=True)

@@ -267,9 +267,14 @@ def unlock_page(site, data):
         return page(site, "unlock", "Unlock a trial · Glean",
                     "Glean's faces are getting free trial editions; their unlock codes will be sold here.",
                     "unlock/", data["faces"][0]["hero"]["file"], main, "", legal_line(data), data=data)
-    options ="\n".join(
-        '<option value="%s" data-price="%s">%s · %s</option>'
-        % (esc(f["slug"]), esc(f["price"]), esc(f["name"]), esc(usd(f["usd"])))
+    # No face is chosen for the buyer: the menu once started on its first,
+    # and a Siffra buyer paid for Glob. Each face carries its picture and
+    # subtitle for the preview beside the menu (assets/unlock.js).
+    listed = {f["slug"]: f for f in data["faces"]}
+    options = '<option value="" selected disabled>Choose your face</option>\n' + "\n".join(
+        '<option value="%s" data-price="%s" data-img="/%s" data-sub="%s">%s · %s</option>'
+        % (esc(f["slug"]), esc(f["price"]), esc(listed[f["slug"]]["icon"]["file"]),
+           esc(listed[f["slug"]].get("subtitle") or ""), esc(f["name"]), esc(usd(f["usd"])))
         for f in u["faces"])
     prices = "\n".join("<li>%s: %s</li>" % (esc(f["name"]), esc(usd(f["usd"]))) for f in u["faces"])
     main = template(site, "unlock").substitute(

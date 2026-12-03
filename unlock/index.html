@@ -66,12 +66,17 @@
 <form class="unlock" id="unlock" data-env="live" data-token="live_fc8fde21cf13abb9867d495e672" data-server="https://glean-keys.glean-watch.workers.dev" novalidate>
   <label for="unlock-face">Face</label>
   <select id="unlock-face" name="face">
-<option value="glob" data-price="pri_01m84ywp0774x9gthkj71mfb66">Glob · US$2.00 + tax</option>
-<option value="kol" data-price="pri_01m88zrsev10gqmnbxyqjby556">Kol · US$2.00 + tax</option>
-<option value="gitter" data-price="pri_01m88zrswdycdk97dsw9kt5r0b">Gitter · US$2.00 + tax</option>
-<option value="flyg" data-price="pri_01m88zrtawz01tsk9sv0qmb5jp">Flyg · US$2.00 + tax</option>
-<option value="siffra" data-price="pri_01m8qbnxemkxz6cvk90ayx45dx">Siffra · US$2.00 + tax</option>
+<option value="" selected disabled>Choose your face</option>
+<option value="glob" data-price="pri_01m84ywp0774x9gthkj71mfb66" data-img="/img/glob/icon_500.jpg" data-sub="Snow Globe Christmas Countdown, Xmas">Glob · US$2.00 + tax</option>
+<option value="kol" data-price="pri_01m88zrsev10gqmnbxyqjby556" data-img="/img/kol/icon_500.jpg" data-sub="Tactical Carbon Data, Big Time">Kol · US$2.00 + tax</option>
+<option value="gitter" data-price="pri_01m88zrswdycdk97dsw9kt5r0b" data-img="/img/gitter/icon_500.jpg" data-sub="Swiss Grid Minimal, Big Time">Gitter · US$2.00 + tax</option>
+<option value="flyg" data-price="pri_01m88zrtawz01tsk9sv0qmb5jp" data-img="/img/flyg/icon_500.jpg" data-sub="Pilot Altimeter, Aviation Cockpit">Flyg · US$2.00 + tax</option>
+<option value="siffra" data-price="pri_01m8qbnxemkxz6cvk90ayx45dx" data-img="/img/siffra/icon_500.jpg" data-sub="Big Numbers, Easy Read">Siffra · US$2.00 + tax</option>
   </select>
+  <figure class="pick" id="unlock-pick" hidden>
+    <img id="unlock-pick-img" src="data:," alt="" width="96" height="96">
+    <figcaption><strong id="unlock-pick-name"></strong><span id="unlock-pick-sub"></span><span class="check">Check that this is the face on your watch.</span></figcaption>
+  </figure>
   <label for="unlock-watch">Watch ID</label>
   <input id="unlock-watch" name="watch" autocomplete="off" autocapitalize="characters" spellcheck="false" maxlength="11" placeholder="K7Q2-9MXA" aria-describedby="unlock-hint">
   <p class="hint" id="unlock-hint">Eight letters and digits. The face shows its ID once the trial is over, and always under Watch ID in its settings (Garmin Connect app: the face, then Settings).</p>

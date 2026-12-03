@@ -14,15 +14,50 @@
   var status = document.getElementById("unlock-status");
   var box = document.getElementById("unlock-code");
   var theCode = document.getElementById("unlock-the-code");
+  var pick = document.getElementById("unlock-pick");
+  var pickImg = document.getElementById("unlock-pick-img");
+  var pickName = document.getElementById("unlock-pick-name");
+  var pickSub = document.getElementById("unlock-pick-sub");
   var ID = /^[0-9A-HJKMNP-TV-Z]{8}$/;
+
+  // The face chosen, as its <option>, or null while none is: the menu starts
+  // on "Choose your face", which can never be bought.
+  function chosen() {
+    var opt = face.options[face.selectedIndex];
+    return opt && opt.value && opt.getAttribute("data-price") ? opt : null;
+  }
+  function option(slug) {
+    for (var i = 0; i < face.options.length; i++) {
+      if (face.options[i].value === slug) return face.options[i];
+    }
+    return null;
+  }
+  function nameOf(opt) { return opt.textContent.split(" · ")[0]; }
+
+  // The chosen face's picture and name beside the menu, to check by eye.
+  function showPick() {
+    var opt = chosen();
+    if (!opt) { pick.hidden = true; return; }
+    pickImg.src = opt.getAttribute("data-img");
+    pickImg.alt = nameOf(opt) + " on a watch";
+    pickName.textContent = nameOf(opt);
+    pickSub.textContent = opt.getAttribute("data-sub") || "";
+    pick.hidden = false;
+  }
+  function choose(slug) {
+    var opt = option(slug);
+    if (opt) face.selectedIndex = opt.index;
+    showPick();
+  }
 
   // A face's page links here as /unlock/?face=<slug>: that face is chosen.
   var asked = (/[?&]face=([a-z0-9-]+)/.exec(location.search) || [])[1];
-  if (asked) {
-    for (var i = 0; i < face.options.length; i++) {
-      if (face.options[i].value === asked) { face.selectedIndex = i; break; }
-    }
-  }
+  if (asked) choose(asked); else showPick(); // a menu the browser restored
+  face.addEventListener("change", function () {
+    showPick();
+    box.hidden = true;
+    say("");
+  });
   var confirmed = ""; // a face|watch the buyer says is right though the server never saw it
   var ready = false;
 
@@ -81,7 +116,12 @@
   }
 
   function checkout(slug, id) {
-    var opt = face.options[face.selectedIndex];
+    var opt = chosen();
+    if (!opt || opt.value !== slug) { // never a sale for a face not chosen
+      say("Choose your face first.");
+      busy(false);
+      return;
+    }
     if (!ready) {
       say("The checkout could not load. Check that nothing blocks cdn.paddle.com, then reload the page.");
       busy(false);
@@ -100,7 +140,13 @@
   form.addEventListener("submit", function (e) {
     e.preventDefault();
     box.hidden = true;
-    var slug = face.value;
+    var opt = chosen();
+    if (!opt) {
+      say("Choose your face first: the one whose trial is on your watch.");
+      face.focus();
+      return;
+    }
+    var slug = opt.value;
     var id = normalize(watch.value);
     if (!ID.test(id)) {
       say("A watch ID is eight letters and digits, like K7Q2-9MXA. Check it against the face's settings.");
@@ -117,9 +163,27 @@
         busy(false);
         return;
       }
+      // Each face's trial shows its own watch ID: one that another face's
+      // trial checked in with is that face's. Switch to it, never sell this
+      // one (a Siffra ID was once paid for as Glob).
+      var other = (w.elsewhere || []).filter(function (s) { return s !== slug; });
+      if (!w.seen && other.length) {
+        var to = option(other[0]);
+        if (to && to.getAttribute("data-price")) {
+          choose(other[0]);
+          say("This watch ID comes from " + nameOf(to) + "'s trial, not " + nameOf(opt)
+            + "'s, so we chose " + nameOf(to) + " for you. Check the picture, then press the button again.");
+        } else {
+          say("This watch ID comes from the trial of another face, not " + nameOf(opt)
+            + ". Check which face is on your watch.");
+        }
+        busy(false);
+        return;
+      }
       if (!w.seen && confirmed !== slug + "|" + id) {
         confirmed = slug + "|" + id;
-        say("This watch has not checked in with us yet. Compare the ID with the one under Watch ID in the face's settings, and let the watch sync with your phone. If the ID is right, press the button again to pay.");
+        say("This watch has not checked in with " + nameOf(opt) + "'s trial yet. Check that "
+          + nameOf(opt) + " is the face on your watch, compare the ID with the one under Watch ID in its settings, and let the watch sync with your phone. If both are right, press the button again to pay.");
         busy(false);
         return;
       }
