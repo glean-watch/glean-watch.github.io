@@ -1,4 +1,26 @@
 {
+  "nyar": {
+    "name": "Nyar",
+    "subtitle": "Silvester-Countdown, Feuerwerk",
+    "full": [
+      "Neujahrs-Zifferblatt mit großen Zahlen und Countdown bis Neujahr: Feuerwerk über einer verschneiten Altstadt an Silvester, ein Kirchturm und warme Fenster an einem zugefrorenen Fluss, davor eine große, gut lesbare Uhrzeit, das Datum und die Daten, die Sie jeden Tag ansehen.",
+      "Die Uhrzeit steht in einer Zeile, so breit, wie das runde Display es erlaubt, in schmalen Ziffern, die man auf einen Blick liest: die Stunden weiß, Doppelpunkt und Minuten in der Farbe Ihres Themas. Jede Ziffer hat eine dunkle Kontur und bleibt so auf Lichtern und Schnee scharf.",
+      "Unter der Uhrzeit das Datum in der Sprache Ihrer Uhr mit den Sekunden daneben, ganz oben Akku und Hinweise. Darunter zwei Werte in abgerundeten Feldern: zu Beginn ein Countdown bis Neujahr, ein kleines Feuerwerk und die verbleibenden Tage, und Ihre Herzfrequenz. Oder wählen Sie das Wetter, Tageshöchst- und -tiefstwert, Schritte, Body Battery, Stress, Kalorien, Distanz, Etagen, Sonnenauf- und -untergang, Höhe, VO2max, Schlafwert und mehr, zwanzig Quellen insgesamt. Ein kurzer Balken füllt sich mit Ihrem Schrittziel, oder Etagen, Intensitätsminuten, Body Battery, Akku oder Stress.",
+      "Vier Themen aus der Nacht: Gold, Rot, Grün und Eis, oder schalten Sie das Bild für ein schlichtes schwarzes Zifferblatt aus. 12 oder 24 Stunden oder wie die Uhr eingestellt ist. Auf MIP-Displays laufen die Sekunden auch bei gesenktem Handgelenk weiter; der Always-on-Modus zeigt die Uhrzeit in gleicher Größe in einem leichten Schnitt, auf Schwarz.",
+      "Halten Sie einen Wert oder den Zielbalken gedrückt, um seinen Glance auf der Uhr zu öffnen, das Datum oder den Countdown für den Kalender. Temperaturen wie auf der Uhr, oder wählen Sie °C oder °F."
+    ]
+  },
+  "renar": {
+    "name": "Renar",
+    "subtitle": "Weihnachtsmann-Schlitten, Countdown",
+    "full": [
+      "Weihnachtsmann-Zifferblatt mit großen Zahlen und Weihnachts-Countdown: Der Schlitten des Weihnachtsmanns und seine Rentiere fliegen an Heiligabend vor einem leuchtenden Vollmond über ein verschneites Dorf, darunter warme Fenster und Schornsteine, davor eine große, gut lesbare Uhrzeit, das Datum und die Daten, die Sie jeden Tag ansehen.",
+      "Die Uhrzeit steht in einer Zeile, so breit, wie das runde Display es erlaubt, in schmalen Ziffern, die man auf einen Blick liest: die Stunden weiß, Doppelpunkt und Minuten in der Farbe Ihres Themas. Jede Ziffer hat eine dunkle Kontur und bleibt so auf Lichtern und Schnee scharf.",
+      "Unter der Uhrzeit das Datum in der Sprache Ihrer Uhr mit den Sekunden daneben, ganz oben Akku und Hinweise. Darunter zwei Werte in abgerundeten Feldern: zu Beginn ein Countdown bis Weihnachten, ein kleines Geschenk und die verbleibenden Tage, und Ihre Herzfrequenz. Oder wählen Sie das Wetter, Tageshöchst- und -tiefstwert, Schritte, Body Battery, Stress, Kalorien, Distanz, Etagen, Sonnenauf- und -untergang, Höhe, VO2max, Schlafwert und mehr, zwanzig Quellen insgesamt. Ein kurzer Balken füllt sich mit Ihrem Schrittziel, oder Etagen, Intensitätsminuten, Body Battery, Akku oder Stress.",
+      "Vier Themen aus der Nacht: Gold, Rot, Grün und Eis, oder schalten Sie das Bild für ein schlichtes schwarzes Zifferblatt aus. 12 oder 24 Stunden oder wie die Uhr eingestellt ist. Auf MIP-Displays laufen die Sekunden auch bei gesenktem Handgelenk weiter; der Always-on-Modus zeigt die Uhrzeit in gleicher Größe in einem leichten Schnitt, auf Schwarz.",
+      "Halten Sie einen Wert oder den Zielbalken gedrückt, um seinen Glance auf der Uhr zu öffnen, das Datum oder den Countdown für den Kalender. Temperaturen wie auf der Uhr, oder wählen Sie °C oder °F."
+    ]
+  },
   "siffra": {
     "name": "Siffra",
     "subtitle": "Große Ziffern, gut lesbar",

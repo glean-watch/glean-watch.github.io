@@ -1,4 +1,26 @@
 {
+  "nyar": {
+    "name": "Nyar",
+    "subtitle": "Compte à rebours Nouvel An, feux d'artifice",
+    "full": [
+      "Cadran du Nouvel An avec de grands chiffres et un compte à rebours jusqu'au Nouvel An : des feux d'artifice éclatent au-dessus d'une vieille ville enneigée le soir du réveillon, un clocher et des fenêtres chaudes au bord d'une rivière gelée, derrière une grande heure facile à lire, la date et les données que vous consultez chaque jour.",
+      "L'heure tient sur une seule ligne, aussi large que l'écran rond le permet, en chiffres étroits faits pour être lus d'un coup d'œil : les heures en blanc, les deux-points et les minutes dans la couleur de votre thème. Chaque chiffre a un contour sombre et reste net sur les lumières et la neige.",
+      "Sous l'heure, la date dans la langue de votre montre avec les secondes à côté, et la batterie et les alertes en haut. Dessous, deux données dans des pastilles arrondies : au départ un compte à rebours jusqu'au Nouvel An, un petit feu d'artifice et les jours restants, et votre fréquence cardiaque. Ou choisissez la météo, le maximum et le minimum du jour, les pas, la Body Battery, le stress, les calories, la distance, les étages, le lever et le coucher du soleil, l'altitude, la VO2 max, le score de sommeil et plus, vingt sources en tout. Une courte barre se remplit avec votre objectif de pas, ou d'étages, de minutes intensives, de Body Battery, de batterie ou de stress.",
+      "Quatre thèmes de la nuit : Or, Rouge, Vert et Glace, ou coupez l'image pour un cadran noir sobre. Heure sur 12 ou 24 heures ou comme la montre. Sur les écrans MIP, les secondes continuent poignet baissé ; le mode toujours activé garde l'heure à la même taille dans un style fin, sur fond noir.",
+      "Appuyez longuement sur une donnée ou sur la barre pour ouvrir son aperçu sur la montre, sur la date ou le compte à rebours pour le calendrier. Températures comme sur la montre, ou en °C ou °F."
+    ]
+  },
+  "renar": {
+    "name": "Renar",
+    "subtitle": "Traîneau du Père Noël, compte à rebours",
+    "full": [
+      "Cadran du Père Noël avec de grands chiffres et un compte à rebours de Noël : le traîneau du Père Noël et ses rennes traversent une pleine lune lumineuse au-dessus d'un village enneigé la nuit de Noël, fenêtres chaudes et cheminées en contrebas, derrière une grande heure facile à lire, la date et les données que vous consultez chaque jour.",
+      "L'heure tient sur une seule ligne, aussi large que l'écran rond le permet, en chiffres étroits faits pour être lus d'un coup d'œil : les heures en blanc, les deux-points et les minutes dans la couleur de votre thème. Chaque chiffre a un contour sombre et reste net sur les lumières et la neige.",
+      "Sous l'heure, la date dans la langue de votre montre avec les secondes à côté, et la batterie et les alertes en haut. Dessous, deux données dans des pastilles arrondies : au départ un compte à rebours jusqu'à Noël, un petit cadeau et les jours restants, et votre fréquence cardiaque. Ou choisissez la météo, le maximum et le minimum du jour, les pas, la Body Battery, le stress, les calories, la distance, les étages, le lever et le coucher du soleil, l'altitude, la VO2 max, le score de sommeil et plus, vingt sources en tout. Une courte barre se remplit avec votre objectif de pas, ou d'étages, de minutes intensives, de Body Battery, de batterie ou de stress.",
+      "Quatre thèmes de la nuit : Or, Rouge, Vert et Glace, ou coupez l'image pour un cadran noir sobre. Heure sur 12 ou 24 heures ou comme la montre. Sur les écrans MIP, les secondes continuent poignet baissé ; le mode toujours activé garde l'heure à la même taille dans un style fin, sur fond noir.",
+      "Appuyez longuement sur une donnée ou sur la barre pour ouvrir son aperçu sur la montre, sur la date ou le compte à rebours pour le calendrier. Températures comme sur la montre, ou en °C ou °F."
+    ]
+  },
   "siffra": {
     "name": "Siffra",
     "subtitle": "Grands chiffres, lisible",

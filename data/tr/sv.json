@@ -1,4 +1,26 @@
 {
+  "nyar": {
+    "name": "Nyar",
+    "subtitle": "Nedräkning till nyår, fyrverkerier",
+    "full": [
+      "Nyårsurtavla med stora siffror och nedräkning till nyår: fyrverkerier över en snöig gammal stad på nyårsafton, ett kyrktorn och varma fönster vid en frusen älv, bakom en stor, lättläst tid, datumet och den data du tittar på varje dag.",
+      "Tiden står på en enda rad, så bred som den runda skärmen tillåter, i smala siffror gjorda för att läsas med en blick: timmarna vita, kolonet och minuterna i temats färg. Varje siffra ritas över en mörk kontur, så att den förblir skarp mot ljusen och snön.",
+      "Under tiden datumet på klockans eget språk med sekunderna tickande bredvid, och batteri och aviseringar överst. Under den två värden i rundade brickor: en nedräkning till nyår, ett litet fyrverkeri och dagarna som återstår, och din puls från början. Eller välj vädret, dagens högsta och lägsta, steg, Body Battery, stress, kalorier, distans, våningar, soluppgång och solnedgång, höjd, VO2 max, sömnpoäng och mer, tjugo källor i allt. En kort stapel fylls när du når ditt stegmål, eller våningar, intensitetsminuter, Body Battery, batteri eller stress.",
+      "Fyra teman från natten: Guld, Röd, Grön och Is, eller stäng av bilden för en enkel svart urtavla. 12- eller 24-timmarstid eller som klockan är inställd. På MIP-skärmar fortsätter sekunderna med handleden nere; alltid på-läget behåller tiden i samma storlek i en lätt vikt, på svart.",
+      "Tryck och håll på ett värde eller målstapeln för att öppna dess översikt på klockan, på datumet eller nedräkningen för din kalender. Temperaturen följer klockan, eller välj °C eller °F."
+    ]
+  },
+  "renar": {
+    "name": "Renar",
+    "subtitle": "Tomtens släde, nedräkning till jul",
+    "full": [
+      "Urtavla med jultomten, stora siffror och nedräkning till jul: tomtens släde och hans renar flyger förbi en lysande fullmåne över en snöig by på julafton, med varma fönster och skorstenar nedanför, bakom en stor, lättläst tid, datumet och den data du tittar på varje dag.",
+      "Tiden står på en enda rad, så bred som den runda skärmen tillåter, i smala siffror gjorda för att läsas med en blick: timmarna vita, kolonet och minuterna i temats färg. Varje siffra ritas över en mörk kontur, så att den förblir skarp mot ljusen och snön.",
+      "Under tiden datumet på klockans eget språk med sekunderna tickande bredvid, och batteri och aviseringar överst. Under den två värden i rundade brickor: en nedräkning till jul, ett litet paket och dagarna som återstår, och din puls från början. Eller välj vädret, dagens högsta och lägsta, steg, Body Battery, stress, kalorier, distans, våningar, soluppgång och solnedgång, höjd, VO2 max, sömnpoäng och mer, tjugo källor i allt. En kort stapel fylls när du når ditt stegmål, eller våningar, intensitetsminuter, Body Battery, batteri eller stress.",
+      "Fyra teman från natten: Guld, Röd, Grön och Is, eller stäng av bilden för en enkel svart urtavla. 12- eller 24-timmarstid eller som klockan är inställd. På MIP-skärmar fortsätter sekunderna med handleden nere; alltid på-läget behåller tiden i samma storlek i en lätt vikt, på svart.",
+      "Tryck och håll på ett värde eller målstapeln för att öppna dess översikt på klockan, på datumet eller nedräkningen för din kalender. Temperaturen följer klockan, eller välj °C eller °F."
+    ]
+  },
   "siffra": {
     "name": "Siffra",
     "subtitle": "Stora siffror, lättläst",

@@ -1,4 +1,26 @@
 {
+  "nyar": {
+    "name": "Nyar",
+    "subtitle": "Cuenta atrás Año Nuevo, fuegos artificiales",
+    "full": [
+      "Esfera de Año Nuevo con números grandes y cuenta atrás hasta Año Nuevo: fuegos artificiales sobre un casco antiguo nevado en Nochevieja, un campanario y ventanas cálidas junto a un río helado, detrás de una hora grande y fácil de leer, la fecha y los datos que miras cada día.",
+      "La hora ocupa una sola línea, tan ancha como permite la pantalla redonda, en cifras estrechas hechas para leerse de un vistazo: las horas en blanco, los dos puntos y los minutos en el color de tu tema. Cada cifra lleva un contorno oscuro y se ve nítida sobre las luces y la nieve.",
+      "Debajo de la hora, la fecha en el idioma de tu reloj con los segundos al lado, y arriba la batería y los avisos. Debajo, dos datos en pastillas redondeadas: para empezar, una cuenta atrás hasta Año Nuevo, un pequeño fuego artificial y los días que faltan, y tu frecuencia cardiaca. O elige el tiempo, la máxima y la mínima del día, los pasos, la Body Battery, el estrés, las calorías, la distancia, los pisos, la salida y la puesta del sol, la altitud, el VO2 máx., la puntuación de sueño y más, veinte fuentes en total. Una barra corta se llena con tu objetivo de pasos, o de pisos, minutos de intensidad, Body Battery, batería o estrés.",
+      "Cuatro temas de la noche: Oro, Rojo, Verde y Hielo, o apaga la imagen para una esfera negra. Hora de 12 o 24 horas o como el reloj. En las pantallas MIP los segundos siguen con la muñeca bajada; el modo siempre activo mantiene la hora al mismo tamaño en un trazo fino, sobre negro.",
+      "Mantén pulsado un dato o la barra para abrir su vista en el reloj, y la fecha o la cuenta atrás para el calendario. Temperaturas como en el reloj, o en °C o °F."
+    ]
+  },
+  "renar": {
+    "name": "Renar",
+    "subtitle": "Trineo de Papá Noel, cuenta atrás Navidad",
+    "full": [
+      "Esfera de Papá Noel con números grandes y cuenta atrás de Navidad: el trineo de Papá Noel y sus renos cruzan una luna llena luminosa sobre un pueblo nevado en Nochebuena, con ventanas cálidas y chimeneas abajo, detrás de una hora grande y fácil de leer, la fecha y los datos que miras cada día.",
+      "La hora ocupa una sola línea, tan ancha como permite la pantalla redonda, en cifras estrechas hechas para leerse de un vistazo: las horas en blanco, los dos puntos y los minutos en el color de tu tema. Cada cifra lleva un contorno oscuro y se ve nítida sobre las luces y la nieve.",
+      "Debajo de la hora, la fecha en el idioma de tu reloj con los segundos al lado, y arriba la batería y los avisos. Debajo, dos datos en pastillas redondeadas: para empezar, una cuenta atrás hasta Navidad, un pequeño regalo y los días que faltan, y tu frecuencia cardiaca. O elige el tiempo, la máxima y la mínima del día, los pasos, la Body Battery, el estrés, las calorías, la distancia, los pisos, la salida y la puesta del sol, la altitud, el VO2 máx., la puntuación de sueño y más, veinte fuentes en total. Una barra corta se llena con tu objetivo de pasos, o de pisos, minutos de intensidad, Body Battery, batería o estrés.",
+      "Cuatro temas de la noche: Oro, Rojo, Verde y Hielo, o apaga la imagen para una esfera negra. Hora de 12 o 24 horas o como el reloj. En las pantallas MIP los segundos siguen con la muñeca bajada; el modo siempre activo mantiene la hora al mismo tamaño en un trazo fino, sobre negro.",
+      "Mantén pulsado un dato o la barra para abrir su vista en el reloj, y la fecha o la cuenta atrás para el calendario. Temperaturas como en el reloj, o en °C o °F."
+    ]
+  },
   "siffra": {
     "name": "Siffra",
     "subtitle": "Números grandes, fácil de leer",

@@ -1,4 +1,26 @@
 {
+  "nyar": {
+    "name": "Nyar",
+    "subtitle": "Odliczanie do Nowego Roku, fajerwerki",
+    "full": [
+      "Noworoczna tarcza z dużymi cyframi i odliczaniem do Nowego Roku: fajerwerki wybuchają nad zaśnieżonym starym miastem w sylwestrową noc, wieża kościoła i ciepłe okna nad zamarzniętą rzeką, a przed nimi duża, czytelna godzina, data i dane, na które patrzysz codziennie.",
+      "Godzina stoi w jednym wierszu, tak szerokim, jak pozwala okrągły ekran, w wąskich cyfrach do odczytu jednym spojrzeniem: godziny białe, dwukropek i minuty w kolorze motywu. Każda cyfra ma ciemny kontur, więc pozostaje ostra na tle świateł i śniegu.",
+      "Pod godziną data w języku zegarka z sekundami obok, a na samej górze bateria i powiadomienia. Pod nią dwa pola w zaokrąglonych plakietkach: na początek odliczanie do Nowego Roku, mały fajerwerk i liczba dni, oraz tętno. Albo wybierz pogodę, najwyższą i najniższą temperaturę dnia, kroki, Body Battery, stres, kalorie, dystans, piętra, wschód i zachód słońca, wysokość, VO2max, ocenę snu i inne, w sumie dwadzieścia źródeł. Krótki pasek wypełnia się z celem kroków albo pięter, minut intensywności, Body Battery, baterii lub stresu.",
+      "Cztery motywy z nocy: złoty, czerwony, zielony i lodowy, albo wyłącz obraz dla czarnej tarczy. Czas 12- lub 24-godzinny albo jak w zegarku. Na ekranach MIP sekundy biegną także przy opuszczonym nadgarstku; tryb zawsze włączony pokazuje godzinę w tej samej wielkości, cienkim krojem, na czerni.",
+      "Przytrzymaj pole lub pasek celu, by otworzyć jego podgląd w zegarku, a datę lub odliczanie, by otworzyć kalendarz. Temperatura jak w zegarku albo w °C lub °F."
+    ]
+  },
+  "renar": {
+    "name": "Renar",
+    "subtitle": "Sanie Mikołaja, odliczanie do świąt",
+    "full": [
+      "Tarcza z Mikołajem, dużymi cyframi i odliczaniem do świąt: sanie Mikołaja i jego renifery mkną na tle świecącego księżyca w pełni nad zaśnieżoną wioską w Wigilię, w dole ciepłe okna i kominy, a przed nimi duża, czytelna godzina, data i dane, na które patrzysz codziennie.",
+      "Godzina stoi w jednym wierszu, tak szerokim, jak pozwala okrągły ekran, w wąskich cyfrach do odczytu jednym spojrzeniem: godziny białe, dwukropek i minuty w kolorze motywu. Każda cyfra ma ciemny kontur, więc pozostaje ostra na tle świateł i śniegu.",
+      "Pod godziną data w języku zegarka z sekundami obok, a na samej górze bateria i powiadomienia. Pod nią dwa pola w zaokrąglonych plakietkach: na początek odliczanie do świąt, mały prezent i liczba dni, oraz tętno. Albo wybierz pogodę, najwyższą i najniższą temperaturę dnia, kroki, Body Battery, stres, kalorie, dystans, piętra, wschód i zachód słońca, wysokość, VO2max, ocenę snu i inne, w sumie dwadzieścia źródeł. Krótki pasek wypełnia się z celem kroków albo pięter, minut intensywności, Body Battery, baterii lub stresu.",
+      "Cztery motywy z nocy: złoty, czerwony, zielony i lodowy, albo wyłącz obraz dla czarnej tarczy. Czas 12- lub 24-godzinny albo jak w zegarku. Na ekranach MIP sekundy biegną także przy opuszczonym nadgarstku; tryb zawsze włączony pokazuje godzinę w tej samej wielkości, cienkim krojem, na czerni.",
+      "Przytrzymaj pole lub pasek celu, by otworzyć jego podgląd w zegarku, a datę lub odliczanie, by otworzyć kalendarz. Temperatura jak w zegarku albo w °C lub °F."
+    ]
+  },
   "siffra": {
     "name": "Siffra",
     "subtitle": "Duże cyfry, czytelna tarcza",

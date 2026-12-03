@@ -1,4 +1,26 @@
 {
+  "nyar": {
+    "name": "Nyar",
+    "subtitle": "Countdown Capodanno, fuochi d'artificio",
+    "full": [
+      "Quadrante di Capodanno con numeri grandi e conto alla rovescia per l'anno nuovo: fuochi d'artificio sopra un centro storico innevato la notte di San Silvestro, un campanile e finestre calde lungo un fiume ghiacciato, dietro un'ora grande e facile da leggere, la data e i dati che guardi ogni giorno.",
+      "L'ora sta su una sola riga, larga quanto lo schermo rotondo consente, in cifre strette fatte per essere lette a colpo d'occhio: le ore in bianco, i due punti e i minuti nel colore del tema. Ogni cifra ha un contorno scuro e resta nitida sulle luci e sulla neve.",
+      "Sotto l'ora, la data nella lingua dell'orologio con i secondi accanto, e in alto batteria e avvisi. Sotto, due dati in pastiglie arrotondate: per cominciare un conto alla rovescia per Capodanno, un piccolo fuoco d'artificio e i giorni che mancano, e la frequenza cardiaca. Oppure scegli il meteo, la massima e la minima del giorno, i passi, la Body Battery, lo stress, le calorie, la distanza, i piani, alba e tramonto, l'altitudine, il VO2 max, il punteggio del sonno e altro, venti fonti in tutto. Una breve barra si riempie con l'obiettivo di passi, o di piani, minuti di intensità, Body Battery, batteria o stress.",
+      "Quattro temi della notte: Oro, Rosso, Verde e Ghiaccio, oppure spegni l'immagine per un quadrante nero. Ora a 12 o 24 ore o come l'orologio. Sugli schermi MIP i secondi continuano a polso abbassato; la modalità sempre attiva mantiene l'ora alla stessa dimensione in un tratto sottile, sul nero.",
+      "Tieni premuto un dato o la barra per aprirne l'anteprima sull'orologio, la data o il conto alla rovescia per il calendario. Temperature come sull'orologio, oppure in °C o °F."
+    ]
+  },
+  "renar": {
+    "name": "Renar",
+    "subtitle": "Slitta di Babbo Natale, countdown Natale",
+    "full": [
+      "Quadrante di Babbo Natale con numeri grandi e conto alla rovescia per Natale: la slitta di Babbo Natale e le sue renne attraversano una luna piena luminosa sopra un villaggio innevato la vigilia di Natale, finestre calde e comignoli in basso, dietro un'ora grande e facile da leggere, la data e i dati che guardi ogni giorno.",
+      "L'ora sta su una sola riga, larga quanto lo schermo rotondo consente, in cifre strette fatte per essere lette a colpo d'occhio: le ore in bianco, i due punti e i minuti nel colore del tema. Ogni cifra ha un contorno scuro e resta nitida sulle luci e sulla neve.",
+      "Sotto l'ora, la data nella lingua dell'orologio con i secondi accanto, e in alto batteria e avvisi. Sotto, due dati in pastiglie arrotondate: per cominciare un conto alla rovescia per Natale, un piccolo pacco e i giorni che mancano, e la frequenza cardiaca. Oppure scegli il meteo, la massima e la minima del giorno, i passi, la Body Battery, lo stress, le calorie, la distanza, i piani, alba e tramonto, l'altitudine, il VO2 max, il punteggio del sonno e altro, venti fonti in tutto. Una breve barra si riempie con l'obiettivo di passi, o di piani, minuti di intensità, Body Battery, batteria o stress.",
+      "Quattro temi della notte: Oro, Rosso, Verde e Ghiaccio, oppure spegni l'immagine per un quadrante nero. Ora a 12 o 24 ore o come l'orologio. Sugli schermi MIP i secondi continuano a polso abbassato; la modalità sempre attiva mantiene l'ora alla stessa dimensione in un tratto sottile, sul nero.",
+      "Tieni premuto un dato o la barra per aprirne l'anteprima sull'orologio, la data o il conto alla rovescia per il calendario. Temperature come sull'orologio, oppure in °C o °F."
+    ]
+  },
   "siffra": {
     "name": "Siffra",
     "subtitle": "Numeri grandi, facile da leggere",

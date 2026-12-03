@@ -1,4 +1,26 @@
 {
+  "nyar": {
+    "name": "Nyar",
+    "subtitle": "Nieuwjaarsaftelling met vuurwerk",
+    "full": [
+      "Nieuwjaarswijzerplaat met grote cijfers en een aftelling naar Nieuwjaar: vuurwerk boven een besneeuwde oude stad op oudejaarsavond, een kerktoren en warme ramen aan een bevroren rivier, achter een grote, goed leesbare tijd, de datum en de gegevens die je elke dag bekijkt.",
+      "De tijd staat op één regel, zo breed als het ronde scherm toelaat, in smalle cijfers die je in één oogopslag leest: de uren wit, de dubbele punt en de minuten in de kleur van je thema. Elk cijfer heeft een donkere contour en blijft scherp op de lichtjes en de sneeuw.",
+      "Onder de tijd de datum in de taal van je horloge met de seconden ernaast, en helemaal boven de batterij en meldingen. Daaronder twee waarden in afgeronde vakjes: om te beginnen een aftelling naar Nieuwjaar, een klein vuurwerk en de dagen die nog resten, en je hartslag. Of kies het weer, de hoogste en laagste temperatuur van de dag, stappen, Body Battery, stress, calorieën, afstand, verdiepingen, zonsopkomst en zonsondergang, hoogte, VO2 max, slaapscore en meer, twintig bronnen in totaal. Een korte balk vult zich met je stappendoel, of verdiepingen, intensieve minuten, Body Battery, batterij of stress.",
+      "Vier thema's uit de nacht: Goud, Rood, Groen en IJs, of zet het beeld uit voor een zwarte wijzerplaat. 12- of 24-uursnotatie of zoals je horloge. Op MIP-schermen lopen de seconden door met je pols omlaag; de always-on-modus houdt de tijd even groot in een dunne letter, op zwart.",
+      "Houd een waarde of de doelbalk ingedrukt om de glance op je horloge te openen, de datum of de aftelling voor je agenda. Temperaturen zoals je horloge, of kies °C of °F."
+    ]
+  },
+  "renar": {
+    "name": "Renar",
+    "subtitle": "Arrenslee van de Kerstman, kerstaftelling",
+    "full": [
+      "Kerstman-wijzerplaat met grote cijfers en een aftelling naar Kerstmis: de arrenslee van de Kerstman en zijn rendieren vliegen langs een stralende volle maan boven een besneeuwd dorp op kerstavond, met warme ramen en schoorstenen eronder, achter een grote, goed leesbare tijd, de datum en de gegevens die je elke dag bekijkt.",
+      "De tijd staat op één regel, zo breed als het ronde scherm toelaat, in smalle cijfers die je in één oogopslag leest: de uren wit, de dubbele punt en de minuten in de kleur van je thema. Elk cijfer heeft een donkere contour en blijft scherp op de lichtjes en de sneeuw.",
+      "Onder de tijd de datum in de taal van je horloge met de seconden ernaast, en helemaal boven de batterij en meldingen. Daaronder twee waarden in afgeronde vakjes: om te beginnen een aftelling naar Kerstmis, een pakje en de dagen die nog resten, en je hartslag. Of kies het weer, de hoogste en laagste temperatuur van de dag, stappen, Body Battery, stress, calorieën, afstand, verdiepingen, zonsopkomst en zonsondergang, hoogte, VO2 max, slaapscore en meer, twintig bronnen in totaal. Een korte balk vult zich met je stappendoel, of verdiepingen, intensieve minuten, Body Battery, batterij of stress.",
+      "Vier thema's uit de nacht: Goud, Rood, Groen en IJs, of zet het beeld uit voor een zwarte wijzerplaat. 12- of 24-uursnotatie of zoals je horloge. Op MIP-schermen lopen de seconden door met je pols omlaag; de always-on-modus houdt de tijd even groot in een dunne letter, op zwart.",
+      "Houd een waarde of de doelbalk ingedrukt om de glance op je horloge te openen, de datum of de aftelling voor je agenda. Temperaturen zoals je horloge, of kies °C of °F."
+    ]
+  },
   "siffra": {
     "name": "Siffra",
     "subtitle": "Grote cijfers, goed leesbaar",
