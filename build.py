@@ -281,10 +281,12 @@ def unlock_page(site, data):
            esc(listed[f["slug"]].get("subtitle") or ""), esc(f["name"]), esc(usd(f["usd"])))
         for f in u["faces"])
     # Each price is its face's tile: its icon, name and price, a link that
-    # chooses that face in the form.
+    # chooses that face in the form. The page shows US$ until Paddle gives
+    # the visitor's own currency (assets/unlock.js, by data-price).
     prices = "\n".join(
-        '<li><a href="/unlock/?face=%s#unlock">%s<span class="pn">%s</span><span class="pp">%s</span></a></li>'
-        % (esc(f["slug"]), img(listed[f["slug"]]["icon"], "", True), esc(f["name"]), esc(usd(f["usd"])))
+        '<li><a href="/unlock/?face=%s#unlock">%s<span class="pn">%s</span><span class="pp" data-price="%s">%s</span></a></li>'
+        % (esc(f["slug"]), img(listed[f["slug"]]["icon"], "", True), esc(f["name"]), esc(f["price"]),
+           esc(usd(f["usd"])))
         for f in u["faces"])
     main = template(site, "unlock").substitute(
         env=esc(u["env"]), token=esc(u["token"]), server=esc(u["server"]),

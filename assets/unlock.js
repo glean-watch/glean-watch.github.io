@@ -100,6 +100,40 @@
     } catch (e) { ready = false; }
   }
 
+  // Prices in the visitor's currency: Paddle tells their country by IP and
+  // gives each price as its checkout will, before tax. The page keeps its
+  // US$ when Paddle answers in dollars or not at all.
+  function localPrices() {
+    var ids = [], seen = {};
+    for (var i = 0; i < face.options.length; i++) {
+      var p = face.options[i].getAttribute("data-price");
+      if (p && !seen[p]) { seen[p] = true; ids.push(p); }
+    }
+    if (!ids.length || !window.Paddle.PricePreview) return;
+    window.Paddle.PricePreview({
+      items: ids.map(function (p) { return { priceId: p, quantity: 1 }; })
+    }).then(function (r) {
+      var d = r && r.data;
+      if (!d || !d.currencyCode || d.currencyCode === "USD") return;
+      var local = {};
+      ((d.details && d.details.lineItems) || []).forEach(function (li) {
+        var id = (li.price && li.price.id) || li.priceId;
+        var shown = li.formattedTotals && li.formattedTotals.subtotal;
+        if (id && shown) local[id] = shown + " + tax";
+      });
+      for (var i = 0; i < face.options.length; i++) {
+        var o = face.options[i], at = local[o.getAttribute("data-price")];
+        if (at) o.textContent = nameOf(o) + " · " + at;
+      }
+      var tiles = document.querySelectorAll(".price-list .pp[data-price]");
+      for (var j = 0; j < tiles.length; j++) {
+        var t = local[tiles[j].getAttribute("data-price")];
+        if (t) tiles[j].textContent = t;
+      }
+    }, function () { /* the US$ prices stay */ });
+  }
+  if (ready) localPrices();
+
   var pending = null; // {slug, id} of the open checkout
   function onPaddle(ev) {
     if (!ev || ev.name !== "checkout.completed" || !pending) return;
