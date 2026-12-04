@@ -4,18 +4,18 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Dygn – Esfera de datos con anillo del día · esfera para reloj Garmin · Glean</title>
-<meta name="description" content="Dygn muestra todo el día de un vistazo. Alrededor del borde corre un anillo de 24 horas con el mediodía arriba: la noche es oscura, la luz de hoy se enciende…">
+<meta name="description" content="Dygn muestra todo el día de un vistazo. Alrededor del borde corre un anillo de 24 horas con el mediodía arriba, y el sol (la luna al anochecer) está en la…">
 <link rel="canonical" href="https://glean-watch.github.io/es/faces/dygn/">
 <link rel="icon" href="/favicon.ico">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Glean">
 <meta property="og:title" content="Dygn – Esfera de datos con anillo del día · esfera para reloj Garmin · Glean">
-<meta property="og:description" content="Dygn muestra todo el día de un vistazo. Alrededor del borde corre un anillo de 24 horas con el mediodía arriba: la noche es oscura, la luz de hoy se enciende…">
+<meta property="og:description" content="Dygn muestra todo el día de un vistazo. Alrededor del borde corre un anillo de 24 horas con el mediodía arriba, y el sol (la luna al anochecer) está en la…">
 <meta property="og:url" content="https://glean-watch.github.io/es/faces/dygn/">
 <meta property="og:image" content="https://glean-watch.github.io/img/dygn/hero_1440x720.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@id":"https://glean-watch.github.io/es/faces/dygn/#app","@type":"SoftwareApplication","alternateName":"Dygn – Esfera de datos con anillo del día","applicationCategory":"LifestyleApplication","applicationSubCategory":"Digital","description":"Dygn muestra todo el día de un vistazo. Alrededor del borde corre un anillo de 24 horas con el mediodía arriba: la noche es oscura, la luz de hoy se enciende…","image":["https://glean-watch.github.io/img/dygn/01_hero.jpg","https://glean-watch.github.io/img/dygn/02_features.jpg","https://glean-watch.github.io/img/dygn/03_themes.jpg","https://glean-watch.github.io/img/dygn/04_devices.jpg","https://glean-watch.github.io/img/dygn/05_detail.jpg"],"inLanguage":"es","installUrl":"https://apps.garmin.com/apps/504d4308-05a9-4bf7-b343-056f814b053a","name":"Dygn","operatingSystem":"Garmin Connect IQ","publisher":{"@id":"https://glean-watch.github.io/#org","@type":"Organization","name":"Glean","url":"https://glean-watch.github.io/"},"url":"https://glean-watch.github.io/es/faces/dygn/"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":"https://glean-watch.github.io/es/","name":"Esferas","position":1},{"@type":"ListItem","item":"https://glean-watch.github.io/es/faces/dygn/","name":"Dygn","position":2}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@id":"https://glean-watch.github.io/es/faces/dygn/#app","@type":"SoftwareApplication","alternateName":"Dygn – Esfera de datos con anillo del día","applicationCategory":"LifestyleApplication","applicationSubCategory":"Digital","description":"Dygn muestra todo el día de un vistazo. Alrededor del borde corre un anillo de 24 horas con el mediodía arriba, y el sol (la luna al anochecer) está en la…","image":["https://glean-watch.github.io/img/dygn/01_hero.jpg","https://glean-watch.github.io/img/dygn/02_features.jpg","https://glean-watch.github.io/img/dygn/03_themes.jpg","https://glean-watch.github.io/img/dygn/04_devices.jpg","https://glean-watch.github.io/img/dygn/05_detail.jpg"],"inLanguage":"es","installUrl":"https://apps.garmin.com/apps/504d4308-05a9-4bf7-b343-056f814b053a","name":"Dygn","operatingSystem":"Garmin Connect IQ","publisher":{"@id":"https://glean-watch.github.io/#org","@type":"Organization","name":"Glean","url":"https://glean-watch.github.io/"},"url":"https://glean-watch.github.io/es/faces/dygn/"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":"https://glean-watch.github.io/es/","name":"Esferas","position":1},{"@type":"ListItem","item":"https://glean-watch.github.io/es/faces/dygn/","name":"Dygn","position":2}]}]}</script>
 <link rel="alternate" hreflang="en" href="https://glean-watch.github.io/faces/dygn/">
 <link rel="alternate" hreflang="pl" href="https://glean-watch.github.io/pl/faces/dygn/">
 <link rel="alternate" hreflang="de" href="https://glean-watch.github.io/de/faces/dygn/">
@@ -32,6 +32,7 @@
 <link rel="alternate" hreflang="x-default" href="https://glean-watch.github.io/faces/dygn/">
 <link rel="preload" href="/assets/fonts/space-grotesk.ttf" as="font" type="font/ttf" crossorigin>
 <link rel="stylesheet" href="/assets/site.css">
+<script src="/assets/menu.js" defer></script>
 <script src="/assets/gallery.js" defer></script>
 </head>
 <body>
@@ -85,6 +86,7 @@
   </div>
 </section>
 <section class="gallery" aria-roledescription="carousel" aria-label="Imágenes de Dygn">
+  <div class="gallery-in">
   <div class="stage">
     <ul class="slides" role="list">
 <li class="slide" id="shot-1" aria-roledescription="slide" aria-label="1 / 5" data-caption="Imagen 1"><a href="/img/dygn/01_hero.jpg"><img src="/img/dygn/01_hero.jpg" width="720" height="720" alt="Dygn – esfera para reloj Garmin (1/5)"></a></li>
@@ -105,13 +107,16 @@
 <li><a class="thumb" href="#shot-4" aria-label="Imagen 4"><img src="/img/dygn/04_devices.jpg" width="720" height="720" alt=""></a></li>
 <li><a class="thumb" href="#shot-5" aria-label="Imagen 5"><img src="/img/dygn/05_detail.jpg" width="720" height="720" alt=""></a></li>
   </ol>
+  </div>
 </section>
 <section class="face-text">
-  <p class="lead">Dygn muestra todo el día de un vistazo. Alrededor del borde corre un anillo de 24 horas con el mediodía arriba: la noche es oscura, la luz de hoy se enciende cálida desde la salida del sol, pasando por el mediodía, hasta la puesta, una línea clara cubre la parte del día ya pasada, y el sol (la luna al anochecer) está en la hora que es ahora.</p>
-<p>El fondo es el cielo, del color de donde está de verdad el sol: noche, amanecer, día y atardecer, con un brillo suave alrededor del sol. En el centro, una hora grande con los segundos al lado, la fecha y el estado, el tiempo con la máxima y la mínima del día, tres lecturas con sus iconos (por defecto la frecuencia cardiaca, los pasos y la Body Battery) y abajo la salida y la puesta del sol de hoy. Cada lectura puede mostrar cualquiera de veinte fuentes, entre ellas el VO2 máx. y la puntuación de sueño, o nada; la línea inferior puede mostrar en su lugar la luz del día restante.</p>
-<p>Las horas del sol vienen de la ubicación del tiempo del reloj o de tu última actividad; sin ellas el anillo queda apagado, nunca adivinado.</p>
-<p>Hazla tuya: cinco temas (Cielo, que sigue al sol, Noche, Amanecer, Atardecer y Gris), hora de 12 o 24 horas o como en el reloj, un cero delante de la hora, los segundos, la fecha y el estado, activados o no. En las pantallas memory-in-pixel cada cielo está dibujado en 64 colores y los segundos siguen con la muñeca bajada. El modo siempre activo conserva el anillo, el sol y la hora.</p>
-<p>Mantén pulsada una lectura para abrir su vista en el reloj, la fecha para el calendario o el anillo para la salida y la puesta del sol. Las temperaturas siguen al reloj, o elige °C o °F.</p>
+  <p class="lead">Dygn muestra todo el día de un vistazo. Alrededor del borde corre un anillo de 24 horas con el mediodía arriba, y el sol (la luna al anochecer) está en la hora que es ahora.</p>
+<div class="features">
+<section class="feature"><h3>EL ANILLO DEL DÍA</h3><ul class="points"><li>La noche oscura, la luz de hoy encendida cálida de la salida del sol, por el mediodía, a la puesta</li><li>Una línea clara cubre la parte del día ya pasada</li><li>El cielo de fondo toma el color de donde está de verdad el sol: noche, amanecer, día, atardecer</li><li>Un brillo suave alrededor del sol</li><li>Las horas del sol, de la ubicación del tiempo del reloj o de tu última actividad</li><li>Sin ellas el anillo queda apagado, nunca adivinado</li></ul></section>
+<section class="feature"><h3>LECTURAS</h3><ul class="points"><li>Una hora grande con los segundos al lado, la fecha y el estado</li><li>El tiempo con la máxima y la mínima del día</li><li>Tres con sus iconos: por defecto frecuencia cardiaca, pasos y Body Battery</li><li>Abajo la salida y la puesta del sol de hoy, o la luz del día restante</li><li>Cada lectura, de entre veinte fuentes, VO2 máx. y puntuación de sueño incluidos, o nada</li></ul></section>
+<section class="feature"><h3>A TU GUSTO</h3><ul class="points"><li>5 temas: Cielo (sigue al sol), Noche, Amanecer, Atardecer, Gris</li><li>12 o 24 horas o como en el reloj, un cero delante</li><li>Los segundos, la fecha y el estado visibles u ocultos; °C o °F</li></ul></section>
+<section class="feature"><h3>EN TU RELOJ</h3><ul class="points"><li>Mantén pulsada una lectura para abrir su vista en el reloj</li><li>Mantén pulsada la fecha para el calendario, el anillo para la salida y la puesta del sol</li><li>El modo siempre activo conserva el anillo, el sol y la hora</li><li>En las pantallas MIP cada cielo dibujado en 64 colores, los segundos siguen con la muñeca bajada</li></ul></section>
+</div>
 
   <h2>Relojes</h2>
   <details class="works"><summary>Funciona en 70 relojes</summary>

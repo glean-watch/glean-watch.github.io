@@ -4,18 +4,18 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Datum – 12 údajov, veľký čitateľný čas · ciferník pre hodinky Garmin · Glean</title>
-<meta name="description" content="Všetko na prvý pohľad a nič ozdobné. Veľký zúžený čas, hodiny bielou a minúty tvojou farbou zvýraznenia, pod ním dátum a živé sekundy. Okolo šesť dátových…">
+<meta name="description" content="Všetko na prvý pohľad a nič ozdobné: veľký zúžený čas, šesť dátových polí podľa tvojho výberu a dva ukazovatele na lunete.">
 <link rel="canonical" href="https://glean-watch.github.io/sk/faces/datum/">
 <link rel="icon" href="/favicon.ico">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Glean">
 <meta property="og:title" content="Datum – 12 údajov, veľký čitateľný čas · ciferník pre hodinky Garmin · Glean">
-<meta property="og:description" content="Všetko na prvý pohľad a nič ozdobné. Veľký zúžený čas, hodiny bielou a minúty tvojou farbou zvýraznenia, pod ním dátum a živé sekundy. Okolo šesť dátových…">
+<meta property="og:description" content="Všetko na prvý pohľad a nič ozdobné: veľký zúžený čas, šesť dátových polí podľa tvojho výberu a dva ukazovatele na lunete.">
 <meta property="og:url" content="https://glean-watch.github.io/sk/faces/datum/">
 <meta property="og:image" content="https://glean-watch.github.io/img/datum/hero_1440x720.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@id":"https://glean-watch.github.io/sk/faces/datum/#app","@type":"SoftwareApplication","alternateName":"Datum – 12 údajov, veľký čitateľný čas","applicationCategory":"LifestyleApplication","applicationSubCategory":"Digitálne","description":"Všetko na prvý pohľad a nič ozdobné. Veľký zúžený čas, hodiny bielou a minúty tvojou farbou zvýraznenia, pod ním dátum a živé sekundy. Okolo šesť dátových…","image":["https://glean-watch.github.io/img/datum/01_hero.jpg","https://glean-watch.github.io/img/datum/02_features.jpg","https://glean-watch.github.io/img/datum/03_themes.jpg","https://glean-watch.github.io/img/datum/04_devices.jpg","https://glean-watch.github.io/img/datum/05_detail.jpg"],"inLanguage":"sk","installUrl":"https://apps.garmin.com/apps/7ffe041a-d31e-42de-b0e3-ee42c552a43e","name":"Datum","operatingSystem":"Garmin Connect IQ","publisher":{"@id":"https://glean-watch.github.io/#org","@type":"Organization","name":"Glean","url":"https://glean-watch.github.io/"},"url":"https://glean-watch.github.io/sk/faces/datum/"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":"https://glean-watch.github.io/sk/","name":"Ciferníky","position":1},{"@type":"ListItem","item":"https://glean-watch.github.io/sk/faces/datum/","name":"Datum","position":2}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@id":"https://glean-watch.github.io/sk/faces/datum/#app","@type":"SoftwareApplication","alternateName":"Datum – 12 údajov, veľký čitateľný čas","applicationCategory":"LifestyleApplication","applicationSubCategory":"Digitálne","description":"Všetko na prvý pohľad a nič ozdobné: veľký zúžený čas, šesť dátových polí podľa tvojho výberu a dva ukazovatele na lunete.","image":["https://glean-watch.github.io/img/datum/01_hero.jpg","https://glean-watch.github.io/img/datum/02_features.jpg","https://glean-watch.github.io/img/datum/03_themes.jpg","https://glean-watch.github.io/img/datum/04_devices.jpg","https://glean-watch.github.io/img/datum/05_detail.jpg"],"inLanguage":"sk","installUrl":"https://apps.garmin.com/apps/7ffe041a-d31e-42de-b0e3-ee42c552a43e","name":"Datum","operatingSystem":"Garmin Connect IQ","publisher":{"@id":"https://glean-watch.github.io/#org","@type":"Organization","name":"Glean","url":"https://glean-watch.github.io/"},"url":"https://glean-watch.github.io/sk/faces/datum/"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":"https://glean-watch.github.io/sk/","name":"Ciferníky","position":1},{"@type":"ListItem","item":"https://glean-watch.github.io/sk/faces/datum/","name":"Datum","position":2}]}]}</script>
 <link rel="alternate" hreflang="en" href="https://glean-watch.github.io/faces/datum/">
 <link rel="alternate" hreflang="pl" href="https://glean-watch.github.io/pl/faces/datum/">
 <link rel="alternate" hreflang="de" href="https://glean-watch.github.io/de/faces/datum/">
@@ -32,6 +32,7 @@
 <link rel="alternate" hreflang="x-default" href="https://glean-watch.github.io/faces/datum/">
 <link rel="preload" href="/assets/fonts/space-grotesk.ttf" as="font" type="font/ttf" crossorigin>
 <link rel="stylesheet" href="/assets/site.css">
+<script src="/assets/menu.js" defer></script>
 <script src="/assets/gallery.js" defer></script>
 </head>
 <body>
@@ -85,6 +86,7 @@
   </div>
 </section>
 <section class="gallery" aria-roledescription="carousel" aria-label="Obrázky: Datum">
+  <div class="gallery-in">
   <div class="stage">
     <ul class="slides" role="list">
 <li class="slide" id="shot-1" aria-roledescription="slide" aria-label="1 / 5" data-caption="Obrázok 1"><a href="/img/datum/01_hero.jpg"><img src="/img/datum/01_hero.jpg" width="720" height="720" alt="Datum – ciferník pre hodinky Garmin (1/5)"></a></li>
@@ -105,13 +107,16 @@
 <li><a class="thumb" href="#shot-4" aria-label="Obrázok 4"><img src="/img/datum/04_devices.jpg" width="720" height="720" alt=""></a></li>
 <li><a class="thumb" href="#shot-5" aria-label="Obrázok 5"><img src="/img/datum/05_detail.jpg" width="720" height="720" alt=""></a></li>
   </ol>
+  </div>
 </section>
 <section class="face-text">
-  <p class="lead">Všetko na prvý pohľad a nič ozdobné. Veľký zúžený čas, hodiny bielou a minúty tvojou farbou zvýraznenia, pod ním dátum a živé sekundy. Okolo šesť dátových polí podľa tvojho výberu, každé označené ikonou, a dva ukazovatele na lunete pre kroky, batériu, Body Battery, poschodia, minúty intenzívnej aktivity alebo stres, s hodnotami pod každým oblúkom.</p>
-<p>Medzi zdrojmi je aj počasie a najbližší východ alebo západ slnka. Batéria, upozornenia, nerušiť a budík sú dole, zobrazené len vtedy, keď majú čo povedať.</p>
-<p>Šesť farieb zvýraznenia. Režim Vždy zapnuté ponechá čas a dátum.</p>
-<p>Číslice sú nakreslené pre každú veľkosť obrazovky, nikdy nie zväčšené.</p>
-<p>Podrž pole alebo ukazovateľ lunety a otvorí sa jeho prehľad v hodinkách, dátum otvorí kalendár. Teploty sa riadia hodinkami, alebo si vyber °C či °F.</p>
+  <p class="lead">Všetko na prvý pohľad a nič ozdobné: veľký zúžený čas, šesť dátových polí podľa tvojho výberu a dva ukazovatele na lunete.</p>
+<div class="features">
+<section class="feature"><h3>CIFERNÍK</h3><ul class="points"><li>Veľký zúžený čas: hodiny bielou, minúty tvojou farbou zvýraznenia</li><li>Pod ním dátum a živé sekundy</li><li>Číslice nakreslené pre každú veľkosť obrazovky, nikdy nie zväčšené</li><li>Batéria, upozornenia, nerušiť a budík dole, zobrazené len vtedy, keď treba</li></ul></section>
+<section class="feature"><h3>ÚDAJE</h3><ul class="points"><li>Šesť dátových polí podľa tvojho výberu, každé označené ikonou</li><li>Medzi zdrojmi aj počasie a najbližší východ alebo západ slnka</li><li>Dva ukazovatele na lunete: kroky, batéria, Body Battery, poschodia, minúty intenzívnej aktivity alebo stres</li><li>Hodnota každého ukazovateľa pod jeho oblúkom</li></ul></section>
+<section class="feature"><h3>PODĽA SEBA</h3><ul class="points"><li>6 farieb zvýraznenia</li><li>°C alebo °F, alebo podľa nastavenia hodiniek</li></ul></section>
+<section class="feature"><h3>NA HODINKÁCH</h3><ul class="points"><li>Podrž pole alebo ukazovateľ lunety a otvorí sa jeho prehľad v hodinkách</li><li>Podrž dátum a otvorí sa kalendár</li><li>Režim Vždy zapnuté ponechá čas a dátum</li></ul></section>
+</div>
 
   <h2>Hodinky</h2>
   <details class="works"><summary>Funguje na 80 hodinkách</summary>

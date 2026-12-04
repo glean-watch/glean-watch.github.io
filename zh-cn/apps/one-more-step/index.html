@@ -32,6 +32,7 @@
 <link rel="alternate" hreflang="x-default" href="https://glean-watch.github.io/apps/one-more-step/">
 <link rel="preload" href="/assets/fonts/space-grotesk.ttf" as="font" type="font/ttf" crossorigin>
 <link rel="stylesheet" href="/assets/site.css">
+<script src="/assets/menu.js" defer></script>
 <script src="/assets/gallery.js" defer></script>
 </head>
 <body>
@@ -85,6 +86,7 @@
   </div>
 </section>
 <section class="gallery" aria-roledescription="carousel" aria-label="One More Step 的图片">
+  <div class="gallery-in">
   <div class="stage">
     <ul class="slides" role="list">
 <li class="slide" id="shot-1" aria-roledescription="slide" aria-label="1 / 5" data-caption="第 1 张"><a href="/img/one-more-step/01_hero.jpg"><img src="/img/one-more-step/01_hero.jpg" width="720" height="720" alt="One More Step – Garmin 手表小部件 (1/5)"></a></li>
@@ -105,15 +107,16 @@
 <li><a class="thumb" href="#shot-4" aria-label="第 4 张"><img src="/img/one-more-step/04_devices.jpg" width="720" height="720" alt=""></a></li>
 <li><a class="thumb" href="#shot-5" aria-label="第 5 张"><img src="/img/one-more-step/05_glance.jpg" width="720" height="720" alt=""></a></li>
   </ol>
+  </div>
 </section>
 <section class="face-text">
   <p class="lead">One More Step 把手表每天测得的距离累加成一段环绕赤道的旅程：40,075 公里（24,901 英里）。旅程从你第一次打开应用时开始。走完一圈，下一圈随即开始；任何数据都不会被重置。</p>
-<p>概览显示你走到第几圈，以及这一圈已走了多远。应用以屏幕边缘的圆环显示剩余距离，并按你迄今的速度显示你将在哪个月走完一圈。详情页显示你的总距离、圈数、日均距离、开始日期，以及离下一个目标还有多远。</p>
-<p>途中有 33 段著名的距离：从第一天的金门大桥（2.7 公里），到苏伊士运河、圣地亚哥朝圣之路、尼罗河和整座长城，再到凡尔纳的《海底两万里》：绕地球两圈。当你的总距离达到其中一段时，应用会打开一张卡片告诉你：&quot;You&#x27;ve travelled the Suez Canal, 193 km&quot;。在详情页向上滑动或按向下键，可查看完整列表：已完成的、下一个及其距离，以及仍在前方的。</p>
-<p>它计算的是手表根据你的步数已算出的每日距离。记录的步行和跑步已包含在内，因此不会重复计算，并且只计算你第一次打开应用之后走的路。预计到达时间需要先有一整天的数据；在此之前显示 &quot;ETA calculating&quot; 以及还剩多少小时。距离按手表的设置以公里或英里显示。</p>
-<p>手表保存 7 天的历史记录，应用每 6 小时读取一次。如果超过 7 天无法读取（手表关机），这些天的数据就会丢失；不会用估算来填补。只计算步数：骑行和游泳不计。删除应用会删除旅程；手表应用没有备份。一切都留在你的手表上：无需账户，无需手机应用，不向任何地方发送数据。</p>
-<p>以每天 7 公里计，走完一圈大约需要 15 年。圆环是长远的目标，里程碑是其间的数周和数月，今天的散步则是眼前的一小步。</p>
-<p>提供英语、波兰语、德语、法语、西班牙语、意大利语、荷兰语、葡萄牙语、斯洛伐克语和捷克语（手表设为中文时显示英文）。</p>
+<div class="features">
+<section class="feature"><h3>旅程</h3><ul class="points"><li>概览：你走到第几圈，以及这一圈已走了多远</li><li>应用：以屏幕边缘的圆环显示剩余距离</li><li>按你迄今的速度，显示你将在哪个月走完一圈</li><li>详情页：总距离、圈数、日均距离、开始日期，以及离下一个目标还有多远</li><li>以每天 7 公里计，走完一圈大约需要 15 年：圆环是长远的目标，今天的散步是眼前的一小步</li></ul></section>
+<section class="feature"><h3>33 段著名的距离</h3><ul class="points"><li>从第一天的金门大桥（2.7 公里）开始</li><li>到苏伊士运河、圣地亚哥朝圣之路、尼罗河和整座长城</li><li>再到凡尔纳的《海底两万里》：绕地球两圈</li><li>达到其中一段时，应用会打开一张卡片：&quot;You&#x27;ve travelled the Suez Canal, 193 km&quot;</li><li>在详情页向上滑动或按向下键查看列表：已完成的、下一个及其距离、仍在前方的</li></ul></section>
+<section class="feature"><h3>如何计算</h3><ul class="points"><li>手表根据你的步数已算出的每日距离</li><li>记录的步行和跑步已包含在内，因此不会重复计算</li><li>只计算你第一次打开应用之后走的路</li><li>预计到达时间需要先有一整天的数据；在此之前显示 &quot;ETA calculating&quot; 以及还剩多少小时</li><li>距离按手表的设置以公里或英里显示</li></ul></section>
+<section class="feature"><h3>须知</h3><ul class="points"><li>手表保存 7 天的历史记录；应用每 6 小时读取一次</li><li>关机超过 7 天，这些天的数据就会丢失；不会用估算来填补</li><li>只计算步数：骑行和游泳不计</li><li>删除应用会删除旅程；手表应用没有备份</li><li>一切都留在你的手表上：无需账户，无需手机应用，不向任何地方发送数据</li><li>提供英语、波兰语、德语、法语、西班牙语、意大利语、荷兰语、葡萄牙语、斯洛伐克语和捷克语（手表设为中文时显示英文）</li></ul></section>
+</div>
 
   <h2>手表</h2>
   <details class="works"><summary>支持 97 款手表</summary>

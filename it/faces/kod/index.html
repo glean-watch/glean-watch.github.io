@@ -4,18 +4,18 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Kod – Il minuto come diff · quadrante per orologio Garmin · Glean</title>
-<meta name="description" content="Kod mostra l&#x27;ora come uno sviluppatore legge le modifiche: come un diff. Sotto un&#x27;intestazione di hunk con la data, il minuto appena passato viene rimosso su…">
+<meta name="description" content="Kod mostra l&#x27;ora come uno sviluppatore legge le modifiche: come un diff. Il minuto appena passato viene rimosso su una riga rossa e quello attuale aggiunto su…">
 <link rel="canonical" href="https://glean-watch.github.io/it/faces/kod/">
 <link rel="icon" href="/favicon.ico">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Glean">
 <meta property="og:title" content="Kod – Il minuto come diff · quadrante per orologio Garmin · Glean">
-<meta property="og:description" content="Kod mostra l&#x27;ora come uno sviluppatore legge le modifiche: come un diff. Sotto un&#x27;intestazione di hunk con la data, il minuto appena passato viene rimosso su…">
+<meta property="og:description" content="Kod mostra l&#x27;ora come uno sviluppatore legge le modifiche: come un diff. Il minuto appena passato viene rimosso su una riga rossa e quello attuale aggiunto su…">
 <meta property="og:url" content="https://glean-watch.github.io/it/faces/kod/">
 <meta property="og:image" content="https://glean-watch.github.io/img/kod/hero_1440x720.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@id":"https://glean-watch.github.io/it/faces/kod/#app","@type":"SoftwareApplication","alternateName":"Kod – Il minuto come diff","applicationCategory":"LifestyleApplication","applicationSubCategory":"Geek","description":"Kod mostra l'ora come uno sviluppatore legge le modifiche: come un diff. Sotto un'intestazione di hunk con la data, il minuto appena passato viene rimosso su…","image":["https://glean-watch.github.io/img/kod/01_hero.jpg","https://glean-watch.github.io/img/kod/02_features.jpg","https://glean-watch.github.io/img/kod/03_themes.jpg","https://glean-watch.github.io/img/kod/04_devices.jpg","https://glean-watch.github.io/img/kod/05_detail.jpg"],"inLanguage":"it","installUrl":"https://apps.garmin.com/apps/ff805e75-ee0c-4f13-8e74-e4d84e8a52cf","name":"Kod","operatingSystem":"Garmin Connect IQ","publisher":{"@id":"https://glean-watch.github.io/#org","@type":"Organization","name":"Glean","url":"https://glean-watch.github.io/"},"url":"https://glean-watch.github.io/it/faces/kod/"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":"https://glean-watch.github.io/it/","name":"Quadranti","position":1},{"@type":"ListItem","item":"https://glean-watch.github.io/it/faces/kod/","name":"Kod","position":2}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@id":"https://glean-watch.github.io/it/faces/kod/#app","@type":"SoftwareApplication","alternateName":"Kod – Il minuto come diff","applicationCategory":"LifestyleApplication","applicationSubCategory":"Geek","description":"Kod mostra l'ora come uno sviluppatore legge le modifiche: come un diff. Il minuto appena passato viene rimosso su una riga rossa e quello attuale aggiunto su…","image":["https://glean-watch.github.io/img/kod/01_hero.jpg","https://glean-watch.github.io/img/kod/02_features.jpg","https://glean-watch.github.io/img/kod/03_themes.jpg","https://glean-watch.github.io/img/kod/04_devices.jpg","https://glean-watch.github.io/img/kod/05_detail.jpg"],"inLanguage":"it","installUrl":"https://apps.garmin.com/apps/ff805e75-ee0c-4f13-8e74-e4d84e8a52cf","name":"Kod","operatingSystem":"Garmin Connect IQ","publisher":{"@id":"https://glean-watch.github.io/#org","@type":"Organization","name":"Glean","url":"https://glean-watch.github.io/"},"url":"https://glean-watch.github.io/it/faces/kod/"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":"https://glean-watch.github.io/it/","name":"Quadranti","position":1},{"@type":"ListItem","item":"https://glean-watch.github.io/it/faces/kod/","name":"Kod","position":2}]}]}</script>
 <link rel="alternate" hreflang="en" href="https://glean-watch.github.io/faces/kod/">
 <link rel="alternate" hreflang="pl" href="https://glean-watch.github.io/pl/faces/kod/">
 <link rel="alternate" hreflang="de" href="https://glean-watch.github.io/de/faces/kod/">
@@ -32,6 +32,7 @@
 <link rel="alternate" hreflang="x-default" href="https://glean-watch.github.io/faces/kod/">
 <link rel="preload" href="/assets/fonts/space-grotesk.ttf" as="font" type="font/ttf" crossorigin>
 <link rel="stylesheet" href="/assets/site.css">
+<script src="/assets/menu.js" defer></script>
 <script src="/assets/gallery.js" defer></script>
 </head>
 <body>
@@ -85,6 +86,7 @@
   </div>
 </section>
 <section class="gallery" aria-roledescription="carousel" aria-label="Immagini di Kod">
+  <div class="gallery-in">
   <div class="stage">
     <ul class="slides" role="list">
 <li class="slide" id="shot-1" aria-roledescription="slide" aria-label="1 / 5" data-caption="Immagine 1"><a href="/img/kod/01_hero.jpg"><img src="/img/kod/01_hero.jpg" width="720" height="720" alt="Kod – quadrante per orologio Garmin (1/5)"></a></li>
@@ -105,13 +107,16 @@
 <li><a class="thumb" href="#shot-4" aria-label="Immagine 4"><img src="/img/kod/04_devices.jpg" width="720" height="720" alt=""></a></li>
 <li><a class="thumb" href="#shot-5" aria-label="Immagine 5"><img src="/img/kod/05_detail.jpg" width="720" height="720" alt=""></a></li>
   </ol>
+  </div>
 </section>
 <section class="face-text">
-  <p class="lead">Kod mostra l&#x27;ora come uno sviluppatore legge le modifiche: come un diff. Sotto un&#x27;intestazione di hunk con la data, il minuto appena passato viene rimosso su una riga rossa e quello attuale aggiunto su una verde, più grande, in Geist Mono. Segue l&#x27;impostazione a 12 o 24 ore, così allo scoccare dell&#x27;ora 11:00 rimuove 10:59.</p>
-<p>Sotto, tre righe puntate, ognuna una qualsiasi di quindici fonti: frequenza cardiaca, passi e meteo per iniziare, oppure calorie, distanza, piani, minuti di intensità, Body Battery, stress, pressione, altitudine, la prossima alba o il prossimo tramonto, notifiche o batteria. Una fonte con un obiettivo aggiunge una statistica di cinque celle con segni più e meno, e il suo punto diventa verde quando l&#x27;obiettivo è raggiunto.</p>
-<p>Sotto un prompt con un cursore fisso, la tua Body Battery si legge come il contesto che ti resta: oppure batteria, passi, piani, minuti di intensità o stress, o niente. Batteria e avvisi stanno in alto.</p>
-<p>Cinque temi: Grafite, Carta (un editor chiaro), Mezzanotte, Mono e Neon. Sugli schermi memory-in-pixel ogni tema è disegnato per 64 colori. La modalità sempre attiva mantiene il minuto aggiunto e il prompt.</p>
-<p>Tieni premuta una riga per aprire il riepilogo dell&#x27;orologio per quel dato, il contesto rimasto per quello della sua fonte, l&#x27;intestazione di hunk per il calendario. I secondi scorrono al prompt, oppure disattivali. Le temperature seguono l&#x27;orologio, oppure scegli °C o °F.</p>
+  <p class="lead">Kod mostra l&#x27;ora come uno sviluppatore legge le modifiche: come un diff. Il minuto appena passato viene rimosso su una riga rossa e quello attuale aggiunto su una verde, più grande, in Geist Mono.</p>
+<div class="features">
+<section class="feature"><h3>IL DIFF</h3><ul class="points"><li>Un&#x27;intestazione di hunk con la data</li><li>Il minuto vecchio rimosso in rosso, quello nuovo aggiunto in verde</li><li>Segue l&#x27;impostazione a 12 o 24 ore: allo scoccare dell&#x27;ora 11:00 rimuove 10:59</li><li>Sotto, un prompt con un cursore fisso</li></ul></section>
+<section class="feature"><h3>DATI</h3><ul class="points"><li>Tre righe puntate, ognuna una qualsiasi di quindici fonti</li><li>Frequenza cardiaca, passi e meteo all&#x27;inizio</li><li>Oppure calorie, distanza, piani, minuti di intensità, Body Battery, stress, pressione e altro</li><li>Una fonte con un obiettivo aggiunge una statistica di cinque celle con segni più e meno; il suo punto diventa verde all&#x27;obiettivo</li><li>Sotto il prompt, la tua Body Battery come il contesto che ti resta</li><li>Oppure batteria, passi, piani, minuti di intensità, stress, o niente</li><li>Batteria e avvisi in alto</li></ul></section>
+<section class="feature"><h3>A TUO GUSTO</h3><ul class="points"><li>5 temi: Grafite, Carta (un editor chiaro), Mezzanotte, Mono, Neon</li><li>Secondi al prompt, o nascosti</li><li>°C o °F, o come imposta l&#x27;orologio</li></ul></section>
+<section class="feature"><h3>SUL TUO OROLOGIO</h3><ul class="points"><li>Tieni premuta una riga per aprire il riepilogo dell&#x27;orologio per quel dato</li><li>Tieni premuto il contesto rimasto per il riepilogo della sua fonte, l&#x27;intestazione di hunk per il calendario</li><li>La modalità sempre attiva mantiene il minuto aggiunto e il prompt</li><li>Ogni tema disegnato per i 64 colori degli schermi MIP</li></ul></section>
+</div>
 
   <h2>Orologi</h2>
   <details class="works"><summary>Funziona su 80 orologi</summary>

@@ -32,6 +32,7 @@
 <link rel="alternate" hreflang="x-default" href="https://glean-watch.github.io/faces/kurva/">
 <link rel="preload" href="/assets/fonts/space-grotesk.ttf" as="font" type="font/ttf" crossorigin>
 <link rel="stylesheet" href="/assets/site.css">
+<script src="/assets/menu.js" defer></script>
 <script src="/assets/gallery.js" defer></script>
 </head>
 <body>
@@ -85,6 +86,7 @@
   </div>
 </section>
 <section class="gallery" aria-roledescription="carousel" aria-label="Kurva 的圖片">
+  <div class="gallery-in">
   <div class="stage">
     <ul class="slides" role="list">
 <li class="slide" id="shot-1" aria-roledescription="slide" aria-label="1 / 5" data-caption="第 1 張"><a href="/img/kurva/01_hero.jpg"><img src="/img/kurva/01_hero.jpg" width="720" height="720" alt="Kurva – Garmin 手錶錶面 (1/5)"></a></li>
@@ -105,13 +107,16 @@
 <li><a class="thumb" href="#shot-4" aria-label="第 4 張"><img src="/img/kurva/04_devices.jpg" width="720" height="720" alt=""></a></li>
 <li><a class="thumb" href="#shot-5" aria-label="第 5 張"><img src="/img/kurva/05_detail.jpg" width="720" height="720" alt=""></a></li>
   </ol>
+  </div>
 </section>
 <section class="face-text">
   <p class="lead">Kurva 把手錶一直在記錄的歷史資料放上錶面。四行，每行一個感測器：它的圖示、目前數值、以折線下的面積繪出的最近幾小時，以及這段時間的最高值和最低值。</p>
-<p>所有圖表都對齊在相同的欄中，四行共用一條時間軸。一次晨跑會同時表現為心率的峰值、Body Battery 的下降和壓力的空缺，上下對應。手錶沒有測量的時段，圖表會留出空白；它從不把猜測畫成零。</p>
-<p>每一行可以顯示心率、Body Battery、壓力、氣壓或海拔，圖表可回溯 2、4、8 或 12 小時。底部還有兩個讀數，可從十五種資料來源中選擇：步數、卡路里、距離、樓層、熱血時間、天氣、下一次日出或日落等。時間以 Inter Tight 大字顯示，日期以手錶自身的語言顯示，頂部是電量和提醒。</p>
-<p>每個感測器在每一行都保持自己的顏色。五種主題：夜晚、石板、紙張、單色和琥珀。在 MIP 螢幕上，每種主題都以 64 色繪製。常亮模式保留時間和四條折線。</p>
-<p>長按圖表可開啟手錶內建的相應感測器概覽，長按讀數可開啟其資料來源的概覽，長按日期可開啟行事曆。秒數在時間旁邊跳動，也可以關閉。溫度依照手錶設定，也可選擇 °C 或 °F。</p>
+<div class="features">
+<section class="feature"><h3>圖表</h3><ul class="points"><li>所有圖表對齊在相同的欄中，四行共用一條時間軸</li><li>一次晨跑：心率的峰值、Body Battery 的下降、壓力的空缺</li><li>手錶沒有測量的時段，圖表留出空白，從不把猜測畫成零</li><li>每個感測器在每一行都保持自己的顏色</li><li>時間以 Inter Tight 大字顯示，日期以手錶自身的語言顯示</li></ul></section>
+<section class="feature"><h3>讀數</h3><ul class="points"><li>每一行：心率、Body Battery、壓力、氣壓或海拔</li><li>圖表可回溯 2、4、8 或 12 小時</li><li>底部還有兩個讀數，可從十五種資料來源中選擇：步數、卡路里、距離、樓層、天氣等</li><li>頂部是電量和提醒</li></ul></section>
+<section class="feature"><h3>個人化</h3><ul class="points"><li>5 種主題：夜晚、石板、紙張、單色、琥珀</li><li>秒數在時間旁邊，或關閉</li><li>°C 或 °F，或依照手錶設定</li></ul></section>
+<section class="feature"><h3>在你的手錶上</h3><ul class="points"><li>長按圖表，開啟手錶內建的相應感測器概覽</li><li>長按讀數開啟其資料來源的概覽，長按日期開啟行事曆</li><li>常亮模式保留時間和四條折線</li><li>每種主題都為 MIP 螢幕的 64 色繪製</li></ul></section>
+</div>
 
   <h2>手錶</h2>
   <details class="works"><summary>支援 80 款手錶</summary>

@@ -32,6 +32,7 @@
 <link rel="alternate" hreflang="x-default" href="https://glean-watch.github.io/apps/stargazing/">
 <link rel="preload" href="/assets/fonts/space-grotesk.ttf" as="font" type="font/ttf" crossorigin>
 <link rel="stylesheet" href="/assets/site.css">
+<script src="/assets/menu.js" defer></script>
 <script src="/assets/gallery.js" defer></script>
 </head>
 <body>
@@ -85,6 +86,7 @@
   </div>
 </section>
 <section class="gallery" aria-roledescription="carousel" aria-label="Imágenes de Stargazing Forecast">
+  <div class="gallery-in">
   <div class="stage">
     <ul class="slides" role="list">
 <li class="slide" id="shot-1" aria-roledescription="slide" aria-label="1 / 5" data-caption="Imagen 1"><a href="/img/stargazing/01_hero.jpg"><img src="/img/stargazing/01_hero.jpg" width="720" height="720" alt="Stargazing Forecast – widget para reloj Garmin (1/5)"></a></li>
@@ -105,15 +107,17 @@
 <li><a class="thumb" href="#shot-4" aria-label="Imagen 4"><img src="/img/stargazing/04_glance.jpg" width="720" height="720" alt=""></a></li>
 <li><a class="thumb" href="#shot-5" aria-label="Imagen 5"><img src="/img/stargazing/05_devices.jpg" width="720" height="720" alt=""></a></li>
   </ol>
+  </div>
 </section>
 <section class="face-text">
   <p class="lead">Stargazing Forecast responde a una sola pregunta: ¿merece la pena salir esta noche, y cuándo? El tiempo de Garmin dice «parcialmente nublado». Un observador necesita más: ¿está oscuro?, ¿molesta la Luna?, ¿el aire es claro y estable? y ¿en qué horas coincide todo eso?</p>
-<p>El glance da el veredicto para tu tipo de cielo favorito: Salir, Quizá o Mejor no, y la mejor franja horaria. Es el veredicto que la app calculó la última vez, con su hora si han pasado horas: abrir la app lo actualiza. Abre la app para esta noche y las dos siguientes, cada una con tres veredictos lado a lado:</p>
-<p>Deep sky: galaxias, nebulosas y campos de estrellas. Pide oscuridad astronómica, la Luna bajo el horizonte o fina, un cielo despejado y transparente. Vía Láctea: las mismas condiciones, y el núcleo galáctico sobre el horizonte. Planetas: aire claro y estable. La Luna apenas molesta, así que una noche luminosa también puede ser buena.</p>
-<p>Una línea de tiempo va del crepúsculo al amanecer con las nubes, la Luna y las horas oscuras, y en ella se marca la mejor franja de cada modo. La página de detalles añade la salida y la puesta de la Luna y su fase, la temperatura, el viento y si es probable que haya rocío en la óptica.</p>
-<p>El cielo se calcula en el reloj: el Sol, la Luna y el núcleo de la Vía Láctea para donde estés. El tiempo viene de un modelo de pronóstico para tu lugar, que el teléfono descarga cada tres horas, y el último pronóstico se guarda, así que la app nunca está vacía una vez cargada.</p>
-<p>Es prudente por diseño. Un «Salir» exige al menos una hora de buenas condiciones; cuando falta el pronóstico, es antiguo o está incompleto, la app lo dice y no adivina. El sol de medianoche, la noche polar y un núcleo galáctico que no sale se muestran como lo que son.</p>
-<p>Para el pronóstico hace falta conexión con el teléfono. La app toma tu ubicación del tiempo del reloj y, si el reloj no conoce ninguna, la fija una vez por GPS. Sin anuncios, sin suscripción. En inglés, polaco, alemán, francés, español, italiano, neerlandés, portugués, eslovaco y checo.</p>
+<div class="features">
+<section class="feature"><h3>EL VEREDICTO</h3><ul class="points"><li>Salir, Quizá o Mejor no, para esta noche y las dos siguientes</li><li>El glance da el veredicto y la mejor franja horaria para tu tipo de cielo favorito</li><li>Indica la hora si el veredicto se calculó hace horas; abrir la app lo actualiza</li></ul></section>
+<section class="feature"><h3>TRES TIPOS DE CIELO</h3><ul class="points"><li>Deep sky: galaxias, nebulosas y campos de estrellas. Oscuridad astronómica, la Luna bajo el horizonte o fina, un cielo despejado y transparente</li><li>Vía Láctea: las mismas condiciones, y el núcleo galáctico sobre el horizonte</li><li>Planetas: aire claro y estable. La Luna apenas molesta, así que una noche luminosa también puede ser buena</li></ul></section>
+<section class="feature"><h3>LA NOCHE EN DETALLE</h3><ul class="points"><li>Una línea de tiempo del crepúsculo al amanecer con las nubes, la Luna y las horas oscuras</li><li>En ella se marca la mejor franja de cada tipo de cielo</li><li>La salida, la puesta y la fase de la Luna, la temperatura, el viento y si es probable que haya rocío en la óptica</li></ul></section>
+<section class="feature"><h3>PRUDENTE POR DISEÑO</h3><ul class="points"><li>Un «Salir» exige al menos una hora de buenas condiciones</li><li>Si el pronóstico falta, es antiguo o está incompleto, la app lo dice y no adivina</li><li>El sol de medianoche, la noche polar y un núcleo que no sale se muestran como lo que son</li><li>El Sol, la Luna y el núcleo de la Vía Láctea se calculan en el reloj, para donde estés</li></ul></section>
+<section class="feature"><h3>QUÉ NECESITA</h3><ul class="points"><li>Conexión con el teléfono para el pronóstico, que se descarga para tu lugar cada tres horas</li><li>El último pronóstico se guarda, así que la app nunca está vacía una vez cargada</li><li>Tu ubicación, del tiempo del reloj o, si el reloj no conoce ninguna, de una posición GPS</li><li>Sin anuncios, sin suscripción. En inglés, polaco, alemán, francés, español, italiano, neerlandés, portugués, eslovaco y checo</li></ul></section>
+</div>
 <p>Forecast: 7Timer!</p>
 
   <h2>Relojes</h2>

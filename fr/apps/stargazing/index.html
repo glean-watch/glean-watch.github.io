@@ -32,6 +32,7 @@
 <link rel="alternate" hreflang="x-default" href="https://glean-watch.github.io/apps/stargazing/">
 <link rel="preload" href="/assets/fonts/space-grotesk.ttf" as="font" type="font/ttf" crossorigin>
 <link rel="stylesheet" href="/assets/site.css">
+<script src="/assets/menu.js" defer></script>
 <script src="/assets/gallery.js" defer></script>
 </head>
 <body>
@@ -85,6 +86,7 @@
   </div>
 </section>
 <section class="gallery" aria-roledescription="carousel" aria-label="Images de Stargazing Forecast">
+  <div class="gallery-in">
   <div class="stage">
     <ul class="slides" role="list">
 <li class="slide" id="shot-1" aria-roledescription="slide" aria-label="1 / 5" data-caption="Image 1"><a href="/img/stargazing/01_hero.jpg"><img src="/img/stargazing/01_hero.jpg" width="720" height="720" alt="Stargazing Forecast – widget pour montre Garmin (1/5)"></a></li>
@@ -105,15 +107,17 @@
 <li><a class="thumb" href="#shot-4" aria-label="Image 4"><img src="/img/stargazing/04_glance.jpg" width="720" height="720" alt=""></a></li>
 <li><a class="thumb" href="#shot-5" aria-label="Image 5"><img src="/img/stargazing/05_devices.jpg" width="720" height="720" alt=""></a></li>
   </ol>
+  </div>
 </section>
 <section class="face-text">
   <p class="lead">Stargazing Forecast répond à une seule question : vaut-il la peine de sortir ce soir, et quand ? La météo de Garmin dit « partiellement nuageux ». Un observateur a besoin de plus : fait-il noir, la Lune gêne-t-elle, l’air est-il limpide et calme, et à quelles heures tout cela coïncide-t-il ?</p>
-<p>Le glance donne l’avis pour votre ciel préféré : Sortir, Peut-être ou Rester, et la meilleure plage horaire. C’est l’avis que l’application a calculé en dernier, avec son heure s’il date de plusieurs heures : ouvrir l’application le met à jour. Ouvrez l’application pour cette nuit et les deux suivantes, chacune avec trois avis côte à côte :</p>
-<p>Ciel prof. (ciel profond) : galaxies, nébuleuses et champs d’étoiles. Il faut la nuit astronomique, la Lune couchée ou fine, un ciel dégagé et transparent. Voie lactée : les mêmes conditions, et le centre galactique au-dessus de l’horizon. Planètes : un air limpide et calme. La Lune gêne à peine, une nuit claire peut donc rester bonne.</p>
-<p>Une frise court du crépuscule à l’aube avec les nuages, la Lune et les heures sombres, et la meilleure plage de chaque mode y est marquée. La page de détails ajoute le lever et le coucher de la Lune et sa phase, la température, le vent et la probabilité de rosée sur l’optique.</p>
-<p>Le ciel est calculé sur la montre : le Soleil, la Lune et le centre de la Voie lactée pour l’endroit où vous êtes. La météo vient d’un modèle de prévision pour votre lieu, récupéré par le téléphone toutes les trois heures, et la dernière prévision est conservée : l’application n’est donc jamais vide une fois chargée.</p>
-<p>Elle est prudente par conception. Un « Sortir » demande au moins une heure de bonnes conditions ; quand la prévision manque, est ancienne ou incomplète, l’application le dit et ne devine pas. Soleil de minuit, nuit polaire et centre galactique qui ne se lève pas sont signalés pour ce qu’ils sont.</p>
-<p>Une connexion au téléphone est nécessaire pour la prévision. L’app lit votre position dans la météo de la montre et, si la montre n’en connaît aucune, la détermine une fois par GPS. Pas de publicité, pas d’abonnement. En anglais, polonais, allemand, français, espagnol, italien, néerlandais, portugais, slovaque et tchèque.</p>
+<div class="features">
+<section class="feature"><h3>L’AVIS</h3><ul class="points"><li>Sortir, Peut-être ou Rester, pour cette nuit et les deux suivantes</li><li>Le glance donne l’avis et la meilleure plage horaire pour votre ciel préféré</li><li>Il indique son heure s’il date de plusieurs heures ; ouvrir l’application le met à jour</li></ul></section>
+<section class="feature"><h3>TROIS CIELS</h3><ul class="points"><li>Ciel prof. (ciel profond) : galaxies, nébuleuses et champs d’étoiles. Nuit astronomique, Lune couchée ou fine, ciel dégagé et transparent</li><li>Voie lactée : les mêmes conditions, et le centre galactique au-dessus de l’horizon</li><li>Planètes : un air limpide et calme. La Lune gêne à peine, une nuit claire peut donc rester bonne</li></ul></section>
+<section class="feature"><h3>LA NUIT EN DÉTAIL</h3><ul class="points"><li>Une frise du crépuscule à l’aube avec les nuages, la Lune et les heures sombres</li><li>La meilleure plage de chaque ciel y est marquée</li><li>Lever, coucher et phase de la Lune, température, vent et probabilité de rosée sur l’optique</li></ul></section>
+<section class="feature"><h3>PRUDENT PAR CONCEPTION</h3><ul class="points"><li>Un « Sortir » demande au moins une heure de bonnes conditions</li><li>Une prévision manquante, ancienne ou incomplète est signalée, jamais devinée</li><li>Soleil de minuit, nuit polaire et centre galactique qui ne se lève pas sont signalés pour ce qu’ils sont</li><li>Le Soleil, la Lune et le centre de la Voie lactée sont calculés sur la montre, pour l’endroit où vous êtes</li></ul></section>
+<section class="feature"><h3>CE QU’IL FAUT</h3><ul class="points"><li>Une connexion au téléphone pour la prévision, récupérée pour votre lieu toutes les trois heures</li><li>La dernière prévision est conservée : l’application n’est jamais vide une fois chargée</li><li>Votre position dans la météo de la montre ou, si elle n’en connaît aucune, une fois par GPS</li><li>Pas de publicité, pas d’abonnement. En anglais, polonais, allemand, français, espagnol, italien, néerlandais, portugais, slovaque et tchèque</li></ul></section>
+</div>
 <p>Forecast: 7Timer!</p>
 
   <h2>Montres</h2>

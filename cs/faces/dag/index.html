@@ -4,18 +4,18 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Dag – Denní hodiny, snadno čitelné · ciferník pro hodinky Garmin · Glean</title>
-<meta name="description" content="Dag jsou denní hodiny: řeknou ti nejen čas, ale i jaký je den a ve které části dne jsi. Uprostřed ciferníku, tak velký, jak ho kulatý displej pojme, den v…">
+<meta name="description" content="Dag jsou denní hodiny: řeknou ti nejen čas, ale i jaký je den a ve které části dne jsi. Pro každého, kdo chce znát den na první pohled, i pro toho, kdo…">
 <link rel="canonical" href="https://glean-watch.github.io/cs/faces/dag/">
 <link rel="icon" href="/favicon.ico">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Glean">
 <meta property="og:title" content="Dag – Denní hodiny, snadno čitelné · ciferník pro hodinky Garmin · Glean">
-<meta property="og:description" content="Dag jsou denní hodiny: řeknou ti nejen čas, ale i jaký je den a ve které části dne jsi. Uprostřed ciferníku, tak velký, jak ho kulatý displej pojme, den v…">
+<meta property="og:description" content="Dag jsou denní hodiny: řeknou ti nejen čas, ale i jaký je den a ve které části dne jsi. Pro každého, kdo chce znát den na první pohled, i pro toho, kdo…">
 <meta property="og:url" content="https://glean-watch.github.io/cs/faces/dag/">
 <meta property="og:image" content="https://glean-watch.github.io/img/dag/hero_1440x720.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@id":"https://glean-watch.github.io/cs/faces/dag/#app","@type":"SoftwareApplication","alternateName":"Dag – Denní hodiny, snadno čitelné","applicationCategory":"LifestyleApplication","applicationSubCategory":"Praktické","description":"Dag jsou denní hodiny: řeknou ti nejen čas, ale i jaký je den a ve které části dne jsi. Uprostřed ciferníku, tak velký, jak ho kulatý displej pojme, den v…","image":["https://glean-watch.github.io/img/dag/01_hero.jpg","https://glean-watch.github.io/img/dag/02_features.jpg","https://glean-watch.github.io/img/dag/03_themes.jpg","https://glean-watch.github.io/img/dag/04_devices.jpg","https://glean-watch.github.io/img/dag/05_detail.jpg"],"inLanguage":"cs","installUrl":"https://apps.garmin.com/apps/b75dbb45-3b80-4a65-8542-ce03c9215de4","name":"Dag","operatingSystem":"Garmin Connect IQ","publisher":{"@id":"https://glean-watch.github.io/#org","@type":"Organization","name":"Glean","url":"https://glean-watch.github.io/"},"url":"https://glean-watch.github.io/cs/faces/dag/"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":"https://glean-watch.github.io/cs/","name":"Ciferníky","position":1},{"@type":"ListItem","item":"https://glean-watch.github.io/cs/faces/dag/","name":"Dag","position":2}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@id":"https://glean-watch.github.io/cs/faces/dag/#app","@type":"SoftwareApplication","alternateName":"Dag – Denní hodiny, snadno čitelné","applicationCategory":"LifestyleApplication","applicationSubCategory":"Praktické","description":"Dag jsou denní hodiny: řeknou ti nejen čas, ale i jaký je den a ve které části dne jsi. Pro každého, kdo chce znát den na první pohled, i pro toho, kdo…","image":["https://glean-watch.github.io/img/dag/01_hero.jpg","https://glean-watch.github.io/img/dag/02_features.jpg","https://glean-watch.github.io/img/dag/03_themes.jpg","https://glean-watch.github.io/img/dag/04_devices.jpg","https://glean-watch.github.io/img/dag/05_detail.jpg"],"inLanguage":"cs","installUrl":"https://apps.garmin.com/apps/b75dbb45-3b80-4a65-8542-ce03c9215de4","name":"Dag","operatingSystem":"Garmin Connect IQ","publisher":{"@id":"https://glean-watch.github.io/#org","@type":"Organization","name":"Glean","url":"https://glean-watch.github.io/"},"url":"https://glean-watch.github.io/cs/faces/dag/"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":"https://glean-watch.github.io/cs/","name":"Ciferníky","position":1},{"@type":"ListItem","item":"https://glean-watch.github.io/cs/faces/dag/","name":"Dag","position":2}]}]}</script>
 <link rel="alternate" hreflang="en" href="https://glean-watch.github.io/faces/dag/">
 <link rel="alternate" hreflang="pl" href="https://glean-watch.github.io/pl/faces/dag/">
 <link rel="alternate" hreflang="de" href="https://glean-watch.github.io/de/faces/dag/">
@@ -32,6 +32,7 @@
 <link rel="alternate" hreflang="x-default" href="https://glean-watch.github.io/faces/dag/">
 <link rel="preload" href="/assets/fonts/space-grotesk.ttf" as="font" type="font/ttf" crossorigin>
 <link rel="stylesheet" href="/assets/site.css">
+<script src="/assets/menu.js" defer></script>
 <script src="/assets/gallery.js" defer></script>
 </head>
 <body>
@@ -85,6 +86,7 @@
   </div>
 </section>
 <section class="gallery" aria-roledescription="carousel" aria-label="Obrázky: Dag">
+  <div class="gallery-in">
   <div class="stage">
     <ul class="slides" role="list">
 <li class="slide" id="shot-1" aria-roledescription="slide" aria-label="1 / 5" data-caption="Obrázek 1"><a href="/img/dag/01_hero.jpg"><img src="/img/dag/01_hero.jpg" width="720" height="720" alt="Dag – ciferník pro hodinky Garmin (1/5)"></a></li>
@@ -105,13 +107,17 @@
 <li><a class="thumb" href="#shot-4" aria-label="Obrázek 4"><img src="/img/dag/04_devices.jpg" width="720" height="720" alt=""></a></li>
 <li><a class="thumb" href="#shot-5" aria-label="Obrázek 5"><img src="/img/dag/05_detail.jpg" width="720" height="720" alt=""></a></li>
   </ol>
+  </div>
 </section>
 <section class="face-text">
-  <p class="lead">Dag jsou denní hodiny: řeknou ti nejen čas, ale i jaký je den a ve které části dne jsi. Uprostřed ciferníku, tak velký, jak ho kulatý displej pojme, den v týdnu celým slovem: STŘEDA. Pod ním v barvě tvého motivu RÁNO, ODPOLEDNE, VEČER nebo NOC.</p>
-<p>Nad nimi čas velkými číslicemi ve stylu dopravních značek; pod nimi datum s rokem velkým jasným písmem a jeden údaj s ikonou: na začátek počasí, nebo srdeční tep, kroky, Body Battery, východ a západ slunce nebo kterýkoli z dvaceti zdrojů, včetně VO2 max a skóre spánku, nebo žádný. Baterie a upozornění nahoře.</p>
-<p>Den a datum jsou v jazyce tvých hodinek a části dne česky, anglicky, polsky, německy, francouzsky, španělsky, italsky, nizozemsky, portugalsky a slovensky. Ráno trvá od pěti do poledne, odpoledne do pěti, večer do devíti a noc až do rána.</p>
-<p>Všechno je velké, jednoduché a kontrastní, pro každého, kdo chce znát den na první pohled, i pro toho, kdo nastavuje hodinky rodiči nebo prarodiči. Šest motivů v barvách dopravních značek: Žlutá, Zelená, Modrá, Oranžová, Bílá a Papír, tmavá písmena na světlém pozadí pro každého, kdo tak lépe čte. Čas 12- nebo 24hodinový nebo podle nastavení hodinek, s úvodní nulou nebo bez, se sekundami vedle, nebo skrytý pro ciferník, který ukazuje jen den. Na displejích memory-in-pixel běží sekundy i se spuštěnou rukou. Režim Vždy zapnuto ponechá den, část dne a čas.</p>
-<p>Podrž údaj a otevře se jeho přehled v hodinkách, den nebo datum otevře kalendář. Teploty se řídí hodinkami, nebo si vyber °C či °F.</p>
+  <p class="lead">Dag jsou denní hodiny: řeknou ti nejen čas, ale i jaký je den a ve které části dne jsi. Pro každého, kdo chce znát den na první pohled, i pro toho, kdo nastavuje hodinky rodiči nebo prarodiči.</p>
+<div class="features">
+<section class="feature"><h3>CIFERNÍK</h3><ul class="points"><li>Den v týdnu celým slovem, tak velký, jak ho kulatý displej pojme: STŘEDA</li><li>Pod ním v barvě tvého motivu: RÁNO, ODPOLEDNE, VEČER nebo NOC</li><li>Nad nimi čas velkými číslicemi ve stylu dopravních značek</li><li>Pod nimi datum s rokem, velkým jasným písmem</li><li>Baterie a upozornění nahoře</li><li>Všechno velké, jednoduché a kontrastní</li></ul></section>
+<section class="feature"><h3>ČÁSTI DNE</h3><ul class="points"><li>Ráno od pěti do poledne, odpoledne do pěti, večer do devíti, noc až do rána</li><li>Den a datum v jazyce tvých hodinek</li><li>Části dne česky, anglicky, polsky, německy, francouzsky, španělsky, italsky, nizozemsky, portugalsky a slovensky</li></ul></section>
+<section class="feature"><h3>ÚDAJ</h3><ul class="points"><li>Jeden s ikonou: na začátek počasí</li><li>Nebo srdeční tep, kroky, Body Battery, východ a západ slunce či kterýkoli z dvaceti zdrojů, nebo žádný</li></ul></section>
+<section class="feature"><h3>PODLE SEBE</h3><ul class="points"><li>6 motivů v barvách dopravních značek: Žlutá, Zelená, Modrá, Oranžová, Bílá, Papír</li><li>Papír: tmavá písmena na světlém pozadí pro každého, kdo tak lépe čte</li><li>12 nebo 24 hodin nebo podle nastavení hodinek, s úvodní nulou nebo bez</li><li>Sekundy vedle času, nebo skryté pro ciferník, který ukazuje jen den</li><li>°C nebo °F, nebo podle nastavení hodinek</li></ul></section>
+<section class="feature"><h3>NA HODINKÁCH</h3><ul class="points"><li>Podrž údaj a otevře se jeho přehled v hodinkách</li><li>Podrž den nebo datum a otevřeš kalendář</li><li>Režim Vždy zapnuto ponechá den, část dne a čas</li><li>Na displejích memory-in-pixel běží sekundy i se spuštěnou rukou</li></ul></section>
+</div>
 
   <h2>Hodinky</h2>
   <details class="works"><summary>Funguje na 80 hodinkách</summary>

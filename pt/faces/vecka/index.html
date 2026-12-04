@@ -4,18 +4,18 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Vecka – Gráfico de atividade semanal · mostrador para relógio Garmin · Glean</title>
-<meta name="description" content="Vecka mostra a sua semana do jeito que o relógio a registra: sete barras, uma por dia, a partir do primeiro dia da semana configurado no relógio. Um dia que…">
+<meta name="description" content="Vecka mostra a sua semana do jeito que o relógio a registra: sete barras, uma por dia, a partir do primeiro dia da semana configurado no relógio.">
 <link rel="canonical" href="https://glean-watch.github.io/pt/faces/vecka/">
 <link rel="icon" href="/favicon.ico">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Glean">
 <meta property="og:title" content="Vecka – Gráfico de atividade semanal · mostrador para relógio Garmin · Glean">
-<meta property="og:description" content="Vecka mostra a sua semana do jeito que o relógio a registra: sete barras, uma por dia, a partir do primeiro dia da semana configurado no relógio. Um dia que…">
+<meta property="og:description" content="Vecka mostra a sua semana do jeito que o relógio a registra: sete barras, uma por dia, a partir do primeiro dia da semana configurado no relógio.">
 <meta property="og:url" content="https://glean-watch.github.io/pt/faces/vecka/">
 <meta property="og:image" content="https://glean-watch.github.io/img/vecka/hero_1440x720.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@id":"https://glean-watch.github.io/pt/faces/vecka/#app","@type":"SoftwareApplication","alternateName":"Vecka – Gráfico de atividade semanal","applicationCategory":"LifestyleApplication","applicationSubCategory":"Utilitário","description":"Vecka mostra a sua semana do jeito que o relógio a registra: sete barras, uma por dia, a partir do primeiro dia da semana configurado no relógio. Um dia que…","image":["https://glean-watch.github.io/img/vecka/01_hero.jpg","https://glean-watch.github.io/img/vecka/02_features.jpg","https://glean-watch.github.io/img/vecka/03_themes.jpg","https://glean-watch.github.io/img/vecka/04_devices.jpg","https://glean-watch.github.io/img/vecka/05_detail.jpg"],"inLanguage":"pt","installUrl":"https://apps.garmin.com/apps/c287231a-38c5-4132-801e-f2a04467c4d7","name":"Vecka","operatingSystem":"Garmin Connect IQ","publisher":{"@id":"https://glean-watch.github.io/#org","@type":"Organization","name":"Glean","url":"https://glean-watch.github.io/"},"url":"https://glean-watch.github.io/pt/faces/vecka/"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":"https://glean-watch.github.io/pt/","name":"Mostradores","position":1},{"@type":"ListItem","item":"https://glean-watch.github.io/pt/faces/vecka/","name":"Vecka","position":2}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@id":"https://glean-watch.github.io/pt/faces/vecka/#app","@type":"SoftwareApplication","alternateName":"Vecka – Gráfico de atividade semanal","applicationCategory":"LifestyleApplication","applicationSubCategory":"Utilitário","description":"Vecka mostra a sua semana do jeito que o relógio a registra: sete barras, uma por dia, a partir do primeiro dia da semana configurado no relógio.","image":["https://glean-watch.github.io/img/vecka/01_hero.jpg","https://glean-watch.github.io/img/vecka/02_features.jpg","https://glean-watch.github.io/img/vecka/03_themes.jpg","https://glean-watch.github.io/img/vecka/04_devices.jpg","https://glean-watch.github.io/img/vecka/05_detail.jpg"],"inLanguage":"pt","installUrl":"https://apps.garmin.com/apps/c287231a-38c5-4132-801e-f2a04467c4d7","name":"Vecka","operatingSystem":"Garmin Connect IQ","publisher":{"@id":"https://glean-watch.github.io/#org","@type":"Organization","name":"Glean","url":"https://glean-watch.github.io/"},"url":"https://glean-watch.github.io/pt/faces/vecka/"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":"https://glean-watch.github.io/pt/","name":"Mostradores","position":1},{"@type":"ListItem","item":"https://glean-watch.github.io/pt/faces/vecka/","name":"Vecka","position":2}]}]}</script>
 <link rel="alternate" hreflang="en" href="https://glean-watch.github.io/faces/vecka/">
 <link rel="alternate" hreflang="pl" href="https://glean-watch.github.io/pl/faces/vecka/">
 <link rel="alternate" hreflang="de" href="https://glean-watch.github.io/de/faces/vecka/">
@@ -32,6 +32,7 @@
 <link rel="alternate" hreflang="x-default" href="https://glean-watch.github.io/faces/vecka/">
 <link rel="preload" href="/assets/fonts/space-grotesk.ttf" as="font" type="font/ttf" crossorigin>
 <link rel="stylesheet" href="/assets/site.css">
+<script src="/assets/menu.js" defer></script>
 <script src="/assets/gallery.js" defer></script>
 </head>
 <body>
@@ -85,6 +86,7 @@
   </div>
 </section>
 <section class="gallery" aria-roledescription="carousel" aria-label="Imagens de Vecka">
+  <div class="gallery-in">
   <div class="stage">
     <ul class="slides" role="list">
 <li class="slide" id="shot-1" aria-roledescription="slide" aria-label="1 / 5" data-caption="Imagem 1"><a href="/img/vecka/01_hero.jpg"><img src="/img/vecka/01_hero.jpg" width="720" height="720" alt="Vecka – mostrador para relógio Garmin (1/5)"></a></li>
@@ -105,13 +107,16 @@
 <li><a class="thumb" href="#shot-4" aria-label="Imagem 4"><img src="/img/vecka/04_devices.jpg" width="720" height="720" alt=""></a></li>
 <li><a class="thumb" href="#shot-5" aria-label="Imagem 5"><img src="/img/vecka/05_detail.jpg" width="720" height="720" alt=""></a></li>
   </ol>
+  </div>
 </section>
 <section class="face-text">
-  <p class="lead">Vecka mostra a sua semana do jeito que o relógio a registra: sete barras, uma por dia, a partir do primeiro dia da semana configurado no relógio. Um dia que bateu a meta acende na cor de destaque, um dia que ficou abaixo fica apagado, e hoje está claro e ainda crescendo. Uma linha tracejada marca a meta.</p>
-<p>Os dias que ainda virão mostram em contorno os mesmos dias da semana passada, para sempre haver algo a superar. Sob as barras, a inicial de cada dia no idioma do seu relógio; abaixo delas, o total da semana, a média diária e quantos dias bateram a meta até agora.</p>
-<p>Acima do gráfico, o número de hoje em relação à meta, a hora em Space Grotesk e a data com o número da semana ISO. Pela borda, seus minutos de intensidade semanais em relação à meta semanal da Garmin, com o número onde o anel começa. Bateria e alertas ficam no topo.</p>
-<p>As barras podem mostrar passos, calorias, distância, andares ou os minutos de intensidade do dia. Cinco temas: Tinta, Coral, Floresta, Mono e Papel. Nas telas memory-in-pixel cada tema é desenhado para 64 cores. O modo sempre ativo mantém a hora e as barras da semana em contorno.</p>
-<p>Toque e segure o anel para abrir o resumo do próprio relógio para minutos de intensidade, a semana para o da sua medida, e a data para o calendário. Os segundos correm ao lado da hora, ou desative-os.</p>
+  <p class="lead">Vecka mostra a sua semana do jeito que o relógio a registra: sete barras, uma por dia, a partir do primeiro dia da semana configurado no relógio.</p>
+<div class="features">
+<section class="feature"><h3>A SEMANA</h3><ul class="points"><li>Um dia que bateu a meta acende na cor de destaque, um dia que ficou abaixo fica apagado</li><li>Hoje claro e ainda crescendo; uma linha tracejada marca a meta</li><li>Os dias que ainda virão mostram em contorno os mesmos dias da semana passada, para sempre haver algo a superar</li><li>A inicial de cada dia no idioma do seu relógio</li><li>O total da semana, a média diária e quantos dias bateram a meta até agora</li></ul></section>
+<section class="feature"><h3>DADOS</h3><ul class="points"><li>O número de hoje em relação à meta, acima do gráfico</li><li>A hora em Space Grotesk, a data com o número da semana ISO</li><li>Minutos de intensidade semanais pela borda, em relação à meta semanal da Garmin</li><li>Bateria e alertas no topo</li><li>As barras podem mostrar passos, calorias, distância, andares ou os minutos de intensidade do dia</li></ul></section>
+<section class="feature"><h3>À SUA MEDIDA</h3><ul class="points"><li>5 temas: Tinta, Coral, Floresta, Mono, Papel</li><li>Segundos ao lado da hora, ou desativados</li></ul></section>
+<section class="feature"><h3>NO SEU RELÓGIO</h3><ul class="points"><li>Toque e segure o anel para abrir o resumo do próprio relógio para minutos de intensidade</li><li>Toque e segure a semana para o resumo da sua medida, a data para o calendário</li><li>O modo sempre ativo mantém a hora e as barras da semana em contorno</li><li>Cada tema desenhado para as 64 cores das telas MIP</li></ul></section>
+</div>
 
   <h2>Relógios</h2>
   <details class="works"><summary>Funciona em 80 relógios</summary>

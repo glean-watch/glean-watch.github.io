@@ -32,6 +32,7 @@
 <link rel="alternate" hreflang="x-default" href="https://glean-watch.github.io/faces/prognos/">
 <link rel="preload" href="/assets/fonts/space-grotesk.ttf" as="font" type="font/ttf" crossorigin>
 <link rel="stylesheet" href="/assets/site.css">
+<script src="/assets/menu.js" defer></script>
 <script src="/assets/gallery.js" defer></script>
 </head>
 <body>
@@ -85,6 +86,7 @@
   </div>
 </section>
 <section class="gallery" aria-roledescription="carousel" aria-label="Obrázky: Prognos">
+  <div class="gallery-in">
   <div class="stage">
     <ul class="slides" role="list">
 <li class="slide" id="shot-1" aria-roledescription="slide" aria-label="1 / 5" data-caption="Obrázek 1"><a href="/img/prognos/01_hero.jpg"><img src="/img/prognos/01_hero.jpg" width="720" height="720" alt="Prognos – ciferník pro hodinky Garmin (1/5)"></a></li>
@@ -105,13 +107,16 @@
 <li><a class="thumb" href="#shot-4" aria-label="Obrázek 4"><img src="/img/prognos/04_devices.jpg" width="720" height="720" alt=""></a></li>
 <li><a class="thumb" href="#shot-5" aria-label="Obrázek 5"><img src="/img/prognos/05_detail.jpg" width="720" height="720" alt=""></a></li>
   </ol>
+  </div>
 </section>
 <section class="face-text">
-  <p class="lead">V Prognos je krajina předpovědí. Přes dolní polovinu ciferníku stojí kopec a jeho hřeben je teplota na příštích dvanáct hodin z počasí v hodinkách: nejteplejší hodina nejvýš, nejchladnější nejníž. Pod hřebenem je napsaná teplota a hodina za tři, šest a devět hodin a nad hodinami, kdy bude pravděpodobně pršet, padají krátké čárky deště.</p>
-<p>Nad tím na obloze: datum a tvůj stav, velký čas se sekundami vedle, tři údaje s ikonami (výchozí srdeční tep, kroky a Body Battery) a další dva (denní maximum a minimum a nejbližší východ nebo západ slunce). Každý údaj může ukazovat kterýkoli z dvaceti zdrojů, včetně VO2 max a skóre spánku, nebo nic.</p>
-<p>Předpověď pochází z poslední synchronizace počasí z telefonu; dokud žádná není, kopec je plochý horizont bez nápisů, nikdy ne odhad.</p>
-<p>Udělej si ho po svém: pět motivů (Soumrak, Noc, Úsvit, Bouře a Mono), déšť zapnutý nebo vypnutý, 12- nebo 24hodinový čas nebo podle nastavení hodinek, úvodní nula, sekundy a datum se stavem zapnuté nebo vypnuté. Na displejích memory-in-pixel je každý motiv nakreslený pro 64 barev a sekundy běží i se spuštěnou rukou. Režim Vždy zapnuto ponechá čas, čáru hřebene a datum.</p>
-<p>Podrž údaj a otevře se jeho přehled v hodinkách, datum otevře kalendář, kopec počasí. Teploty se řídí hodinkami, nebo si vyber °C či °F.</p>
+  <p class="lead">V Prognos je krajina předpovědí. Přes dolní polovinu ciferníku stojí kopec a jeho hřeben je teplota na příštích dvanáct hodin z počasí v hodinkách: nejteplejší hodina nejvýš, nejchladnější nejníž.</p>
+<div class="features">
+<section class="feature"><h3>PŘEDPOVĚĎ</h3><ul class="points"><li>Pod hřebenem teplota a hodina za tři, šest a devět hodin</li><li>Krátké čárky deště nad hodinami, kdy bude pravděpodobně pršet</li><li>Z poslední synchronizace počasí z telefonu</li><li>Dokud žádná není, kopec je plochý horizont bez nápisů, nikdy ne odhad</li></ul></section>
+<section class="feature"><h3>ÚDAJE</h3><ul class="points"><li>Na obloze: datum a tvůj stav, velký čas se sekundami vedle</li><li>Tři s ikonami: na začátek srdeční tep, kroky a Body Battery</li><li>Další dva: denní maximum a minimum a nejbližší východ či západ slunce</li><li>Každý údaj z dvaceti zdrojů, včetně VO2 max a skóre spánku, nebo nic</li></ul></section>
+<section class="feature"><h3>PODLE SEBE</h3><ul class="points"><li>5 motivů: Soumrak, Noc, Úsvit, Bouře, Mono</li><li>Déšť zapnutý nebo vypnutý</li><li>12 nebo 24 hodin nebo podle nastavení hodinek, úvodní nula</li><li>Sekundy a datum se stavem zapnuté nebo vypnuté; °C nebo °F</li></ul></section>
+<section class="feature"><h3>NA HODINKÁCH</h3><ul class="points"><li>Podrž údaj a otevře se jeho přehled v hodinkách</li><li>Podrž datum a otevřeš kalendář, kopec a otevřeš počasí</li><li>Režim Vždy zapnuto ponechá čas, čáru hřebene a datum</li><li>Na displejích memory-in-pixel je každý motiv nakreslený pro 64 barev a sekundy běží i se spuštěnou rukou</li></ul></section>
+</div>
 
   <h2>Hodinky</h2>
   <details class="works"><summary>Funguje na 70 hodinkách</summary>

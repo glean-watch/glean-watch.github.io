@@ -32,6 +32,7 @@
 <link rel="alternate" hreflang="x-default" href="https://glean-watch.github.io/faces/kurva/">
 <link rel="preload" href="/assets/fonts/space-grotesk.ttf" as="font" type="font/ttf" crossorigin>
 <link rel="stylesheet" href="/assets/site.css">
+<script src="/assets/menu.js" defer></script>
 <script src="/assets/gallery.js" defer></script>
 </head>
 <body>
@@ -85,6 +86,7 @@
   </div>
 </section>
 <section class="gallery" aria-roledescription="carousel" aria-label="Kurva 的图片">
+  <div class="gallery-in">
   <div class="stage">
     <ul class="slides" role="list">
 <li class="slide" id="shot-1" aria-roledescription="slide" aria-label="1 / 5" data-caption="第 1 张"><a href="/img/kurva/01_hero.jpg"><img src="/img/kurva/01_hero.jpg" width="720" height="720" alt="Kurva – Garmin 手表表盘 (1/5)"></a></li>
@@ -105,13 +107,16 @@
 <li><a class="thumb" href="#shot-4" aria-label="第 4 张"><img src="/img/kurva/04_devices.jpg" width="720" height="720" alt=""></a></li>
 <li><a class="thumb" href="#shot-5" aria-label="第 5 张"><img src="/img/kurva/05_detail.jpg" width="720" height="720" alt=""></a></li>
   </ol>
+  </div>
 </section>
 <section class="face-text">
   <p class="lead">Kurva 把手表一直在记录的历史数据放上表盘。四行，每行一个传感器：它的图标、当前数值、以折线下的面积绘出的最近几小时，以及这段时间的最高值和最低值。</p>
-<p>所有图表都对齐在相同的列中，四行共用一条时间轴。一次晨跑会同时表现为心率的峰值、Body Battery 的下降和压力的空缺，上下对应。手表没有测量的时段，图表会留出空白；它从不把猜测画成零。</p>
-<p>每一行可以显示心率、Body Battery、压力、气压或海拔，图表可回溯 2、4、8 或 12 小时。底部还有两个读数，可从十五种数据源中选择：步数、卡路里、距离、楼层、强度活动时间、天气、下一次日出或日落等。时间以 Inter Tight 大字显示，日期以手表自身的语言显示，顶部是电量和提醒。</p>
-<p>每个传感器在每一行都保持自己的颜色。五种主题：夜晚、石板、纸张、单色和琥珀。在 MIP 屏幕上，每种主题都以 64 色绘制。常亮模式保留时间和四条折线。</p>
-<p>长按图表可打开手表自带的相应传感器概览，长按读数可打开其数据源的概览，长按日期可打开日历。秒数在时间旁边跳动，也可以关闭。温度跟随手表设置，也可选择 °C 或 °F。</p>
+<div class="features">
+<section class="feature"><h3>图表</h3><ul class="points"><li>所有图表对齐在相同的列中，四行共用一条时间轴</li><li>一次晨跑：心率出现峰值，Body Battery 下降一截，压力留出空缺</li><li>手表没有测量的时段，图表留出空白，从不把猜测画成零</li><li>每个传感器在每一行都保持自己的颜色</li><li>时间以 Inter Tight 大字显示，日期以手表自身的语言显示</li></ul></section>
+<section class="feature"><h3>读数</h3><ul class="points"><li>每一行可显示心率、Body Battery、压力、气压或海拔</li><li>图表可回溯 2、4、8 或 12 小时</li><li>底部还有两个读数，可从十五种数据源中选择：步数、卡路里、距离、楼层、天气等</li><li>顶部是电量和提醒</li></ul></section>
+<section class="feature"><h3>个性化</h3><ul class="points"><li>5 种主题：夜晚、石板、纸张、单色、琥珀</li><li>秒数在时间旁边跳动，也可以关闭</li><li>温度跟随手表设置，也可选择 °C 或 °F</li></ul></section>
+<section class="feature"><h3>在你的手表上</h3><ul class="points"><li>长按图表，打开手表自带的相应传感器概览</li><li>长按读数打开其数据源的概览，长按日期打开日历</li><li>常亮模式保留时间和四条折线</li><li>在 MIP 屏幕上，每种主题都以 64 色绘制</li></ul></section>
+</div>
 
   <h2>手表</h2>
   <details class="works"><summary>支持 80 款手表</summary>

@@ -32,6 +32,7 @@
 <link rel="alternate" hreflang="x-default" href="https://glean-watch.github.io/faces/tanke/">
 <link rel="preload" href="/assets/fonts/space-grotesk.ttf" as="font" type="font/ttf" crossorigin>
 <link rel="stylesheet" href="/assets/site.css">
+<script src="/assets/menu.js" defer></script>
 <script src="/assets/gallery.js" defer></script>
 </head>
 <body>
@@ -85,6 +86,7 @@
   </div>
 </section>
 <section class="gallery" aria-roledescription="carousel" aria-label="Tanke 的图片">
+  <div class="gallery-in">
   <div class="stage">
     <ul class="slides" role="list">
 <li class="slide" id="shot-1" aria-roledescription="slide" aria-label="1 / 5" data-caption="第 1 张"><a href="/img/tanke/01_hero.jpg"><img src="/img/tanke/01_hero.jpg" width="720" height="720" alt="Tanke – Garmin 手表表盘 (1/5)"></a></li>
@@ -105,13 +107,16 @@
 <li><a class="thumb" href="#shot-4" aria-label="第 4 张"><img src="/img/tanke/04_devices.jpg" width="720" height="720" alt=""></a></li>
 <li><a class="thumb" href="#shot-5" aria-label="第 5 张"><img src="/img/tanke/05_detail.jpg" width="720" height="720" alt=""></a></li>
   </ol>
+  </div>
 </section>
 <section class="face-text">
   <p class="lead">Tanke 是你手腕上的一段终端会话，那里总有什么在思考。时间和日期放在一个圆角框里，采用 Red Hat Mono 字体，暖黑底配赤陶色点缀。</p>
-<p>下方，一个星号转圈动画每分钟转动一帧，旁边是一个动词：Pondering、Brewing、Noodling、Percolating，共二十四个，每分钟换一个，从不连续重复。</p>
-<p>你的目标以待办清单的形式挂在下面。每行是一个复选框、一个图标、你的进度和手表记录的目标：默认为步数、楼层和每周强度活动时间，也可选 Body Battery、电量或压力。达成的目标会被打勾并划掉；第一个仍未完成的就是进行中的那一项。底部是一个带稳定光标的命令提示框，顶部是电量和提醒。</p>
-<p>五种主题：陶土、象牙白（浅色终端）、鼠尾草、鸢尾和单色。在 MIP 屏幕上，每种主题都以 64 色绘制。常亮模式保留时间和思考行。光标不闪烁，因为闪烁会让手表每秒都被唤醒。</p>
-<p>长按待办事项可打开手表自带的相应概览，长按时间外框可打开日历。秒数在命令提示符处跳动，也可以关闭。</p>
+<div class="features">
+<section class="feature"><h3>会话</h3><ul class="points"><li>一个星号转圈动画每分钟转动一帧，旁边是一个动词</li><li>Pondering、Brewing、Noodling、Percolating：共二十四个，每分钟换一个</li><li>同一个动词从不连续出现两次</li><li>底部是带稳定光标的命令提示框；光标不闪烁，所以从不唤醒手表</li></ul></section>
+<section class="feature"><h3>待办清单</h3><ul class="points"><li>每个目标一行：复选框、图标、你的进度和手表记录的目标</li><li>默认为步数、楼层和每周强度活动时间</li><li>也可选 Body Battery、电量或压力</li><li>达成的目标会被打勾并划掉；第一个仍未完成的就是进行中的那一项</li><li>顶部是电量和提醒</li></ul></section>
+<section class="feature"><h3>个性化</h3><ul class="points"><li>5 种主题：陶土、象牙白（浅色终端）、鼠尾草、鸢尾、单色</li><li>秒数在命令提示符处跳动，也可以关闭</li></ul></section>
+<section class="feature"><h3>在你的手表上</h3><ul class="points"><li>长按待办事项，打开手表自带的相应概览</li><li>长按时间外框，打开日历</li><li>常亮模式保留时间和思考行</li><li>在 MIP 屏幕上，每种主题都以 64 色绘制</li></ul></section>
+</div>
 
   <h2>手表</h2>
   <details class="works"><summary>支持 80 款手表</summary>

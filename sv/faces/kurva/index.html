@@ -32,6 +32,7 @@
 <link rel="alternate" hreflang="x-default" href="https://glean-watch.github.io/faces/kurva/">
 <link rel="preload" href="/assets/fonts/space-grotesk.ttf" as="font" type="font/ttf" crossorigin>
 <link rel="stylesheet" href="/assets/site.css">
+<script src="/assets/menu.js" defer></script>
 <script src="/assets/gallery.js" defer></script>
 </head>
 <body>
@@ -85,6 +86,7 @@
   </div>
 </section>
 <section class="gallery" aria-roledescription="carousel" aria-label="Bilder: Kurva">
+  <div class="gallery-in">
   <div class="stage">
     <ul class="slides" role="list">
 <li class="slide" id="shot-1" aria-roledescription="slide" aria-label="1 / 5" data-caption="Bild 1"><a href="/img/kurva/01_hero.jpg"><img src="/img/kurva/01_hero.jpg" width="720" height="720" alt="Kurva – urtavla för Garmin-klockor (1/5)"></a></li>
@@ -105,13 +107,16 @@
 <li><a class="thumb" href="#shot-4" aria-label="Bild 4"><img src="/img/kurva/04_devices.jpg" width="720" height="720" alt=""></a></li>
 <li><a class="thumb" href="#shot-5" aria-label="Bild 5"><img src="/img/kurva/05_detail.jpg" width="720" height="720" alt=""></a></li>
   </ol>
+  </div>
 </section>
 <section class="face-text">
   <p class="lead">Kurva lägger historiken som klockan har registrerat hela tiden på urtavlan. Fyra rader, en sensor var: dess ikon, dess värde nu, dess senaste timmar ritade som en yta under en linje, och periodens högsta och lägsta.</p>
-<p>Alla diagram står i samma kolumner, så alla fyra delar samma klocka. En morgonlöptur är en topp i pulsen, ett steg ner i Body Battery och ett glapp i stressen, ovanför varandra. Där klockan inte gjorde någon mätning lämnar diagrammet ett glapp; det ritar aldrig en gissning som en nolla.</p>
-<p>Varje rad kan visa puls, Body Battery, stress, lufttryck eller höjd, och diagrammen sträcker sig 2, 4, 8 eller 12 timmar bakåt. Ytterligare två värden sitter längst ner, från femton källor: steg, kalorier, distans, våningar, intensitetsminuter, vädret, nästa soluppgång eller solnedgång och mer. Tiden står stort i Inter Tight, med datumet på klockans eget språk, och batteri och aviseringar överst.</p>
-<p>Varje sensor behåller sin egen färg i varje rad. Fem teman: Natt, Skiffer, Papper, Mono och Bärnsten. På MIP-skärmar är varje tema ritat för 64 färger. Alltid på-läget behåller tiden och de fyra linjerna.</p>
-<p>Tryck och håll på ett diagram för att öppna klockans egen översikt för dess sensor, på ett värde för dess källas, på datumet för din kalender. Sekunderna tickar bredvid tiden, eller stäng av dem. Temperaturen följer klockan, eller välj °C eller °F.</p>
+<div class="features">
+<section class="feature"><h3>DIAGRAMMEN</h3><ul class="points"><li>Alla diagram i samma kolumner, så alla fyra delar samma klocka</li><li>En morgonlöptur: en topp i pulsen, ett steg ner i Body Battery, ett glapp i stressen</li><li>Där klockan inte gjorde någon mätning lämnar diagrammet ett glapp, aldrig en gissad nolla</li><li>Varje sensor behåller sin egen färg i varje rad</li><li>Tiden stort i Inter Tight, datumet på klockans eget språk</li></ul></section>
+<section class="feature"><h3>VÄRDEN</h3><ul class="points"><li>Varje rad: puls, Body Battery, stress, lufttryck eller höjd</li><li>Diagrammen sträcker sig 2, 4, 8 eller 12 timmar bakåt</li><li>Två värden till längst ner, från femton källor: steg, kalorier, distans, våningar, väder och mer</li><li>Batteri och aviseringar överst</li></ul></section>
+<section class="feature"><h3>GÖR DEN TILL DIN</h3><ul class="points"><li>5 teman: Natt, Skiffer, Papper, Mono, Bärnsten</li><li>Sekunder bredvid tiden, eller av</li><li>°C eller °F, eller som klockan är inställd</li></ul></section>
+<section class="feature"><h3>PÅ DIN KLOCKA</h3><ul class="points"><li>Håll på ett diagram för att öppna klockans egen översikt för dess sensor</li><li>Håll på ett värde för dess källas översikt, på datumet för din kalender</li><li>Alltid på behåller tiden och de fyra linjerna</li><li>Varje tema ritat för MIP-skärmarnas 64 färger</li></ul></section>
+</div>
 
   <h2>Klockor</h2>
   <details class="works"><summary>Fungerar på 80 klockor</summary>

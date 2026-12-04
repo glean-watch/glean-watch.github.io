@@ -32,6 +32,7 @@
 <link rel="alternate" hreflang="x-default" href="https://glean-watch.github.io/apps/stargazing/">
 <link rel="preload" href="/assets/fonts/space-grotesk.ttf" as="font" type="font/ttf" crossorigin>
 <link rel="stylesheet" href="/assets/site.css">
+<script src="/assets/menu.js" defer></script>
 <script src="/assets/gallery.js" defer></script>
 </head>
 <body>
@@ -85,6 +86,7 @@
   </div>
 </section>
 <section class="gallery" aria-roledescription="carousel" aria-label="Stargazing Forecast 的圖片">
+  <div class="gallery-in">
   <div class="stage">
     <ul class="slides" role="list">
 <li class="slide" id="shot-1" aria-roledescription="slide" aria-label="1 / 5" data-caption="第 1 張"><a href="/img/stargazing/01_hero.jpg"><img src="/img/stargazing/01_hero.jpg" width="720" height="720" alt="Stargazing Forecast – Garmin 手錶小工具 (1/5)"></a></li>
@@ -105,17 +107,17 @@
 <li><a class="thumb" href="#shot-4" aria-label="第 4 張"><img src="/img/stargazing/04_glance.jpg" width="720" height="720" alt=""></a></li>
 <li><a class="thumb" href="#shot-5" aria-label="第 5 張"><img src="/img/stargazing/05_devices.jpg" width="720" height="720" alt=""></a></li>
   </ol>
+  </div>
 </section>
 <section class="face-text">
   <p class="lead">Stargazing Forecast 只回答一個問題：今晚值得出門嗎？什麼時候？Garmin 的天氣只會說&quot;局部多雲&quot;。觀星者需要更多資訊：天夠黑嗎？月亮礙事嗎？空氣是否通透、穩定？這些條件在哪幾個小時同時滿足？</p>
-<p>概覽針對你最喜歡的天空類型給出結論：Go（出門）、Maybe（也許）或 Stay in（待在室內），以及最佳時段。這是應用程式最近一次算出的結論；如果已是幾小時前，它會註明時間：打開應用程式即可更新。打開應用程式可查看今晚及之後兩晚，每晚並排顯示三個結論：</p>
-<p>深空（Deep sky）：星系、星雲和星野。需要天文意義上的黑暗、月亮已落下或只是細細一彎，以及晴朗通透的天空。</p>
-<p>銀河（Milky Way）：相同的條件，外加銀河中心位於地平線以上。</p>
-<p>行星（Planets）：晴朗而穩定的空氣。月亮幾乎沒有影響，所以明亮的夜晚也可能很好。</p>
-<p>時間軸從黃昏延伸到黎明，顯示雲量、月亮和黑暗時段，並標出每種模式的最佳時段。詳細資料頁還提供月出、月落和月相、氣溫、風，以及光學鏡片是否可能結露。</p>
-<p>天空在手錶上計算：根據你的位置計算太陽、月亮和銀河中心。天氣來自針對你所在地的預報模型，每三小時透過手機取得一次，並保存最近一次預報，因此首次載入後應用程式永遠不會是空的。</p>
-<p>它刻意保持謹慎。&quot;Go&quot; 需要至少一小時的良好條件；當預報缺失、過時或不完整時，應用程式會如實說明，而不會猜測。永晝、永夜以及永不升起的銀河中心都會如實回報。</p>
-<p>預報需要手機連線。位置取自手錶的天氣；如果手錶不知道位置，則進行一次 GPS 定位。無廣告，無訂閱。提供英文、波蘭文、德文、法文、西班牙文、義大利文、荷蘭文、葡萄牙文、斯洛伐克文和捷克文（手錶設為中文時顯示英文）。</p>
+<div class="features">
+<section class="feature"><h3>結論</h3><ul class="points"><li>Go（出門）、Maybe（也許）或 Stay in（待在室內），涵蓋今晚及之後兩晚</li><li>概覽針對你最喜歡的天空類型給出結論和最佳時段</li><li>如果結論是幾小時前算出的，它會註明時間；打開應用程式即可更新</li></ul></section>
+<section class="feature"><h3>三種天空</h3><ul class="points"><li>深空（Deep sky）：星系、星雲和星野。需要天文意義上的黑暗、月亮已落下或只是細細一彎，以及晴朗通透的天空</li><li>銀河（Milky Way）：相同的條件，外加銀河中心位於地平線以上</li><li>行星（Planets）：晴朗而穩定的空氣。月亮幾乎沒有影響，所以明亮的夜晚也可能很好</li></ul></section>
+<section class="feature"><h3>夜晚詳情</h3><ul class="points"><li>時間軸從黃昏延伸到黎明，顯示雲量、月亮和黑暗時段</li><li>並標出每種天空的最佳時段</li><li>月出、月落和月相、氣溫、風，以及光學鏡片是否可能結露</li></ul></section>
+<section class="feature"><h3>刻意謹慎</h3><ul class="points"><li>&quot;Go&quot; 需要至少一小時的良好條件</li><li>預報缺失、過時或不完整時會如實說明，絕不猜測</li><li>永晝、永夜以及永不升起的銀河中心都會如實回報</li><li>太陽、月亮和銀河中心都在手錶上根據你的位置計算</li></ul></section>
+<section class="feature"><h3>使用需求</h3><ul class="points"><li>預報需要手機連線，每三小時針對你所在地取得一次</li><li>保存最近一次預報，因此首次載入後應用程式永遠不會是空的</li><li>位置取自手錶的天氣；如果手錶不知道位置，則進行一次 GPS 定位</li><li>無廣告，無訂閱。提供英文、波蘭文、德文、法文、西班牙文、義大利文、荷蘭文、葡萄牙文、斯洛伐克文和捷克文（手錶設為中文時顯示英文）</li></ul></section>
+</div>
 <p>Forecast: 7Timer!</p>
 
   <h2>手錶</h2>

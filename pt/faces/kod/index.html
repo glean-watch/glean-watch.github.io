@@ -4,18 +4,18 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Kod – O minuto como diff · mostrador para relógio Garmin · Glean</title>
-<meta name="description" content="Kod mostra a hora do jeito que um desenvolvedor lê mudanças: como um diff. Sob um cabeçalho de hunk com a data, o minuto que acabou de passar é removido numa…">
+<meta name="description" content="Kod mostra a hora do jeito que um desenvolvedor lê mudanças: como um diff. O minuto que acabou de passar é removido numa linha vermelha e o atual é adicionado…">
 <link rel="canonical" href="https://glean-watch.github.io/pt/faces/kod/">
 <link rel="icon" href="/favicon.ico">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Glean">
 <meta property="og:title" content="Kod – O minuto como diff · mostrador para relógio Garmin · Glean">
-<meta property="og:description" content="Kod mostra a hora do jeito que um desenvolvedor lê mudanças: como um diff. Sob um cabeçalho de hunk com a data, o minuto que acabou de passar é removido numa…">
+<meta property="og:description" content="Kod mostra a hora do jeito que um desenvolvedor lê mudanças: como um diff. O minuto que acabou de passar é removido numa linha vermelha e o atual é adicionado…">
 <meta property="og:url" content="https://glean-watch.github.io/pt/faces/kod/">
 <meta property="og:image" content="https://glean-watch.github.io/img/kod/hero_1440x720.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@id":"https://glean-watch.github.io/pt/faces/kod/#app","@type":"SoftwareApplication","alternateName":"Kod – O minuto como diff","applicationCategory":"LifestyleApplication","applicationSubCategory":"Geek","description":"Kod mostra a hora do jeito que um desenvolvedor lê mudanças: como um diff. Sob um cabeçalho de hunk com a data, o minuto que acabou de passar é removido numa…","image":["https://glean-watch.github.io/img/kod/01_hero.jpg","https://glean-watch.github.io/img/kod/02_features.jpg","https://glean-watch.github.io/img/kod/03_themes.jpg","https://glean-watch.github.io/img/kod/04_devices.jpg","https://glean-watch.github.io/img/kod/05_detail.jpg"],"inLanguage":"pt","installUrl":"https://apps.garmin.com/apps/ff805e75-ee0c-4f13-8e74-e4d84e8a52cf","name":"Kod","operatingSystem":"Garmin Connect IQ","publisher":{"@id":"https://glean-watch.github.io/#org","@type":"Organization","name":"Glean","url":"https://glean-watch.github.io/"},"url":"https://glean-watch.github.io/pt/faces/kod/"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":"https://glean-watch.github.io/pt/","name":"Mostradores","position":1},{"@type":"ListItem","item":"https://glean-watch.github.io/pt/faces/kod/","name":"Kod","position":2}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@id":"https://glean-watch.github.io/pt/faces/kod/#app","@type":"SoftwareApplication","alternateName":"Kod – O minuto como diff","applicationCategory":"LifestyleApplication","applicationSubCategory":"Geek","description":"Kod mostra a hora do jeito que um desenvolvedor lê mudanças: como um diff. O minuto que acabou de passar é removido numa linha vermelha e o atual é adicionado…","image":["https://glean-watch.github.io/img/kod/01_hero.jpg","https://glean-watch.github.io/img/kod/02_features.jpg","https://glean-watch.github.io/img/kod/03_themes.jpg","https://glean-watch.github.io/img/kod/04_devices.jpg","https://glean-watch.github.io/img/kod/05_detail.jpg"],"inLanguage":"pt","installUrl":"https://apps.garmin.com/apps/ff805e75-ee0c-4f13-8e74-e4d84e8a52cf","name":"Kod","operatingSystem":"Garmin Connect IQ","publisher":{"@id":"https://glean-watch.github.io/#org","@type":"Organization","name":"Glean","url":"https://glean-watch.github.io/"},"url":"https://glean-watch.github.io/pt/faces/kod/"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":"https://glean-watch.github.io/pt/","name":"Mostradores","position":1},{"@type":"ListItem","item":"https://glean-watch.github.io/pt/faces/kod/","name":"Kod","position":2}]}]}</script>
 <link rel="alternate" hreflang="en" href="https://glean-watch.github.io/faces/kod/">
 <link rel="alternate" hreflang="pl" href="https://glean-watch.github.io/pl/faces/kod/">
 <link rel="alternate" hreflang="de" href="https://glean-watch.github.io/de/faces/kod/">
@@ -32,6 +32,7 @@
 <link rel="alternate" hreflang="x-default" href="https://glean-watch.github.io/faces/kod/">
 <link rel="preload" href="/assets/fonts/space-grotesk.ttf" as="font" type="font/ttf" crossorigin>
 <link rel="stylesheet" href="/assets/site.css">
+<script src="/assets/menu.js" defer></script>
 <script src="/assets/gallery.js" defer></script>
 </head>
 <body>
@@ -85,6 +86,7 @@
   </div>
 </section>
 <section class="gallery" aria-roledescription="carousel" aria-label="Imagens de Kod">
+  <div class="gallery-in">
   <div class="stage">
     <ul class="slides" role="list">
 <li class="slide" id="shot-1" aria-roledescription="slide" aria-label="1 / 5" data-caption="Imagem 1"><a href="/img/kod/01_hero.jpg"><img src="/img/kod/01_hero.jpg" width="720" height="720" alt="Kod – mostrador para relógio Garmin (1/5)"></a></li>
@@ -105,13 +107,16 @@
 <li><a class="thumb" href="#shot-4" aria-label="Imagem 4"><img src="/img/kod/04_devices.jpg" width="720" height="720" alt=""></a></li>
 <li><a class="thumb" href="#shot-5" aria-label="Imagem 5"><img src="/img/kod/05_detail.jpg" width="720" height="720" alt=""></a></li>
   </ol>
+  </div>
 </section>
 <section class="face-text">
-  <p class="lead">Kod mostra a hora do jeito que um desenvolvedor lê mudanças: como um diff. Sob um cabeçalho de hunk com a data, o minuto que acabou de passar é removido numa linha vermelha e o atual é adicionado numa verde, maior, em Geist Mono. Ele segue sua configuração de 12 ou 24 horas, então na virada da hora 11:00 remove 10:59.</p>
-<p>Abaixo, três linhas com marcadores, cada uma com qualquer uma de quinze fontes: frequência cardíaca, passos e clima para começar, ou calorias, distância, andares, minutos de intensidade, Body Battery, estresse, pressão, altitude, o próximo nascer ou pôr do sol, notificações ou bateria. Uma fonte com meta ganha uma estatística de cinco células com sinais de mais e menos, e o seu marcador fica verde quando a meta é cumprida.</p>
-<p>Sob um prompt com cursor fixo, a sua Body Battery aparece como o contexto que ainda resta: ou bateria, passos, andares, minutos de intensidade ou estresse, ou nada. Bateria e alertas ficam no topo.</p>
-<p>Cinco temas: Grafite, Papel (um editor claro), Meia-noite, Mono e Neon. Nas telas memory-in-pixel cada tema é desenhado para 64 cores. O modo sempre ativo mantém o minuto adicionado e o prompt.</p>
-<p>Toque e segure uma linha para abrir o resumo do próprio relógio para ela, o contexto restante para o da sua fonte, e o cabeçalho de hunk para o calendário. Os segundos correm no prompt, ou desative-os. As temperaturas seguem o relógio, ou escolha °C ou °F.</p>
+  <p class="lead">Kod mostra a hora do jeito que um desenvolvedor lê mudanças: como um diff. O minuto que acabou de passar é removido numa linha vermelha e o atual é adicionado numa verde, maior, em Geist Mono.</p>
+<div class="features">
+<section class="feature"><h3>O DIFF</h3><ul class="points"><li>Um cabeçalho de hunk com a data</li><li>O minuto antigo removido em vermelho, o novo adicionado em verde</li><li>Segue sua configuração de 12 ou 24 horas: na virada da hora 11:00 remove 10:59</li><li>Um prompt com cursor fixo embaixo</li></ul></section>
+<section class="feature"><h3>DADOS</h3><ul class="points"><li>Três linhas com marcadores, cada uma com qualquer uma de quinze fontes</li><li>Frequência cardíaca, passos e clima para começar</li><li>Ou calorias, distância, andares, minutos de intensidade, Body Battery, estresse, pressão e mais</li><li>Uma fonte com meta ganha uma estatística de cinco células com sinais de mais e menos; o marcador fica verde na meta</li><li>Sob o prompt, a sua Body Battery como o contexto que ainda resta</li><li>Ou bateria, passos, andares, minutos de intensidade, estresse, ou nada</li><li>Bateria e alertas no topo</li></ul></section>
+<section class="feature"><h3>À SUA MEDIDA</h3><ul class="points"><li>5 temas: Grafite, Papel (um editor claro), Meia-noite, Mono, Neon</li><li>Segundos no prompt, ou desativados</li><li>°C ou °F, ou como o seu relógio estiver configurado</li></ul></section>
+<section class="feature"><h3>NO SEU RELÓGIO</h3><ul class="points"><li>Toque e segure uma linha para abrir o resumo do próprio relógio para ela</li><li>Segure o contexto restante para o resumo da sua fonte, o cabeçalho de hunk para o calendário</li><li>O modo sempre ativo mantém o minuto adicionado e o prompt</li><li>Cada tema desenhado para as 64 cores das telas MIP</li></ul></section>
+</div>
 
   <h2>Relógios</h2>
   <details class="works"><summary>Funciona em 80 relógios</summary>

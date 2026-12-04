@@ -32,6 +32,7 @@
 <link rel="alternate" hreflang="x-default" href="https://glean-watch.github.io/apps/one-more-step/">
 <link rel="preload" href="/assets/fonts/space-grotesk.ttf" as="font" type="font/ttf" crossorigin>
 <link rel="stylesheet" href="/assets/site.css">
+<script src="/assets/menu.js" defer></script>
 <script src="/assets/gallery.js" defer></script>
 </head>
 <body>
@@ -85,6 +86,7 @@
   </div>
 </section>
 <section class="gallery" aria-roledescription="carousel" aria-label="Zdjęcia: One More Step">
+  <div class="gallery-in">
   <div class="stage">
     <ul class="slides" role="list">
 <li class="slide" id="shot-1" aria-roledescription="slide" aria-label="1 / 5" data-caption="Zdjęcie 1"><a href="/img/one-more-step/01_hero.jpg"><img src="/img/one-more-step/01_hero.jpg" width="720" height="720" alt="One More Step – widżet do zegarka Garmin (1/5)"></a></li>
@@ -105,15 +107,16 @@
 <li><a class="thumb" href="#shot-4" aria-label="Zdjęcie 4"><img src="/img/one-more-step/04_devices.jpg" width="720" height="720" alt=""></a></li>
 <li><a class="thumb" href="#shot-5" aria-label="Zdjęcie 5"><img src="/img/one-more-step/05_glance.jpg" width="720" height="720" alt=""></a></li>
   </ol>
+  </div>
 </section>
 <section class="face-text">
   <p class="lead">One More Step dodaje dystans, który Twój zegarek mierzy każdego dnia, do podróży dookoła równika: 40 075 km (24 901 mi). Podróż zaczyna się, gdy pierwszy raz ją otworzysz. Po skończonym okrążeniu zaczyna się następne; nic nigdy się nie zeruje.</p>
-<p>Widżet pokazuje Twoje okrążenie i ile z niego już za Tobą. Aplikacja pokazuje pozostały dystans jako pierścień wokół krawędzi ekranu i miesiąc, w którym obejdziesz świat w dotychczasowym tempie. Szczegóły zawierają sumę, okrążenia, przeciętny dzień, datę startu i dystans do następnego celu.</p>
-<p>Po drodze czeka 33 słynnych długości, od mostu Golden Gate (2,7 km) pierwszego dnia, przez Kanał Sueski, Camino de Santiago, Nil i cały Wielki Mur Chiński, aż po dwadzieścia tysięcy mil podmorskiej żeglugi Verne&#x27;a: dwa razy dookoła świata. Gdy Twoja suma osiągnie którąś z nich, aplikacja otwiera się kartą, która to ogłasza: „Przeszedłeś już Kanał Sueski, 193 km”. Ze szczegółów przesuń w górę lub naciśnij w dół, aby zobaczyć całą listę: co już za Tobą, co dalej i jak daleko, i co jeszcze przed Tobą.</p>
-<p>Liczy dzienny dystans, który zegarek już wylicza z Twoich kroków. Nagrane spacery i biegi są jego częścią, więc nic nie liczy się dwa razy, i liczy się tylko to, co przejdziesz od pierwszego otwarcia. ETA potrzebuje najpierw jednego pełnego dnia; do tego czasu pokazuje „ETA: liczę” i ile godzin zostało. Dystans jest w km lub mi, tak jak ustawiony jest zegarek.</p>
-<p>Zegarek przechowuje 7 dni historii, a aplikacja czyta ją co 6 godzin. Jeśli nie może przez ponad 7 dni (zegarek wyłączony), te dni przepadają; nic nie jest zgadywane w ich miejsce. Liczą się tylko kroki: jazda na rowerze i pływanie nie. Usunięcie aplikacji kasuje podróż; aplikacje zegarka nie mają kopii zapasowej. Wszystko zostaje na zegarku: bez konta, bez aplikacji w telefonie, nic nie jest nigdzie wysyłane.</p>
-<p>Jedno okrążenie przy 7 km dziennie to około 15 lat. Pierścień to daleka perspektywa, cele to tygodnie i miesiące pomiędzy, a dzisiejszy spacer to ta bliska.</p>
-<p>Po polsku, angielsku, niemiecku, francusku, hiszpańsku, włosku, niderlandzku, portugalsku, słowacku i czesku.</p>
+<div class="features">
+<section class="feature"><h3>PODRÓŻ</h3><ul class="points"><li>Widżet: Twoje okrążenie i ile z niego już za Tobą</li><li>Aplikacja: pozostały dystans jako pierścień wokół krawędzi ekranu</li><li>Miesiąc, w którym obejdziesz świat w dotychczasowym tempie</li><li>Szczegóły: suma, okrążenia, przeciętny dzień, data startu i dystans do następnego celu</li><li>Jedno okrążenie przy 7 km dziennie to około 15 lat: pierścień to daleka perspektywa, dzisiejszy spacer ta bliska</li></ul></section>
+<section class="feature"><h3>33 SŁYNNE DŁUGOŚCI</h3><ul class="points"><li>Od mostu Golden Gate (2,7 km) pierwszego dnia</li><li>Przez Kanał Sueski, Camino de Santiago, Nil i cały Wielki Mur Chiński</li><li>Aż po dwadzieścia tysięcy mil podmorskiej żeglugi Verne&#x27;a: dwa razy dookoła świata</li><li>Gdy dojdziesz do którejś, aplikacja otwiera się kartą: „Przeszedłeś już Kanał Sueski, 193 km”</li><li>Ze szczegółów przesuń w górę lub naciśnij w dół, by zobaczyć listę: co za Tobą, co dalej i jak daleko, co przed Tobą</li></ul></section>
+<section class="feature"><h3>JAK LICZY</h3><ul class="points"><li>Dzienny dystans, który zegarek już wylicza z Twoich kroków</li><li>Nagrane spacery i biegi są jego częścią, więc nic nie liczy się dwa razy</li><li>Liczy się tylko to, co przejdziesz od pierwszego otwarcia</li><li>ETA potrzebuje najpierw jednego pełnego dnia; do tego czasu „ETA: liczę” i ile godzin zostało</li><li>Dystans w km lub mi, tak jak ustawiony jest zegarek</li></ul></section>
+<section class="feature"><h3>DOBRZE WIEDZIEĆ</h3><ul class="points"><li>Zegarek przechowuje 7 dni historii; aplikacja czyta ją co 6 godzin</li><li>Po ponad 7 dniach przerwy te dni przepadają; nic nie jest zgadywane w ich miejsce</li><li>Liczą się tylko kroki: jazda na rowerze i pływanie nie</li><li>Usunięcie aplikacji kasuje podróż; aplikacje zegarka nie mają kopii zapasowej</li><li>Wszystko zostaje na zegarku: bez konta, bez aplikacji w telefonie, nic nie jest nigdzie wysyłane</li><li>Po polsku, angielsku, niemiecku, francusku, hiszpańsku, włosku, niderlandzku, portugalsku, słowacku i czesku</li></ul></section>
+</div>
 
   <h2>Zegarki</h2>
   <details class="works"><summary>Działa na 97 zegarkach</summary>

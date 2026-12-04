@@ -4,18 +4,18 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Dygn – Dátový ciferník s denným kruhom · ciferník pre hodinky Garmin · Glean</title>
-<meta name="description" content="Dygn ukazuje celý deň na prvý pohľad. Po okraji vedie 24-hodinový kruh s poludním hore: noc je tmavá, dnešné denné svetlo svieti teplo od východu slnka cez…">
+<meta name="description" content="Dygn ukazuje celý deň na prvý pohľad. Po okraji vedie 24-hodinový kruh s poludním hore a slnko (po zotmení mesiac) stojí na aktuálnom čase.">
 <link rel="canonical" href="https://glean-watch.github.io/sk/faces/dygn/">
 <link rel="icon" href="/favicon.ico">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Glean">
 <meta property="og:title" content="Dygn – Dátový ciferník s denným kruhom · ciferník pre hodinky Garmin · Glean">
-<meta property="og:description" content="Dygn ukazuje celý deň na prvý pohľad. Po okraji vedie 24-hodinový kruh s poludním hore: noc je tmavá, dnešné denné svetlo svieti teplo od východu slnka cez…">
+<meta property="og:description" content="Dygn ukazuje celý deň na prvý pohľad. Po okraji vedie 24-hodinový kruh s poludním hore a slnko (po zotmení mesiac) stojí na aktuálnom čase.">
 <meta property="og:url" content="https://glean-watch.github.io/sk/faces/dygn/">
 <meta property="og:image" content="https://glean-watch.github.io/img/dygn/hero_1440x720.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@id":"https://glean-watch.github.io/sk/faces/dygn/#app","@type":"SoftwareApplication","alternateName":"Dygn – Dátový ciferník s denným kruhom","applicationCategory":"LifestyleApplication","applicationSubCategory":"Digitálne","description":"Dygn ukazuje celý deň na prvý pohľad. Po okraji vedie 24-hodinový kruh s poludním hore: noc je tmavá, dnešné denné svetlo svieti teplo od východu slnka cez…","image":["https://glean-watch.github.io/img/dygn/01_hero.jpg","https://glean-watch.github.io/img/dygn/02_features.jpg","https://glean-watch.github.io/img/dygn/03_themes.jpg","https://glean-watch.github.io/img/dygn/04_devices.jpg","https://glean-watch.github.io/img/dygn/05_detail.jpg"],"inLanguage":"sk","installUrl":"https://apps.garmin.com/apps/504d4308-05a9-4bf7-b343-056f814b053a","name":"Dygn","operatingSystem":"Garmin Connect IQ","publisher":{"@id":"https://glean-watch.github.io/#org","@type":"Organization","name":"Glean","url":"https://glean-watch.github.io/"},"url":"https://glean-watch.github.io/sk/faces/dygn/"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":"https://glean-watch.github.io/sk/","name":"Ciferníky","position":1},{"@type":"ListItem","item":"https://glean-watch.github.io/sk/faces/dygn/","name":"Dygn","position":2}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@id":"https://glean-watch.github.io/sk/faces/dygn/#app","@type":"SoftwareApplication","alternateName":"Dygn – Dátový ciferník s denným kruhom","applicationCategory":"LifestyleApplication","applicationSubCategory":"Digitálne","description":"Dygn ukazuje celý deň na prvý pohľad. Po okraji vedie 24-hodinový kruh s poludním hore a slnko (po zotmení mesiac) stojí na aktuálnom čase.","image":["https://glean-watch.github.io/img/dygn/01_hero.jpg","https://glean-watch.github.io/img/dygn/02_features.jpg","https://glean-watch.github.io/img/dygn/03_themes.jpg","https://glean-watch.github.io/img/dygn/04_devices.jpg","https://glean-watch.github.io/img/dygn/05_detail.jpg"],"inLanguage":"sk","installUrl":"https://apps.garmin.com/apps/504d4308-05a9-4bf7-b343-056f814b053a","name":"Dygn","operatingSystem":"Garmin Connect IQ","publisher":{"@id":"https://glean-watch.github.io/#org","@type":"Organization","name":"Glean","url":"https://glean-watch.github.io/"},"url":"https://glean-watch.github.io/sk/faces/dygn/"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":"https://glean-watch.github.io/sk/","name":"Ciferníky","position":1},{"@type":"ListItem","item":"https://glean-watch.github.io/sk/faces/dygn/","name":"Dygn","position":2}]}]}</script>
 <link rel="alternate" hreflang="en" href="https://glean-watch.github.io/faces/dygn/">
 <link rel="alternate" hreflang="pl" href="https://glean-watch.github.io/pl/faces/dygn/">
 <link rel="alternate" hreflang="de" href="https://glean-watch.github.io/de/faces/dygn/">
@@ -32,6 +32,7 @@
 <link rel="alternate" hreflang="x-default" href="https://glean-watch.github.io/faces/dygn/">
 <link rel="preload" href="/assets/fonts/space-grotesk.ttf" as="font" type="font/ttf" crossorigin>
 <link rel="stylesheet" href="/assets/site.css">
+<script src="/assets/menu.js" defer></script>
 <script src="/assets/gallery.js" defer></script>
 </head>
 <body>
@@ -85,6 +86,7 @@
   </div>
 </section>
 <section class="gallery" aria-roledescription="carousel" aria-label="Obrázky: Dygn">
+  <div class="gallery-in">
   <div class="stage">
     <ul class="slides" role="list">
 <li class="slide" id="shot-1" aria-roledescription="slide" aria-label="1 / 5" data-caption="Obrázok 1"><a href="/img/dygn/01_hero.jpg"><img src="/img/dygn/01_hero.jpg" width="720" height="720" alt="Dygn – ciferník pre hodinky Garmin (1/5)"></a></li>
@@ -105,13 +107,16 @@
 <li><a class="thumb" href="#shot-4" aria-label="Obrázok 4"><img src="/img/dygn/04_devices.jpg" width="720" height="720" alt=""></a></li>
 <li><a class="thumb" href="#shot-5" aria-label="Obrázok 5"><img src="/img/dygn/05_detail.jpg" width="720" height="720" alt=""></a></li>
   </ol>
+  </div>
 </section>
 <section class="face-text">
-  <p class="lead">Dygn ukazuje celý deň na prvý pohľad. Po okraji vedie 24-hodinový kruh s poludním hore: noc je tmavá, dnešné denné svetlo svieti teplo od východu slnka cez poludnie po západ, jasná čiara pokrýva denné svetlo, ktoré už uplynulo, a slnko (po zotmení mesiac) stojí na aktuálnom čase.</p>
-<p>Pozadie je obloha, zafarbená podľa toho, kde slnko naozaj je: noc, úsvit, deň a súmrak, s jemnou žiarou okolo slnka. V strede veľký čas so sekundami vedľa, dátum a tvoj stav, počasie a denné maximum a minimum, tri údaje s ikonami (predvolene srdcový tep, kroky a Body Battery) a dnešný východ a západ slnka dole. Každý údaj môže ukazovať ktorýkoľvek z dvadsiatich zdrojov, vrátane VO2 max a skóre spánku, alebo nič; dole môže byť namiesto toho zostávajúce denné svetlo.</p>
-<p>Časy slnka pochádzajú z polohy počasia v hodinkách alebo z tvojej poslednej aktivity; bez nich sa kruh nakreslí nerozsvietený, nikdy nie odhad.</p>
-<p>Urob si ho po svojom: päť tém (Obloha, ktorá sa riadi slnkom, Noc, Úsvit, Súmrak a Mono), 12- alebo 24-hodinový čas alebo podľa nastavenia hodiniek, úvodná nula, sekundy a dátum so stavom zapnuté alebo vypnuté. Na obrazovkách memory-in-pixel je každá obloha nakreslená pre 64 farieb a sekundy bežia aj so spustenou rukou. Režim Vždy zapnuté ponechá kruh, slnko a čas.</p>
-<p>Podrž údaj a otvorí sa jeho prehľad v hodinkách, dátum otvorí kalendár, kruh východ a západ slnka. Teploty sa riadia hodinkami, alebo si vyber °C či °F.</p>
+  <p class="lead">Dygn ukazuje celý deň na prvý pohľad. Po okraji vedie 24-hodinový kruh s poludním hore a slnko (po zotmení mesiac) stojí na aktuálnom čase.</p>
+<div class="features">
+<section class="feature"><h3>KRUH DŇA</h3><ul class="points"><li>Noc tmavá, dnešné denné svetlo svieti teplo od východu slnka cez poludnie po západ</li><li>Jasná čiara pokrýva denné svetlo, ktoré už uplynulo</li><li>Obloha v pozadí zafarbená podľa toho, kde slnko naozaj je: noc, úsvit, deň, súmrak</li><li>Jemná žiara okolo slnka</li><li>Časy slnka z polohy počasia v hodinkách alebo z tvojej poslednej aktivity</li><li>Bez nich sa kruh nakreslí nerozsvietený, nikdy nie odhad</li></ul></section>
+<section class="feature"><h3>ÚDAJE</h3><ul class="points"><li>Veľký čas so sekundami vedľa, dátum a tvoj stav</li><li>Počasie a denné maximum a minimum</li><li>Tri s ikonami: na začiatok srdcový tep, kroky a Body Battery</li><li>Dnešný východ a západ slnka dole, alebo zostávajúce denné svetlo</li><li>Každý údaj z dvadsiatich zdrojov, vrátane VO2 max a skóre spánku, alebo nič</li></ul></section>
+<section class="feature"><h3>PODĽA SEBA</h3><ul class="points"><li>5 tém: Obloha (riadi sa slnkom), Noc, Úsvit, Súmrak, Mono</li><li>12 alebo 24 hodín alebo podľa nastavenia hodiniek, úvodná nula</li><li>Sekundy a dátum so stavom zapnuté alebo vypnuté; °C alebo °F</li></ul></section>
+<section class="feature"><h3>NA HODINKÁCH</h3><ul class="points"><li>Podrž údaj a otvorí sa jeho prehľad v hodinkách</li><li>Podrž dátum a otvorí sa kalendár, podrž kruh a otvorí sa východ a západ slnka</li><li>Režim Vždy zapnuté ponechá kruh, slnko a čas</li><li>Na obrazovkách MIP každá obloha nakreslená pre 64 farieb, sekundy bežia aj so spustenou rukou</li></ul></section>
+</div>
 
   <h2>Hodinky</h2>
   <details class="works"><summary>Funguje na 70 hodinkách</summary>

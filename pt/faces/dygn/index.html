@@ -4,18 +4,18 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Dygn – Mostrador de dados com anel do dia · mostrador para relógio Garmin · Glean</title>
-<meta name="description" content="Dygn mostra o dia inteiro num relance. Pela borda corre um anel de 24 horas com o meio-dia no topo: a noite é escura, a luz de hoje acende quente do nascer do…">
+<meta name="description" content="Dygn mostra o dia inteiro num relance. Pela borda corre um anel de 24 horas com o meio-dia no topo, e o sol (a lua depois de escurecer) fica na hora atual.">
 <link rel="canonical" href="https://glean-watch.github.io/pt/faces/dygn/">
 <link rel="icon" href="/favicon.ico">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Glean">
 <meta property="og:title" content="Dygn – Mostrador de dados com anel do dia · mostrador para relógio Garmin · Glean">
-<meta property="og:description" content="Dygn mostra o dia inteiro num relance. Pela borda corre um anel de 24 horas com o meio-dia no topo: a noite é escura, a luz de hoje acende quente do nascer do…">
+<meta property="og:description" content="Dygn mostra o dia inteiro num relance. Pela borda corre um anel de 24 horas com o meio-dia no topo, e o sol (a lua depois de escurecer) fica na hora atual.">
 <meta property="og:url" content="https://glean-watch.github.io/pt/faces/dygn/">
 <meta property="og:image" content="https://glean-watch.github.io/img/dygn/hero_1440x720.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@id":"https://glean-watch.github.io/pt/faces/dygn/#app","@type":"SoftwareApplication","alternateName":"Dygn – Mostrador de dados com anel do dia","applicationCategory":"LifestyleApplication","applicationSubCategory":"Digital","description":"Dygn mostra o dia inteiro num relance. Pela borda corre um anel de 24 horas com o meio-dia no topo: a noite é escura, a luz de hoje acende quente do nascer do…","image":["https://glean-watch.github.io/img/dygn/01_hero.jpg","https://glean-watch.github.io/img/dygn/02_features.jpg","https://glean-watch.github.io/img/dygn/03_themes.jpg","https://glean-watch.github.io/img/dygn/04_devices.jpg","https://glean-watch.github.io/img/dygn/05_detail.jpg"],"inLanguage":"pt","installUrl":"https://apps.garmin.com/apps/504d4308-05a9-4bf7-b343-056f814b053a","name":"Dygn","operatingSystem":"Garmin Connect IQ","publisher":{"@id":"https://glean-watch.github.io/#org","@type":"Organization","name":"Glean","url":"https://glean-watch.github.io/"},"url":"https://glean-watch.github.io/pt/faces/dygn/"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":"https://glean-watch.github.io/pt/","name":"Mostradores","position":1},{"@type":"ListItem","item":"https://glean-watch.github.io/pt/faces/dygn/","name":"Dygn","position":2}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@id":"https://glean-watch.github.io/pt/faces/dygn/#app","@type":"SoftwareApplication","alternateName":"Dygn – Mostrador de dados com anel do dia","applicationCategory":"LifestyleApplication","applicationSubCategory":"Digital","description":"Dygn mostra o dia inteiro num relance. Pela borda corre um anel de 24 horas com o meio-dia no topo, e o sol (a lua depois de escurecer) fica na hora atual.","image":["https://glean-watch.github.io/img/dygn/01_hero.jpg","https://glean-watch.github.io/img/dygn/02_features.jpg","https://glean-watch.github.io/img/dygn/03_themes.jpg","https://glean-watch.github.io/img/dygn/04_devices.jpg","https://glean-watch.github.io/img/dygn/05_detail.jpg"],"inLanguage":"pt","installUrl":"https://apps.garmin.com/apps/504d4308-05a9-4bf7-b343-056f814b053a","name":"Dygn","operatingSystem":"Garmin Connect IQ","publisher":{"@id":"https://glean-watch.github.io/#org","@type":"Organization","name":"Glean","url":"https://glean-watch.github.io/"},"url":"https://glean-watch.github.io/pt/faces/dygn/"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":"https://glean-watch.github.io/pt/","name":"Mostradores","position":1},{"@type":"ListItem","item":"https://glean-watch.github.io/pt/faces/dygn/","name":"Dygn","position":2}]}]}</script>
 <link rel="alternate" hreflang="en" href="https://glean-watch.github.io/faces/dygn/">
 <link rel="alternate" hreflang="pl" href="https://glean-watch.github.io/pl/faces/dygn/">
 <link rel="alternate" hreflang="de" href="https://glean-watch.github.io/de/faces/dygn/">
@@ -32,6 +32,7 @@
 <link rel="alternate" hreflang="x-default" href="https://glean-watch.github.io/faces/dygn/">
 <link rel="preload" href="/assets/fonts/space-grotesk.ttf" as="font" type="font/ttf" crossorigin>
 <link rel="stylesheet" href="/assets/site.css">
+<script src="/assets/menu.js" defer></script>
 <script src="/assets/gallery.js" defer></script>
 </head>
 <body>
@@ -85,6 +86,7 @@
   </div>
 </section>
 <section class="gallery" aria-roledescription="carousel" aria-label="Imagens de Dygn">
+  <div class="gallery-in">
   <div class="stage">
     <ul class="slides" role="list">
 <li class="slide" id="shot-1" aria-roledescription="slide" aria-label="1 / 5" data-caption="Imagem 1"><a href="/img/dygn/01_hero.jpg"><img src="/img/dygn/01_hero.jpg" width="720" height="720" alt="Dygn – mostrador para relógio Garmin (1/5)"></a></li>
@@ -105,13 +107,16 @@
 <li><a class="thumb" href="#shot-4" aria-label="Imagem 4"><img src="/img/dygn/04_devices.jpg" width="720" height="720" alt=""></a></li>
 <li><a class="thumb" href="#shot-5" aria-label="Imagem 5"><img src="/img/dygn/05_detail.jpg" width="720" height="720" alt=""></a></li>
   </ol>
+  </div>
 </section>
 <section class="face-text">
-  <p class="lead">Dygn mostra o dia inteiro num relance. Pela borda corre um anel de 24 horas com o meio-dia no topo: a noite é escura, a luz de hoje acende quente do nascer do sol ao meio-dia e ao pôr do sol, uma linha clara cobre a luz que já passou, e o sol (a lua depois de escurecer) fica na hora atual.</p>
-<p>O fundo é o céu, colorido pela posição real do sol: noite, amanhecer, dia e crepúsculo, com um brilho suave ao redor do sol. No meio, uma hora grande com os segundos ao lado, a data e o seu status, o clima e a máxima e mínima do dia, três dados com seus ícones (frequência cardíaca, passos e Body Battery por padrão) e o nascer e o pôr do sol de hoje embaixo. Cada dado pode mostrar qualquer uma de vinte fontes, VO2 máx. e pontuação do sono entre elas, ou nada; embaixo pode aparecer a luz do dia restante.</p>
-<p>Os horários do sol vêm da localização do clima do relógio ou da sua última atividade; sem nenhuma das duas o anel é desenhado apagado, nunca um palpite.</p>
-<p>Deixe do seu jeito: cinco temas (Céu, que segue o sol, Noite, Amanhecer, Crepúsculo e Mono), hora em 12 ou 24 horas ou como o relógio estiver configurado, um zero à esquerda, os segundos e a data e o status ligados ou não. Nas telas memory-in-pixel cada céu é desenhado para 64 cores e os segundos continuam correndo com o pulso abaixado. O modo sempre ativo mantém o anel, o sol e a hora.</p>
-<p>Toque e segure um dado para abrir o resumo dele no relógio, a data para o calendário, ou o anel para o nascer e o pôr do sol. As temperaturas seguem o relógio, ou escolha °C ou °F.</p>
+  <p class="lead">Dygn mostra o dia inteiro num relance. Pela borda corre um anel de 24 horas com o meio-dia no topo, e o sol (a lua depois de escurecer) fica na hora atual.</p>
+<div class="features">
+<section class="feature"><h3>O ANEL DO DIA</h3><ul class="points"><li>A noite escura, a luz de hoje acesa quente do nascer do sol ao meio-dia e ao pôr do sol</li><li>Uma linha clara cobre a luz do dia que já passou</li><li>O céu ao fundo é colorido pela posição real do sol: noite, amanhecer, dia, crepúsculo</li><li>Um brilho suave ao redor do sol</li><li>Horários do sol vindos da localização do clima do relógio ou da sua última atividade</li><li>Sem nenhuma das duas o anel é desenhado apagado, nunca um palpite</li></ul></section>
+<section class="feature"><h3>DADOS</h3><ul class="points"><li>Uma hora grande com os segundos ao lado, a data e o seu status</li><li>O clima e a máxima e mínima do dia</li><li>Três com seus ícones: frequência cardíaca, passos e Body Battery por padrão</li><li>O nascer e o pôr do sol de hoje embaixo, ou a luz do dia restante</li><li>Cada dado entre vinte fontes, VO2 máx. e pontuação do sono entre elas, ou nada</li></ul></section>
+<section class="feature"><h3>DO SEU JEITO</h3><ul class="points"><li>5 temas: Céu (segue o sol), Noite, Amanhecer, Crepúsculo, Mono</li><li>12 ou 24 horas ou como o relógio estiver configurado, um zero à esquerda</li><li>Os segundos e a data e o status ligados ou não; °C ou °F</li></ul></section>
+<section class="feature"><h3>NO SEU RELÓGIO</h3><ul class="points"><li>Toque e segure um dado para abrir o resumo dele no relógio</li><li>Toque e segure a data para o calendário, o anel para o nascer e o pôr do sol</li><li>O modo sempre ativo mantém o anel, o sol e a hora</li><li>Nas telas MIP cada céu é desenhado para 64 cores, e os segundos continuam correndo com o pulso abaixado</li></ul></section>
+</div>
 
   <h2>Relógios</h2>
   <details class="works"><summary>Funciona em 70 relógios</summary>

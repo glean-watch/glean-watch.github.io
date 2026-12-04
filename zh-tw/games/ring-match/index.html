@@ -4,18 +4,18 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Gem Crush – 益智遊戲 · Garmin 手錶遊戲 · Glean</title>
-<meta name="description" content="Gem Crush…">
+<meta name="description" content="Gem Crush 是一款為圓形手錶打造的三消益智遊戲。寶石排列在錶面中央周圍的四個圓環上，每一步轉動一個圓環，用手指或按鍵操作。">
 <link rel="canonical" href="https://glean-watch.github.io/zh-tw/games/ring-match/">
 <link rel="icon" href="/favicon.ico">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Glean">
 <meta property="og:title" content="Gem Crush – 益智遊戲 · Garmin 手錶遊戲 · Glean">
-<meta property="og:description" content="Gem Crush…">
+<meta property="og:description" content="Gem Crush 是一款為圓形手錶打造的三消益智遊戲。寶石排列在錶面中央周圍的四個圓環上，每一步轉動一個圓環，用手指或按鍵操作。">
 <meta property="og:url" content="https://glean-watch.github.io/zh-tw/games/ring-match/">
 <meta property="og:image" content="https://glean-watch.github.io/img/ring-match/hero_1440x720.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@id":"https://glean-watch.github.io/zh-tw/games/ring-match/#app","@type":"SoftwareApplication","alternateName":"Gem Crush – 益智遊戲","applicationCategory":"GameApplication","applicationSubCategory":"應用程式 · 遊戲","description":"Gem Crush…","image":["https://glean-watch.github.io/img/ring-match/01_hero.jpg","https://glean-watch.github.io/img/ring-match/02_features.jpg","https://glean-watch.github.io/img/ring-match/03_daily.jpg","https://glean-watch.github.io/img/ring-match/04_devices.jpg","https://glean-watch.github.io/img/ring-match/05_steps.jpg"],"inLanguage":"zh-tw","installUrl":"https://apps.garmin.com/apps/b5c8235e-9529-4c6c-b3eb-60b5e7c3fda3","name":"Gem Crush","operatingSystem":"Garmin Connect IQ","publisher":{"@id":"https://glean-watch.github.io/#org","@type":"Organization","name":"Glean","url":"https://glean-watch.github.io/"},"url":"https://glean-watch.github.io/zh-tw/games/ring-match/"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":"https://glean-watch.github.io/zh-tw/games/","name":"遊戲","position":1},{"@type":"ListItem","item":"https://glean-watch.github.io/zh-tw/games/ring-match/","name":"Gem Crush","position":2}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@id":"https://glean-watch.github.io/zh-tw/games/ring-match/#app","@type":"SoftwareApplication","alternateName":"Gem Crush – 益智遊戲","applicationCategory":"GameApplication","applicationSubCategory":"應用程式 · 遊戲","description":"Gem Crush 是一款為圓形手錶打造的三消益智遊戲。寶石排列在錶面中央周圍的四個圓環上，每一步轉動一個圓環，用手指或按鍵操作。","image":["https://glean-watch.github.io/img/ring-match/01_hero.jpg","https://glean-watch.github.io/img/ring-match/02_features.jpg","https://glean-watch.github.io/img/ring-match/03_daily.jpg","https://glean-watch.github.io/img/ring-match/04_devices.jpg","https://glean-watch.github.io/img/ring-match/05_steps.jpg"],"inLanguage":"zh-tw","installUrl":"https://apps.garmin.com/apps/b5c8235e-9529-4c6c-b3eb-60b5e7c3fda3","name":"Gem Crush","operatingSystem":"Garmin Connect IQ","publisher":{"@id":"https://glean-watch.github.io/#org","@type":"Organization","name":"Glean","url":"https://glean-watch.github.io/"},"url":"https://glean-watch.github.io/zh-tw/games/ring-match/"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":"https://glean-watch.github.io/zh-tw/games/","name":"遊戲","position":1},{"@type":"ListItem","item":"https://glean-watch.github.io/zh-tw/games/ring-match/","name":"Gem Crush","position":2}]}]}</script>
 <link rel="alternate" hreflang="en" href="https://glean-watch.github.io/games/ring-match/">
 <link rel="alternate" hreflang="pl" href="https://glean-watch.github.io/pl/games/ring-match/">
 <link rel="alternate" hreflang="de" href="https://glean-watch.github.io/de/games/ring-match/">
@@ -32,6 +32,7 @@
 <link rel="alternate" hreflang="x-default" href="https://glean-watch.github.io/games/ring-match/">
 <link rel="preload" href="/assets/fonts/space-grotesk.ttf" as="font" type="font/ttf" crossorigin>
 <link rel="stylesheet" href="/assets/site.css">
+<script src="/assets/menu.js" defer></script>
 <script src="/assets/gallery.js" defer></script>
 </head>
 <body>
@@ -85,6 +86,7 @@
   </div>
 </section>
 <section class="gallery" aria-roledescription="carousel" aria-label="Gem Crush 的圖片">
+  <div class="gallery-in">
   <div class="stage">
     <ul class="slides" role="list">
 <li class="slide" id="shot-1" aria-roledescription="slide" aria-label="1 / 5" data-caption="第 1 張"><a href="/img/ring-match/01_hero.jpg"><img src="/img/ring-match/01_hero.jpg" width="720" height="720" alt="Gem Crush – Garmin 手錶遊戲 (1/5)"></a></li>
@@ -105,12 +107,16 @@
 <li><a class="thumb" href="#shot-4" aria-label="第 4 張"><img src="/img/ring-match/04_devices.jpg" width="720" height="720" alt=""></a></li>
 <li><a class="thumb" href="#shot-5" aria-label="第 5 張"><img src="/img/ring-match/05_steps.jpg" width="720" height="720" alt=""></a></li>
   </ol>
+  </div>
 </section>
 <section class="face-text">
-  <p class="lead">Gem Crush 是一款為圓形手錶打造的三消益智遊戲。寶石排列在錶面中央周圍的四個圓環上，每一步轉動一個圓環，用手指或按鍵操作。把三顆相同的寶石連成一線，沿著圓環或從中心筆直向外，它們就會消除；外圈的寶石隨之落入，每一次連鎖都比上一次得分更多。四顆連成一線會留下一顆能消除整條輻條的寶石，五顆則留下一顆能消除整個圓環的寶石。</p>
-<p>你的步行為它提供能量。今天每走 1,000 步就獲得一次充能，每天最多十次，一次充能可一下子清空整個圓環。走到公車站的路，讓在那裡的等待也變得更有趣。</p>
-<p>每天一個棋盤，人人相同，25 步，還有連勝紀錄可以保持。旁邊還有自由模式：每局 30 步，想玩幾局都行。一局只需一兩分鐘，隨時可以停下：在一步中途關閉，回來時它仍在那裡。</p>
-<p>沒有生命值，沒有體力，沒有廣告，沒有內購。五種寶石形狀，各有自己的顏色，在陽光下和色盲玩家眼中都清晰可辨。連鎖持續時會震動提示。提供英文、波蘭文、德文、法文、西班牙文、義大利文、荷蘭文、葡萄牙文、斯洛伐克文和捷克文（手錶設為中文時顯示英文）。</p>
+  <p class="lead">Gem Crush 是一款為圓形手錶打造的三消益智遊戲。寶石排列在錶面中央周圍的四個圓環上，每一步轉動一個圓環，用手指或按鍵操作。</p>
+<div class="features">
+<section class="feature"><h3>玩法</h3><ul class="points"><li>把三顆相同的寶石連成一線，沿著圓環或從中心筆直向外，它們就會消除</li><li>外圈的寶石隨之落入，每一次連鎖都比上一次得分更多</li><li>四顆連成一線，會留下一顆能消除整條輻條的寶石</li><li>五顆則留下一顆能消除整個圓環的寶石</li><li>連鎖持續時會震動提示</li></ul></section>
+<section class="feature"><h3>步行為它充能</h3><ul class="points"><li>今天每走 1,000 步就獲得一次充能，每天最多十次</li><li>一次充能可一下子清空整個圓環</li><li>走到公車站的路，讓在那裡的等待也變得更有趣</li></ul></section>
+<section class="feature"><h3>每日挑戰與自由模式</h3><ul class="points"><li>每天一個棋盤，人人相同，25 步，還有連勝紀錄可以保持</li><li>旁邊還有自由模式：每局 30 步，想玩幾局都行</li><li>一局只需一兩分鐘，隨時可以停下</li><li>在一步中途關閉，回來時它仍在那裡</li></ul></section>
+<section class="feature"><h3>公平清晰</h3><ul class="points"><li>沒有生命值，沒有體力，沒有廣告，沒有內購</li><li>五種寶石形狀，各有自己的顏色：在陽光下和色盲玩家眼中都清晰可辨</li><li>提供英文、波蘭文、德文、法文、西班牙文、義大利文、荷蘭文、葡萄牙文、斯洛伐克文和捷克文（手錶設為中文時顯示英文）</li></ul></section>
+</div>
 
   <h2>手錶</h2>
   <details class="works"><summary>支援 80 款手錶</summary>

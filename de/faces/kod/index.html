@@ -4,18 +4,18 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Kod – Die Minute als Diff · Garmin-Zifferblatt · Glean</title>
-<meta name="description" content="Kod zeigt die Uhrzeit so, wie Entwickler Änderungen lesen: als Diff. Unter einem Hunk-Header mit dem Datum wird die gerade vergangene Minute in einer roten…">
+<meta name="description" content="Kod zeigt die Uhrzeit so, wie Entwickler Änderungen lesen: als Diff. Die gerade vergangene Minute wird in einer roten Zeile entfernt und die aktuelle in einer…">
 <link rel="canonical" href="https://glean-watch.github.io/de/faces/kod/">
 <link rel="icon" href="/favicon.ico">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Glean">
 <meta property="og:title" content="Kod – Die Minute als Diff · Garmin-Zifferblatt · Glean">
-<meta property="og:description" content="Kod zeigt die Uhrzeit so, wie Entwickler Änderungen lesen: als Diff. Unter einem Hunk-Header mit dem Datum wird die gerade vergangene Minute in einer roten…">
+<meta property="og:description" content="Kod zeigt die Uhrzeit so, wie Entwickler Änderungen lesen: als Diff. Die gerade vergangene Minute wird in einer roten Zeile entfernt und die aktuelle in einer…">
 <meta property="og:url" content="https://glean-watch.github.io/de/faces/kod/">
 <meta property="og:image" content="https://glean-watch.github.io/img/kod/hero_1440x720.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@id":"https://glean-watch.github.io/de/faces/kod/#app","@type":"SoftwareApplication","alternateName":"Kod – Die Minute als Diff","applicationCategory":"LifestyleApplication","applicationSubCategory":"Geek","description":"Kod zeigt die Uhrzeit so, wie Entwickler Änderungen lesen: als Diff. Unter einem Hunk-Header mit dem Datum wird die gerade vergangene Minute in einer roten…","image":["https://glean-watch.github.io/img/kod/01_hero.jpg","https://glean-watch.github.io/img/kod/02_features.jpg","https://glean-watch.github.io/img/kod/03_themes.jpg","https://glean-watch.github.io/img/kod/04_devices.jpg","https://glean-watch.github.io/img/kod/05_detail.jpg"],"inLanguage":"de","installUrl":"https://apps.garmin.com/apps/ff805e75-ee0c-4f13-8e74-e4d84e8a52cf","name":"Kod","operatingSystem":"Garmin Connect IQ","publisher":{"@id":"https://glean-watch.github.io/#org","@type":"Organization","name":"Glean","url":"https://glean-watch.github.io/"},"url":"https://glean-watch.github.io/de/faces/kod/"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":"https://glean-watch.github.io/de/","name":"Zifferblätter","position":1},{"@type":"ListItem","item":"https://glean-watch.github.io/de/faces/kod/","name":"Kod","position":2}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@id":"https://glean-watch.github.io/de/faces/kod/#app","@type":"SoftwareApplication","alternateName":"Kod – Die Minute als Diff","applicationCategory":"LifestyleApplication","applicationSubCategory":"Geek","description":"Kod zeigt die Uhrzeit so, wie Entwickler Änderungen lesen: als Diff. Die gerade vergangene Minute wird in einer roten Zeile entfernt und die aktuelle in einer…","image":["https://glean-watch.github.io/img/kod/01_hero.jpg","https://glean-watch.github.io/img/kod/02_features.jpg","https://glean-watch.github.io/img/kod/03_themes.jpg","https://glean-watch.github.io/img/kod/04_devices.jpg","https://glean-watch.github.io/img/kod/05_detail.jpg"],"inLanguage":"de","installUrl":"https://apps.garmin.com/apps/ff805e75-ee0c-4f13-8e74-e4d84e8a52cf","name":"Kod","operatingSystem":"Garmin Connect IQ","publisher":{"@id":"https://glean-watch.github.io/#org","@type":"Organization","name":"Glean","url":"https://glean-watch.github.io/"},"url":"https://glean-watch.github.io/de/faces/kod/"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":"https://glean-watch.github.io/de/","name":"Zifferblätter","position":1},{"@type":"ListItem","item":"https://glean-watch.github.io/de/faces/kod/","name":"Kod","position":2}]}]}</script>
 <link rel="alternate" hreflang="en" href="https://glean-watch.github.io/faces/kod/">
 <link rel="alternate" hreflang="pl" href="https://glean-watch.github.io/pl/faces/kod/">
 <link rel="alternate" hreflang="de" href="https://glean-watch.github.io/de/faces/kod/">
@@ -32,6 +32,7 @@
 <link rel="alternate" hreflang="x-default" href="https://glean-watch.github.io/faces/kod/">
 <link rel="preload" href="/assets/fonts/space-grotesk.ttf" as="font" type="font/ttf" crossorigin>
 <link rel="stylesheet" href="/assets/site.css">
+<script src="/assets/menu.js" defer></script>
 <script src="/assets/gallery.js" defer></script>
 </head>
 <body>
@@ -85,6 +86,7 @@
   </div>
 </section>
 <section class="gallery" aria-roledescription="carousel" aria-label="Bilder von Kod">
+  <div class="gallery-in">
   <div class="stage">
     <ul class="slides" role="list">
 <li class="slide" id="shot-1" aria-roledescription="slide" aria-label="1 / 5" data-caption="Bild 1"><a href="/img/kod/01_hero.jpg"><img src="/img/kod/01_hero.jpg" width="720" height="720" alt="Kod – Garmin-Zifferblatt (1/5)"></a></li>
@@ -105,13 +107,16 @@
 <li><a class="thumb" href="#shot-4" aria-label="Bild 4"><img src="/img/kod/04_devices.jpg" width="720" height="720" alt=""></a></li>
 <li><a class="thumb" href="#shot-5" aria-label="Bild 5"><img src="/img/kod/05_detail.jpg" width="720" height="720" alt=""></a></li>
   </ol>
+  </div>
 </section>
 <section class="face-text">
-  <p class="lead">Kod zeigt die Uhrzeit so, wie Entwickler Änderungen lesen: als Diff. Unter einem Hunk-Header mit dem Datum wird die gerade vergangene Minute in einer roten Zeile entfernt und die aktuelle in einer grünen hinzugefügt, größer, in Geist Mono. Es folgt deiner 12- oder 24-Stunden-Einstellung, zur vollen Stunde entfernt 11:00 also 10:59.</p>
-<p>Darunter drei Aufzählungszeilen, jede mit einer von fünfzehn Quellen: zu Beginn Herzfrequenz, Schritte und Wetter, oder Kalorien, Distanz, Etagen, Intensitätsminuten, Body Battery, Stress, Luftdruck, Höhe, der nächste Sonnenauf- oder -untergang, Benachrichtigungen oder Akku. Eine Quelle mit Ziel bekommt eine fünfstellige Anzeige aus Plus- und Minuszeichen, und ihr Aufzählungspunkt wird grün, wenn das Ziel erreicht ist.</p>
-<p>Unter einer Eingabeaufforderung mit ruhigem Cursor erscheint deine Body Battery als verbleibender Kontext: oder Akku, Schritte, Etagen, Intensitätsminuten oder Stress, oder nichts. Oben Akku und Benachrichtigungen.</p>
-<p>Fünf Farbschemata: Graphit, Papier (ein heller Editor), Mitternacht, Mono und Neon. Auf Memory-in-Pixel-Displays ist jedes Farbschema für 64 Farben gezeichnet. Der Modus Immer an zeigt die hinzugefügte Minute und die Eingabeaufforderung.</p>
-<p>Halte eine Zeile gedrückt, um ihren Glance auf der Uhr zu öffnen, den verbleibenden Kontext für den seiner Quelle, die Kopfzeile mit dem Datum für den Kalender. Die Sekunden laufen in der Eingabezeile, oder schalte sie aus. Temperaturen wie auf der Uhr eingestellt, oder wähle °C oder °F.</p>
+  <p class="lead">Kod zeigt die Uhrzeit so, wie Entwickler Änderungen lesen: als Diff. Die gerade vergangene Minute wird in einer roten Zeile entfernt und die aktuelle in einer grünen hinzugefügt, größer, in Geist Mono.</p>
+<div class="features">
+<section class="feature"><h3>DER DIFF</h3><ul class="points"><li>Ein Hunk-Header mit dem Datum</li><li>Die alte Minute rot entfernt, die neue grün hinzugefügt</li><li>Folgt deiner 12- oder 24-Stunden-Einstellung: Zur vollen Stunde entfernt 11:00 die 10:59</li><li>Darunter eine Eingabeaufforderung mit ruhigem Cursor</li></ul></section>
+<section class="feature"><h3>WERTE</h3><ul class="points"><li>Drei Aufzählungszeilen, jede mit einer von fünfzehn Quellen</li><li>Zu Beginn Herzfrequenz, Schritte und Wetter</li><li>Oder Kalorien, Distanz, Etagen, Intensitätsminuten, Body Battery, Stress, Luftdruck und mehr</li><li>Eine Quelle mit Ziel bekommt eine fünfstellige Anzeige aus Plus- und Minuszeichen; ihr Aufzählungspunkt wird beim Ziel grün</li><li>Unter der Eingabeaufforderung deine Body Battery als verbleibender Kontext</li><li>Oder Akku, Schritte, Etagen, Intensitätsminuten, Stress, oder nichts</li><li>Oben Akku und Benachrichtigungen</li></ul></section>
+<section class="feature"><h3>PERSÖNLICH ANPASSEN</h3><ul class="points"><li>5 Farbschemata: Graphit, Papier (ein heller Editor), Mitternacht, Mono, Neon</li><li>Sekunden in der Eingabezeile, oder aus</li><li>°C oder °F, oder wie auf der Uhr eingestellt</li></ul></section>
+<section class="feature"><h3>AUF DEINER UHR</h3><ul class="points"><li>Halte eine Zeile gedrückt, um ihren Glance auf der Uhr zu öffnen</li><li>Halte den verbleibenden Kontext für den Glance seiner Quelle gedrückt, den Hunk-Header für den Kalender</li><li>Der Modus Immer an zeigt die hinzugefügte Minute und die Eingabeaufforderung</li><li>Jedes Farbschema für die 64 Farben der MIP-Displays gezeichnet</li></ul></section>
+</div>
 
   <h2>Uhren</h2>
   <details class="works"><summary>Läuft auf 80 Uhren</summary>

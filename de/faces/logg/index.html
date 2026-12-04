@@ -32,6 +32,7 @@
 <link rel="alternate" hreflang="x-default" href="https://glean-watch.github.io/faces/logg/">
 <link rel="preload" href="/assets/fonts/space-grotesk.ttf" as="font" type="font/ttf" crossorigin>
 <link rel="stylesheet" href="/assets/site.css">
+<script src="/assets/menu.js" defer></script>
 <script src="/assets/gallery.js" defer></script>
 </head>
 <body>
@@ -85,6 +86,7 @@
   </div>
 </section>
 <section class="gallery" aria-roledescription="carousel" aria-label="Bilder von Logg">
+  <div class="gallery-in">
   <div class="stage">
     <ul class="slides" role="list">
 <li class="slide" id="shot-1" aria-roledescription="slide" aria-label="1 / 5" data-caption="Bild 1"><a href="/img/logg/01_hero.jpg"><img src="/img/logg/01_hero.jpg" width="720" height="720" alt="Logg – Garmin-Zifferblatt (1/5)"></a></li>
@@ -105,13 +107,16 @@
 <li><a class="thumb" href="#shot-4" aria-label="Bild 4"><img src="/img/logg/04_devices.jpg" width="720" height="720" alt=""></a></li>
 <li><a class="thumb" href="#shot-5" aria-label="Bild 5"><img src="/img/logg/05_detail.jpg" width="720" height="720" alt=""></a></li>
   </ol>
+  </div>
 </section>
 <section class="face-text">
-  <p class="lead">Logg macht aus deiner Uhr ein Terminal. Sieben Zeilen laufen eine Spalte hinab, jede mit einem dreibuchstabigen Kürzel, einem Wert und etwas, woran man ihn abliest: ein Balken aus zehn Zellen für alles mit Ziel, der sich füllt, oder die letzten zwei Stunden als Mini-Diagramm für Herzfrequenz, Luftdruck und Höhe.</p>
-<p>Jede Zeile kann eine von fünfzehn Quellen zeigen: Herzfrequenz, Schritte, Body Battery, Stress, Luftdruck, Höhe, Wetter, Kalorien, Distanz, Etagen, Intensitätsminuten, den nächsten Sonnenauf- oder -untergang, Benachrichtigungen oder Akku, oder gar nichts. Untere Zeilen haben weniger Zellen, damit nichts über den runden Bildschirm hinausläuft.</p>
-<p>Darüber die Uhrzeit in JetBrains Mono, der Tag in der Sprache deiner Uhr mit dem Datum nach ISO 8601 sowie Akku und Benachrichtigungen. Darunter eine Eingabeaufforderung und ein ruhiger Blockcursor; er blinkt nicht, weil ein Blinken die Uhr jede Sekunde wecken würde.</p>
-<p>Fünf Farbschemata: Phosphor, Bernstein, Eis, Papier und Plasma. Auf Memory-in-Pixel-Displays ist jedes Farbschema für 64 Farben gezeichnet. Der Modus Immer an zeigt die Uhrzeit und die Eingabeaufforderung.</p>
-<p>Halte eine Zeile gedrückt, um den Glance ihres Werts auf der Uhr zu öffnen, das Datum für den Kalender. Die Sekunden stehen klein neben der Uhrzeit, oder schalte sie aus. Temperaturen wie auf der Uhr eingestellt, oder wähle °C oder °F.</p>
+  <p class="lead">Logg macht aus deiner Uhr ein Terminal. Sieben Zeilen laufen eine Spalte hinab, jede mit einem dreibuchstabigen Kürzel, einem Wert und etwas, woran man ihn abliest.</p>
+<div class="features">
+<section class="feature"><h3>DAS TERMINAL</h3><ul class="points"><li>Ein Balken aus zehn Zellen für alles mit Ziel, der sich füllt</li><li>Oder die letzten zwei Stunden als Mini-Diagramm für Herzfrequenz, Luftdruck und Höhe</li><li>Untere Zeilen haben weniger Zellen, damit nichts über den runden Bildschirm hinausläuft</li><li>Die Uhrzeit in JetBrains Mono, das Datum nach ISO 8601</li><li>Darunter eine Eingabeaufforderung und ein ruhiger Blockcursor; er blinkt nicht und weckt die Uhr so nie</li></ul></section>
+<section class="feature"><h3>WERTE</h3><ul class="points"><li>Jede Zeile aus fünfzehn Quellen, oder gar nichts</li><li>Herzfrequenz, Schritte, Body Battery, Stress, Luftdruck, Höhe, Wetter, Kalorien</li><li>Distanz, Etagen, Intensitätsminuten, der nächste Sonnenauf- oder -untergang, Benachrichtigungen, Akku</li><li>Der Tag in der Sprache deiner Uhr, mit Akku und Benachrichtigungen</li></ul></section>
+<section class="feature"><h3>PERSÖNLICH ANPASSEN</h3><ul class="points"><li>5 Farbschemata: Phosphor, Bernstein, Eis, Papier, Plasma</li><li>Kleine Sekunden neben der Uhrzeit, oder aus</li><li>°C oder °F, oder wie auf der Uhr eingestellt</li></ul></section>
+<section class="feature"><h3>AUF DEINER UHR</h3><ul class="points"><li>Halte eine Zeile gedrückt, um den Glance ihres Werts auf der Uhr zu öffnen</li><li>Halte das Datum gedrückt, um deinen Kalender zu öffnen</li><li>Der Modus Immer an zeigt die Uhrzeit und die Eingabeaufforderung</li><li>Jedes Farbschema für die 64 Farben der MIP-Displays gezeichnet</li></ul></section>
+</div>
 
   <h2>Uhren</h2>
   <details class="works"><summary>Läuft auf 80 Uhren</summary>

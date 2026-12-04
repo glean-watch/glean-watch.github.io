@@ -32,6 +32,7 @@
 <link rel="alternate" hreflang="x-default" href="https://glean-watch.github.io/apps/stargazing/">
 <link rel="preload" href="/assets/fonts/space-grotesk.ttf" as="font" type="font/ttf" crossorigin>
 <link rel="stylesheet" href="/assets/site.css">
+<script src="/assets/menu.js" defer></script>
 <script src="/assets/gallery.js" defer></script>
 </head>
 <body>
@@ -85,6 +86,7 @@
   </div>
 </section>
 <section class="gallery" aria-roledescription="carousel" aria-label="Bilder: Stargazing Forecast">
+  <div class="gallery-in">
   <div class="stage">
     <ul class="slides" role="list">
 <li class="slide" id="shot-1" aria-roledescription="slide" aria-label="1 / 5" data-caption="Bild 1"><a href="/img/stargazing/01_hero.jpg"><img src="/img/stargazing/01_hero.jpg" width="720" height="720" alt="Stargazing Forecast – widget för Garmin-klockor (1/5)"></a></li>
@@ -105,17 +107,17 @@
 <li><a class="thumb" href="#shot-4" aria-label="Bild 4"><img src="/img/stargazing/04_glance.jpg" width="720" height="720" alt=""></a></li>
 <li><a class="thumb" href="#shot-5" aria-label="Bild 5"><img src="/img/stargazing/05_devices.jpg" width="720" height="720" alt=""></a></li>
   </ol>
+  </div>
 </section>
 <section class="face-text">
   <p class="lead">Stargazing Forecast svarar på en fråga: är det värt att gå ut i natt, och när? Garmins väder säger &quot;delvis molnigt&quot;. En observatör behöver mer: är det mörkt, är månen i vägen, är luften klar och stilla, och under vilka timmar stämmer allt detta?</p>
-<p>Översikten ger utlåtandet för din favorithimmel: Go, Maybe eller Stay in (gå ut, kanske, stanna inne), och det bästa fönstret. Det är det utlåtande appen senast räknade fram, och den säger när om det var timmar sedan: att öppna appen gör det aktuellt. Öppna appen för i natt och de två följande nätterna, var och en med tre utlåtanden sida vid sida:</p>
-<p>Deep sky: galaxer, nebulosor och stjärnfält. Kräver astronomiskt mörker, månen nere eller smal, en klar och genomskinlig himmel.</p>
-<p>Milky Way, Vintergatan: samma förhållanden, och dessutom Vintergatans centrum över horisonten.</p>
-<p>Planets, planeter: klar och stilla luft. Månen spelar knappt någon roll, så även en ljus natt kan vara bra.</p>
-<p>En tidslinje löper från skymning till gryning med molnen, månen och de mörka timmarna, och det bästa fönstret för varje läge markerat. Detaljsidan lägger till månens upp- och nedgång och dess fas, temperaturen, vinden och om det troligen bildas dagg på optiken.</p>
-<p>Himlen räknas ut på klockan: solen, månen och Vintergatans centrum för där du är. Vädret kommer från en prognosmodell för din plats, hämtad via telefonen var tredje timme, och den senaste prognosen sparas, så appen är aldrig tom när den väl har laddat.</p>
-<p>Den är försiktig med avsikt. Ett &quot;Go&quot; kräver minst en timme med goda förhållanden; när prognosen saknas, är gammal eller ofullständig säger appen det och gissar inte. Midnattssol, polarnatt och ett Vintergatans centrum som aldrig går upp redovisas som det de är.</p>
-<p>Kräver telefonanslutning för prognosen. Platsen tas från klockans väder och, när klockan inte känner till någon plats, från en GPS-positionering. Ingen reklam, ingen prenumeration. På engelska, polska, tyska, franska, spanska, italienska, nederländska, portugisiska, slovakiska och tjeckiska (på en klocka inställd på svenska visas appen på engelska).</p>
+<div class="features">
+<section class="feature"><h3>UTLÅTANDET</h3><ul class="points"><li>Go, Maybe eller Stay in (gå ut, kanske, stanna inne), för i natt och de två följande nätterna</li><li>Översikten ger utlåtandet och det bästa fönstret för din favorithimmel</li><li>Den säger när om utlåtandet räknades fram för timmar sedan; att öppna appen gör det aktuellt</li></ul></section>
+<section class="feature"><h3>TRE SORTERS HIMMEL</h3><ul class="points"><li>Deep sky: galaxer, nebulosor och stjärnfält. Astronomiskt mörker, månen nere eller smal, en klar och genomskinlig himmel</li><li>Milky Way, Vintergatan: samma förhållanden, och dessutom Vintergatans centrum över horisonten</li><li>Planets, planeter: klar och stilla luft. Månen spelar knappt någon roll, så även en ljus natt kan vara bra</li></ul></section>
+<section class="feature"><h3>NATTEN I DETALJ</h3><ul class="points"><li>En tidslinje från skymning till gryning med molnen, månen och de mörka timmarna</li><li>Det bästa fönstret för varje sorts himmel markerat på den</li><li>Månens upp- och nedgång och fas, temperaturen, vinden och om det troligen bildas dagg på optiken</li></ul></section>
+<section class="feature"><h3>FÖRSIKTIG MED AVSIKT</h3><ul class="points"><li>Ett &quot;Go&quot; kräver minst en timme med goda förhållanden</li><li>En prognos som saknas, är gammal eller ofullständig redovisas, aldrig gissad</li><li>Midnattssol, polarnatt och ett centrum som aldrig går upp redovisas som det de är</li><li>Solen, månen och Vintergatans centrum räknas ut på klockan, för där du är</li></ul></section>
+<section class="feature"><h3>DET HÄR BEHÖVS</h3><ul class="points"><li>Telefonanslutning för prognosen, hämtad för din plats var tredje timme</li><li>Den senaste prognosen sparas, så appen är aldrig tom när den väl har laddat</li><li>Platsen från klockans väder eller, när den inte känner till någon, en GPS-positionering</li><li>Ingen reklam, ingen prenumeration. På engelska, polska, tyska, franska, spanska, italienska, nederländska, portugisiska, slovakiska och tjeckiska (på en klocka inställd på svenska visas appen på engelska)</li></ul></section>
+</div>
 <p>Forecast: 7Timer!</p>
 
   <h2>Klockor</h2>

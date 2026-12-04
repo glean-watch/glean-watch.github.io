@@ -32,6 +32,7 @@
 <link rel="alternate" hreflang="x-default" href="https://glean-watch.github.io/faces/logg/">
 <link rel="preload" href="/assets/fonts/space-grotesk.ttf" as="font" type="font/ttf" crossorigin>
 <link rel="stylesheet" href="/assets/site.css">
+<script src="/assets/menu.js" defer></script>
 <script src="/assets/gallery.js" defer></script>
 </head>
 <body>
@@ -85,6 +86,7 @@
   </div>
 </section>
 <section class="gallery" aria-roledescription="carousel" aria-label="Pictures of Logg">
+  <div class="gallery-in">
   <div class="stage">
     <ul class="slides" role="list">
 <li class="slide" id="shot-1" aria-roledescription="slide" aria-label="1 of 5" data-caption="The face on the watch"><a href="/img/logg/01_hero.jpg"><img src="/img/logg/01_hero.jpg" width="720" height="720" alt="Logg watch face: the face on the watch"></a></li>
@@ -105,15 +107,19 @@
 <li><a class="thumb" href="#shot-4" aria-label="Picture 4: Both kinds of screen and always-on"><img src="/img/logg/04_devices.jpg" width="720" height="720" alt=""></a></li>
 <li><a class="thumb" href="#shot-5" aria-label="Picture 5: Three sets of lines"><img src="/img/logg/05_detail.jpg" width="720" height="720" alt=""></a></li>
   </ol>
+  </div>
 </section>
 <section class="face-text">
   <p class="lead">Your watch as a terminal: seven lines of data, each with a bar towards its goal or a two-hour sparkline, under the time in a monospace face.</p>
-<p>Logg turns your watch into a terminal. Seven lines run down one column, each a three-letter key, a value and something to read it by: a bar of ten cells for anything with a goal, filling as you go, or the last two hours as a sparkline for heart rate, barometric pressure and elevation.</p>
-<p>Every line can show any of fifteen sources: heart rate, steps, Body Battery, stress, pressure, elevation, the weather, calories, distance, floors, intensity minutes, the next sunrise or sunset, notifications or battery, or nothing at all. Lower lines hold fewer cells, so nothing runs off the round screen.</p>
-<p>Above them, the time in JetBrains Mono, the day in your watch&#x27;s own language with the date written the ISO 8601 way, and battery and alerts. Below them, a prompt and a steady block cursor; it does not blink, because a blink would wake the watch every second.</p>
-<p>Five themes: Phosphor, Amber, Ice, Paper and Plasma. On memory-in-pixel screens every theme is drawn for 64 colours. The always-on mode keeps the time and the prompt.</p>
-<p>Touch and hold a line to open your watch&#x27;s own glance for its reading, the date for your calendar. The seconds stand small beside the time, or switch them off. Temperatures follow your watch, or pick °C or °F.</p>
+<p>Logg turns your watch into a terminal. Seven lines run down one column, each a three-letter key, a value and something to read it by.</p>
+<div class="features">
+<section class="feature"><h3>THE TERMINAL</h3><ul class="points"><li>A bar of ten cells for anything with a goal, filling as you go</li><li>Or the last two hours as a sparkline for heart rate, pressure and elevation</li><li>Lower lines hold fewer cells, so nothing runs off the round screen</li><li>The time in JetBrains Mono, the date written the ISO 8601 way</li><li>A prompt and a steady block cursor below; it does not blink, so it never wakes the watch</li></ul></section>
+<section class="feature"><h3>READINGS</h3><ul class="points"><li>Every line from fifteen sources, or nothing at all</li><li>Heart rate, steps, Body Battery, stress, pressure, elevation, the weather, calories</li><li>Distance, floors, intensity minutes, the next sunrise or sunset, notifications, battery</li><li>The day in your watch&#x27;s own language, with battery and alerts</li></ul></section>
+<section class="feature"><h3>MAKE IT YOURS</h3><ul class="points"><li>5 themes: Phosphor, Amber, Ice, Paper, Plasma</li><li>Small seconds beside the time, or off</li><li>°C or °F, or as your watch is set</li></ul></section>
+<section class="feature"><h3>ON YOUR WATCH</h3><ul class="points"><li>Hold a line to open your watch&#x27;s own glance for its reading</li><li>Hold the date to open your calendar</li><li>Always-on keeps the time and the prompt</li><li>Every theme drawn for MIP screens&#x27; 64 colours</li></ul></section>
+</div>
   <h2>Settings</h2>
+  <details class="all-settings"><summary>See all 6 settings</summary>
   <table class="settings">
 <tr><th scope="row">Lines 1 to 7</th><td>any of fifteen sources, or off</td></tr>
 <tr><th scope="row">Theme</th><td>Phosphor, Amber, Ice, Paper, Plasma</td></tr>
@@ -121,7 +127,7 @@
 <tr><th scope="row">Battery and status</th><td>on / off</td></tr>
 <tr><th scope="row">Seconds</th><td>on / off</td></tr>
 <tr><th scope="row">Temperature</th><td>as the watch is set, °C, °F</td></tr>
-  </table>
+  </table></details>
   <h2>Watches</h2>
   <details class="works"><summary>Works on 80 watches</summary>
 <div class="watches">

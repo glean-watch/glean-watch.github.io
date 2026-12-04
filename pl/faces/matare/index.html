@@ -4,18 +4,18 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Mätare – Chronograf z deską rozdzielczą · tarcza do zegarka Garmin · Glean</title>
-<meta name="description" content="Mätare to analogowa tarcza zbudowana jak deska rozdzielcza. Trzy wskaźniki stoją na godzinie dziewiątej, trzeciej i szóstej, każdy z własną skalą, wypełnionym…">
+<meta name="description" content="Mätare to analogowa tarcza zbudowana jak deska rozdzielcza: trzy wskaźniki na godzinie dziewiątej, trzeciej i szóstej, cztery pola danych w rogach i…">
 <link rel="canonical" href="https://glean-watch.github.io/pl/faces/matare/">
 <link rel="icon" href="/favicon.ico">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Glean">
 <meta property="og:title" content="Mätare – Chronograf z deską rozdzielczą · tarcza do zegarka Garmin · Glean">
-<meta property="og:description" content="Mätare to analogowa tarcza zbudowana jak deska rozdzielcza. Trzy wskaźniki stoją na godzinie dziewiątej, trzeciej i szóstej, każdy z własną skalą, wypełnionym…">
+<meta property="og:description" content="Mätare to analogowa tarcza zbudowana jak deska rozdzielcza: trzy wskaźniki na godzinie dziewiątej, trzeciej i szóstej, cztery pola danych w rogach i…">
 <meta property="og:url" content="https://glean-watch.github.io/pl/faces/matare/">
 <meta property="og:image" content="https://glean-watch.github.io/img/matare/hero_1440x720.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@id":"https://glean-watch.github.io/pl/faces/matare/#app","@type":"SoftwareApplication","alternateName":"Mätare – Chronograf z deską rozdzielczą","applicationCategory":"LifestyleApplication","applicationSubCategory":"Analogowe","description":"Mätare to analogowa tarcza zbudowana jak deska rozdzielcza. Trzy wskaźniki stoją na godzinie dziewiątej, trzeciej i szóstej, każdy z własną skalą, wypełnionym…","image":["https://glean-watch.github.io/img/matare/01_hero.jpg","https://glean-watch.github.io/img/matare/02_features.jpg","https://glean-watch.github.io/img/matare/03_themes.jpg","https://glean-watch.github.io/img/matare/04_devices.jpg","https://glean-watch.github.io/img/matare/05_detail.jpg"],"inLanguage":"pl","installUrl":"https://apps.garmin.com/apps/d9583458-4f8a-470d-9c4b-37afa7f42f6a","name":"Mätare","operatingSystem":"Garmin Connect IQ","publisher":{"@id":"https://glean-watch.github.io/#org","@type":"Organization","name":"Glean","url":"https://glean-watch.github.io/"},"url":"https://glean-watch.github.io/pl/faces/matare/"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":"https://glean-watch.github.io/pl/","name":"Tarcze","position":1},{"@type":"ListItem","item":"https://glean-watch.github.io/pl/faces/matare/","name":"Mätare","position":2}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@id":"https://glean-watch.github.io/pl/faces/matare/#app","@type":"SoftwareApplication","alternateName":"Mätare – Chronograf z deską rozdzielczą","applicationCategory":"LifestyleApplication","applicationSubCategory":"Analogowe","description":"Mätare to analogowa tarcza zbudowana jak deska rozdzielcza: trzy wskaźniki na godzinie dziewiątej, trzeciej i szóstej, cztery pola danych w rogach i…","image":["https://glean-watch.github.io/img/matare/01_hero.jpg","https://glean-watch.github.io/img/matare/02_features.jpg","https://glean-watch.github.io/img/matare/03_themes.jpg","https://glean-watch.github.io/img/matare/04_devices.jpg","https://glean-watch.github.io/img/matare/05_detail.jpg"],"inLanguage":"pl","installUrl":"https://apps.garmin.com/apps/d9583458-4f8a-470d-9c4b-37afa7f42f6a","name":"Mätare","operatingSystem":"Garmin Connect IQ","publisher":{"@id":"https://glean-watch.github.io/#org","@type":"Organization","name":"Glean","url":"https://glean-watch.github.io/"},"url":"https://glean-watch.github.io/pl/faces/matare/"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":"https://glean-watch.github.io/pl/","name":"Tarcze","position":1},{"@type":"ListItem","item":"https://glean-watch.github.io/pl/faces/matare/","name":"Mätare","position":2}]}]}</script>
 <link rel="alternate" hreflang="en" href="https://glean-watch.github.io/faces/matare/">
 <link rel="alternate" hreflang="pl" href="https://glean-watch.github.io/pl/faces/matare/">
 <link rel="alternate" hreflang="de" href="https://glean-watch.github.io/de/faces/matare/">
@@ -32,6 +32,7 @@
 <link rel="alternate" hreflang="x-default" href="https://glean-watch.github.io/faces/matare/">
 <link rel="preload" href="/assets/fonts/space-grotesk.ttf" as="font" type="font/ttf" crossorigin>
 <link rel="stylesheet" href="/assets/site.css">
+<script src="/assets/menu.js" defer></script>
 <script src="/assets/gallery.js" defer></script>
 </head>
 <body>
@@ -85,6 +86,7 @@
   </div>
 </section>
 <section class="gallery" aria-roledescription="carousel" aria-label="Zdjęcia: Mätare">
+  <div class="gallery-in">
   <div class="stage">
     <ul class="slides" role="list">
 <li class="slide" id="shot-1" aria-roledescription="slide" aria-label="1 / 5" data-caption="Zdjęcie 1"><a href="/img/matare/01_hero.jpg"><img src="/img/matare/01_hero.jpg" width="720" height="720" alt="Mätare – tarcza do zegarka Garmin (1/5)"></a></li>
@@ -105,13 +107,17 @@
 <li><a class="thumb" href="#shot-4" aria-label="Zdjęcie 4"><img src="/img/matare/04_devices.jpg" width="720" height="720" alt=""></a></li>
 <li><a class="thumb" href="#shot-5" aria-label="Zdjęcie 5"><img src="/img/matare/05_detail.jpg" width="720" height="720" alt=""></a></li>
   </ol>
+  </div>
 </section>
 <section class="face-text">
-  <p class="lead">Mätare to analogowa tarcza zbudowana jak deska rozdzielcza. Trzy wskaźniki stoją na godzinie dziewiątej, trzeciej i szóstej, każdy z własną skalą, wypełnionym łukiem, wskazówką, ikoną i wartością: domyślnie Body Battery, kroki i minuty intensywnej aktywności, albo stres, ocena snu, czas regeneracji, bateria i piętra. Wskazówka biegnie od zera do celu albo do końca skali, więc wskaźnik zawsze coś znaczy.</p>
-<p>W rogach cztery pola danych, ikona nad wartością, z dwudziestu źródeł: domyślnie tętno, pogoda, kalorie i najbliższy wschód lub zachód słońca, albo Body Battery, stres, dzisiejsze maksimum i minimum, oddech, pulsoksymetr, czas regeneracji, VO2 max, ocena snu, kroki, dystans, wysokość, ciśnienie, powiadomienia i więcej. Na dwunastej bateria i powiadomienia, a w okienku dzień i data w języku Twojego zegarka. VO2 max i ocena snu pojawiają się na zegarkach, które je podają.</p>
-<p>Przytrzymaj wskaźnik lub pole danych, aby otworzyć dla niego podgląd samego zegarka: Body Battery, stres, tętno, kroki, pogodę i resztę. Przytrzymaj datę, aby zobaczyć kalendarz. Na zegarkach z ekranem dotykowym i aktualnym oprogramowaniem.</p>
-<p>Wskazówki godzinowa i minutowa mają obwódkę w kolorze tarczy, więc są czytelne nad wskaźnikiem. Włącz adaptacyjne wskazówki, a wskazówka zmienia się w kontur wszędzie tam, gdzie przechodzi nad wskaźnikiem lub polem danych, więc widać i wskazówkę, i liczbę pod nią. Wskazówki mogą mieć kolor motywu, akcentu albo świecący, z pogrubionym konturem dla lepszego kontrastu, a wskazówka sekundowa może poruszać się skokowo lub płynnie. Wzdłuż krawędzi biegnie skala minutowa. Wszystkie cyfry złożono krojem Saira.</p>
-<p>Pięć motywów: karbon, stal, granat, wyścigowy i arktyka, czyli biała tarcza. Na ekranach memory-in-pixel każdy motyw narysowano w 64 kolorach. Tryb Zawsze włączony zostawia wskazówki w obrysie, indeksy godzin i datę.</p>
+  <p class="lead">Mätare to analogowa tarcza zbudowana jak deska rozdzielcza: trzy wskaźniki na godzinie dziewiątej, trzeciej i szóstej, cztery pola danych w rogach i wskazówki, które im nie przeszkadzają.</p>
+<div class="features">
+<section class="feature"><h3>WSKAŹNIKI</h3><ul class="points"><li>Każdy z własną skalą, wypełnionym łukiem, wskazówką, ikoną i wartością</li><li>Na początek Body Battery, kroki i minuty intensywnej aktywności</li><li>Albo stres, ocena snu, czas regeneracji, bateria i piętra</li><li>Wskazówka biegnie od zera do celu albo do końca skali, więc wskaźnik zawsze coś znaczy</li></ul></section>
+<section class="feature"><h3>ODCZYTY</h3><ul class="points"><li>Cztery w rogach, ikona nad wartością, z dwudziestu źródeł</li><li>Na początek tętno, pogoda, kalorie i najbliższy wschód lub zachód słońca</li><li>Albo Body Battery, stres, dzisiejsze maksimum i minimum, oddech, pulsoksymetr, czas regeneracji, VO2 max, ocena snu i więcej</li><li>Bateria, powiadomienia, a w okienku na dwunastej dzień i data w języku Twojego zegarka</li><li>VO2 max i ocena snu na zegarkach, które je podają</li></ul></section>
+<section class="feature"><h3>WSKAZÓWKI</h3><ul class="points"><li>Z obwódką w kolorze tarczy, więc są czytelne nad wskaźnikiem</li><li>Adaptacyjne wskazówki zmieniają się w kontur wszędzie, gdzie przechodzą nad wskaźnikiem lub polem danych</li><li>W kolorze motywu, akcentu albo świecące, z pogrubionym konturem dla lepszego kontrastu</li><li>Wskazówka sekundowa skokowa lub płynna; wzdłuż krawędzi skala minutowa</li><li>Wszystkie cyfry krojem Saira</li></ul></section>
+<section class="feature"><h3>PO SWOJEMU</h3><ul class="points"><li>5 motywów: karbon, stal, granat, wyścigowy, arktyka (biała tarcza)</li></ul></section>
+<section class="feature"><h3>NA ZEGARKU</h3><ul class="points"><li>Przytrzymaj wskaźnik lub pole danych, aby otworzyć dla niego podgląd samego zegarka</li><li>Przytrzymaj datę, aby zobaczyć kalendarz; na zegarkach z ekranem dotykowym i aktualnym oprogramowaniem</li><li>Tryb Zawsze włączony zostawia wskazówki w obrysie, indeksy godzin i datę</li><li>Każdy motyw narysowany w 64 kolorach ekranów memory-in-pixel</li></ul></section>
+</div>
 
   <h2>Zegarki</h2>
   <details class="works"><summary>Działa na 70 zegarkach</summary>

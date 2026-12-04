@@ -32,6 +32,7 @@
 <link rel="alternate" hreflang="x-default" href="https://glean-watch.github.io/faces/prognos/">
 <link rel="preload" href="/assets/fonts/space-grotesk.ttf" as="font" type="font/ttf" crossorigin>
 <link rel="stylesheet" href="/assets/site.css">
+<script src="/assets/menu.js" defer></script>
 <script src="/assets/gallery.js" defer></script>
 </head>
 <body>
@@ -85,6 +86,7 @@
   </div>
 </section>
 <section class="gallery" aria-roledescription="carousel" aria-label="Obrázky: Prognos">
+  <div class="gallery-in">
   <div class="stage">
     <ul class="slides" role="list">
 <li class="slide" id="shot-1" aria-roledescription="slide" aria-label="1 / 5" data-caption="Obrázok 1"><a href="/img/prognos/01_hero.jpg"><img src="/img/prognos/01_hero.jpg" width="720" height="720" alt="Prognos – ciferník pre hodinky Garmin (1/5)"></a></li>
@@ -105,13 +107,16 @@
 <li><a class="thumb" href="#shot-4" aria-label="Obrázok 4"><img src="/img/prognos/04_devices.jpg" width="720" height="720" alt=""></a></li>
 <li><a class="thumb" href="#shot-5" aria-label="Obrázok 5"><img src="/img/prognos/05_detail.jpg" width="720" height="720" alt=""></a></li>
   </ol>
+  </div>
 </section>
 <section class="face-text">
-  <p class="lead">V Prognos je krajina predpoveďou. Cez dolnú polovicu ciferníka stojí kopec a jeho hrebeň je teplota na najbližších dvanásť hodín z počasia v hodinkách: najteplejšia hodina najvyššie, najchladnejšia najnižšie. Pod hrebeňom je napísaná teplota a hodina o tri, šesť a deväť hodín a nad hodinami, keď bude pravdepodobne pršať, padajú krátke čiarky dažďa.</p>
-<p>Nad tým na oblohe: dátum a tvoj stav, veľký čas so sekundami vedľa, tri údaje s ikonami (predvolene srdcový tep, kroky a Body Battery) a ďalšie dva (denné maximum a minimum a najbližší východ alebo západ slnka). Každý údaj môže ukazovať ktorýkoľvek z dvadsiatich zdrojov, vrátane VO2 max a skóre spánku, alebo nič.</p>
-<p>Predpoveď pochádza z poslednej synchronizácie počasia z telefónu; kým žiadna nie je, kopec je plochý horizont bez nápisov, nikdy nie odhad.</p>
-<p>Urob si ho po svojom: päť tém (Súmrak, Noc, Úsvit, Búrka a Mono), dážď zapnutý alebo vypnutý, 12- alebo 24-hodinový čas alebo podľa nastavenia hodiniek, úvodná nula, sekundy a dátum so stavom zapnuté alebo vypnuté. Na obrazovkách memory-in-pixel je každá téma nakreslená pre 64 farieb a sekundy bežia aj so spustenou rukou. Režim Vždy zapnuté ponechá čas, čiaru hrebeňa a dátum.</p>
-<p>Podrž údaj a otvorí sa jeho prehľad v hodinkách, dátum otvorí kalendár, kopec počasie. Teploty sa riadia hodinkami, alebo si vyber °C či °F.</p>
+  <p class="lead">V Prognos je krajina predpoveďou. Cez dolnú polovicu ciferníka stojí kopec a jeho hrebeň je teplota na najbližších dvanásť hodín z počasia v hodinkách: najteplejšia hodina najvyššie, najchladnejšia najnižšie.</p>
+<div class="features">
+<section class="feature"><h3>PREDPOVEĎ</h3><ul class="points"><li>Pod hrebeňom teplota a hodina o tri, šesť a deväť hodín</li><li>Krátke čiarky dažďa nad hodinami, keď bude pravdepodobne pršať</li><li>Z poslednej synchronizácie počasia z telefónu</li><li>Kým žiadna nie je, kopec je plochý horizont bez nápisov, nikdy nie odhad</li></ul></section>
+<section class="feature"><h3>ÚDAJE</h3><ul class="points"><li>Na oblohe: dátum a tvoj stav, veľký čas so sekundami vedľa</li><li>Tri s ikonami: na začiatok srdcový tep, kroky a Body Battery</li><li>Ďalšie dva: denné maximum a minimum a najbližší východ alebo západ slnka</li><li>Každý údaj z dvadsiatich zdrojov, vrátane VO2 max a skóre spánku, alebo nič</li></ul></section>
+<section class="feature"><h3>PODĽA SEBA</h3><ul class="points"><li>5 tém: Súmrak, Noc, Úsvit, Búrka, Mono</li><li>Dážď zapnutý alebo vypnutý</li><li>12 alebo 24 hodín alebo podľa nastavenia hodiniek, úvodná nula</li><li>Sekundy a dátum so stavom zapnuté alebo vypnuté; °C alebo °F</li></ul></section>
+<section class="feature"><h3>NA HODINKÁCH</h3><ul class="points"><li>Podrž údaj a otvorí sa jeho prehľad v hodinkách</li><li>Podrž dátum a otvorí sa kalendár, podrž kopec a otvorí sa počasie</li><li>Režim Vždy zapnuté ponechá čas, čiaru hrebeňa a dátum</li><li>Na obrazovkách MIP každá téma nakreslená pre 64 farieb, sekundy bežia aj so spustenou rukou</li></ul></section>
+</div>
 
   <h2>Hodinky</h2>
   <details class="works"><summary>Funguje na 70 hodinkách</summary>

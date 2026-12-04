@@ -4,18 +4,18 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Kod – Minúta ako diff · ciferník pre hodinky Garmin · Glean</title>
-<meta name="description" content="Kod ukazuje čas tak, ako vývojár číta zmeny: ako diff. Pod hlavičkou hunku s dátumom je práve uplynutá minúta odstránená na červenom riadku a aktuálna pridaná…">
+<meta name="description" content="Kod ukazuje čas tak, ako vývojár číta zmeny: ako diff. Práve uplynutá minúta je odstránená na červenom riadku a aktuálna pridaná na zelenom, väčšia, v písme…">
 <link rel="canonical" href="https://glean-watch.github.io/sk/faces/kod/">
 <link rel="icon" href="/favicon.ico">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Glean">
 <meta property="og:title" content="Kod – Minúta ako diff · ciferník pre hodinky Garmin · Glean">
-<meta property="og:description" content="Kod ukazuje čas tak, ako vývojár číta zmeny: ako diff. Pod hlavičkou hunku s dátumom je práve uplynutá minúta odstránená na červenom riadku a aktuálna pridaná…">
+<meta property="og:description" content="Kod ukazuje čas tak, ako vývojár číta zmeny: ako diff. Práve uplynutá minúta je odstránená na červenom riadku a aktuálna pridaná na zelenom, väčšia, v písme…">
 <meta property="og:url" content="https://glean-watch.github.io/sk/faces/kod/">
 <meta property="og:image" content="https://glean-watch.github.io/img/kod/hero_1440x720.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@id":"https://glean-watch.github.io/sk/faces/kod/#app","@type":"SoftwareApplication","alternateName":"Kod – Minúta ako diff","applicationCategory":"LifestyleApplication","applicationSubCategory":"Geek","description":"Kod ukazuje čas tak, ako vývojár číta zmeny: ako diff. Pod hlavičkou hunku s dátumom je práve uplynutá minúta odstránená na červenom riadku a aktuálna pridaná…","image":["https://glean-watch.github.io/img/kod/01_hero.jpg","https://glean-watch.github.io/img/kod/02_features.jpg","https://glean-watch.github.io/img/kod/03_themes.jpg","https://glean-watch.github.io/img/kod/04_devices.jpg","https://glean-watch.github.io/img/kod/05_detail.jpg"],"inLanguage":"sk","installUrl":"https://apps.garmin.com/apps/ff805e75-ee0c-4f13-8e74-e4d84e8a52cf","name":"Kod","operatingSystem":"Garmin Connect IQ","publisher":{"@id":"https://glean-watch.github.io/#org","@type":"Organization","name":"Glean","url":"https://glean-watch.github.io/"},"url":"https://glean-watch.github.io/sk/faces/kod/"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":"https://glean-watch.github.io/sk/","name":"Ciferníky","position":1},{"@type":"ListItem","item":"https://glean-watch.github.io/sk/faces/kod/","name":"Kod","position":2}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@id":"https://glean-watch.github.io/sk/faces/kod/#app","@type":"SoftwareApplication","alternateName":"Kod – Minúta ako diff","applicationCategory":"LifestyleApplication","applicationSubCategory":"Geek","description":"Kod ukazuje čas tak, ako vývojár číta zmeny: ako diff. Práve uplynutá minúta je odstránená na červenom riadku a aktuálna pridaná na zelenom, väčšia, v písme…","image":["https://glean-watch.github.io/img/kod/01_hero.jpg","https://glean-watch.github.io/img/kod/02_features.jpg","https://glean-watch.github.io/img/kod/03_themes.jpg","https://glean-watch.github.io/img/kod/04_devices.jpg","https://glean-watch.github.io/img/kod/05_detail.jpg"],"inLanguage":"sk","installUrl":"https://apps.garmin.com/apps/ff805e75-ee0c-4f13-8e74-e4d84e8a52cf","name":"Kod","operatingSystem":"Garmin Connect IQ","publisher":{"@id":"https://glean-watch.github.io/#org","@type":"Organization","name":"Glean","url":"https://glean-watch.github.io/"},"url":"https://glean-watch.github.io/sk/faces/kod/"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":"https://glean-watch.github.io/sk/","name":"Ciferníky","position":1},{"@type":"ListItem","item":"https://glean-watch.github.io/sk/faces/kod/","name":"Kod","position":2}]}]}</script>
 <link rel="alternate" hreflang="en" href="https://glean-watch.github.io/faces/kod/">
 <link rel="alternate" hreflang="pl" href="https://glean-watch.github.io/pl/faces/kod/">
 <link rel="alternate" hreflang="de" href="https://glean-watch.github.io/de/faces/kod/">
@@ -32,6 +32,7 @@
 <link rel="alternate" hreflang="x-default" href="https://glean-watch.github.io/faces/kod/">
 <link rel="preload" href="/assets/fonts/space-grotesk.ttf" as="font" type="font/ttf" crossorigin>
 <link rel="stylesheet" href="/assets/site.css">
+<script src="/assets/menu.js" defer></script>
 <script src="/assets/gallery.js" defer></script>
 </head>
 <body>
@@ -85,6 +86,7 @@
   </div>
 </section>
 <section class="gallery" aria-roledescription="carousel" aria-label="Obrázky: Kod">
+  <div class="gallery-in">
   <div class="stage">
     <ul class="slides" role="list">
 <li class="slide" id="shot-1" aria-roledescription="slide" aria-label="1 / 5" data-caption="Obrázok 1"><a href="/img/kod/01_hero.jpg"><img src="/img/kod/01_hero.jpg" width="720" height="720" alt="Kod – ciferník pre hodinky Garmin (1/5)"></a></li>
@@ -105,13 +107,16 @@
 <li><a class="thumb" href="#shot-4" aria-label="Obrázok 4"><img src="/img/kod/04_devices.jpg" width="720" height="720" alt=""></a></li>
 <li><a class="thumb" href="#shot-5" aria-label="Obrázok 5"><img src="/img/kod/05_detail.jpg" width="720" height="720" alt=""></a></li>
   </ol>
+  </div>
 </section>
 <section class="face-text">
-  <p class="lead">Kod ukazuje čas tak, ako vývojár číta zmeny: ako diff. Pod hlavičkou hunku s dátumom je práve uplynutá minúta odstránená na červenom riadku a aktuálna pridaná na zelenom, väčšia, v písme Geist Mono. Riadi sa tvojím 12- alebo 24-hodinovým nastavením, takže o celej 11:00 odstráni 10:59.</p>
-<p>Pod tým tri riadky s odrážkami, každý s ktorýmkoľvek z pätnástich zdrojov: na začiatok srdcový tep, kroky a počasie, alebo kalórie, vzdialenosť, poschodia, minúty intenzívnej aktivity, Body Battery, stres, tlak, nadmorská výška, najbližší východ alebo západ slnka, upozornenia či batéria. Zdroj s cieľom pridá päťbunkovú štatistiku zo znamienok plus a mínus a jeho odrážka zozelenie, keď je cieľ splnený.</p>
-<p>Pod výzvou s pevným kurzorom sa tvoja Body Battery číta ako kontext, ktorý ti zostáva: alebo batéria, kroky, poschodia, minúty intenzívnej aktivity či stres, alebo nič. Batéria a upozornenia sú hore.</p>
-<p>Päť tém: Grafit, Papier (svetlý editor), Polnoc, Mono a Neón. Na obrazovkách memory-in-pixel je každá téma nakreslená pre 64 farieb. Režim Vždy zapnuté ponechá pridanú minútu a výzvu.</p>
-<p>Podrž riadok a otvorí sa jeho prehľad v hodinkách, zostávajúci kontext pre jeho zdroj, hlavička hunku kalendár. Sekundy tikajú pri výzve, alebo ich vypni. Teploty sa riadia hodinkami, alebo si vyber °C či °F.</p>
+  <p class="lead">Kod ukazuje čas tak, ako vývojár číta zmeny: ako diff. Práve uplynutá minúta je odstránená na červenom riadku a aktuálna pridaná na zelenom, väčšia, v písme Geist Mono.</p>
+<div class="features">
+<section class="feature"><h3>DIFF</h3><ul class="points"><li>Hlavička hunku s dátumom</li><li>Stará minúta odstránená načerveno, nová pridaná nazeleno</li><li>Riadi sa tvojím 12- alebo 24-hodinovým nastavením: o celej 11:00 odstráni 10:59</li><li>Dole výzva s pevným kurzorom</li></ul></section>
+<section class="feature"><h3>ÚDAJE</h3><ul class="points"><li>Tri riadky s odrážkami, každý z pätnástich zdrojov</li><li>Na začiatok srdcový tep, kroky a počasie</li><li>Alebo kalórie, vzdialenosť, poschodia, minúty intenzívnej aktivity, Body Battery, stres, tlak a ďalšie</li><li>Zdroj s cieľom pridá päťbunkovú štatistiku zo znamienok plus a mínus; pri splnenom cieli jeho odrážka zozelenie</li><li>Pod výzvou tvoja Body Battery ako kontext, ktorý ti zostáva</li><li>Alebo batéria, kroky, poschodia, minúty intenzívnej aktivity, stres, alebo nič</li><li>Batéria a upozornenia hore</li></ul></section>
+<section class="feature"><h3>PODĽA SEBA</h3><ul class="points"><li>5 tém: Grafit, Papier (svetlý editor), Polnoc, Mono, Neón</li><li>Sekundy pri výzve, alebo vypnuté</li><li>°C alebo °F, alebo podľa nastavenia hodiniek</li></ul></section>
+<section class="feature"><h3>NA HODINKÁCH</h3><ul class="points"><li>Podrž riadok a otvorí sa jeho prehľad v hodinkách</li><li>Podrž zostávajúci kontext pre prehľad jeho zdroja, hlavičku hunku pre kalendár</li><li>Režim Vždy zapnuté ponechá pridanú minútu a výzvu</li><li>Každá téma nakreslená pre 64 farieb obrazoviek MIP</li></ul></section>
+</div>
 
   <h2>Hodinky</h2>
   <details class="works"><summary>Funguje na 80 hodinkách</summary>

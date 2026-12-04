@@ -32,6 +32,7 @@
 <link rel="alternate" hreflang="x-default" href="https://glean-watch.github.io/apps/stargazing/">
 <link rel="preload" href="/assets/fonts/space-grotesk.ttf" as="font" type="font/ttf" crossorigin>
 <link rel="stylesheet" href="/assets/site.css">
+<script src="/assets/menu.js" defer></script>
 <script src="/assets/gallery.js" defer></script>
 </head>
 <body>
@@ -85,6 +86,7 @@
   </div>
 </section>
 <section class="gallery" aria-roledescription="carousel" aria-label="Obrázky: Stargazing Forecast">
+  <div class="gallery-in">
   <div class="stage">
     <ul class="slides" role="list">
 <li class="slide" id="shot-1" aria-roledescription="slide" aria-label="1 / 5" data-caption="Obrázek 1"><a href="/img/stargazing/01_hero.jpg"><img src="/img/stargazing/01_hero.jpg" width="720" height="720" alt="Stargazing Forecast – widget pro hodinky Garmin (1/5)"></a></li>
@@ -105,15 +107,17 @@
 <li><a class="thumb" href="#shot-4" aria-label="Obrázek 4"><img src="/img/stargazing/04_glance.jpg" width="720" height="720" alt=""></a></li>
 <li><a class="thumb" href="#shot-5" aria-label="Obrázek 5"><img src="/img/stargazing/05_devices.jpg" width="720" height="720" alt=""></a></li>
   </ol>
+  </div>
 </section>
 <section class="face-text">
   <p class="lead">Stargazing Forecast odpovídá na jednu otázku: vyplatí se dnes v noci jít ven, a kdy? Počasí Garmin říká „polojasno“. Pozorovatel potřebuje víc: je tma, překáží Měsíc, je vzduch čistý a klidný, a ve kterých hodinách se to všechno potká?</p>
-<p>Přehled dá verdikt pro tvůj oblíbený druh oblohy: Jdi, Možná nebo Zůstaň doma, a nejlepší okno. Je to verdikt, který aplikace naposledy spočítala, a pokud to bylo před hodinami, řekne kdy: otevření aplikace ho aktualizuje. Otevři aplikaci pro dnešní noc a další dvě noci, každou se třemi verdikty vedle sebe:</p>
-<p>Hluboký vesmír: galaxie, mlhoviny a hvězdná pole. Chce astronomickou tmu, Měsíc pod obzorem nebo tenký, jasnou a průzračnou oblohu. Mléčná dráha: stejné podmínky a galaktické jádro nad obzorem. Planety: čistý a klidný vzduch. Na Měsíci skoro nezáleží, takže i světlá noc může být dobrá.</p>
-<p>Časová osa vede od soumraku po úsvit s mraky, Měsícem a tmavými hodinami a s vyznačeným nejlepším oknem pro každý režim. Stránka detailů přidá východ a západ Měsíce a jeho fázi, teplotu, vítr a jestli je pravděpodobná rosa na tvé optice.</p>
-<p>Obloha se počítá v hodinkách: Slunce, Měsíc a jádro Mléčné dráhy pro místo, kde jsi. Počasí pochází z předpovědního modelu pro tvé místo, stahovaného přes telefon každé tři hodiny, a poslední předpověď se uchovává, takže aplikace po načtení nikdy není prázdná.</p>
-<p>Je opatrná záměrně. „Jdi“ vyžaduje aspoň hodinu dobrých podmínek; když předpověď chybí, je stará nebo neúplná, aplikace to řekne a nehádá. Polární den, polární noc a jádro Mléčné dráhy, které nikdy nevyjde, jsou hlášené tak, jak jsou.</p>
-<p>Na předpověď potřebuje spojení s telefonem. Polohu bere z počasí v hodinkách a když hodinky žádné místo neznají, z jednoho GPS fixu. Žádné reklamy, žádné předplatné. Česky, anglicky, polsky, německy, francouzsky, španělsky, italsky, nizozemsky, portugalsky a slovensky.</p>
+<div class="features">
+<section class="feature"><h3>VERDIKT</h3><ul class="points"><li>Jdi, Možná nebo Zůstaň doma, pro dnešní noc a další dvě noci</li><li>Přehled dá verdikt a nejlepší okno pro tvůj oblíbený druh oblohy</li><li>Pokud byl verdikt spočítán před hodinami, řekne kdy; otevření aplikace ho aktualizuje</li></ul></section>
+<section class="feature"><h3>TŘI DRUHY OBLOHY</h3><ul class="points"><li>Hluboký vesmír: galaxie, mlhoviny a hvězdná pole. Astronomická tma, Měsíc pod obzorem nebo tenký, jasná a průzračná obloha</li><li>Mléčná dráha: stejné podmínky a galaktické jádro nad obzorem</li><li>Planety: čistý a klidný vzduch. Na Měsíci skoro nezáleží, takže i světlá noc může být dobrá</li></ul></section>
+<section class="feature"><h3>NOC PODROBNĚ</h3><ul class="points"><li>Časová osa od soumraku po úsvit s mraky, Měsícem a tmavými hodinami</li><li>Na ní vyznačené nejlepší okno pro každý druh oblohy</li><li>Východ, západ a fáze Měsíce, teplota, vítr a jestli je pravděpodobná rosa na tvé optice</li></ul></section>
+<section class="feature"><h3>OPATRNÁ ZÁMĚRNĚ</h3><ul class="points"><li>„Jdi“ vyžaduje aspoň hodinu dobrých podmínek</li><li>Chybějící, stará nebo neúplná předpověď je nahlášena, nikdy se nehádá</li><li>Polární den, polární noc a jádro Mléčné dráhy, které nikdy nevyjde, jsou hlášené tak, jak jsou</li><li>Slunce, Měsíc a jádro Mléčné dráhy se počítají v hodinkách, pro místo, kde jsi</li></ul></section>
+<section class="feature"><h3>CO POTŘEBUJE</h3><ul class="points"><li>Spojení s telefonem pro předpověď, stahovanou pro tvé místo každé tři hodiny</li><li>Poslední předpověď se uchovává, takže aplikace po načtení nikdy není prázdná</li><li>Polohu z počasí v hodinkách, a když žádné místo neznají, z jednoho GPS fixu</li><li>Žádné reklamy, žádné předplatné. Česky, anglicky, polsky, německy, francouzsky, španělsky, italsky, nizozemsky, portugalsky a slovensky</li></ul></section>
+</div>
 <p>Předpověď: 7Timer!</p>
 
   <h2>Hodinky</h2>

@@ -32,6 +32,7 @@
 <link rel="alternate" hreflang="x-default" href="https://glean-watch.github.io/faces/ruta/">
 <link rel="preload" href="/assets/fonts/space-grotesk.ttf" as="font" type="font/ttf" crossorigin>
 <link rel="stylesheet" href="/assets/site.css">
+<script src="/assets/menu.js" defer></script>
 <script src="/assets/gallery.js" defer></script>
 </head>
 <body>
@@ -85,6 +86,7 @@
   </div>
 </section>
 <section class="gallery" aria-roledescription="carousel" aria-label="Pictures of Ruta">
+  <div class="gallery-in">
   <div class="stage">
     <ul class="slides" role="list">
 <li class="slide" id="shot-1" aria-roledescription="slide" aria-label="1 of 5" data-caption="The face on the watch"><a href="/img/ruta/01_hero.jpg"><img src="/img/ruta/01_hero.jpg" width="720" height="720" alt="Ruta watch face: the face on the watch"></a></li>
@@ -105,14 +107,19 @@
 <li><a class="thumb" href="#shot-4" aria-label="Picture 4: Both kinds of screen and always-on"><img src="/img/ruta/04_devices.jpg" width="720" height="720" alt=""></a></li>
 <li><a class="thumb" href="#shot-5" aria-label="Picture 5: The bar through the day"><img src="/img/ruta/05_detail.jpg" width="720" height="720" alt=""></a></li>
   </ol>
+  </div>
 </section>
 <section class="face-text">
   <p class="lead">Your data in bold colour tiles, one reading a tile, every number as large as its tile allows: readable at arm&#x27;s length.</p>
 <p>Ruta is built to be read at a glance, at arm&#x27;s length. The dial is flat colour tiles divided by thin black lines, and every tile holds one thing in figures as large as the tile allows, set in a tall condensed face.</p>
-<p>At the top, the date and your status. Under it the time has a tile of its own, with the seconds beside it and a bar under it that fills with your steps (or Body Battery, intensity minutes, floors, stress, battery, recovery time or sleep score). Below, three tiles with an icon over a large value (steps, heart rate and Body Battery by default) and two more with an icon beside it (the weather and the next sunrise or sunset). Every tile can show any of twenty sources, VO2 max and sleep score among them, or nothing.</p>
-<p>Make it yours: five themes (Pop, Pastel, Mono, Night with dark tiles and coloured figures, and Sport in black and signal yellow), 12-hour or 24-hour time or as your watch is set, a leading zero, the seconds and the date and status on or off. On memory-in-pixel screens every tile is one of the screen&#x27;s own 64 colours, so nothing is dithered, and the seconds keep running with your wrist down. The always-on mode keeps the time, the date and the bar.</p>
-<p>Touch and hold a tile to open its glance on your watch, the time for the bar&#x27;s, or the date for your calendar. Temperatures follow your watch, or pick °C or °F.</p>
+<div class="features">
+<section class="feature"><h3>THE TILES</h3><ul class="points"><li>The date and your status at the top</li><li>The time on a tile of its own, the seconds beside it</li><li>A bar under the time fills with your steps</li><li>Three tiles with an icon over a large value</li><li>Two more with an icon beside it</li></ul></section>
+<section class="feature"><h3>READINGS</h3><ul class="points"><li>Steps, heart rate and Body Battery by default</li><li>The weather and the next sunrise or sunset below</li><li>Every tile from twenty sources, VO2 max and sleep score among them, or nothing</li><li>The bar can follow Body Battery, intensity minutes, floors, stress, battery, recovery time or sleep score</li></ul></section>
+<section class="feature"><h3>MAKE IT YOURS</h3><ul class="points"><li>5 themes: Pop, Pastel, Mono, Night (dark tiles, coloured figures), Sport (black and signal yellow)</li><li>12 or 24 hours or as your watch is set, a leading zero</li><li>The seconds and the date and status on or off; °C or °F</li></ul></section>
+<section class="feature"><h3>ON YOUR WATCH</h3><ul class="points"><li>Hold a tile to open its glance on your watch</li><li>Hold the time for the bar&#x27;s glance, the date for your calendar</li><li>Always-on keeps the time, the date and the bar</li><li>On MIP screens every tile is one of the screen&#x27;s own 64 colours, never dithered; the seconds keep running</li></ul></section>
+</div>
   <h2>Settings</h2>
+  <details class="all-settings"><summary>See all 9 settings</summary>
   <table class="settings">
 <tr><th scope="row">Theme</th><td>Pop, Pastel, Mono, Night, Sport</td></tr>
 <tr><th scope="row">Bar under the time</th><td>steps, Body Battery, intensity minutes, floors, stress, battery, recovery time, sleep score</td></tr>
@@ -123,7 +130,7 @@
 <tr><th scope="row">Date</th><td>on / off</td></tr>
 <tr><th scope="row">Battery and status</th><td>on / off</td></tr>
 <tr><th scope="row">Temperature</th><td>as the watch, °C, °F</td></tr>
-  </table>
+  </table></details>
   <h2>Watches</h2>
   <details class="works"><summary>Works on 70 watches</summary>
 <div class="watches">

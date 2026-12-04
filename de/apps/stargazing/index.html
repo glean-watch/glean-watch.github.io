@@ -32,6 +32,7 @@
 <link rel="alternate" hreflang="x-default" href="https://glean-watch.github.io/apps/stargazing/">
 <link rel="preload" href="/assets/fonts/space-grotesk.ttf" as="font" type="font/ttf" crossorigin>
 <link rel="stylesheet" href="/assets/site.css">
+<script src="/assets/menu.js" defer></script>
 <script src="/assets/gallery.js" defer></script>
 </head>
 <body>
@@ -85,6 +86,7 @@
   </div>
 </section>
 <section class="gallery" aria-roledescription="carousel" aria-label="Bilder von Stargazing Forecast">
+  <div class="gallery-in">
   <div class="stage">
     <ul class="slides" role="list">
 <li class="slide" id="shot-1" aria-roledescription="slide" aria-label="1 / 5" data-caption="Bild 1"><a href="/img/stargazing/01_hero.jpg"><img src="/img/stargazing/01_hero.jpg" width="720" height="720" alt="Stargazing Forecast – Garmin-Widget (1/5)"></a></li>
@@ -105,15 +107,17 @@
 <li><a class="thumb" href="#shot-4" aria-label="Bild 4"><img src="/img/stargazing/04_glance.jpg" width="720" height="720" alt=""></a></li>
 <li><a class="thumb" href="#shot-5" aria-label="Bild 5"><img src="/img/stargazing/05_devices.jpg" width="720" height="720" alt=""></a></li>
   </ol>
+  </div>
 </section>
 <section class="face-text">
   <p class="lead">Stargazing Forecast beantwortet eine Frage: Lohnt es sich heute Nacht, rauszugehen, und wann? Das Wetter von Garmin sagt „teils bewölkt“. Ein Beobachter braucht mehr: Ist es dunkel, stört der Mond, ist die Luft klar und ruhig, und in welchen Stunden passt das alles zusammen?</p>
-<p>Die Glance zeigt das Urteil für Ihre Lieblingsart von Himmel: Raus, Vielleicht oder Drinnen, und das beste Zeitfenster. Es ist das Urteil, das die App zuletzt berechnet hat, mit der Uhrzeit, wenn das Stunden her ist: Ein Öffnen der App bringt es auf den neuesten Stand. Öffnen Sie die App für heute Nacht und die beiden folgenden Nächte, jede mit drei Urteilen nebeneinander:</p>
-<p>Deep Sky: Galaxien, Nebel und Sternfelder. Braucht astronomische Dunkelheit, einen Mond unter dem Horizont oder schmal, einen klaren und durchsichtigen Himmel. Milchstraße: dieselben Bedingungen, und dazu das Zentrum der Milchstraße über dem Horizont. Planeten: klare und ruhige Luft. Der Mond stört kaum, auch eine helle Nacht kann also gut sein.</p>
-<p>Eine Zeitleiste läuft von der Dämmerung bis zum Morgen mit Wolken, Mond und den dunklen Stunden, das beste Fenster jedes Modus ist darauf markiert. Die Detailseite ergänzt Mondauf- und -untergang und Mondphase, Temperatur, Wind und ob Tau auf der Optik wahrscheinlich ist.</p>
-<p>Der Himmel wird auf der Uhr berechnet: Sonne, Mond und das Zentrum der Milchstraße für Ihren Standort. Das Wetter stammt aus einem Vorhersagemodell für Ihren Ort, alle drei Stunden über das Handy geholt, und die letzte Vorhersage bleibt gespeichert, die App ist also nach dem ersten Laden nie leer.</p>
-<p>Sie ist mit Absicht vorsichtig. Ein „Raus“ braucht mindestens eine Stunde gute Bedingungen; fehlt die Vorhersage, ist sie alt oder unvollständig, sagt die App das und rät nicht. Mitternachtssonne, Polarnacht und ein Zentrum der Milchstraße, das nie aufgeht, werden als das gemeldet, was sie sind.</p>
-<p>Für die Vorhersage ist eine Handy-Verbindung nötig. Ihren Standort liest die App aus dem Wetter der Uhr; kennt die Uhr keinen, bestimmt sie ihn einmal per GPS. Keine Werbung, kein Abo. Auf Englisch, Polnisch, Deutsch, Französisch, Spanisch, Italienisch, Niederländisch, Portugiesisch, Slowakisch und Tschechisch.</p>
+<div class="features">
+<section class="feature"><h3>DAS URTEIL</h3><ul class="points"><li>Raus, Vielleicht oder Drinnen, für heute Nacht und die beiden folgenden Nächte</li><li>Die Glance zeigt das Urteil und das beste Zeitfenster für Ihre Lieblingsart von Himmel</li><li>Mit der Uhrzeit, wenn das Urteil Stunden her ist; ein Öffnen der App bringt es auf den neuesten Stand</li></ul></section>
+<section class="feature"><h3>DREI ARTEN VON HIMMEL</h3><ul class="points"><li>Deep Sky: Galaxien, Nebel und Sternfelder. Astronomische Dunkelheit, ein Mond unter dem Horizont oder schmal, ein klarer und durchsichtiger Himmel</li><li>Milchstraße: dieselben Bedingungen, und dazu das Zentrum der Milchstraße über dem Horizont</li><li>Planeten: klare und ruhige Luft. Der Mond stört kaum, auch eine helle Nacht kann also gut sein</li></ul></section>
+<section class="feature"><h3>DIE NACHT IM DETAIL</h3><ul class="points"><li>Eine Zeitleiste von der Dämmerung bis zum Morgen mit Wolken, Mond und den dunklen Stunden</li><li>Darauf markiert das beste Fenster für jede Art von Himmel</li><li>Mondauf- und -untergang und Mondphase, Temperatur, Wind und ob Tau auf der Optik wahrscheinlich ist</li></ul></section>
+<section class="feature"><h3>MIT ABSICHT VORSICHTIG</h3><ul class="points"><li>Ein „Raus“ braucht mindestens eine Stunde gute Bedingungen</li><li>Eine fehlende, alte oder unvollständige Vorhersage wird gemeldet, nie geraten</li><li>Mitternachtssonne, Polarnacht und ein Zentrum, das nie aufgeht, werden als das gemeldet, was sie sind</li><li>Sonne, Mond und das Zentrum der Milchstraße werden auf der Uhr berechnet, für Ihren Standort</li></ul></section>
+<section class="feature"><h3>WAS SIE BRAUCHT</h3><ul class="points"><li>Eine Handy-Verbindung für die Vorhersage, alle drei Stunden für Ihren Ort geholt</li><li>Die letzte Vorhersage bleibt gespeichert, die App ist also nach dem ersten Laden nie leer</li><li>Ihr Standort aus dem Wetter der Uhr oder, kennt die Uhr keinen, einmal per GPS</li><li>Keine Werbung, kein Abo. Auf Englisch, Polnisch, Deutsch, Französisch, Spanisch, Italienisch, Niederländisch, Portugiesisch, Slowakisch und Tschechisch</li></ul></section>
+</div>
 <p>Forecast: 7Timer!</p>
 
   <h2>Uhren</h2>

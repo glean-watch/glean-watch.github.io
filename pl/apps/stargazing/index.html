@@ -32,6 +32,7 @@
 <link rel="alternate" hreflang="x-default" href="https://glean-watch.github.io/apps/stargazing/">
 <link rel="preload" href="/assets/fonts/space-grotesk.ttf" as="font" type="font/ttf" crossorigin>
 <link rel="stylesheet" href="/assets/site.css">
+<script src="/assets/menu.js" defer></script>
 <script src="/assets/gallery.js" defer></script>
 </head>
 <body>
@@ -85,6 +86,7 @@
   </div>
 </section>
 <section class="gallery" aria-roledescription="carousel" aria-label="Zdjęcia: Stargazing Forecast">
+  <div class="gallery-in">
   <div class="stage">
     <ul class="slides" role="list">
 <li class="slide" id="shot-1" aria-roledescription="slide" aria-label="1 / 5" data-caption="Zdjęcie 1"><a href="/img/stargazing/01_hero.jpg"><img src="/img/stargazing/01_hero.jpg" width="720" height="720" alt="Stargazing Forecast – widżet do zegarka Garmin (1/5)"></a></li>
@@ -105,15 +107,17 @@
 <li><a class="thumb" href="#shot-4" aria-label="Zdjęcie 4"><img src="/img/stargazing/04_glance.jpg" width="720" height="720" alt=""></a></li>
 <li><a class="thumb" href="#shot-5" aria-label="Zdjęcie 5"><img src="/img/stargazing/05_devices.jpg" width="720" height="720" alt=""></a></li>
   </ol>
+  </div>
 </section>
 <section class="face-text">
   <p class="lead">Stargazing Forecast odpowiada na jedno pytanie: czy warto dziś wyjść pod niebo i kiedy? Pogoda Garmina mówi „częściowe zachmurzenie”. Obserwator potrzebuje więcej: czy jest ciemno, czy Księżyc nie przeszkadza, czy powietrze jest czyste i spokojne i w których godzinach wszystko to się zbiega.</p>
-<p>Widok na tarczy pokazuje ocenę dla Twojego ulubionego rodzaju nieba: Warto, Może albo Odpuść, oraz najlepsze okno czasu. To ocena wyliczona przy ostatnim otwarciu aplikacji, z godziną, jeśli minęło kilka godzin: otwarcie aplikacji ją odświeża. Otwórz aplikację, a zobaczysz dzisiejszą noc i dwie następne, każdą z trzema ocenami obok siebie:</p>
-<p>Deep sky: galaktyki, mgławice i pola gwiazd. Potrzebna pełna ciemność, Księżyc pod horyzontem lub cienki, czyste i przejrzyste niebo. Droga Mleczna: te same warunki oraz centrum Galaktyki nad horyzontem. Planety: czyste i spokojne powietrze. Księżyc prawie nie przeszkadza, więc jasna noc też może być dobra.</p>
-<p>Oś czasu biegnie od zmierzchu do świtu z chmurami, Księżycem i godzinami ciemności, a najlepsze okno każdego trybu jest na niej zaznaczone. Strona szczegółów dodaje wschód i zachód Księżyca oraz jego fazę, temperaturę, wiatr i to, czy na optyce prawdopodobna jest rosa.</p>
-<p>Niebo jest liczone na zegarku: Słońce, Księżyc i centrum Drogi Mlecznej dla miejsca, w którym jesteś. Pogoda pochodzi z modelu prognostycznego dla Twojej lokalizacji, pobieranego przez telefon co trzy godziny, a ostatnia prognoza jest zachowana, więc aplikacja po pierwszym wczytaniu nigdy nie jest pusta.</p>
-<p>Jest ostrożna z założenia. „Warto” wymaga co najmniej godziny dobrych warunków; gdy prognozy brakuje, jest stara lub niepełna, aplikacja mówi o tym i nie zgaduje. Słońce o północy, noc polarna i centrum Drogi Mlecznej, które nie wschodzi, są podane jako to, czym są.</p>
-<p>Do prognozy potrzebne jest połączenie z telefonem. Lokalizację bierze z pogody na zegarku, a gdy zegarek jej nie zna, raz ustala ją przez GPS. Bez reklam, bez subskrypcji. Po polsku, angielsku, niemiecku, francusku, hiszpańsku, włosku, niderlandzku, portugalsku, słowacku i czesku.</p>
+<div class="features">
+<section class="feature"><h3>OCENA</h3><ul class="points"><li>Warto, Może albo Odpuść, na dzisiejszą noc i dwie następne</li><li>Widok na tarczy pokazuje ocenę i najlepsze okno czasu dla Twojego ulubionego rodzaju nieba</li><li>Podaje godzinę, jeśli ocena ma już kilka godzin; otwarcie aplikacji ją odświeża</li></ul></section>
+<section class="feature"><h3>TRZY RODZAJE NIEBA</h3><ul class="points"><li>Deep sky: galaktyki, mgławice i pola gwiazd. Pełna ciemność, Księżyc pod horyzontem lub cienki, czyste i przejrzyste niebo</li><li>Droga Mleczna: te same warunki oraz centrum Galaktyki nad horyzontem</li><li>Planety: czyste i spokojne powietrze. Księżyc prawie nie przeszkadza, więc jasna noc też może być dobra</li></ul></section>
+<section class="feature"><h3>NOC W SZCZEGÓŁACH</h3><ul class="points"><li>Oś czasu od zmierzchu do świtu z chmurami, Księżycem i godzinami ciemności</li><li>Zaznaczone na niej najlepsze okno dla każdego rodzaju nieba</li><li>Wschód, zachód i faza Księżyca, temperatura, wiatr i to, czy na optyce prawdopodobna jest rosa</li></ul></section>
+<section class="feature"><h3>OSTROŻNA Z ZAŁOŻENIA</h3><ul class="points"><li>„Warto” wymaga co najmniej godziny dobrych warunków</li><li>Gdy prognozy brakuje, jest stara lub niepełna, aplikacja mówi o tym i nie zgaduje</li><li>Słońce o północy, noc polarna i centrum Drogi Mlecznej, które nie wschodzi, są podane jako to, czym są</li><li>Słońce, Księżyc i centrum Drogi Mlecznej liczone na zegarku, dla miejsca, w którym jesteś</li></ul></section>
+<section class="feature"><h3>CZEGO POTRZEBUJE</h3><ul class="points"><li>Połączenia z telefonem do prognozy, pobieranej dla Twojej lokalizacji co trzy godziny</li><li>Ostatnia prognoza jest zachowana, więc aplikacja po pierwszym wczytaniu nigdy nie jest pusta</li><li>Lokalizacja z pogody na zegarku, a gdy zegarek jej nie zna, z jednego pomiaru GPS</li><li>Bez reklam, bez subskrypcji. Po polsku, angielsku, niemiecku, francusku, hiszpańsku, włosku, niderlandzku, portugalsku, słowacku i czesku</li></ul></section>
+</div>
 <p>Forecast: 7Timer!</p>
 
   <h2>Zegarki</h2>

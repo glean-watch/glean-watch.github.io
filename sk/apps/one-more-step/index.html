@@ -32,6 +32,7 @@
 <link rel="alternate" hreflang="x-default" href="https://glean-watch.github.io/apps/one-more-step/">
 <link rel="preload" href="/assets/fonts/space-grotesk.ttf" as="font" type="font/ttf" crossorigin>
 <link rel="stylesheet" href="/assets/site.css">
+<script src="/assets/menu.js" defer></script>
 <script src="/assets/gallery.js" defer></script>
 </head>
 <body>
@@ -85,6 +86,7 @@
   </div>
 </section>
 <section class="gallery" aria-roledescription="carousel" aria-label="Obrázky: One More Step">
+  <div class="gallery-in">
   <div class="stage">
     <ul class="slides" role="list">
 <li class="slide" id="shot-1" aria-roledescription="slide" aria-label="1 / 5" data-caption="Obrázok 1"><a href="/img/one-more-step/01_hero.jpg"><img src="/img/one-more-step/01_hero.jpg" width="720" height="720" alt="One More Step – widget pre hodinky Garmin (1/5)"></a></li>
@@ -105,15 +107,16 @@
 <li><a class="thumb" href="#shot-4" aria-label="Obrázok 4"><img src="/img/one-more-step/04_devices.jpg" width="720" height="720" alt=""></a></li>
 <li><a class="thumb" href="#shot-5" aria-label="Obrázok 5"><img src="/img/one-more-step/05_glance.jpg" width="720" height="720" alt=""></a></li>
   </ol>
+  </div>
 </section>
 <section class="face-text">
   <p class="lead">One More Step pripočítava vzdialenosť, ktorú tvoje hodinky každý deň zmerajú, k ceste okolo rovníka: 40 075 km (24 901 mi). Cesta začne, keď aplikáciu prvýkrát otvoríš. Keď je kolo hotové, začne ďalšie; nič sa nikdy nevynuluje.</p>
-<p>Prehľad ukazuje tvoje kolo a koľko z neho máš za sebou. Aplikácia ukazuje zostávajúcu vzdialenosť ako kruh po okraji obrazovky a mesiac, v ktorom pri doterajšom tempe obídeš svet. V detailoch je tvoj súčet, kolá, priemerný deň, dátum začiatku a koľko zostáva do ďalšieho cieľa.</p>
-<p>Na ceste čaká 33 slávnych dĺžok, od mosta Golden Gate (2,7 km) v prvý deň cez Suezský prieplav, Svätojakubskú cestu, Níl a celý Veľký čínsky múr až po Vernových dvadsaťtisíc míľ: dvakrát okolo sveta. Keď tvoj súčet niektorú dosiahne, aplikácia sa otvorí kartou, ktorá to oznámi: „Prešiel si Suezský prieplav, 193 km“. Z detailov potiahni nahor alebo stlač dolu pre celý zoznam: čo máš za sebou, čo je ďalej a ako ďaleko, a čo ťa ešte čaká.</p>
-<p>Počíta dennú vzdialenosť, ktorú hodinky už vypočítavajú z tvojich krokov. Zaznamenané prechádzky a behy sú jej súčasťou, takže nič sa nepočíta dvakrát, a počíta sa len to, čo prejdeš od prvého otvorenia. Cieľ potrebuje najprv jeden celý deň; dovtedy ukazuje „Cieľ: počítam“ a koľko hodín zostáva. Vzdialenosť je v km alebo mi, podľa nastavenia hodiniek.</p>
-<p>Hodinky uchovávajú 7 dní histórie a aplikácia ju číta každých 6 hodín. Ak to nemôže urobiť viac ako 7 dní (hodinky vypnuté), tie dni sa stratia; nič sa za ne neodhaduje. Počítajú sa len kroky: bicykel a plávanie nie. Odstránenie aplikácie vymaže cestu; aplikácie v hodinkách nemajú zálohu. Všetko zostáva v hodinkách: žiadny účet, žiadna aplikácia v telefóne, nič sa nikam neposiela.</p>
-<p>Jedno kolo pri 7 km denne je asi 15 rokov. Kruh je ďaleký výhľad, ciele týždne a mesiace medzi tým a dnešná prechádzka ten blízky.</p>
-<p>Po slovensky, anglicky, poľsky, nemecky, francúzsky, španielsky, taliansky, holandsky, portugalsky a česky.</p>
+<div class="features">
+<section class="feature"><h3>CESTA</h3><ul class="points"><li>Prehľad: tvoje kolo a koľko z neho máš za sebou</li><li>Aplikácia: zostávajúca vzdialenosť ako kruh po okraji obrazovky</li><li>Mesiac, v ktorom pri doterajšom tempe obídeš svet</li><li>Detaily: tvoj súčet, kolá, priemerný deň, dátum začiatku a koľko zostáva do ďalšieho cieľa</li><li>Jedno kolo pri 7 km denne je asi 15 rokov: kruh je ďaleký výhľad, dnešná prechádzka ten blízky</li></ul></section>
+<section class="feature"><h3>33 SLÁVNYCH DĹŽOK</h3><ul class="points"><li>Od mosta Golden Gate (2,7 km) v prvý deň</li><li>Cez Suezský prieplav, Svätojakubskú cestu, Níl a celý Veľký čínsky múr</li><li>Až po Vernových dvadsaťtisíc míľ: dvakrát okolo sveta</li><li>Keď niektorú dosiahneš, aplikácia sa otvorí kartou: „Prešiel si Suezský prieplav, 193 km“</li><li>Z detailov potiahni nahor alebo stlač dolu pre zoznam: čo máš za sebou, čo je ďalej a ako ďaleko, čo ťa ešte čaká</li></ul></section>
+<section class="feature"><h3>AKO POČÍTA</h3><ul class="points"><li>Dennú vzdialenosť, ktorú hodinky už vypočítavajú z tvojich krokov</li><li>Zaznamenané prechádzky a behy sú jej súčasťou, takže nič sa nepočíta dvakrát</li><li>Počíta sa len to, čo prejdeš od prvého otvorenia</li><li>Cieľ potrebuje najprv jeden celý deň; dovtedy „Cieľ: počítam“ a koľko hodín zostáva</li><li>Vzdialenosť v km alebo mi, podľa nastavenia hodiniek</li></ul></section>
+<section class="feature"><h3>DOBRÉ VEDIEŤ</h3><ul class="points"><li>Hodinky uchovávajú 7 dní histórie; aplikácia ju číta každých 6 hodín</li><li>Ak sú vypnuté viac ako 7 dní, tie dni sa stratia; nič sa za ne neodhaduje</li><li>Počítajú sa len kroky: bicykel a plávanie nie</li><li>Odstránenie aplikácie vymaže cestu; aplikácie v hodinkách nemajú zálohu</li><li>Všetko zostáva v hodinkách: žiadny účet, žiadna aplikácia v telefóne, nič sa nikam neposiela</li><li>Po slovensky, anglicky, poľsky, nemecky, francúzsky, španielsky, taliansky, holandsky, portugalsky a česky</li></ul></section>
+</div>
 
   <h2>Hodinky</h2>
   <details class="works"><summary>Funguje na 97 hodinkách</summary>

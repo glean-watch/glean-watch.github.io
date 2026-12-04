@@ -4,18 +4,18 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Logg – Výpis údajov v termináli · ciferník pre hodinky Garmin · Glean</title>
-<meta name="description" content="Logg premení tvoje hodinky na terminál. Sedem riadkov ide dolu jedným stĺpcom, každý s trojpísmenovým kľúčom, hodnotou a niečím na čítanie: pruh z desiatich…">
+<meta name="description" content="Logg premení tvoje hodinky na terminál. Sedem riadkov ide dolu jedným stĺpcom, každý s trojpísmenovým kľúčom, hodnotou a niečím na čítanie.">
 <link rel="canonical" href="https://glean-watch.github.io/sk/faces/logg/">
 <link rel="icon" href="/favicon.ico">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Glean">
 <meta property="og:title" content="Logg – Výpis údajov v termináli · ciferník pre hodinky Garmin · Glean">
-<meta property="og:description" content="Logg premení tvoje hodinky na terminál. Sedem riadkov ide dolu jedným stĺpcom, každý s trojpísmenovým kľúčom, hodnotou a niečím na čítanie: pruh z desiatich…">
+<meta property="og:description" content="Logg premení tvoje hodinky na terminál. Sedem riadkov ide dolu jedným stĺpcom, každý s trojpísmenovým kľúčom, hodnotou a niečím na čítanie.">
 <meta property="og:url" content="https://glean-watch.github.io/sk/faces/logg/">
 <meta property="og:image" content="https://glean-watch.github.io/img/logg/hero_1440x720.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@id":"https://glean-watch.github.io/sk/faces/logg/#app","@type":"SoftwareApplication","alternateName":"Logg – Výpis údajov v termináli","applicationCategory":"LifestyleApplication","applicationSubCategory":"Geek","description":"Logg premení tvoje hodinky na terminál. Sedem riadkov ide dolu jedným stĺpcom, každý s trojpísmenovým kľúčom, hodnotou a niečím na čítanie: pruh z desiatich…","image":["https://glean-watch.github.io/img/logg/01_hero.jpg","https://glean-watch.github.io/img/logg/02_features.jpg","https://glean-watch.github.io/img/logg/03_themes.jpg","https://glean-watch.github.io/img/logg/04_devices.jpg","https://glean-watch.github.io/img/logg/05_detail.jpg"],"inLanguage":"sk","installUrl":"https://apps.garmin.com/apps/c0c43af0-07d5-4b50-827f-407231656cde","name":"Logg","operatingSystem":"Garmin Connect IQ","publisher":{"@id":"https://glean-watch.github.io/#org","@type":"Organization","name":"Glean","url":"https://glean-watch.github.io/"},"url":"https://glean-watch.github.io/sk/faces/logg/"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":"https://glean-watch.github.io/sk/","name":"Ciferníky","position":1},{"@type":"ListItem","item":"https://glean-watch.github.io/sk/faces/logg/","name":"Logg","position":2}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@id":"https://glean-watch.github.io/sk/faces/logg/#app","@type":"SoftwareApplication","alternateName":"Logg – Výpis údajov v termináli","applicationCategory":"LifestyleApplication","applicationSubCategory":"Geek","description":"Logg premení tvoje hodinky na terminál. Sedem riadkov ide dolu jedným stĺpcom, každý s trojpísmenovým kľúčom, hodnotou a niečím na čítanie.","image":["https://glean-watch.github.io/img/logg/01_hero.jpg","https://glean-watch.github.io/img/logg/02_features.jpg","https://glean-watch.github.io/img/logg/03_themes.jpg","https://glean-watch.github.io/img/logg/04_devices.jpg","https://glean-watch.github.io/img/logg/05_detail.jpg"],"inLanguage":"sk","installUrl":"https://apps.garmin.com/apps/c0c43af0-07d5-4b50-827f-407231656cde","name":"Logg","operatingSystem":"Garmin Connect IQ","publisher":{"@id":"https://glean-watch.github.io/#org","@type":"Organization","name":"Glean","url":"https://glean-watch.github.io/"},"url":"https://glean-watch.github.io/sk/faces/logg/"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":"https://glean-watch.github.io/sk/","name":"Ciferníky","position":1},{"@type":"ListItem","item":"https://glean-watch.github.io/sk/faces/logg/","name":"Logg","position":2}]}]}</script>
 <link rel="alternate" hreflang="en" href="https://glean-watch.github.io/faces/logg/">
 <link rel="alternate" hreflang="pl" href="https://glean-watch.github.io/pl/faces/logg/">
 <link rel="alternate" hreflang="de" href="https://glean-watch.github.io/de/faces/logg/">
@@ -32,6 +32,7 @@
 <link rel="alternate" hreflang="x-default" href="https://glean-watch.github.io/faces/logg/">
 <link rel="preload" href="/assets/fonts/space-grotesk.ttf" as="font" type="font/ttf" crossorigin>
 <link rel="stylesheet" href="/assets/site.css">
+<script src="/assets/menu.js" defer></script>
 <script src="/assets/gallery.js" defer></script>
 </head>
 <body>
@@ -85,6 +86,7 @@
   </div>
 </section>
 <section class="gallery" aria-roledescription="carousel" aria-label="Obrázky: Logg">
+  <div class="gallery-in">
   <div class="stage">
     <ul class="slides" role="list">
 <li class="slide" id="shot-1" aria-roledescription="slide" aria-label="1 / 5" data-caption="Obrázok 1"><a href="/img/logg/01_hero.jpg"><img src="/img/logg/01_hero.jpg" width="720" height="720" alt="Logg – ciferník pre hodinky Garmin (1/5)"></a></li>
@@ -105,13 +107,16 @@
 <li><a class="thumb" href="#shot-4" aria-label="Obrázok 4"><img src="/img/logg/04_devices.jpg" width="720" height="720" alt=""></a></li>
 <li><a class="thumb" href="#shot-5" aria-label="Obrázok 5"><img src="/img/logg/05_detail.jpg" width="720" height="720" alt=""></a></li>
   </ol>
+  </div>
 </section>
 <section class="face-text">
-  <p class="lead">Logg premení tvoje hodinky na terminál. Sedem riadkov ide dolu jedným stĺpcom, každý s trojpísmenovým kľúčom, hodnotou a niečím na čítanie: pruh z desiatich buniek pre všetko, čo má cieľ, ktorý sa postupne plní, alebo posledné dve hodiny ako minigraf pre srdcový tep, barometrický tlak a nadmorskú výšku.</p>
-<p>Každý riadok môže ukazovať ktorýkoľvek z pätnástich zdrojov: srdcový tep, kroky, Body Battery, stres, tlak, nadmorskú výšku, počasie, kalórie, vzdialenosť, poschodia, minúty intenzívnej aktivity, najbližší východ alebo západ slnka, upozornenia alebo batériu, alebo vôbec nič. Nižšie riadky majú menej buniek, takže nič nevybehne z okrúhlej obrazovky.</p>
-<p>Nad nimi čas v písme JetBrains Mono, deň v jazyku tvojich hodiniek s dátumom podľa ISO 8601 a batéria a upozornenia. Pod nimi výzva a pevný blokový kurzor; nebliká, pretože blikanie by hodinky budilo každú sekundu.</p>
-<p>Päť tém: Fosfor, Jantár, Ľad, Papier a Plazma. Na obrazovkách memory-in- pixel je každá téma nakreslená pre 64 farieb. Režim Vždy zapnuté ponechá čas a výzvu.</p>
-<p>Podrž riadok a otvorí sa prehľad hodiniek pre jeho údaj, dátum otvorí kalendár. Sekundy sú malé vedľa času, alebo ich vypni. Teploty sa riadia hodinkami, alebo si vyber °C či °F.</p>
+  <p class="lead">Logg premení tvoje hodinky na terminál. Sedem riadkov ide dolu jedným stĺpcom, každý s trojpísmenovým kľúčom, hodnotou a niečím na čítanie.</p>
+<div class="features">
+<section class="feature"><h3>TERMINÁL</h3><ul class="points"><li>Pruh z desiatich buniek pre všetko, čo má cieľ, ktorý sa postupne plní</li><li>Alebo posledné dve hodiny ako minigraf pre srdcový tep, tlak a nadmorskú výšku</li><li>Nižšie riadky majú menej buniek, takže nič nevybehne z okrúhlej obrazovky</li><li>Čas v písme JetBrains Mono, dátum podľa ISO 8601</li><li>Dole výzva a pevný blokový kurzor; nebliká, takže hodinky nikdy nebudí</li></ul></section>
+<section class="feature"><h3>ÚDAJE</h3><ul class="points"><li>Každý riadok z pätnástich zdrojov, alebo vôbec nič</li><li>Srdcový tep, kroky, Body Battery, stres, tlak, nadmorská výška, počasie, kalórie</li><li>Vzdialenosť, poschodia, minúty intenzívnej aktivity, najbližší východ alebo západ slnka, upozornenia, batéria</li><li>Deň v jazyku tvojich hodiniek, s batériou a upozorneniami</li></ul></section>
+<section class="feature"><h3>PODĽA SEBA</h3><ul class="points"><li>5 tém: Fosfor, Jantár, Ľad, Papier, Plazma</li><li>Malé sekundy vedľa času, alebo vypnuté</li><li>°C alebo °F, alebo podľa nastavenia hodiniek</li></ul></section>
+<section class="feature"><h3>NA HODINKÁCH</h3><ul class="points"><li>Podrž riadok a otvorí sa prehľad hodiniek pre jeho údaj</li><li>Podrž dátum a otvorí sa kalendár</li><li>Režim Vždy zapnuté ponechá čas a výzvu</li><li>Každá téma nakreslená pre 64 farieb obrazoviek MIP</li></ul></section>
+</div>
 
   <h2>Hodinky</h2>
   <details class="works"><summary>Funguje na 80 hodinkách</summary>

@@ -4,18 +4,18 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Mätare – Chronograf palubní desky · ciferník pro hodinky Garmin · Glean</title>
-<meta name="description" content="Mätare je analogový ciferník postavený jako palubní deska. Tři ukazatele jsou na deváté, třetí a šesté, každý s vlastní stupnicí, vyplněným obloukem, ručkou…">
+<meta name="description" content="Mätare je analogový ciferník postavený jako palubní deska: tři ukazatele na deváté, třetí a šesté, čtyři údaje v rozích a ručky, které jim nepřekážejí.">
 <link rel="canonical" href="https://glean-watch.github.io/cs/faces/matare/">
 <link rel="icon" href="/favicon.ico">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Glean">
 <meta property="og:title" content="Mätare – Chronograf palubní desky · ciferník pro hodinky Garmin · Glean">
-<meta property="og:description" content="Mätare je analogový ciferník postavený jako palubní deska. Tři ukazatele jsou na deváté, třetí a šesté, každý s vlastní stupnicí, vyplněným obloukem, ručkou…">
+<meta property="og:description" content="Mätare je analogový ciferník postavený jako palubní deska: tři ukazatele na deváté, třetí a šesté, čtyři údaje v rozích a ručky, které jim nepřekážejí.">
 <meta property="og:url" content="https://glean-watch.github.io/cs/faces/matare/">
 <meta property="og:image" content="https://glean-watch.github.io/img/matare/hero_1440x720.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@id":"https://glean-watch.github.io/cs/faces/matare/#app","@type":"SoftwareApplication","alternateName":"Mätare – Chronograf palubní desky","applicationCategory":"LifestyleApplication","applicationSubCategory":"Analogové","description":"Mätare je analogový ciferník postavený jako palubní deska. Tři ukazatele jsou na deváté, třetí a šesté, každý s vlastní stupnicí, vyplněným obloukem, ručkou…","image":["https://glean-watch.github.io/img/matare/01_hero.jpg","https://glean-watch.github.io/img/matare/02_features.jpg","https://glean-watch.github.io/img/matare/03_themes.jpg","https://glean-watch.github.io/img/matare/04_devices.jpg","https://glean-watch.github.io/img/matare/05_detail.jpg"],"inLanguage":"cs","installUrl":"https://apps.garmin.com/apps/d9583458-4f8a-470d-9c4b-37afa7f42f6a","name":"Mätare","operatingSystem":"Garmin Connect IQ","publisher":{"@id":"https://glean-watch.github.io/#org","@type":"Organization","name":"Glean","url":"https://glean-watch.github.io/"},"url":"https://glean-watch.github.io/cs/faces/matare/"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":"https://glean-watch.github.io/cs/","name":"Ciferníky","position":1},{"@type":"ListItem","item":"https://glean-watch.github.io/cs/faces/matare/","name":"Mätare","position":2}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@id":"https://glean-watch.github.io/cs/faces/matare/#app","@type":"SoftwareApplication","alternateName":"Mätare – Chronograf palubní desky","applicationCategory":"LifestyleApplication","applicationSubCategory":"Analogové","description":"Mätare je analogový ciferník postavený jako palubní deska: tři ukazatele na deváté, třetí a šesté, čtyři údaje v rozích a ručky, které jim nepřekážejí.","image":["https://glean-watch.github.io/img/matare/01_hero.jpg","https://glean-watch.github.io/img/matare/02_features.jpg","https://glean-watch.github.io/img/matare/03_themes.jpg","https://glean-watch.github.io/img/matare/04_devices.jpg","https://glean-watch.github.io/img/matare/05_detail.jpg"],"inLanguage":"cs","installUrl":"https://apps.garmin.com/apps/d9583458-4f8a-470d-9c4b-37afa7f42f6a","name":"Mätare","operatingSystem":"Garmin Connect IQ","publisher":{"@id":"https://glean-watch.github.io/#org","@type":"Organization","name":"Glean","url":"https://glean-watch.github.io/"},"url":"https://glean-watch.github.io/cs/faces/matare/"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":"https://glean-watch.github.io/cs/","name":"Ciferníky","position":1},{"@type":"ListItem","item":"https://glean-watch.github.io/cs/faces/matare/","name":"Mätare","position":2}]}]}</script>
 <link rel="alternate" hreflang="en" href="https://glean-watch.github.io/faces/matare/">
 <link rel="alternate" hreflang="pl" href="https://glean-watch.github.io/pl/faces/matare/">
 <link rel="alternate" hreflang="de" href="https://glean-watch.github.io/de/faces/matare/">
@@ -32,6 +32,7 @@
 <link rel="alternate" hreflang="x-default" href="https://glean-watch.github.io/faces/matare/">
 <link rel="preload" href="/assets/fonts/space-grotesk.ttf" as="font" type="font/ttf" crossorigin>
 <link rel="stylesheet" href="/assets/site.css">
+<script src="/assets/menu.js" defer></script>
 <script src="/assets/gallery.js" defer></script>
 </head>
 <body>
@@ -85,6 +86,7 @@
   </div>
 </section>
 <section class="gallery" aria-roledescription="carousel" aria-label="Obrázky: Mätare">
+  <div class="gallery-in">
   <div class="stage">
     <ul class="slides" role="list">
 <li class="slide" id="shot-1" aria-roledescription="slide" aria-label="1 / 5" data-caption="Obrázek 1"><a href="/img/matare/01_hero.jpg"><img src="/img/matare/01_hero.jpg" width="720" height="720" alt="Mätare – ciferník pro hodinky Garmin (1/5)"></a></li>
@@ -105,13 +107,17 @@
 <li><a class="thumb" href="#shot-4" aria-label="Obrázek 4"><img src="/img/matare/04_devices.jpg" width="720" height="720" alt=""></a></li>
 <li><a class="thumb" href="#shot-5" aria-label="Obrázek 5"><img src="/img/matare/05_detail.jpg" width="720" height="720" alt=""></a></li>
   </ol>
+  </div>
 </section>
 <section class="face-text">
-  <p class="lead">Mätare je analogový ciferník postavený jako palubní deska. Tři ukazatele jsou na deváté, třetí a šesté, každý s vlastní stupnicí, vyplněným obloukem, ručkou, ikonou a hodnotou: výchozí Body Battery, kroky a minuty intenzivní aktivity, nebo stres, skóre spánku, doba zotavení, baterie a patra. Ručka jde od prázdna po cíl nebo plnou stupnici, takže ukazatel vždy něco znamená.</p>
-<p>V rozích jsou čtyři údaje, ikona nad hodnotou, z dvaceti zdrojů: výchozí srdeční tep, počasí, kalorie a nejbližší východ nebo západ slunce, nebo Body Battery, stres, dnešní maximum a minimum, dýchání, pulzní oxymetr, doba zotavení, VO2 max, skóre spánku, kroky, vzdálenost, nadmořská výška, tlak, oznámení a další. Na dvanácté baterie a upozornění a den a datum v okénku, v jazyce tvých hodinek. VO2 max a skóre spánku se zobrazí na hodinkách, které je měří.</p>
-<p>Podrž ukazatel nebo údaj a otevře se jeho přehled v hodinkách: Body Battery, stres, srdeční tep, kroky, počasí a další. Podrž datum pro kalendář. Na dotykových hodinkách s aktuálním firmwarem.</p>
-<p>Hodinová a minutová ručka mají obrys v barvě ciferníku, aby se daly dobře číst nad ukazatelem. Zapni adaptivní ručky a ručka se změní v obrys všude, kde přechází přes ukazatel nebo údaj, takže ručku i číslo pod ní je vidět. Ručky jsou v barvě motivu, jeho zvýraznění nebo luminiscenční, s výrazným obrysem pro větší kontrast, a sekundová ručka může skákat nebo plynule běžet. Po okraji vede minutová stupnice. Každá číslice je v písmu Saira.</p>
-<p>Pět motivů: Karbon, Ocel, Námořnická modrá, Závodní a Arktida, bílý ciferník. Na displejích memory-in-pixel je každý motiv nakreslený pro 64 barev. Režim Vždy zapnuto ponechá ručky v obrysu, hodinové značky a datum.</p>
+  <p class="lead">Mätare je analogový ciferník postavený jako palubní deska: tři ukazatele na deváté, třetí a šesté, čtyři údaje v rozích a ručky, které jim nepřekážejí.</p>
+<div class="features">
+<section class="feature"><h3>UKAZATELE</h3><ul class="points"><li>Každý s vlastní stupnicí, vyplněným obloukem, ručkou, ikonou a hodnotou</li><li>Na začátek Body Battery, kroky a minuty intenzivní aktivity</li><li>Nebo stres, skóre spánku, doba zotavení, baterie a patra</li><li>Ručka jde od prázdna po cíl nebo plnou stupnici, takže ukazatel vždy něco znamená</li></ul></section>
+<section class="feature"><h3>ÚDAJE</h3><ul class="points"><li>Čtyři v rozích, ikona nad hodnotou, z dvaceti zdrojů</li><li>Na začátek srdeční tep, počasí, kalorie a nejbližší východ nebo západ slunce</li><li>Nebo Body Battery, stres, maximum a minimum, dýchání, pulzní oxymetr, doba zotavení, VO2 max, skóre spánku a další</li><li>Baterie, upozornění a den a datum v okénku na dvanácté, v jazyce tvých hodinek</li><li>VO2 max a skóre spánku na hodinkách, které je měří</li></ul></section>
+<section class="feature"><h3>RUČKY</h3><ul class="points"><li>S obrysem v barvě ciferníku, aby se daly dobře číst nad ukazatelem</li><li>Adaptivní ručky se změní v obrys všude, kde přecházejí přes ukazatel nebo údaj</li><li>V barvě motivu, jeho zvýraznění nebo luminiscenční, s výrazným obrysem pro větší kontrast</li><li>Sekundová ručka skáče nebo plynule běží; po okraji minutová stupnice</li><li>Každá číslice v písmu Saira</li></ul></section>
+<section class="feature"><h3>PODLE SEBE</h3><ul class="points"><li>5 motivů: Karbon, Ocel, Námořnická modrá, Závodní, Arktida (bílý ciferník)</li></ul></section>
+<section class="feature"><h3>NA HODINKÁCH</h3><ul class="points"><li>Podrž ukazatel nebo údaj a otevře se jeho přehled v hodinkách</li><li>Podrž datum pro kalendář; na dotykových hodinkách s aktuálním firmwarem</li><li>Režim Vždy zapnuto ponechá ručky v obrysu, hodinové značky a datum</li><li>Každý motiv nakreslený pro 64 barev displejů MIP</li></ul></section>
+</div>
 
   <h2>Hodinky</h2>
   <details class="works"><summary>Funguje na 70 hodinkách</summary>

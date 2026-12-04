@@ -4,18 +4,18 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Kod – Minuta jako diff · tarcza do zegarka Garmin · Glean</title>
-<meta name="description" content="Kod pokazuje czas tak, jak programista czyta zmiany: jako diff. Pod nagłówkiem fragmentu z datą minuta, która właśnie minęła, jest usunięta na czerwonym…">
+<meta name="description" content="Kod pokazuje czas tak, jak programista czyta zmiany: jako diff. Minuta, która właśnie minęła, jest usunięta na czerwonym wierszu, a bieżąca dodana na…">
 <link rel="canonical" href="https://glean-watch.github.io/pl/faces/kod/">
 <link rel="icon" href="/favicon.ico">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Glean">
 <meta property="og:title" content="Kod – Minuta jako diff · tarcza do zegarka Garmin · Glean">
-<meta property="og:description" content="Kod pokazuje czas tak, jak programista czyta zmiany: jako diff. Pod nagłówkiem fragmentu z datą minuta, która właśnie minęła, jest usunięta na czerwonym…">
+<meta property="og:description" content="Kod pokazuje czas tak, jak programista czyta zmiany: jako diff. Minuta, która właśnie minęła, jest usunięta na czerwonym wierszu, a bieżąca dodana na…">
 <meta property="og:url" content="https://glean-watch.github.io/pl/faces/kod/">
 <meta property="og:image" content="https://glean-watch.github.io/img/kod/hero_1440x720.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@id":"https://glean-watch.github.io/pl/faces/kod/#app","@type":"SoftwareApplication","alternateName":"Kod – Minuta jako diff","applicationCategory":"LifestyleApplication","applicationSubCategory":"Dla geeków","description":"Kod pokazuje czas tak, jak programista czyta zmiany: jako diff. Pod nagłówkiem fragmentu z datą minuta, która właśnie minęła, jest usunięta na czerwonym…","image":["https://glean-watch.github.io/img/kod/01_hero.jpg","https://glean-watch.github.io/img/kod/02_features.jpg","https://glean-watch.github.io/img/kod/03_themes.jpg","https://glean-watch.github.io/img/kod/04_devices.jpg","https://glean-watch.github.io/img/kod/05_detail.jpg"],"inLanguage":"pl","installUrl":"https://apps.garmin.com/apps/ff805e75-ee0c-4f13-8e74-e4d84e8a52cf","name":"Kod","operatingSystem":"Garmin Connect IQ","publisher":{"@id":"https://glean-watch.github.io/#org","@type":"Organization","name":"Glean","url":"https://glean-watch.github.io/"},"url":"https://glean-watch.github.io/pl/faces/kod/"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":"https://glean-watch.github.io/pl/","name":"Tarcze","position":1},{"@type":"ListItem","item":"https://glean-watch.github.io/pl/faces/kod/","name":"Kod","position":2}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@id":"https://glean-watch.github.io/pl/faces/kod/#app","@type":"SoftwareApplication","alternateName":"Kod – Minuta jako diff","applicationCategory":"LifestyleApplication","applicationSubCategory":"Dla geeków","description":"Kod pokazuje czas tak, jak programista czyta zmiany: jako diff. Minuta, która właśnie minęła, jest usunięta na czerwonym wierszu, a bieżąca dodana na…","image":["https://glean-watch.github.io/img/kod/01_hero.jpg","https://glean-watch.github.io/img/kod/02_features.jpg","https://glean-watch.github.io/img/kod/03_themes.jpg","https://glean-watch.github.io/img/kod/04_devices.jpg","https://glean-watch.github.io/img/kod/05_detail.jpg"],"inLanguage":"pl","installUrl":"https://apps.garmin.com/apps/ff805e75-ee0c-4f13-8e74-e4d84e8a52cf","name":"Kod","operatingSystem":"Garmin Connect IQ","publisher":{"@id":"https://glean-watch.github.io/#org","@type":"Organization","name":"Glean","url":"https://glean-watch.github.io/"},"url":"https://glean-watch.github.io/pl/faces/kod/"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":"https://glean-watch.github.io/pl/","name":"Tarcze","position":1},{"@type":"ListItem","item":"https://glean-watch.github.io/pl/faces/kod/","name":"Kod","position":2}]}]}</script>
 <link rel="alternate" hreflang="en" href="https://glean-watch.github.io/faces/kod/">
 <link rel="alternate" hreflang="pl" href="https://glean-watch.github.io/pl/faces/kod/">
 <link rel="alternate" hreflang="de" href="https://glean-watch.github.io/de/faces/kod/">
@@ -32,6 +32,7 @@
 <link rel="alternate" hreflang="x-default" href="https://glean-watch.github.io/faces/kod/">
 <link rel="preload" href="/assets/fonts/space-grotesk.ttf" as="font" type="font/ttf" crossorigin>
 <link rel="stylesheet" href="/assets/site.css">
+<script src="/assets/menu.js" defer></script>
 <script src="/assets/gallery.js" defer></script>
 </head>
 <body>
@@ -85,6 +86,7 @@
   </div>
 </section>
 <section class="gallery" aria-roledescription="carousel" aria-label="Zdjęcia: Kod">
+  <div class="gallery-in">
   <div class="stage">
     <ul class="slides" role="list">
 <li class="slide" id="shot-1" aria-roledescription="slide" aria-label="1 / 5" data-caption="Zdjęcie 1"><a href="/img/kod/01_hero.jpg"><img src="/img/kod/01_hero.jpg" width="720" height="720" alt="Kod – tarcza do zegarka Garmin (1/5)"></a></li>
@@ -105,13 +107,16 @@
 <li><a class="thumb" href="#shot-4" aria-label="Zdjęcie 4"><img src="/img/kod/04_devices.jpg" width="720" height="720" alt=""></a></li>
 <li><a class="thumb" href="#shot-5" aria-label="Zdjęcie 5"><img src="/img/kod/05_detail.jpg" width="720" height="720" alt=""></a></li>
   </ol>
+  </div>
 </section>
 <section class="face-text">
-  <p class="lead">Kod pokazuje czas tak, jak programista czyta zmiany: jako diff. Pod nagłówkiem fragmentu z datą minuta, która właśnie minęła, jest usunięta na czerwonym wierszu, a bieżąca dodana na zielonym, większa, w kroju Geist Mono. Kod stosuje Twoje ustawienie 12 lub 24 godzin, więc o pełnej godzinie 11:00 usuwa 10:59.</p>
-<p>Niżej trzy wiersze z punktorami, każdy z dowolnym z piętnastu źródeł: na początek tętno, kroki i pogoda, albo kalorie, dystans, piętra, minuty intensywnej aktywności, Body Battery, stres, ciśnienie, wysokość, najbliższy wschód lub zachód słońca, powiadomienia lub bateria. Źródło z celem dodaje pięciopolowy wskaźnik z plusów i minusów, a jego punktor zmienia kolor na zielony po osiągnięciu celu.</p>
-<p>Pod znakiem zachęty z nieruchomym kursorem Twoje Body Battery to pozostały kontekst: albo bateria, kroki, piętra, minuty intensywnej aktywności lub stres, albo nic. U góry bateria i powiadomienia.</p>
-<p>Pięć motywów: grafit, papier (jasny edytor), północ, mono i neon. Na ekranach memory-in-pixel każdy motyw narysowano w 64 kolorach. Tryb Zawsze włączony zostawia dodaną minutę i znak zachęty.</p>
-<p>Przytrzymaj wiersz, aby otworzyć jego podgląd w zegarku, pozostały kontekst, aby zobaczyć jego źródło, a nagłówek z datą, aby otworzyć kalendarz. Sekundy tykają w wierszu poleceń, można je wyłączyć. Temperatura jak w zegarku albo w °C lub °F.</p>
+  <p class="lead">Kod pokazuje czas tak, jak programista czyta zmiany: jako diff. Minuta, która właśnie minęła, jest usunięta na czerwonym wierszu, a bieżąca dodana na zielonym, większa, w kroju Geist Mono.</p>
+<div class="features">
+<section class="feature"><h3>DIFF</h3><ul class="points"><li>Nagłówek fragmentu z datą</li><li>Stara minuta usunięta na czerwono, nowa dodana na zielono</li><li>Stosuje Twoje ustawienie 12 lub 24 godzin: o pełnej godzinie 11:00 usuwa 10:59</li><li>Pod spodem znak zachęty z nieruchomym kursorem</li></ul></section>
+<section class="feature"><h3>ODCZYTY</h3><ul class="points"><li>Trzy wiersze z punktorami, każdy z dowolnego z piętnastu źródeł</li><li>Na początek tętno, kroki i pogoda</li><li>Albo kalorie, dystans, piętra, minuty intensywnej aktywności, Body Battery, stres, ciśnienie i więcej</li><li>Źródło z celem dodaje pięciopolowy wskaźnik z plusów i minusów; po osiągnięciu celu punktor zmienia kolor na zielony</li><li>Pod znakiem zachęty Twoje Body Battery jako pozostały kontekst</li><li>Albo bateria, kroki, piętra, minuty intensywnej aktywności, stres lub nic</li><li>U góry bateria i powiadomienia</li></ul></section>
+<section class="feature"><h3>PO SWOJEMU</h3><ul class="points"><li>5 motywów: grafit, papier (jasny edytor), północ, mono, neon</li><li>Sekundy w wierszu poleceń albo wyłączone</li><li>°C lub °F albo jak w zegarku</li></ul></section>
+<section class="feature"><h3>NA ZEGARKU</h3><ul class="points"><li>Przytrzymaj wiersz, aby otworzyć jego podgląd w zegarku</li><li>Przytrzymaj pozostały kontekst, aby zobaczyć podgląd jego źródła, a nagłówek z datą, aby otworzyć kalendarz</li><li>Tryb Zawsze włączony zostawia dodaną minutę i znak zachęty</li><li>Każdy motyw narysowany w 64 kolorach ekranów memory-in-pixel</li></ul></section>
+</div>
 
   <h2>Zegarki</h2>
   <details class="works"><summary>Działa na 80 zegarkach</summary>

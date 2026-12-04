@@ -32,6 +32,7 @@
 <link rel="alternate" hreflang="x-default" href="https://glean-watch.github.io/apps/stargazing/">
 <link rel="preload" href="/assets/fonts/space-grotesk.ttf" as="font" type="font/ttf" crossorigin>
 <link rel="stylesheet" href="/assets/site.css">
+<script src="/assets/menu.js" defer></script>
 <script src="/assets/gallery.js" defer></script>
 </head>
 <body>
@@ -85,6 +86,7 @@
   </div>
 </section>
 <section class="gallery" aria-roledescription="carousel" aria-label="Obrázky: Stargazing Forecast">
+  <div class="gallery-in">
   <div class="stage">
     <ul class="slides" role="list">
 <li class="slide" id="shot-1" aria-roledescription="slide" aria-label="1 / 5" data-caption="Obrázok 1"><a href="/img/stargazing/01_hero.jpg"><img src="/img/stargazing/01_hero.jpg" width="720" height="720" alt="Stargazing Forecast – widget pre hodinky Garmin (1/5)"></a></li>
@@ -105,15 +107,17 @@
 <li><a class="thumb" href="#shot-4" aria-label="Obrázok 4"><img src="/img/stargazing/04_glance.jpg" width="720" height="720" alt=""></a></li>
 <li><a class="thumb" href="#shot-5" aria-label="Obrázok 5"><img src="/img/stargazing/05_devices.jpg" width="720" height="720" alt=""></a></li>
   </ol>
+  </div>
 </section>
 <section class="face-text">
   <p class="lead">Stargazing Forecast odpovedá na jednu otázku: oplatí sa dnes v noci ísť von, a kedy? Počasie Garmin hovorí „polojasno“. Pozorovateľ potrebuje viac: je tma, prekáža Mesiac, je vzduch čistý a pokojný, a v ktorých hodinách sa to všetko stretne?</p>
-<p>Prehľad dá verdikt pre tvoj obľúbený druh oblohy: Choď, Možno alebo Zostaň doma, a najlepšie okno. Je to verdikt, ktorý aplikácia naposledy vypočítala, a ak to bolo pred hodinami, povie kedy: otvorenie aplikácie ho aktualizuje. Otvor aplikáciu pre dnešnú noc a ďalšie dve noci, každú s tromi verdiktmi vedľa seba:</p>
-<p>Hlboký vesmír: galaxie, hmloviny a hviezdne polia. Chce astronomickú tmu, Mesiac pod obzorom alebo tenký, jasnú a priezračnú oblohu. Mliečna dráha: rovnaké podmienky a galaktické jadro nad obzorom. Planéty: čistý a pokojný vzduch. Na Mesiaci takmer nezáleží, takže aj svetlá noc môže byť dobrá.</p>
-<p>Časová os vedie od súmraku po úsvit s oblakmi, Mesiacom a tmavými hodinami a s vyznačeným najlepším oknom pre každý režim. Stránka detailov pridá východ a západ Mesiaca a jeho fázu, teplotu, vietor a či je pravdepodobná rosa na tvojej optike.</p>
-<p>Obloha sa počíta v hodinkách: Slnko, Mesiac a jadro Mliečnej dráhy pre miesto, kde si. Počasie pochádza z predpovedného modelu pre tvoje miesto, sťahovaného cez telefón každé tri hodiny, a posledná predpoveď sa uchováva, takže aplikácia po načítaní nikdy nie je prázdna.</p>
-<p>Je opatrná zámerne. „Choď“ vyžaduje aspoň hodinu dobrých podmienok; keď predpoveď chýba, je stará alebo neúplná, aplikácia to povie a nehádže odhady. Polárny deň, polárna noc a jadro Mliečnej dráhy, ktoré nikdy nevyjde, sú hlásené tak, ako sú.</p>
-<p>Na predpoveď potrebuje spojenie s telefónom. Polohu berie z počasia v hodinkách a keď hodinky žiadne miesto nepoznajú, z jedného GPS fixu. Žiadne reklamy, žiadne predplatné. Po slovensky, anglicky, poľsky, nemecky, francúzsky, španielsky, taliansky, holandsky, portugalsky a česky.</p>
+<div class="features">
+<section class="feature"><h3>VERDIKT</h3><ul class="points"><li>Choď, Možno alebo Zostaň doma, pre dnešnú noc a ďalšie dve noci</li><li>Prehľad dá verdikt a najlepšie okno pre tvoj obľúbený druh oblohy</li><li>Ak bol verdikt vypočítaný pred hodinami, povie kedy; otvorenie aplikácie ho aktualizuje</li></ul></section>
+<section class="feature"><h3>TRI DRUHY OBLOHY</h3><ul class="points"><li>Hlboký vesmír: galaxie, hmloviny a hviezdne polia. Astronomická tma, Mesiac pod obzorom alebo tenký, jasná a priezračná obloha</li><li>Mliečna dráha: rovnaké podmienky a galaktické jadro nad obzorom</li><li>Planéty: čistý a pokojný vzduch. Na Mesiaci takmer nezáleží, takže aj svetlá noc môže byť dobrá</li></ul></section>
+<section class="feature"><h3>NOC PODROBNE</h3><ul class="points"><li>Časová os od súmraku po úsvit s oblakmi, Mesiacom a tmavými hodinami</li><li>Na nej vyznačené najlepšie okno pre každý druh oblohy</li><li>Východ, západ a fáza Mesiaca, teplota, vietor a či je pravdepodobná rosa na tvojej optike</li></ul></section>
+<section class="feature"><h3>OPATRNÁ ZÁMERNE</h3><ul class="points"><li>„Choď“ vyžaduje aspoň hodinu dobrých podmienok</li><li>Chýbajúcu, starú alebo neúplnú predpoveď aplikácia ohlási a nehádže odhady</li><li>Polárny deň, polárna noc a jadro, ktoré nikdy nevyjde, sú hlásené tak, ako sú</li><li>Slnko, Mesiac a jadro Mliečnej dráhy sa počítajú v hodinkách, pre miesto, kde si</li></ul></section>
+<section class="feature"><h3>ČO POTREBUJE</h3><ul class="points"><li>Spojenie s telefónom pre predpoveď, sťahovanú pre tvoje miesto každé tri hodiny</li><li>Posledná predpoveď sa uchováva, takže aplikácia po načítaní nikdy nie je prázdna</li><li>Polohu z počasia v hodinkách, alebo keď hodinky žiadnu nepoznajú, z jedného GPS fixu</li><li>Žiadne reklamy, žiadne predplatné. Po slovensky, anglicky, poľsky, nemecky, francúzsky, španielsky, taliansky, holandsky, portugalsky a česky</li></ul></section>
+</div>
 <p>Predpoveď: 7Timer!</p>
 
   <h2>Hodinky</h2>

@@ -32,6 +32,7 @@
 <link rel="alternate" hreflang="x-default" href="https://glean-watch.github.io/faces/tanke/">
 <link rel="preload" href="/assets/fonts/space-grotesk.ttf" as="font" type="font/ttf" crossorigin>
 <link rel="stylesheet" href="/assets/site.css">
+<script src="/assets/menu.js" defer></script>
 <script src="/assets/gallery.js" defer></script>
 </head>
 <body>
@@ -85,6 +86,7 @@
   </div>
 </section>
 <section class="gallery" aria-roledescription="carousel" aria-label="Pictures of Tanke">
+  <div class="gallery-in">
   <div class="stage">
     <ul class="slides" role="list">
 <li class="slide" id="shot-1" aria-roledescription="slide" aria-label="1 of 5" data-caption="The face on the watch"><a href="/img/tanke/01_hero.jpg"><img src="/img/tanke/01_hero.jpg" width="720" height="720" alt="Tanke watch face: the face on the watch"></a></li>
@@ -105,22 +107,26 @@
 <li><a class="thumb" href="#shot-4" aria-label="Picture 4: Both kinds of screen and always-on"><img src="/img/tanke/04_devices.jpg" width="720" height="720" alt=""></a></li>
 <li><a class="thumb" href="#shot-5" aria-label="Picture 5: The to-do list through a day"><img src="/img/tanke/05_detail.jpg" width="720" height="720" alt=""></a></li>
   </ol>
+  </div>
 </section>
 <section class="face-text">
   <p class="lead">A terminal that thinks: the time in a rounded box, a spinner with a new verb every minute, and your goals as a to-do list that ticks itself off.</p>
 <p>Tanke is a terminal session on your wrist, one where something is always thinking. The time sits in a rounded box with the date, in Red Hat Mono, on warm black with a terracotta accent.</p>
-<p>Under it, an asterisk spinner turns a frame a minute beside a verb: Pondering, Brewing, Noodling, Percolating, twenty-four of them, a new one every minute and never the same twice running.</p>
-<p>Your goals hang off it as a to-do list. Each line is a checkbox, an icon, your progress and the goal your watch keeps: steps, floors and weekly intensity minutes to start, or Body Battery, battery or stress. A goal you meet is ticked and struck through; the first one still open is the one in progress. At the bottom, a prompt box with a steady cursor, and battery and alerts at the top.</p>
-<p>Five themes: Clay, Ivory (a light terminal), Sage, Iris and Mono. On memory-in-pixel screens every theme is drawn for 64 colours. The always-on mode keeps the time and the thinking line. The cursor does not blink, because a blink would wake the watch every second.</p>
-<p>Touch and hold a to-do to open your watch&#x27;s own glance for it, the box round the time for your calendar. The seconds tick at the prompt, or switch them off.</p>
+<div class="features">
+<section class="feature"><h3>THE SESSION</h3><ul class="points"><li>An asterisk spinner turns a frame a minute beside a verb</li><li>Pondering, Brewing, Noodling, Percolating: twenty-four of them, a new one every minute</li><li>Never the same verb twice running</li><li>A prompt box at the bottom with a steady cursor; it does not blink, so it never wakes the watch</li></ul></section>
+<section class="feature"><h3>YOUR TO-DO LIST</h3><ul class="points"><li>Each goal a line: a checkbox, an icon, your progress and the goal your watch keeps</li><li>Steps, floors and weekly intensity minutes to start</li><li>Or Body Battery, battery or stress</li><li>A goal you meet is ticked and struck through; the first still open is in progress</li><li>Battery and alerts at the top</li></ul></section>
+<section class="feature"><h3>MAKE IT YOURS</h3><ul class="points"><li>5 themes: Clay, Ivory (a light terminal), Sage, Iris, Mono</li><li>Seconds at the prompt, or off</li></ul></section>
+<section class="feature"><h3>ON YOUR WATCH</h3><ul class="points"><li>Hold a to-do to open your watch&#x27;s own glance for it</li><li>Hold the box round the time to open your calendar</li><li>Always-on keeps the time and the thinking line</li><li>Every theme drawn for MIP screens&#x27; 64 colours</li></ul></section>
+</div>
   <h2>Settings</h2>
+  <details class="all-settings"><summary>See all 5 settings</summary>
   <table class="settings">
 <tr><th scope="row">To-dos 1 to 3</th><td>steps, floors, intensity minutes, Body Battery, battery, stress, or off</td></tr>
 <tr><th scope="row">Theme</th><td>Clay, Ivory, Sage, Iris, Mono</td></tr>
 <tr><th scope="row">Date</th><td>on / off</td></tr>
 <tr><th scope="row">Battery and status</th><td>on / off</td></tr>
 <tr><th scope="row">Seconds</th><td>on / off</td></tr>
-  </table>
+  </table></details>
   <h2>Watches</h2>
   <details class="works"><summary>Works on 80 watches</summary>
 <div class="watches">

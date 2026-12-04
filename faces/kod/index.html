@@ -32,6 +32,7 @@
 <link rel="alternate" hreflang="x-default" href="https://glean-watch.github.io/faces/kod/">
 <link rel="preload" href="/assets/fonts/space-grotesk.ttf" as="font" type="font/ttf" crossorigin>
 <link rel="stylesheet" href="/assets/site.css">
+<script src="/assets/menu.js" defer></script>
 <script src="/assets/gallery.js" defer></script>
 </head>
 <body>
@@ -85,6 +86,7 @@
   </div>
 </section>
 <section class="gallery" aria-roledescription="carousel" aria-label="Pictures of Kod">
+  <div class="gallery-in">
   <div class="stage">
     <ul class="slides" role="list">
 <li class="slide" id="shot-1" aria-roledescription="slide" aria-label="1 of 5" data-caption="The face on the watch"><a href="/img/kod/01_hero.jpg"><img src="/img/kod/01_hero.jpg" width="720" height="720" alt="Kod watch face: the face on the watch"></a></li>
@@ -105,15 +107,19 @@
 <li><a class="thumb" href="#shot-4" aria-label="Picture 4: Both kinds of screen and always-on"><img src="/img/kod/04_devices.jpg" width="720" height="720" alt=""></a></li>
 <li><a class="thumb" href="#shot-5" aria-label="Picture 5: The hour, a goal met and the light theme"><img src="/img/kod/05_detail.jpg" width="720" height="720" alt=""></a></li>
   </ol>
+  </div>
 </section>
 <section class="face-text">
   <p class="lead">The time as a code change: the minute just gone removed on a red line, now added on a green one, with your data as bullet lines below.</p>
-<p>Kod shows the time the way a developer reads changes: as a diff. Under a hunk header carrying the date, the minute that has just gone is removed on a red line and the current one is added on a green one, larger, in Geist Mono. It follows your 12 or 24 hour setting, so at the top of the hour 11:00 removes 10:59.</p>
-<p>Below, three bullet lines, each any of fifteen sources: heart rate, steps and the weather to start, or calories, distance, floors, intensity minutes, Body Battery, stress, pressure, elevation, the next sunrise or sunset, notifications or battery. A source with a goal adds a five-cell stat of plus and minus signs, and its bullet turns green when the goal is met.</p>
-<p>Under a prompt with a steady cursor, your Body Battery reads as the context you have left: or battery, steps, floors, intensity minutes or stress, or nothing. Battery and alerts sit at the top.</p>
-<p>Five themes: Graphite, Paper (a light editor), Midnight, Mono and Neon. On memory-in-pixel screens every theme is drawn for 64 colours. The always-on mode keeps the added minute and the prompt.</p>
-<p>Touch and hold a line to open your watch&#x27;s own glance for it, the context left for its source&#x27;s, the hunk header for your calendar. The seconds tick at the prompt, or switch them off. Temperatures follow your watch, or pick °C or °F.</p>
+<p>Kod shows the time the way a developer reads changes: as a diff. The minute that has just gone is removed on a red line and the current one added on a green one, larger, in Geist Mono.</p>
+<div class="features">
+<section class="feature"><h3>THE DIFF</h3><ul class="points"><li>A hunk header carrying the date</li><li>The old minute removed in red, the new one added in green</li><li>Follows your 12 or 24 hour setting: at the top of the hour 11:00 removes 10:59</li><li>A prompt with a steady cursor below</li></ul></section>
+<section class="feature"><h3>READINGS</h3><ul class="points"><li>Three bullet lines, each any of fifteen sources</li><li>Heart rate, steps and the weather to start</li><li>Or calories, distance, floors, intensity minutes, Body Battery, stress, pressure and more</li><li>A source with a goal adds a five-cell stat of plus and minus signs; its bullet turns green at the goal</li><li>Under the prompt, your Body Battery as the context you have left</li><li>Or battery, steps, floors, intensity minutes, stress, or nothing</li><li>Battery and alerts at the top</li></ul></section>
+<section class="feature"><h3>MAKE IT YOURS</h3><ul class="points"><li>5 themes: Graphite, Paper (a light editor), Midnight, Mono, Neon</li><li>Seconds at the prompt, or off</li><li>°C or °F, or as your watch is set</li></ul></section>
+<section class="feature"><h3>ON YOUR WATCH</h3><ul class="points"><li>Hold a line to open your watch&#x27;s own glance for it</li><li>Hold the context left for its source&#x27;s glance, the hunk header for your calendar</li><li>Always-on keeps the added minute and the prompt</li><li>Every theme drawn for MIP screens&#x27; 64 colours</li></ul></section>
+</div>
   <h2>Settings</h2>
+  <details class="all-settings"><summary>See all 7 settings</summary>
   <table class="settings">
 <tr><th scope="row">Lines 1 to 3</th><td>any of fifteen sources, or off</td></tr>
 <tr><th scope="row">Context left</th><td>Body Battery, battery, steps, floors, intensity minutes, stress, or off</td></tr>
@@ -122,7 +128,7 @@
 <tr><th scope="row">Battery and status</th><td>on / off</td></tr>
 <tr><th scope="row">Seconds</th><td>on / off</td></tr>
 <tr><th scope="row">Temperature</th><td>as the watch is set, °C, °F</td></tr>
-  </table>
+  </table></details>
   <h2>Watches</h2>
   <details class="works"><summary>Works on 80 watches</summary>
 <div class="watches">

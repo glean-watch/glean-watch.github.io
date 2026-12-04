@@ -4,18 +4,18 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Logg – 终端风格数据读数 · Garmin 手表表盘 · Glean</title>
-<meta name="description" content="Logg 把你的手表变成一台终端。七行沿一列排下，每行是一个三字母代码、一个数值和一个参照：有目标的数据显示为十格进度条，随进度逐格填满；心率、气压和海拔则以迷你折线显示最近两小时。">
+<meta name="description" content="Logg 把你的手表变成一台终端。七行沿一列排下，每行是一个三字母代码、一个数值和一个参照。">
 <link rel="canonical" href="https://glean-watch.github.io/zh-cn/faces/logg/">
 <link rel="icon" href="/favicon.ico">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Glean">
 <meta property="og:title" content="Logg – 终端风格数据读数 · Garmin 手表表盘 · Glean">
-<meta property="og:description" content="Logg 把你的手表变成一台终端。七行沿一列排下，每行是一个三字母代码、一个数值和一个参照：有目标的数据显示为十格进度条，随进度逐格填满；心率、气压和海拔则以迷你折线显示最近两小时。">
+<meta property="og:description" content="Logg 把你的手表变成一台终端。七行沿一列排下，每行是一个三字母代码、一个数值和一个参照。">
 <meta property="og:url" content="https://glean-watch.github.io/zh-cn/faces/logg/">
 <meta property="og:image" content="https://glean-watch.github.io/img/logg/hero_1440x720.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@id":"https://glean-watch.github.io/zh-cn/faces/logg/#app","@type":"SoftwareApplication","alternateName":"Logg – 终端风格数据读数","applicationCategory":"LifestyleApplication","applicationSubCategory":"极客","description":"Logg 把你的手表变成一台终端。七行沿一列排下，每行是一个三字母代码、一个数值和一个参照：有目标的数据显示为十格进度条，随进度逐格填满；心率、气压和海拔则以迷你折线显示最近两小时。","image":["https://glean-watch.github.io/img/logg/01_hero.jpg","https://glean-watch.github.io/img/logg/02_features.jpg","https://glean-watch.github.io/img/logg/03_themes.jpg","https://glean-watch.github.io/img/logg/04_devices.jpg","https://glean-watch.github.io/img/logg/05_detail.jpg"],"inLanguage":"zh-cn","installUrl":"https://apps.garmin.com/apps/c0c43af0-07d5-4b50-827f-407231656cde","name":"Logg","operatingSystem":"Garmin Connect IQ","publisher":{"@id":"https://glean-watch.github.io/#org","@type":"Organization","name":"Glean","url":"https://glean-watch.github.io/"},"url":"https://glean-watch.github.io/zh-cn/faces/logg/"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":"https://glean-watch.github.io/zh-cn/","name":"表盘","position":1},{"@type":"ListItem","item":"https://glean-watch.github.io/zh-cn/faces/logg/","name":"Logg","position":2}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@id":"https://glean-watch.github.io/zh-cn/faces/logg/#app","@type":"SoftwareApplication","alternateName":"Logg – 终端风格数据读数","applicationCategory":"LifestyleApplication","applicationSubCategory":"极客","description":"Logg 把你的手表变成一台终端。七行沿一列排下，每行是一个三字母代码、一个数值和一个参照。","image":["https://glean-watch.github.io/img/logg/01_hero.jpg","https://glean-watch.github.io/img/logg/02_features.jpg","https://glean-watch.github.io/img/logg/03_themes.jpg","https://glean-watch.github.io/img/logg/04_devices.jpg","https://glean-watch.github.io/img/logg/05_detail.jpg"],"inLanguage":"zh-cn","installUrl":"https://apps.garmin.com/apps/c0c43af0-07d5-4b50-827f-407231656cde","name":"Logg","operatingSystem":"Garmin Connect IQ","publisher":{"@id":"https://glean-watch.github.io/#org","@type":"Organization","name":"Glean","url":"https://glean-watch.github.io/"},"url":"https://glean-watch.github.io/zh-cn/faces/logg/"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":"https://glean-watch.github.io/zh-cn/","name":"表盘","position":1},{"@type":"ListItem","item":"https://glean-watch.github.io/zh-cn/faces/logg/","name":"Logg","position":2}]}]}</script>
 <link rel="alternate" hreflang="en" href="https://glean-watch.github.io/faces/logg/">
 <link rel="alternate" hreflang="pl" href="https://glean-watch.github.io/pl/faces/logg/">
 <link rel="alternate" hreflang="de" href="https://glean-watch.github.io/de/faces/logg/">
@@ -32,6 +32,7 @@
 <link rel="alternate" hreflang="x-default" href="https://glean-watch.github.io/faces/logg/">
 <link rel="preload" href="/assets/fonts/space-grotesk.ttf" as="font" type="font/ttf" crossorigin>
 <link rel="stylesheet" href="/assets/site.css">
+<script src="/assets/menu.js" defer></script>
 <script src="/assets/gallery.js" defer></script>
 </head>
 <body>
@@ -85,6 +86,7 @@
   </div>
 </section>
 <section class="gallery" aria-roledescription="carousel" aria-label="Logg 的图片">
+  <div class="gallery-in">
   <div class="stage">
     <ul class="slides" role="list">
 <li class="slide" id="shot-1" aria-roledescription="slide" aria-label="1 / 5" data-caption="第 1 张"><a href="/img/logg/01_hero.jpg"><img src="/img/logg/01_hero.jpg" width="720" height="720" alt="Logg – Garmin 手表表盘 (1/5)"></a></li>
@@ -105,13 +107,16 @@
 <li><a class="thumb" href="#shot-4" aria-label="第 4 张"><img src="/img/logg/04_devices.jpg" width="720" height="720" alt=""></a></li>
 <li><a class="thumb" href="#shot-5" aria-label="第 5 张"><img src="/img/logg/05_detail.jpg" width="720" height="720" alt=""></a></li>
   </ol>
+  </div>
 </section>
 <section class="face-text">
-  <p class="lead">Logg 把你的手表变成一台终端。七行沿一列排下，每行是一个三字母代码、一个数值和一个参照：有目标的数据显示为十格进度条，随进度逐格填满；心率、气压和海拔则以迷你折线显示最近两小时。</p>
-<p>每一行都可以显示十五种数据源中的任意一种：心率、步数、Body Battery、压力、气压、海拔、天气、卡路里、距离、楼层、强度活动时间、下一次日出或日落、通知或电量，也可以留空。越靠下的行格子越少，所以不会超出圆形屏幕。</p>
-<p>上方是 JetBrains Mono 字体的时间、以手表自身语言显示的星期和按 ISO 8601 格式书写的日期，以及电量和提醒。下方是一个命令提示符和一个稳定的块状光标；它不闪烁，因为闪烁会让手表每秒都被唤醒。</p>
-<p>五种主题：荧光绿、琥珀、冰蓝、纸张和等离子。在 MIP 屏幕上，每种主题都以 64 色绘制。常亮模式保留时间和命令提示符。</p>
-<p>长按某一行可打开手表自带的相应读数概览，长按日期可打开日历。秒数以小字显示在时间旁边，也可以关闭。温度跟随手表设置，也可选择 °C 或 °F。</p>
+  <p class="lead">Logg 把你的手表变成一台终端。七行沿一列排下，每行是一个三字母代码、一个数值和一个参照。</p>
+<div class="features">
+<section class="feature"><h3>终端</h3><ul class="points"><li>有目标的数据显示为十格进度条，随进度逐格填满</li><li>心率、气压和海拔则以迷你折线显示最近两小时</li><li>越靠下的行格子越少，所以不会超出圆形屏幕</li><li>JetBrains Mono 字体的时间，按 ISO 8601 格式书写的日期</li><li>下方是命令提示符和稳定的块状光标；它不闪烁，所以从不唤醒手表</li></ul></section>
+<section class="feature"><h3>读数</h3><ul class="points"><li>每一行都可从十五种数据源中选择，也可以留空</li><li>心率、步数、Body Battery、压力、气压、海拔、天气、卡路里</li><li>距离、楼层、强度活动时间、下一次日出或日落、通知、电量</li><li>以手表自身语言显示的星期，以及电量和提醒</li></ul></section>
+<section class="feature"><h3>个性化</h3><ul class="points"><li>5 种主题：荧光绿、琥珀、冰蓝、纸张、等离子</li><li>秒数以小字显示在时间旁边，也可以关闭</li><li>温度跟随手表设置，也可选择 °C 或 °F</li></ul></section>
+<section class="feature"><h3>在你的手表上</h3><ul class="points"><li>长按某一行，打开手表自带的相应读数概览</li><li>长按日期，打开日历</li><li>常亮模式保留时间和命令提示符</li><li>在 MIP 屏幕上，每种主题都以 64 色绘制</li></ul></section>
+</div>
 
   <h2>手表</h2>
   <details class="works"><summary>支持 80 款手表</summary>

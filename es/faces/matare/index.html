@@ -4,18 +4,18 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Mätare – Cronógrafo de cuadro de mandos · esfera para reloj Garmin · Glean</title>
-<meta name="description" content="Mätare es una esfera analógica construida como un cuadro de mandos. Tres indicadores están a las nueve, las tres y las seis, cada uno con su escala, un arco…">
+<meta name="description" content="Mätare es una esfera analógica construida como un cuadro de mandos: tres indicadores a las nueve, las tres y las seis, cuatro datos en las esquinas y unas…">
 <link rel="canonical" href="https://glean-watch.github.io/es/faces/matare/">
 <link rel="icon" href="/favicon.ico">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Glean">
 <meta property="og:title" content="Mätare – Cronógrafo de cuadro de mandos · esfera para reloj Garmin · Glean">
-<meta property="og:description" content="Mätare es una esfera analógica construida como un cuadro de mandos. Tres indicadores están a las nueve, las tres y las seis, cada uno con su escala, un arco…">
+<meta property="og:description" content="Mätare es una esfera analógica construida como un cuadro de mandos: tres indicadores a las nueve, las tres y las seis, cuatro datos en las esquinas y unas…">
 <meta property="og:url" content="https://glean-watch.github.io/es/faces/matare/">
 <meta property="og:image" content="https://glean-watch.github.io/img/matare/hero_1440x720.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@id":"https://glean-watch.github.io/es/faces/matare/#app","@type":"SoftwareApplication","alternateName":"Mätare – Cronógrafo de cuadro de mandos","applicationCategory":"LifestyleApplication","applicationSubCategory":"Analógico","description":"Mätare es una esfera analógica construida como un cuadro de mandos. Tres indicadores están a las nueve, las tres y las seis, cada uno con su escala, un arco…","image":["https://glean-watch.github.io/img/matare/01_hero.jpg","https://glean-watch.github.io/img/matare/02_features.jpg","https://glean-watch.github.io/img/matare/03_themes.jpg","https://glean-watch.github.io/img/matare/04_devices.jpg","https://glean-watch.github.io/img/matare/05_detail.jpg"],"inLanguage":"es","installUrl":"https://apps.garmin.com/apps/d9583458-4f8a-470d-9c4b-37afa7f42f6a","name":"Mätare","operatingSystem":"Garmin Connect IQ","publisher":{"@id":"https://glean-watch.github.io/#org","@type":"Organization","name":"Glean","url":"https://glean-watch.github.io/"},"url":"https://glean-watch.github.io/es/faces/matare/"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":"https://glean-watch.github.io/es/","name":"Esferas","position":1},{"@type":"ListItem","item":"https://glean-watch.github.io/es/faces/matare/","name":"Mätare","position":2}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@id":"https://glean-watch.github.io/es/faces/matare/#app","@type":"SoftwareApplication","alternateName":"Mätare – Cronógrafo de cuadro de mandos","applicationCategory":"LifestyleApplication","applicationSubCategory":"Analógico","description":"Mätare es una esfera analógica construida como un cuadro de mandos: tres indicadores a las nueve, las tres y las seis, cuatro datos en las esquinas y unas…","image":["https://glean-watch.github.io/img/matare/01_hero.jpg","https://glean-watch.github.io/img/matare/02_features.jpg","https://glean-watch.github.io/img/matare/03_themes.jpg","https://glean-watch.github.io/img/matare/04_devices.jpg","https://glean-watch.github.io/img/matare/05_detail.jpg"],"inLanguage":"es","installUrl":"https://apps.garmin.com/apps/d9583458-4f8a-470d-9c4b-37afa7f42f6a","name":"Mätare","operatingSystem":"Garmin Connect IQ","publisher":{"@id":"https://glean-watch.github.io/#org","@type":"Organization","name":"Glean","url":"https://glean-watch.github.io/"},"url":"https://glean-watch.github.io/es/faces/matare/"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":"https://glean-watch.github.io/es/","name":"Esferas","position":1},{"@type":"ListItem","item":"https://glean-watch.github.io/es/faces/matare/","name":"Mätare","position":2}]}]}</script>
 <link rel="alternate" hreflang="en" href="https://glean-watch.github.io/faces/matare/">
 <link rel="alternate" hreflang="pl" href="https://glean-watch.github.io/pl/faces/matare/">
 <link rel="alternate" hreflang="de" href="https://glean-watch.github.io/de/faces/matare/">
@@ -32,6 +32,7 @@
 <link rel="alternate" hreflang="x-default" href="https://glean-watch.github.io/faces/matare/">
 <link rel="preload" href="/assets/fonts/space-grotesk.ttf" as="font" type="font/ttf" crossorigin>
 <link rel="stylesheet" href="/assets/site.css">
+<script src="/assets/menu.js" defer></script>
 <script src="/assets/gallery.js" defer></script>
 </head>
 <body>
@@ -85,6 +86,7 @@
   </div>
 </section>
 <section class="gallery" aria-roledescription="carousel" aria-label="Imágenes de Mätare">
+  <div class="gallery-in">
   <div class="stage">
     <ul class="slides" role="list">
 <li class="slide" id="shot-1" aria-roledescription="slide" aria-label="1 / 5" data-caption="Imagen 1"><a href="/img/matare/01_hero.jpg"><img src="/img/matare/01_hero.jpg" width="720" height="720" alt="Mätare – esfera para reloj Garmin (1/5)"></a></li>
@@ -105,13 +107,17 @@
 <li><a class="thumb" href="#shot-4" aria-label="Imagen 4"><img src="/img/matare/04_devices.jpg" width="720" height="720" alt=""></a></li>
 <li><a class="thumb" href="#shot-5" aria-label="Imagen 5"><img src="/img/matare/05_detail.jpg" width="720" height="720" alt=""></a></li>
   </ol>
+  </div>
 </section>
 <section class="face-text">
-  <p class="lead">Mätare es una esfera analógica construida como un cuadro de mandos. Tres indicadores están a las nueve, las tres y las seis, cada uno con su escala, un arco relleno, una aguja, un icono y el valor: por defecto Body Battery, pasos y minutos de intensidad, o estrés, puntuación de sueño, tiempo de recuperación, batería y pisos. La aguja va de vacío a un objetivo o al final de la escala, así que un indicador siempre significa algo.</p>
-<p>En las esquinas, cuatro datos, un icono sobre su valor, de veinte fuentes: por defecto frecuencia cardiaca, el tiempo, calorías y la próxima salida o puesta del sol, o Body Battery, estrés, la máxima y la mínima de hoy, respiración, pulsioxímetro, tiempo de recuperación, VO2 máx., puntuación de sueño, pasos, distancia, altitud, presión, notificaciones y más. A las doce, la batería y los avisos, y el día y la fecha en una ventana, en el idioma de tu reloj. El VO2 máx. y la puntuación de sueño aparecen en los relojes que los ofrecen.</p>
-<p>Mantén pulsado un indicador o un dato para abrir el resumen del propio reloj: Body Battery, estrés, frecuencia cardiaca, pasos, el tiempo y el resto. Mantén pulsada la fecha para ver tu calendario. En relojes con pantalla táctil y software actualizado.</p>
-<p>Las agujas de horas y minutos van perfiladas en el color de la esfera para leerse con claridad sobre un indicador. Activa las agujas adaptativas y una aguja se convierte en un contorno allí donde cruza un indicador o un dato, para que se vean la aguja y la cifra de debajo. Las agujas pueden ir en el color del tema, su acento o luminiscentes, con un contorno grueso para más contraste, y un segundero puede avanzar a saltos o de forma continua. Una minutería recorre el borde. Todas las cifras van en Saira.</p>
-<p>Cinco temas: Carbono, Acero, Azul marino, Carreras y Ártico, una esfera blanca. En las pantallas memory-in-pixel cada tema está dibujado en 64 colores. El modo Siempre activado mantiene las agujas en contorno, los marcadores horarios y la fecha.</p>
+  <p class="lead">Mätare es una esfera analógica construida como un cuadro de mandos: tres indicadores a las nueve, las tres y las seis, cuatro datos en las esquinas y unas agujas que no les estorban.</p>
+<div class="features">
+<section class="feature"><h3>LOS INDICADORES</h3><ul class="points"><li>Cada uno con su escala, un arco relleno, una aguja, un icono y el valor</li><li>Por defecto Body Battery, pasos y minutos de intensidad</li><li>O estrés, puntuación de sueño, tiempo de recuperación, batería y pisos</li><li>La aguja va de vacío a un objetivo o al final de la escala: un indicador siempre significa algo</li></ul></section>
+<section class="feature"><h3>DATOS</h3><ul class="points"><li>Cuatro en las esquinas, un icono sobre su valor, de veinte fuentes</li><li>Por defecto frecuencia cardiaca, el tiempo, calorías y la próxima salida o puesta del sol</li><li>O Body Battery, estrés, máxima y mínima, respiración, pulsioxímetro, recuperación, VO2 máx., puntuación de sueño y más</li><li>La batería, los avisos, y el día y la fecha en una ventana a las doce, en el idioma de tu reloj</li><li>VO2 máx. y puntuación de sueño en los relojes que los ofrecen</li></ul></section>
+<section class="feature"><h3>LAS AGUJAS</h3><ul class="points"><li>Perfiladas en el color de la esfera para leerse con claridad sobre un indicador</li><li>Las agujas adaptativas se convierten en un contorno donde cruzan un indicador o un dato</li><li>En el color del tema, su acento o luminiscentes, con un contorno grueso para más contraste</li><li>Un segundero a saltos o continuo; una minutería alrededor del borde</li><li>Todas las cifras en Saira</li></ul></section>
+<section class="feature"><h3>A TU GUSTO</h3><ul class="points"><li>5 temas: Carbono, Acero, Azul marino, Carreras, Ártico (una esfera blanca)</li></ul></section>
+<section class="feature"><h3>EN TU RELOJ</h3><ul class="points"><li>Mantén pulsado un indicador o un dato para abrir el resumen del propio reloj</li><li>Mantén pulsada la fecha para ver tu calendario; en relojes con pantalla táctil y software actualizado</li><li>El modo Siempre activado mantiene las agujas en contorno, los marcadores horarios y la fecha</li><li>Cada tema dibujado en los 64 colores de las pantallas memory-in-pixel</li></ul></section>
+</div>
 
   <h2>Relojes</h2>
   <details class="works"><summary>Funciona en 70 relojes</summary>

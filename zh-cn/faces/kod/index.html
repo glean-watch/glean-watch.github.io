@@ -4,18 +4,18 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Kod – 以 diff 显示的分钟 · Garmin 手表表盘 · Glean</title>
-<meta name="description" content="Kod 以开发者阅读代码变更的方式显示时间：一份 diff。在带日期的 hunk 头下方，刚过去的那一分钟在红色行中被删除，当前这一分钟在绿色行中被添加，字号更大，采用 Geist Mono 字体。它跟随你的 12 或 24 小时制设置，所以整点时 11:00 会删除 10:59。">
+<meta name="description" content="Kod 以开发者阅读代码变更的方式显示时间：一份 diff。刚过去的那一分钟在红色行中被删除，当前这一分钟在绿色行中被添加，字号更大，采用 Geist Mono 字体。">
 <link rel="canonical" href="https://glean-watch.github.io/zh-cn/faces/kod/">
 <link rel="icon" href="/favicon.ico">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Glean">
 <meta property="og:title" content="Kod – 以 diff 显示的分钟 · Garmin 手表表盘 · Glean">
-<meta property="og:description" content="Kod 以开发者阅读代码变更的方式显示时间：一份 diff。在带日期的 hunk 头下方，刚过去的那一分钟在红色行中被删除，当前这一分钟在绿色行中被添加，字号更大，采用 Geist Mono 字体。它跟随你的 12 或 24 小时制设置，所以整点时 11:00 会删除 10:59。">
+<meta property="og:description" content="Kod 以开发者阅读代码变更的方式显示时间：一份 diff。刚过去的那一分钟在红色行中被删除，当前这一分钟在绿色行中被添加，字号更大，采用 Geist Mono 字体。">
 <meta property="og:url" content="https://glean-watch.github.io/zh-cn/faces/kod/">
 <meta property="og:image" content="https://glean-watch.github.io/img/kod/hero_1440x720.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@id":"https://glean-watch.github.io/zh-cn/faces/kod/#app","@type":"SoftwareApplication","alternateName":"Kod – 以 diff 显示的分钟","applicationCategory":"LifestyleApplication","applicationSubCategory":"极客","description":"Kod 以开发者阅读代码变更的方式显示时间：一份 diff。在带日期的 hunk 头下方，刚过去的那一分钟在红色行中被删除，当前这一分钟在绿色行中被添加，字号更大，采用 Geist Mono 字体。它跟随你的 12 或 24 小时制设置，所以整点时 11:00 会删除 10:59。","image":["https://glean-watch.github.io/img/kod/01_hero.jpg","https://glean-watch.github.io/img/kod/02_features.jpg","https://glean-watch.github.io/img/kod/03_themes.jpg","https://glean-watch.github.io/img/kod/04_devices.jpg","https://glean-watch.github.io/img/kod/05_detail.jpg"],"inLanguage":"zh-cn","installUrl":"https://apps.garmin.com/apps/ff805e75-ee0c-4f13-8e74-e4d84e8a52cf","name":"Kod","operatingSystem":"Garmin Connect IQ","publisher":{"@id":"https://glean-watch.github.io/#org","@type":"Organization","name":"Glean","url":"https://glean-watch.github.io/"},"url":"https://glean-watch.github.io/zh-cn/faces/kod/"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":"https://glean-watch.github.io/zh-cn/","name":"表盘","position":1},{"@type":"ListItem","item":"https://glean-watch.github.io/zh-cn/faces/kod/","name":"Kod","position":2}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@id":"https://glean-watch.github.io/zh-cn/faces/kod/#app","@type":"SoftwareApplication","alternateName":"Kod – 以 diff 显示的分钟","applicationCategory":"LifestyleApplication","applicationSubCategory":"极客","description":"Kod 以开发者阅读代码变更的方式显示时间：一份 diff。刚过去的那一分钟在红色行中被删除，当前这一分钟在绿色行中被添加，字号更大，采用 Geist Mono 字体。","image":["https://glean-watch.github.io/img/kod/01_hero.jpg","https://glean-watch.github.io/img/kod/02_features.jpg","https://glean-watch.github.io/img/kod/03_themes.jpg","https://glean-watch.github.io/img/kod/04_devices.jpg","https://glean-watch.github.io/img/kod/05_detail.jpg"],"inLanguage":"zh-cn","installUrl":"https://apps.garmin.com/apps/ff805e75-ee0c-4f13-8e74-e4d84e8a52cf","name":"Kod","operatingSystem":"Garmin Connect IQ","publisher":{"@id":"https://glean-watch.github.io/#org","@type":"Organization","name":"Glean","url":"https://glean-watch.github.io/"},"url":"https://glean-watch.github.io/zh-cn/faces/kod/"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":"https://glean-watch.github.io/zh-cn/","name":"表盘","position":1},{"@type":"ListItem","item":"https://glean-watch.github.io/zh-cn/faces/kod/","name":"Kod","position":2}]}]}</script>
 <link rel="alternate" hreflang="en" href="https://glean-watch.github.io/faces/kod/">
 <link rel="alternate" hreflang="pl" href="https://glean-watch.github.io/pl/faces/kod/">
 <link rel="alternate" hreflang="de" href="https://glean-watch.github.io/de/faces/kod/">
@@ -32,6 +32,7 @@
 <link rel="alternate" hreflang="x-default" href="https://glean-watch.github.io/faces/kod/">
 <link rel="preload" href="/assets/fonts/space-grotesk.ttf" as="font" type="font/ttf" crossorigin>
 <link rel="stylesheet" href="/assets/site.css">
+<script src="/assets/menu.js" defer></script>
 <script src="/assets/gallery.js" defer></script>
 </head>
 <body>
@@ -85,6 +86,7 @@
   </div>
 </section>
 <section class="gallery" aria-roledescription="carousel" aria-label="Kod 的图片">
+  <div class="gallery-in">
   <div class="stage">
     <ul class="slides" role="list">
 <li class="slide" id="shot-1" aria-roledescription="slide" aria-label="1 / 5" data-caption="第 1 张"><a href="/img/kod/01_hero.jpg"><img src="/img/kod/01_hero.jpg" width="720" height="720" alt="Kod – Garmin 手表表盘 (1/5)"></a></li>
@@ -105,13 +107,16 @@
 <li><a class="thumb" href="#shot-4" aria-label="第 4 张"><img src="/img/kod/04_devices.jpg" width="720" height="720" alt=""></a></li>
 <li><a class="thumb" href="#shot-5" aria-label="第 5 张"><img src="/img/kod/05_detail.jpg" width="720" height="720" alt=""></a></li>
   </ol>
+  </div>
 </section>
 <section class="face-text">
-  <p class="lead">Kod 以开发者阅读代码变更的方式显示时间：一份 diff。在带日期的 hunk 头下方，刚过去的那一分钟在红色行中被删除，当前这一分钟在绿色行中被添加，字号更大，采用 Geist Mono 字体。它跟随你的 12 或 24 小时制设置，所以整点时 11:00 会删除 10:59。</p>
-<p>下方是三行项目，每行都可以是十五种数据源中的任意一种：默认为心率、步数和天气，也可选卡路里、距离、楼层、强度活动时间、Body Battery、压力、气压、海拔、下一次日出或日落、通知或电量。有目标的数据源会附加一个由加号和减号组成的五格统计，达成目标时项目符号变为绿色。</p>
-<p>在带稳定光标的命令提示符下方，你的 Body Battery 显示为剩余的上下文：也可改为电量、步数、楼层、强度活动时间或压力，或者什么都不显示。电量和提醒位于顶部。</p>
-<p>五种主题：石墨、纸张（浅色编辑器）、午夜、单色和霓虹。在 MIP 屏幕上，每种主题都以 64 色绘制。常亮模式保留新增的分钟和命令提示符。</p>
-<p>长按某一行可打开手表自带的相应概览，长按剩余上下文可打开其数据源的概览，长按 hunk 头可打开日历。秒数在命令提示符处跳动，也可以关闭。温度跟随手表设置，也可选择 °C 或 °F。</p>
+  <p class="lead">Kod 以开发者阅读代码变更的方式显示时间：一份 diff。刚过去的那一分钟在红色行中被删除，当前这一分钟在绿色行中被添加，字号更大，采用 Geist Mono 字体。</p>
+<div class="features">
+<section class="feature"><h3>【DIFF】</h3><ul class="points"><li>带日期的 hunk 头</li><li>旧的一分钟以红色删除，新的一分钟以绿色添加</li><li>跟随你的 12 或 24 小时制设置：整点时 11:00 会删除 10:59</li><li>下方是带稳定光标的命令提示符</li></ul></section>
+<section class="feature"><h3>读数</h3><ul class="points"><li>三行项目，每行都可以是十五种数据源中的任意一种</li><li>默认为心率、步数和天气</li><li>也可选卡路里、距离、楼层、强度活动时间、Body Battery、压力、气压等</li><li>有目标的数据源会附加一个由加号和减号组成的五格统计；达成目标时项目符号变为绿色</li><li>命令提示符下方，你的 Body Battery 显示为剩余的上下文</li><li>也可改为电量、步数、楼层、强度活动时间、压力，或者什么都不显示</li><li>顶部是电量和提醒</li></ul></section>
+<section class="feature"><h3>个性化</h3><ul class="points"><li>5 种主题：石墨、纸张（浅色编辑器）、午夜、单色、霓虹</li><li>秒数在命令提示符处跳动，也可以关闭</li><li>温度跟随手表设置，也可选择 °C 或 °F</li></ul></section>
+<section class="feature"><h3>在你的手表上</h3><ul class="points"><li>长按某一行，打开手表自带的相应概览</li><li>长按剩余上下文打开其数据源的概览，长按 hunk 头打开日历</li><li>常亮模式保留新增的分钟和命令提示符</li><li>在 MIP 屏幕上，每种主题都以 64 色绘制</li></ul></section>
+</div>
 
   <h2>手表</h2>
   <details class="works"><summary>支持 80 款手表</summary>
