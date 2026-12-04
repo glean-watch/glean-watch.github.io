@@ -57,9 +57,27 @@ h1, h2, h3 { font-family: var(--display); color: var(--ink); line-height: 1.15; 
 .lang summary:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
 .lang svg { width: 1.05rem; height: 1.05rem; fill: none; stroke: currentColor; stroke-width: 1.6; }
 .lang ul { position: absolute; right: 0; top: calc(100% + .4rem); z-index: 10; min-width: 11rem; margin: 0; padding: .4rem 0; list-style: none; background: var(--card); border: 1px solid var(--rule); border-radius: 12px; box-shadow: 0 8px 24px rgba(31, 28, 24, .12); }
-.lang li a { display: block; padding: .45rem 1rem; color: var(--body); text-decoration: none; }
+.lang li a { display: flex; align-items: center; gap: .65rem; padding: .45rem 1rem; color: var(--body); text-decoration: none; }
 .lang li a:hover { background: var(--paper); color: var(--ink); }
 .lang li a[aria-current="true"] { color: var(--ink); font-weight: 600; }
+/* Each language's flag before its name in the header's menu, drawn here
+   rather than in every page. The flags are flag-icons' (MIT licence,
+   (c) 2013 Panayiotis Lipiridis, in flag-icons-license.txt), 4:3; Spain's and Portugal's, whose arms
+   are too large to carry as drawings, as 64 x 48 pictures of them. */
+.lang li a::before { content: ""; flex: none; width: 1.2rem; height: .9rem; border-radius: 2px; background: center / cover no-repeat; box-shadow: 0 0 0 1px rgba(31, 28, 24, .14); }
+.lang a[hreflang="en"]::before { background-image: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 640 480%22%3E%3Cpath fill=%22%23012169%22 d=%22M0 0h640v480H0z%22/%3E%3Cpath fill=%22%23FFF%22 d=%22m75 0 244 181L562 0h78v62L400 241l240 178v61h-80L320 301 81 480H0v-60l239-178L0 64V0z%22/%3E%3Cpath fill=%22%23C8102E%22 d=%22m424 281 216 159v40L369 281zm-184 20 6 35L54 480H0zM640 0v3L391 191l2-44L590 0zM0 0l239 176h-60L0 42z%22/%3E%3Cpath fill=%22%23FFF%22 d=%22M241 0v480h160V0zM0 160v160h640V160z%22/%3E%3Cpath fill=%22%23C8102E%22 d=%22M0 193v96h640v-96zM273 0v480h96V0z%22/%3E%3C/svg%3E"); }
+.lang a[hreflang="pl"]::before { background-image: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 640 480%22%3E%3Cg fill-rule=%22evenodd%22%3E%3Cpath fill=%22%23fff%22 d=%22M640 480H0V0h640z%22/%3E%3Cpath fill=%22%23dc143c%22 d=%22M640 480H0V240h640z%22/%3E%3C/g%3E%3C/svg%3E"); }
+.lang a[hreflang="de"]::before { background-image: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 640 480%22%3E%3Cpath fill=%22%23fc0%22 d=%22M0 320h640v160H0z%22/%3E%3Cpath fill=%22%23000001%22 d=%22M0 0h640v160H0z%22/%3E%3Cpath fill=%22red%22 d=%22M0 160h640v160H0z%22/%3E%3C/svg%3E"); }
+.lang a[hreflang="fr"]::before { background-image: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 640 480%22%3E%3Cpath fill=%22%23fff%22 d=%22M0 0h640v480H0z%22/%3E%3Cpath fill=%22%23000091%22 d=%22M0 0h213.3v480H0z%22/%3E%3Cpath fill=%22%23e1000f%22 d=%22M426.7 0H640v480H426.7z%22/%3E%3C/svg%3E"); }
+.lang a[hreflang="es"]::before { background-image: url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAAAwCAIAAAAuKetIAAADsElEQVR42u3ZT2zbVBwH8O97z67jOM0fJ3GUrX8G/aOt+6PBDpUmoYI6JiSE4AjcN8RlFVyQkLhy44C4gTSBuHHiMAkNiZVCgWkTLbTqqNqGJmv+kDZp68ROnNh+jwMHxsSFC/XA72j/LL2Pvj8//3nks+xxPMqD4hEfISAEhIAQEAJCQAg4ykHM+TCBEHBkgO/L6SMHSP/0Ao6oz+WOq/U9t2aldi1GGU+pPYAwtIKegCsdr5ty3aS2WTVvHU4aWuPmIW80CnXaaPctbyToCTSbdvFDp708iCmJrOpSe93/MlH+wSIHVE0ouTlzYjTYgFTUWst4ZDTmS15v8gCbfQx3WZ8po7JvtDMJCcF8DjSLKN/DyHmkjqHbxdI8Gpmowjq8itgxVO1I1nEuPIFkFl6XVLbFoEz0CRGgBCwPuwoyHFEL+xtSJkkad12zJquGTpLnRxM8fVb042h7m9QrFXeRSAo9UC0k4pDzgIpWWVp9N+0nbHfIShWyWjZlTL/V69r0sNCQTiW1T9JKSRjw1ICtQrH0TOzkVwOxswAEsHfJal2Ac+KQAMzmuRUnXRkRggJgDMkz85rxWrBu4n7Xd9YWd7bNATAAJXYZVOjOos854Z4/rvuVls/9bpNsfKN2cjfomAMtMAnsrdHtj7dE5UdOXLMoC8UdUheE13WU3p2Ssb661LNNQKh6vLNLXSH4/o61eLuwIAUFoOV5RE+pL825nJ54vuN5VP2WGT/XNtvTN2dmv/jl7q6Og3NJR7jxcZf7jvbCVaTGBjNeUFooEoOssurb78R1enA67V80oyCKVCrtj6lSZ6c8vP/BK3aEEMraw6fzurL++rXBp7LxJwkggtFCG8yqOKk35ybmkozSiMRUmQ1G5JnHF6Zv3X6Vf6ppriS7VOlJjA7P9nLvv0cYKS7IQUnAmPL7xlAjl4Pzl+MDGZwRv8Z/67d1pS9JiXWBPADIMU157uSI93VQAIRCVrdF8zrkmgSbPHCKcSbnO3JdhuYh7zI4QkA0rpP+vagRmFXI5+Snam+/+flybeCxya7rJoUQAFyI3KWXO5Uhr0uETZy9sfGn798p5+v1G9VWYc9Wg5KA55Pl+jOOH5MkPDvx0eUrtZWlqVYn5p+aXTMH0tfeSGytSM7WuYsr8Xhrufhi005JMs/GvstqhQB91AsB8kD3cA4uIDhAwCgo/bNMCFD6cP3Rv04/NBtKQQGwvyn7o/Lfmf1/4r9QuEcWAkJACAgBISAEhID/MeB3zweUKaI/bMUAAAAASUVORK5CYII="); }
+.lang a[hreflang="it"]::before { background-image: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 640 480%22%3E%3Cg fill-rule=%22evenodd%22 stroke-width=%221pt%22%3E%3Cpath fill=%22%23fff%22 d=%22M0 0h640v480H0z%22/%3E%3Cpath fill=%22%23009246%22 d=%22M0 0h213.3v480H0z%22/%3E%3Cpath fill=%22%23ce2b37%22 d=%22M426.7 0H640v480H426.7z%22/%3E%3C/g%3E%3C/svg%3E"); }
+.lang a[hreflang="nl"]::before { background-image: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 640 480%22%3E%3Cpath fill=%22%23ae1c28%22 d=%22M0 0h640v160H0z%22/%3E%3Cpath fill=%22%23fff%22 d=%22M0 160h640v160H0z%22/%3E%3Cpath fill=%22%2321468b%22 d=%22M0 320h640v160H0z%22/%3E%3C/svg%3E"); }
+.lang a[hreflang="pt"]::before { background-image: url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAAAwCAIAAAAuKetIAAAE0UlEQVR42u2YWWxUVRzGf/fO3M6dmc5M9412utBS2kIpWkPUorTlQTZZZAlBUIOhGCJqQPHNLQYeeEB8UFEScYvGhEZCCxEEhQEiILSW2tLW1i7QDdqZaWfr3MUHfdH4wlJazHxvN+fck/xy/v9zvu8IbOJuqSp+7oc7T3NvJXKfKwIQAYgARAAiABGACMD/BUDX9XsPYODBO1tAwyayqpDSeBYVd2tWlDTC1zGGMdwTAOFO3OiK6WycQ04CIwpXO5ntJPgD9lgMMzH0YP6ChG/GvUZvE8BiZP9TlOXz3S98cIbGfghz6TVSVmJvwxdLYD3KcqKaSXwd2TPJABIsfLsOt7eous5xw0+MhQQrVoklhUSfxTyKqCK2ELxOaIlinXM+8wWkxvECMN7yHwp7yvHcZNbRqUn9h1KvkN4AEEzgSjmOOlJbAfqz8ZWSeLF0cAate8mqxDJJTqGzmykvJcbBmDGszGRsBhJIEE5GKUYr+PtTy8NfjB7vM54hbKGuFm0y7MDUKKwyJhNzShipMcX9itSMd8cOgyiKUd4cZ2OUkOUrStV13XZsX2HbkD6W4Ckn0Ikll64Ksk5MNMDiEnQBt5u2P8gKyMlfMyZJwvl3JElq6/a++t65qhWFTzySoaqq8eRJ+cDP3gXW+P1ENzG4HW0+nJjYEtJ4wMmheqrryMn8j3FXXd+wN/SPI0LHchRbJ4ZjqE7CE1xCGk4bPX0oYRqayReCp5cS3x7OAyA3w16zZ0FpYeJfc/viensXk2YZ8NQw2EG4hVAiAZAm8CaOUnn5MRwWLlzjUCNz1XRtWbspnuobqxduPZKRFL3hjROxdtPil45c7fLMS/vKv9xvH4m21A6JRvwpyA8x3EJy+8TtgKYQDNIzgEHDYkIYsOXtRHAL2ftsFrOxKCfWLBumpjuy0+w5U+yO6lTb8RtqetpIaquQiM+IEEazTWgJKVH4dAIiFjOVychDctxZwugVxXGdh9eN+sMH3qyYlhlz9tNlqqoquxVTE8NrY0ZWET2EowlplOSDE9vEIl3DyCZ2nebFw9RqigoG0OrrgdYuz3Nv/Vjj6gQ0n09sbtZBKbKYG0l9Gms3Yse43GXiLdmOhj6y4jBprC/BUTKoQsdCuj5ZEhoczHM6nKnRZSUpSih0bXt552pdtRDKVnO30n+Q0FLEjrvfwbdsp+t72PIoGx8mN4Z+pSfBPt+d/7tUHJTWfGxS9Q1lSQ7X8bGqqpEnGwZjMDtmeSsavEP+7Hm4RaRtONwTbuZ0fnqeRBvVF2hx42qPrg7nZp2ps9WjgwYiCBDKZGBRtr9simG6a1RAljGJZOTfhvG664FG4PPLrJ1NQQaxRrZWjgWKB7wpq2L7Zb23TwAVlIICT9Vmz/x2Q8ZFvwddRxSxPENM76Sx0yk2vlxDQOHtWoaCZMeRbrVmmktXywmq22T2D8mNp6Qmv/8m+ruQS+oW5AuTLNBIOrsX8fg0vv+N90/R7QWVS9tIXklMG6NWAs9CFcJl4l/BOjRZI+XCXLbNwxlH4zU6+6icwdg57IkIuRgDGPeS8tm4R8o76qvaNmqbcdqZm02SjMeDoxvZhezC2oY8+UP9v7QpruyjXa77+F1IEITIy1wEIAIQAYgARAAiABGA+0p/AjfQv6pV50SWAAAAAElFTkSuQmCC"); }
+.lang a[hreflang="sk"]::before { background-image: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 640 480%22%3E%3Cpath fill=%22%23ee1c25%22 d=%22M0 0h640v480H0z%22/%3E%3Cpath fill=%22%230b4ea2%22 d=%22M0 0h640v320H0z%22/%3E%3Cpath fill=%22%23fff%22 d=%22M0 0h640v160H0z%22/%3E%3Cpath fill=%22%23fff%22 d=%22M233 370.8c-43-20.7-104.6-61.9-104.6-143.2 0-81.4 4-118.4 4-118.4h201.3s3.9 37 3.9 118.4S276 350 233 370.8%22/%3E%3Cpath fill=%22%23ee1c25%22 d=%22M233 360c-39.5-19-96-56.8-96-131.4s3.6-108.6 3.6-108.6h184.8s3.5 34 3.5 108.6C329 303.3 272.5 341 233 360%22/%3E%3Cpath fill=%22%23fff%22 d=%22M241.4 209c10.7.2 31.6.6 50.1-5.6 0 0-.4 6.7-.4 14.4s.5 14.4.5 14.4c-17-5.7-38.1-5.8-50.2-5.7v41.2h-16.8v-41.2c-12-.1-33.1 0-50.1 5.7 0 0 .5-6.7.5-14.4 0-7.8-.5-14.4-.5-14.4 18.5 6.2 39.4 5.8 50 5.6v-25.9c-9.7 0-23.7.4-39.6 5.7 0 0 .5-6.6.5-14.4 0-7.7-.5-14.4-.5-14.4 15.9 5.3 29.9 5.8 39.6 5.7-.5-16.4-5.3-37-5.3-37s9.9.7 13.8.7c4 0 13.8-.7 13.8-.7s-4.8 20.6-5.3 37c9.7.1 23.7-.4 39.6-5.7 0 0-.5 6.7-.5 14.4 0 7.8.5 14.4.5 14.4a119 119 0 0 0-39.7-5.7v26z%22/%3E%3Cpath fill=%22%230b4ea2%22 d=%22M233 263.3c-19.9 0-30.5 27.5-30.5 27.5s-6-13-22.2-13c-11 0-19 9.7-24.2 18.8 20 31.7 51.9 51.3 76.9 63.4 25-12 57-31.7 76.9-63.4-5.2-9-13.2-18.8-24.2-18.8-16.2 0-22.2 13-22.2 13S253 263.3 233 263.3%22/%3E%3C/svg%3E"); }
+.lang a[hreflang="cs"]::before { background-image: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 640 480%22%3E%3Cpath fill=%22%23fff%22 d=%22M0 0h640v240H0z%22/%3E%3Cpath fill=%22%23d7141a%22 d=%22M0 240h640v240H0z%22/%3E%3Cpath fill=%22%2311457e%22 d=%22M360 240 0 0v480z%22/%3E%3C/svg%3E"); }
+.lang a[hreflang="sv"]::before { background-image: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 640 480%22%3E%3Cpath fill=%22%23005293%22 d=%22M0 0h640v480H0z%22/%3E%3Cpath fill=%22%23fecb00%22 d=%22M176 0v192H0v96h176v192h96V288h368v-96H272V0z%22/%3E%3C/svg%3E"); }
+.lang a[hreflang="zh-cn"]::before { background-image: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 xmlns:xlink=%22http://www.w3.org/1999/xlink%22 viewBox=%220 0 640 480%22%3E%3Cdefs%3E%3Cpath id=%22cn-a%22 fill=%22%23ff0%22 d=%22M-.6.8 0-1 .6.8-1-.3h2z%22/%3E%3C/defs%3E%3Cpath fill=%22%23ee1c25%22 d=%22M0 0h640v480H0z%22/%3E%3Cuse xlink:href=%22%23cn-a%22 width=%2230%22 height=%2220%22 transform=%22matrix%2871.9991 0 0 72 120 120%29%22/%3E%3Cuse xlink:href=%22%23cn-a%22 width=%2230%22 height=%2220%22 transform=%22matrix%28-12.33562 -20.5871 20.58684 -12.33577 240.3 48%29%22/%3E%3Cuse xlink:href=%22%23cn-a%22 width=%2230%22 height=%2220%22 transform=%22matrix%28-3.38573 -23.75998 23.75968 -3.38578 288 95.8%29%22/%3E%3Cuse xlink:href=%22%23cn-a%22 width=%2230%22 height=%2220%22 transform=%22matrix%286.5991 -23.0749 23.0746 6.59919 288 168%29%22/%3E%3Cuse xlink:href=%22%23cn-a%22 width=%2230%22 height=%2220%22 transform=%22matrix%2814.9991 -18.73557 18.73533 14.99929 240 216%29%22/%3E%3C/svg%3E"); }
+.lang a[hreflang="zh-tw"]::before { background-image: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 640 480%22%3E%3CclipPath id=%22tw-a%22%3E%3Cpath d=%22M0 0h640v480H0z%22/%3E%3C/clipPath%3E%3Cg clip-path=%22url%28%23tw-a%29%22%3E%3Cpath fill=%22red%22 d=%22M0 0h720v480H0z%22/%3E%3Cpath fill=%22%23000095%22 d=%22M0 0h360v240H0z%22/%3E%3Cg fill=%22%23fff%22%3E%3Cpath d=%22m154 126.9-2.5 9.6 9.4 2.6-1.8-7.1zm46.9 5.1-1.8 7.1 9.4-2.6-2.5-9.6zm-41.8-24-5.1 5.1 1.9 6.9z%22/%3E%3Cpath d=%22m155.9 120-1.9 6.9 5.1 5.1z%22/%3E%3Cpath d=%22m154 113.1-6.9 6.9 6.9 6.9 1.9-6.9zm14 27.8 5.1 5.1 6.9-1.9zm18.9 5.1 9.6 2.5 2.6-9.4-7.1 1.8z%22/%3E%3Cpath d=%22m192 140.9 7.1-1.8 1.8-7.1zm-31.1-1.8 2.6 9.4 9.6-2.5-5.1-5.1zm19.1 5 6.9 1.9 5.1-5.1z%22/%3E%3Cpath d=%22m173.1 146 6.9 6.9 6.9-6.9-6.9-1.9zm-12.2-45.1-9.4 2.6 2.5 9.6 5.1-5.1zm-1.8 31.1 1.8 7.1 7.1 1.8zm45-12 1.9-6.9-5.1-5.1z%22/%3E%3Cpath d=%22m168 99.1-7.1 1.8-1.8 7.1zm32.9 8.9-1.8-7.1-7.1-1.8zm5.1 18.9 6.9-6.9-6.9-6.9-1.9 6.9z%22/%3E%3Cpath d=%22m200.9 108-8.9-8.9-12-3.2-12 3.2-8.9 8.9-3.2 12 3.2 12 8.9 8.9 12 3.2 12-3.2 8.9-8.9 3.2-12z%22/%3E%3Cpath d=%22m200.9 132 5.1-5.1-1.9-6.9zm5.1-18.9 2.5-9.6-9.4-2.6 1.8 7.1zm-6.9-12.2-2.6-9.4-9.6 2.5 5.1 5.1zm-26-6.9-9.6-2.5-2.6 9.4 7.1-1.8zm6.9 1.9-6.9-1.9-5.1 5.1z%22/%3E%3Cpath d=%22m186.9 94-6.9-6.9-6.9 6.9 6.9 1.9z%22/%3E%3Cpath d=%22m192 99.1-5.1-5.1-6.9 1.9zM173.1 146l-9.6 2.5 4.5 16.6 12-12.2zm-5.1 19.1 12 44.9 12-44.9-12-12.2zm-7.1-26-9.4-2.6-4.4 16.4 16.4-4.4z%22/%3E%3Cpath d=%22m147.1 152.9-12 45.1 32.9-32.9-4.5-16.6zm-12-20.9L102 165.1l45.1-12.2 4.4-16.4z%22/%3E%3Cpath d=%22m154 126.9-6.9-6.9-12 12 16.4 4.5zm0-13.8-2.5-9.6-16.4 4.5 12 12z%22/%3E%3Cpath d=%22M135.1 108 90 120l45.1 12 12-12zm90 24-16.6 4.5 4.4 16.4 45.1 12.2z%22/%3E%3Cpath d=%22m199.1 139.1-2.6 9.4 16.4 4.4-4.4-16.4zm-12.2 6.9-6.9 6.9 12 12.2 4.5-16.6zm19.1-19.1 2.5 9.6 16.6-4.5-12.2-12z%22/%3E%3Cpath d=%22m192 165.1 33.1 32.9-12.2-45.1-16.4-4.4zm7.1-64.2 9.4 2.6 4.4-16.4-16.4 4.4z%22/%3E%3Cpath d=%22M225.1 108 258 75.1l-45.1 12-4.4 16.4zm-12.2-20.9L225.1 42 192 75.1l4.5 16.4zm12.2 44.9 44.9-12-44.9-12-12.2 12z%22/%3E%3Cpath d=%22m206 113.1 6.9 6.9 12.2-12-16.6-4.5zm-38-38L135.1 42l12 45.1 16.4 4.4z%22/%3E%3Cpath d=%22m160.9 100.9 2.6-9.4-16.4-4.4 4.4 16.4z%22/%3E%3Cpath d=%22m147.1 87.1-45.1-12 33.1 32.9 16.4-4.5zm39.8 6.9 9.6-2.5-4.5-16.4-12 12z%22/%3E%3Cpath d=%22M192 75.1 180 30l-12 45.1 12 12z%22/%3E%3Cpath d=%22m173.1 94 6.9-6.9-12-12-4.5 16.4z%22/%3E%3C/g%3E%3Ccircle cx=%22180%22 cy=%22120%22 r=%2251.1%22 fill=%22%23000095%22/%3E%3Ccircle cx=%22180%22 cy=%22120%22 r=%2245.1%22 fill=%22%23fff%22/%3E%3C/g%3E%3C/svg%3E"); }
 
 .intro { padding: 2rem 0 1.5rem; }
 .intro h1 { font-size: clamp(1.9rem, 4vw, 2.8rem); margin: 0 0 .5rem; letter-spacing: -.01em; }
@@ -68,6 +86,10 @@ h1, h2, h3 { font-family: var(--display); color: var(--ink); line-height: 1.15; 
 .cats a { padding: .3rem .85rem; border: 1px solid var(--rule); border-radius: 999px; color: var(--muted); font-size: .9rem; text-decoration: none; }
 .cats a:hover, .cats a[aria-current="page"] { color: var(--ink); border-color: var(--ink); }
 /* The price filters sit over the styles, the styles over the themes: the same pills, a row each. */
+/* Each row is labelled with what it narrows by, from its own label in the
+   page's language ("By price", "Nach Stil"), in a column at its left. */
+.cats { position: relative; padding-left: 8rem; }
+.cats::before { content: attr(aria-label); position: absolute; left: 0; top: .62rem; width: 7.5rem; color: var(--muted); font-size: .7rem; line-height: 1.2; letter-spacing: .12em; text-transform: uppercase; }
 .filters, .cats:has(+ .cats) { margin-bottom: .75rem; }
 .filters a[aria-current="page"] { background: var(--ink); color: var(--card); }
 .face-id .cat a { color: inherit; text-decoration: none; }
@@ -85,7 +107,8 @@ h1, h2, h3 { font-family: var(--display); color: var(--ink); line-height: 1.15; 
 .card .pitch { color: var(--body); font-size: .95rem; padding-bottom: 1.1rem; }
 
 .soon-more { margin: 0 0 3rem; }
-details.works summary { cursor: pointer; color: var(--ink); }
+details.works summary, details.all-settings summary { cursor: pointer; color: var(--ink); }
+details.all-settings[open] summary { margin-bottom: .75rem; }
 details.works .watches { margin-top: .25rem; }
 
 .back { display: inline-flex; align-items: center; gap: .4rem; margin: 1rem 0; padding: .4rem .95rem .4rem .75rem; border-radius: 999px; background: var(--card); color: var(--ink); font-size: .9rem; text-decoration: none; box-shadow: 0 1px 2px rgba(31, 28, 24, .08); }
@@ -132,6 +155,21 @@ details.works .watches { margin-top: .25rem; }
 .settings th, .settings td { text-align: left; vertical-align: top; padding: .55rem 0; border-top: 1px solid var(--rule); }
 .settings th { width: 38%; padding-right: 1rem; color: var(--ink); font-weight: 600; }
 .works { margin-top: 1.5rem; }
+
+/* A listing's description: each of its sections a card, its points a list
+   marked by a small ring, a watch's bezel; the settings a card of rows. */
+.features { display: grid; gap: .75rem; margin: 1.5rem 0 .5rem; }
+.feature { padding: 1rem 1.15rem 1.05rem; background: var(--card); border-radius: 12px; box-shadow: 0 1px 2px rgba(31, 28, 24, .08); }
+.feature h3 { margin: 0 0 .45rem; color: var(--ink); font: 600 .74rem/1.3 var(--text); letter-spacing: .1em; }
+.feature p { margin: .5rem 0 0; font-size: .95rem; }
+.points { list-style: none; margin: 0; padding: 0; }
+.points li { position: relative; padding: .26rem 0 .26rem 1.4rem; font-size: .95rem; line-height: 1.45; }
+.points li::before { content: ""; position: absolute; left: .1rem; top: .6rem; width: .55rem; height: .55rem; border: 1.5px solid var(--ink); border-radius: 50%; }
+.face-text > .points { margin: 1rem 0; }
+.settings { background: var(--card); border-radius: 12px; box-shadow: 0 1px 2px rgba(31, 28, 24, .08); }
+.settings th, .settings td { padding: .6rem 1rem; }
+.settings th { padding-right: .5rem; }
+.settings tr:first-child th, .settings tr:first-child td { border-top: 0; }
 .more { margin-top: 3.5rem; border-top: 1px solid var(--rule); padding-top: 2rem; }
 .more h2 { font-size: 1.4rem; margin: 0 0 1.25rem; }
 
@@ -168,10 +206,53 @@ details.works .watches { margin-top: .25rem; }
 .unlock .code p { margin: .25rem 0; }
 .the-code { font: 600 2rem/1.2 var(--display); letter-spacing: .12em; color: var(--ink); user-select: all; }
 
+/* The unlock page: how it works as numbered steps, each price its face's
+   tile; on a wide screen the form and the steps side by side. */
+.how ol { list-style: none; counter-reset: step; margin: 1rem 0 1.25rem; padding: 0; display: grid; gap: .85rem; }
+.how li { counter-increment: step; display: grid; grid-template-columns: 2rem 1fr; gap: .85rem; align-items: start; }
+.how li::before { content: counter(step); display: flex; align-items: center; justify-content: center; width: 2rem; height: 2rem; margin-top: -.15rem; border-radius: 50%; background: var(--card); box-shadow: inset 0 0 0 1.5px var(--rule); color: var(--ink); font: 600 .95rem/1 var(--display); }
+.price-list { list-style: none; margin: 1rem 0 1.25rem; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(9rem, 1fr)); gap: .75rem; }
+.price-list a { display: flex; flex-direction: column; align-items: center; gap: .1rem; height: 100%; padding: 1rem .75rem .9rem; background: var(--card); border-radius: 12px; text-align: center; text-decoration: none; box-shadow: 0 1px 2px rgba(31, 28, 24, .08); transition: box-shadow .15s, transform .15s; }
+.price-list a:hover { box-shadow: 0 6px 18px rgba(31, 28, 24, .12); transform: translateY(-2px); }
+.price-list img { width: 72px; height: 72px; margin-bottom: .55rem; border-radius: 16px; }
+.price-list .pn { color: var(--ink); font: 500 1.15rem/1.2 var(--display); }
+.price-list .pp { color: var(--muted); font-size: .85rem; }
+@media (min-width: 52rem) {
+  .unlock-page { max-width: none; }
+  .unlock-page > .lead { max-width: 62ch; }
+  .unlock-cols { display: grid; grid-template-columns: minmax(0, 27rem) minmax(0, 1fr); gap: 3.5rem; align-items: start; margin-top: 1.75rem; }
+  .unlock-cols .unlock { max-width: none; margin: 0; }
+  .how { max-width: 60ch; }
+  .how h2 { margin-top: .25rem; }
+  .prices { margin-top: 2.5rem; padding-top: .25rem; border-top: 1px solid var(--rule); }
+  .prices p { max-width: 70ch; }
+  .price-list { grid-template-columns: repeat(auto-fill, minmax(10.5rem, 1fr)); }
+}
+
 .foot { padding-top: 2rem; padding-bottom: 2.5rem; border-top: 1px solid var(--rule); font-size: .9rem; color: var(--muted); }
 .foot p { margin: .25rem 0; }
 .foot .fine { font-size: .8rem; }
 
+/* An item on a desk: the pictures held at the left while the words scroll
+   beside them; the name and both buttons at the top of the words, the
+   features two abreast, more faces across the whole width below. */
+@media (min-width: 60rem) {
+  main:has(> .gallery) { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); grid-template-rows: auto auto 1fr auto; grid-template-areas: "back back" "gallery head" "gallery text" "more more"; column-gap: 3rem; align-items: start; }
+  main:has(> .gallery) > .back { grid-area: back; justify-self: start; }
+  /* The gallery fills its column down to the description's end, and only
+     its contents stick: held inside that column, they never ride over
+     the cards of More faces below. */
+  main > .gallery { grid-area: gallery; align-self: stretch; max-width: none; margin: 0 0 3rem; }
+  main > .gallery > .gallery-in { position: sticky; top: 1.5rem; }
+  main > .face-head { grid-area: head; flex-wrap: wrap; }
+  main > .face-head .buy { flex: 1 1 100%; flex-direction: row; }
+  main > .face-head .store { flex: 1; text-align: center; }
+  main > .face-text { grid-area: text; max-width: none; padding-top: .5rem; }
+  main > .more { grid-area: more; }
+  /* two columns that fill to even heights, the cards kept whole */
+  .features { display: block; columns: 2; column-gap: .75rem; }
+  .feature { break-inside: avoid; margin-bottom: .75rem; }
+}
 @media (max-width: 900px) { .grid { grid-template-columns: repeat(2, 1fr); } }
 @media (max-width: 480px) {
   .top nav { gap: .6rem 1rem; }
@@ -185,6 +266,104 @@ details.works .watches { margin-top: .25rem; }
   .arrow { width: 38px; height: 38px; }
 }
 @media (prefers-reduced-motion: reduce) {
-  .card a, .thumb, .back svg { transition: none; }
-  .card a:hover, .back:hover svg { transform: none; }
+  .card a, .thumb, .back svg, .price-list a { transition: none; }
+  .card a:hover, .back:hover svg, .price-list a:hover { transform: none; }
+}
+
+/* Phones. The same paper, ink and type; only the layout is the phone's:
+   one line of header, the tabs and the language on one sticky row, each
+   row of filters swiped sideways, two cards abreast, and an item's
+   pictures first with the store's button held at the bottom of the
+   screen. Nothing here reaches a screen wider than 40rem. */
+@media (max-width: 40rem) {
+  .top { flex-wrap: nowrap; align-items: center; gap: .5rem; padding-top: .5rem; padding-bottom: .5rem; }
+  .wordmark { flex: none; padding: .75rem 0; }
+  .top nav { flex-wrap: nowrap; gap: 0; margin-right: -.45rem; }
+  .top nav a { display: flex; align-items: center; min-height: 44px; padding: 0 .45rem; }
+  .kofi, .facebook, .instagram { margin: 0; padding: 0 .45rem; }
+  .kofi svg, .facebook svg, .instagram svg { width: 1.35rem; height: 1.35rem; }
+
+  /* The sections stay a thumb away: the bar sticks to the top. */
+  .bar { position: sticky; top: 0; z-index: 20; align-items: center; gap: .5rem; background: var(--paper); }
+  .tabs { flex: 1; flex-wrap: nowrap; column-gap: 1.1rem; overflow-x: auto; scrollbar-width: none; }
+  .tabs::-webkit-scrollbar { display: none; }
+  /* A language whose tabs run longer than the screen fades at the right
+     edge while there is more to swipe to: the fade is an animation on the
+     row's own scroll, which a row that fits does not have. */
+  @supports (animation-timeline: scroll()) {
+    .tabs { animation: tabs-more linear both; animation-timeline: scroll(self inline); }
+  }
+  .tabs a { flex: none; padding: .8rem 0; font-size: 1rem; white-space: nowrap; }
+  /* The language: the globe alone, its name still read out by its label. */
+  .lang summary { justify-content: center; width: 44px; height: 36px; padding: 0; }
+  .lang summary span, .lang summary::after { display: none; }
+  .lang ul { max-height: 70vh; overflow-y: auto; }
+  .lang li a { padding: .7rem 1rem; }
+
+  .intro { padding: 1.5rem 0 1rem; }
+  /* Price, style, theme: a row each, swiped sideways instead of six rows
+     of wrapped pills before the first face. */
+  .cats { flex-wrap: nowrap; margin-left: calc(-1 * var(--gutter)); margin-right: calc(-1 * var(--gutter)); padding: 0 var(--gutter); overflow-x: auto; scrollbar-width: none; scroll-padding-inline: var(--gutter); -webkit-mask-image: linear-gradient(90deg, #000 calc(100% - 2.5rem), transparent); mask-image: linear-gradient(90deg, #000 calc(100% - 2.5rem), transparent); }
+  .cats::-webkit-scrollbar { display: none; }
+  .cats a { flex: none; padding: .5rem .95rem; white-space: nowrap; }
+  .filters, .cats:has(+ .cats) { margin-bottom: 1rem; }
+  /* Each row says what it narrows by, from its own label in the page's
+     language ("By price", "Nach Stil"), held at the left while it swipes. */
+  .cats { display: grid; grid-auto-flow: column; grid-auto-columns: max-content; grid-template-rows: auto auto; column-gap: .5rem; row-gap: .45rem; }
+  .cats::before { content: attr(aria-label); grid-row: 1; grid-column: 1; position: sticky; left: 0; top: auto; width: 0; white-space: nowrap; color: var(--muted); font-size: .68rem; letter-spacing: .12em; text-transform: uppercase; }
+  .cats a { grid-row: 2; }
+
+  /* Two cards abreast: a screen shows four faces, not one. */
+  .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .75rem; }
+  .card a:hover { transform: none; }
+  .card .cat, .card .name, .card .pitch { padding: 0 .75rem; }
+  .card .cat { margin-top: .7rem; font-size: .64rem; letter-spacing: .1em; }
+  .card .name { font-size: 1.1rem; }
+  .card .pitch { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; padding-bottom: 0; margin-bottom: .85rem; font-size: .85rem; line-height: 1.4; }
+
+  /* An item: its name and both buttons in one tight card, the store's and
+     the unlock code's within a thumb's reach; then its pictures. */
+  .back { margin: .75rem 0; }
+  .face-head { display: grid; grid-template-columns: auto 1fr; align-items: center; gap: 0 .9rem; padding: .9rem; border-radius: 16px; }
+  .face-head .icon { width: 64px; height: 64px; border-radius: 14px; }
+  .face-id h1 { font-size: 1.6rem; }
+  .face-id .sub { margin: .1rem 0 0; font-size: .95rem; line-height: 1.35; }
+  .face-id .cat { margin-top: .2rem; font-size: .7rem; }
+  .buy { grid-column: 1 / -1; width: 100%; gap: .5rem; margin-top: .9rem; }
+  .store { display: flex; align-items: center; justify-content: center; min-height: 48px; padding: .6rem 1.2rem; }
+  /* Its pictures: swiped, with dots under them instead of the counter and
+     the arrows a thumb does not need. */
+  .gallery { max-width: none; margin: 1rem 0 1.25rem; }
+  .gallery-in { display: flex; flex-direction: column; }
+  .count { display: none; }
+  @media (hover: none) { .arrow { display: none; } }
+  /* The thumbnails become the dots, each still a link to its slide and a
+     44 px target. */
+  .thumbs { order: 1; justify-content: center; gap: 0; margin: .2rem 0 0; }
+  .thumbs li { flex: none; }
+  .thumb { display: flex; align-items: center; justify-content: center; width: 1.75rem; height: 44px; border: 0; opacity: 1; }
+  .thumb img { display: none; }
+  .thumb::before { content: ""; width: .45rem; height: .45rem; border-radius: 999px; background: var(--rule); transition: width .2s, background-color .2s; }
+  .thumb[aria-current="true"]::before { width: 1.3rem; background: var(--ink); }
+  .caption { order: 2; margin: 0; text-align: center; }
+  .settings tr { display: block; padding: .55rem 1rem; border-top: 1px solid var(--rule); }
+  .settings tr:first-child { border-top: 0; }
+  .settings th, .settings td { display: block; width: auto; padding: 0; border: 0; }
+  .more { margin-top: 1.5rem; }
+  /* The other faces, a row to swipe through. */
+  .more .grid { display: flex; margin: 0 calc(-1 * var(--gutter)) 3rem; padding: 0 var(--gutter) .5rem; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding-inline: var(--gutter); scrollbar-width: none; }
+  .more .grid::-webkit-scrollbar { display: none; }
+  .more .card { flex: 0 0 44%; scroll-snap-align: start; }
+}
+/* The narrowest phones leave Facebook and Instagram to the footer. */
+@media (max-width: 24rem) {
+  .top .facebook, .top .instagram { display: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .thumb::before { transition: none; }
+}
+@keyframes tabs-more {
+  from { -webkit-mask-image: linear-gradient(90deg, #000 calc(100% - 1.5rem), transparent); mask-image: linear-gradient(90deg, #000 calc(100% - 1.5rem), transparent); }
+  99% { -webkit-mask-image: linear-gradient(90deg, #000 calc(100% - 1.5rem), transparent); mask-image: linear-gradient(90deg, #000 calc(100% - 1.5rem), transparent); }
+  to { -webkit-mask-image: none; mask-image: none; }
 }

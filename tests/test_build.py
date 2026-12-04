@@ -15,6 +15,7 @@ FIXTURE = Path(__file__).resolve().parent / "fixture" / "faces.json"
 # Pages a later task adds; until then the nav may point at them.
 LATER = ()
 GALLERY_TAG = '<script src="/assets/gallery.js" defer></script>'
+MENU_TAG = '<script src="/assets/menu.js" defer></script>'
 # The site's other scripts: the analytics beacon (a file of Cloudflare's) and
 # structured data, which is JSON, not code.
 BEACON = re.compile(r'<script type="module" src="https://static\.cloudflareinsights\.com/[^"]+"[^>]*></script>')
@@ -125,7 +126,7 @@ class BuildTest(unittest.TestCase):
             # structured data, whose values cannot close its tag.
             for m in LDJSON.finditer(text):
                 self.assertNotRegex(m.group(1), "[<>&]", name)
-            rest = LDJSON.sub("", BEACON.sub("", text.replace(GALLERY_TAG, "")))
+            rest = LDJSON.sub("", BEACON.sub("", text.replace(GALLERY_TAG, "").replace(MENU_TAG, "")))
             self.assertNotIn("<script", rest, name)
         self.assertIn("Lykt &lt;script&gt;alert(1)&lt;/script&gt;", lykt)
         self.assertIn('content="A &quot;carved&quot; pumpkin &amp; a candle."', lykt)
@@ -228,6 +229,12 @@ class BuildTest(unittest.TestCase):
             item = (bool(re.fullmatch(r"(faces|apps|games)/[^/]+/index\.html", name))
                     and name.split("/")[1] not in build.FILTERS)  # a filter's page is a list
             self.assertEqual(GALLERY_TAG in text, item, name)
+
+    def test_the_menu_script_loads_with_the_menu(self):
+        # It closes the language menu on a click elsewhere: wherever the
+        # menu is, and nowhere it is not.
+        for name, text in self.pages.items():
+            self.assertEqual(MENU_TAG in text, '<details class="lang">' in text, name)
 
     def test_help_privacy_and_404_are_written(self):
         for p in ("help/index.html", "privacy/index.html", "404.html"):
@@ -340,6 +347,28 @@ class BuildTest(unittest.TestCase):
         site, _ = make_site(data)
         with self.assertRaises(SystemExit):
             build.build(site)
+
+
+class ProseTest(unittest.TestCase):
+    """A sectioned description: titles open feature cards of points."""
+
+    def test_capital_titles_open_features(self):
+        html = build.prose(["Intro.", "THE DIAL", "• One", "• Two", "MAKE IT YOURS", "• Three"])
+        self.assertTrue(html.startswith("<p>Intro.</p>"))
+        self.assertEqual(html.count('<section class="feature">'), 2)
+        self.assertIn("<h3>THE DIAL</h3><ul class=\"points\"><li>One</li><li>Two</li></ul>", html)
+
+    def test_a_chinese_title_is_written_in_brackets(self):
+        html = build.prose(["引言。", "【表盘】", "• 一"])
+        self.assertIn("<h3>表盘</h3>", html)
+        self.assertNotIn("【", html)
+
+    def test_a_closing_paragraph_follows_the_features(self):
+        html = build.prose(["Intro.", "THE NIGHT", "• Dark", "Forecast: 7Timer!"])
+        self.assertTrue(html.endswith("</div>\n<p>Forecast: 7Timer!</p>"))
+
+    def test_plain_paragraphs_stay_paragraphs(self):
+        self.assertEqual(build.prose(["One.", "Two."]), "<p>One.</p>\n<p>Two.</p>")
 
 
 class AppsTest(unittest.TestCase):

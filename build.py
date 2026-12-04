@@ -52,8 +52,10 @@ import i18n  # noqa: E402
 BASE = "https://glean-watch.github.io/"
 HERE = Path(__file__).resolve().parent
 EAGER = 3  # the cards above the fold load at once, the rest lazily
-# The item pages' gallery: the site's one script, its own file, nothing inline.
+# The item pages' gallery: its own file, nothing inline.
 GALLERY_JS = '<script src="/assets/gallery.js" defer></script>'
+# The language menu closes on a click elsewhere: on every page that has it.
+MENU_JS = '<script src="/assets/menu.js" defer></script>'
 # The unlock page's scripts: Paddle's checkout, then the page's own.
 PADDLE_JS = "https://cdn.paddle.com/paddle/v2/paddle.js"
 UNLOCK_JS = ('<script src="%s" defer></script>\n<script src="/assets/unlock.js" defer></script>'
@@ -202,13 +204,15 @@ def page(site, current, title, description, path, og_image, main, scripts="", le
     if data is not None and "unlock" in data:
         unlock_tab = chr(10) + '  <a href="/unlock/"%s>%s</a>' % (
             ' aria-current="page"' if current == "unlock" else "", esc(i18n.t(lang, "unlock_tab")))
+    menu = language_menu(lang, alternates, data)
+    if menu:  # its script, which closes it on a click elsewhere, with it
+        scripts = MENU_JS + ("\n" + scripts if scripts else "")
     return template(site, "base").substitute(
         unlock_tab=unlock_tab,
         lang=lang, title=esc(title), description=esc(description), canonical=esc(BASE + path),
         og_image=esc(BASE + og_image), main=main, scripts=scripts, legal=legal,
         head=head + alternate_links(alternates), languages=language_line(lang, alternates),
-        menu=language_menu(lang, alternates, data),
-        **nav, **words, **hrefs)
+        menu=menu, **nav, **words, **hrefs)
 
 
 def tab_hrefs(data, lang):
@@ -276,7 +280,12 @@ def unlock_page(site, data):
         % (esc(f["slug"]), esc(f["price"]), esc(listed[f["slug"]]["icon"]["file"]),
            esc(listed[f["slug"]].get("subtitle") or ""), esc(f["name"]), esc(usd(f["usd"])))
         for f in u["faces"])
-    prices = "\n".join("<li>%s: %s</li>" % (esc(f["name"]), esc(usd(f["usd"]))) for f in u["faces"])
+    # Each price is its face's tile: its icon, name and price, a link that
+    # chooses that face in the form.
+    prices = "\n".join(
+        '<li><a href="/unlock/?face=%s#unlock">%s<span class="pn">%s</span><span class="pp">%s</span></a></li>'
+        % (esc(f["slug"]), img(listed[f["slug"]]["icon"], "", True), esc(f["name"]), esc(usd(f["usd"])))
+        for f in u["faces"])
     main = template(site, "unlock").substitute(
         env=esc(u["env"]), token=esc(u["token"]), server=esc(u["server"]),
         options=options, prices=prices, days=int(u["days"]))
@@ -631,12 +640,17 @@ def caption(shot):
 
 
 def settings_html(item):
-    """The settings table, or nothing for an item without settings."""
+    """The settings table, or nothing for an item without settings. It opens
+    from one line: the description's features already name what matters,
+    and the full list is there for whoever wants every option."""
     if not item["settings"]:
         return ""
     rows = "\n".join('<tr><th scope="row">%s</th><td>%s</td></tr>'
                      % (esc(r["name"]), esc(r["values"])) for r in item["settings"])
-    return '  <h2>Settings</h2>\n  <table class="settings">\n%s\n  </table>' % rows
+    n = len(item["settings"])
+    return ('  <h2>Settings</h2>\n  <details class="all-settings"><summary>%s</summary>\n'
+            '  <table class="settings">\n%s\n  </table></details>'
+            % ("See all %d settings" % n if n > 1 else "See the setting", rows))
 
 
 def works(section, item, data, lang="en"):
@@ -714,6 +728,62 @@ def unlock_button(data, section, item, lang="en"):
             % (esc(item["slug"]), esc(i18n.t(lang, "unlock"))))
 
 
+BULLET = "•"
+# A listing's section title: a short line in capitals ("THE DIAL", "AUF DEM
+# ZIFFERBLATT"). It is shown as written, never re-cased: German nouns keep
+# their capitals only that way.
+TITLE_MAX = 40
+
+
+def prose(paras):
+    """A listing's description as the page reads it. The store's text is
+    plain lines: paragraphs, titles in capitals, and points that start with
+    a bullet. Paragraphs stay paragraphs; a run of points is a list; each
+    title opens a feature, its points and words with it, and the features
+    sit together in one block."""
+    blocks = []  # ("p", text) | ("h", text) | ("ul", [points])
+    for para in paras:
+        if para.startswith(BULLET):
+            point = para[len(BULLET):].strip()
+            if blocks and blocks[-1][0] == "ul":
+                blocks[-1][1].append(point)
+            else:
+                blocks.append(("ul", [point]))
+        elif para.isupper() and len(para) <= TITLE_MAX:
+            blocks.append(("h", para))
+        elif (para.startswith("【") and para.endswith("】")
+              and len(para) <= TITLE_MAX):  # Chinese, which has no capitals: 【表盘】
+            blocks.append(("h", para[1:-1].strip()))
+        else:
+            blocks.append(("p", para))
+
+    def html_of(kind, body):
+        if kind == "ul":
+            return '<ul class="points">%s</ul>' % "".join("<li>%s</li>" % esc(x) for x in body)
+        return "<p>%s</p>" % esc(body)
+
+    # A paragraph after a feature's points closes the features: it is a word
+    # to the whole page (a credit, a thank-you), read after them.
+    out, features, current, tail = [], [], None, []
+    for kind, body in blocks:
+        if kind == "h":
+            current = ['<h3>%s</h3>' % esc(body)]
+            features.append(current)
+        elif current is not None and kind == "p" and current[-1].startswith("<ul"):
+            current = None
+            tail.append(html_of(kind, body))
+        elif current is not None:
+            current.append(html_of(kind, body))
+        elif features:
+            tail.append(html_of(kind, body))
+        else:
+            out.append(html_of(kind, body))
+    if features:
+        out.append('<div class="features">\n%s\n</div>' % "\n".join(
+            '<section class="feature">%s</section>' % "".join(f) for f in features))
+    return "\n".join(out + tail)
+
+
 def item_page(site, data, section, item, lang="en"):
     shots, n = item["images"], len(item["images"])
     what = noun(lang, section, item)
@@ -765,7 +835,7 @@ def item_page(site, data, section, item, lang="en"):
         prev=esc(i18n.t(lang, "prev")), next=esc(i18n.t(lang, "next")),
         slides=slides, count=n, caption=esc(cap(0, shots[0])),
         thumbs=('  <ol class="thumbs" role="list">\n%s\n  </ol>' % thumbs) if n > 1 else "",
-        short=esc(short), full="\n".join("<p>%s</p>" % esc(p) for p in full),
+        short=esc(short), full=prose(full),
         # The settings' names and values are English only, so a translated
         # page leaves them to its description, which names them in its words.
         settings=settings_html(item) if lang == "en" else "",
