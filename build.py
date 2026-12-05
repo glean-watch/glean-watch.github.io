@@ -133,12 +133,17 @@ def pre(lang):
     return "" if lang == "en" else lang + "/"
 
 
+# Regions that read a language's page though its own code names another:
+# zh-cn alone is mainland China, where Garmin sells no paid app.
+REGIONS = {"zh-cn": ("zh-sg", "zh-my"), "zh-tw": ("zh-hk", "zh-mo")}
+
+
 def alternate_links(alternates):
     """hreflang links to every language of a page, English the default."""
     if not alternates or len(alternates) < 2:
         return ""
-    links = ['<link rel="alternate" hreflang="%s" href="%s">' % (c, esc(BASE + alternates[c]))
-             for c in i18n.CODES if c in alternates]
+    links = ['<link rel="alternate" hreflang="%s" href="%s">' % (r, esc(BASE + alternates[c]))
+             for c in i18n.CODES if c in alternates for r in (c,) + REGIONS.get(c, ())]
     links.append('<link rel="alternate" hreflang="x-default" href="%s">' % esc(BASE + alternates["en"]))
     return "\n" + "\n".join(links)
 

@@ -755,6 +755,17 @@ class LanguagesTest(unittest.TestCase):
         self.assertNotIn('class="langs"', self.pages["faces/stjarna/index.html"])
         self.assertNotIn("de/faces/stjarna/index.html", self.pages)
 
+    def test_chinese_pages_name_the_regions_that_read_them(self):
+        # zh-cn alone tells Google "mainland China", where Garmin sells no
+        # paid app: Singapore and Malaysia read Simplified, Hong Kong and
+        # Macau Traditional, so each region is named on the same page.
+        links = build.alternate_links({"en": "faces/x/", "zh-cn": "zh-cn/faces/x/",
+                                       "zh-tw": "zh-tw/faces/x/"})
+        for region, page_ in (("zh-cn", "zh-cn"), ("zh-sg", "zh-cn"), ("zh-my", "zh-cn"),
+                              ("zh-tw", "zh-tw"), ("zh-hk", "zh-tw"), ("zh-mo", "zh-tw")):
+            self.assertIn('hreflang="%s" href="%s%s/faces/x/">' % (region, build.BASE, page_), links)
+        self.assertNotIn("zh-sg", build.alternate_links({"en": "a/", "de": "de/a/"}))
+
     def test_the_header_menu_offers_every_language(self):
         def menu(name):
             return re.search(r'<details class="lang">(.*?)</details>', self.pages[name], re.S).group(1)
