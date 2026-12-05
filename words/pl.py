@@ -247,7 +247,7 @@ Każda z tych tarcz ma w sklepie Connect IQ drugą pozycję, swoją darmową wer
 
 ## Po okresie próbnym
 
-Po dwóch dniach tarcza pokazuje zablokowany ekran z godziną i swoim identyfikatorem zegarka. Aby ją zachować, kup tarczę w sklepie Connect IQ albo kup [[unlock|kod odblokowania]] na tej stronie i wpisz go w ustawieniach wersji próbnej w aplikacji Garmin Connect: od tej chwili działa na stałe, bez ponownej instalacji.
+Po dwóch dniach tarcza pokazuje zablokowany ekran bez godziny, tylko z kodem QR strony odblokowania i swoim identyfikatorem zegarka. Aby ją zachować, kup tarczę w sklepie Connect IQ albo kup [[unlock|kod odblokowania]] na tej stronie i wpisz go w ustawieniach wersji próbnej w aplikacji Garmin Connect: od tej chwili działa na stałe, bez ponownej instalacji.
 
 ## Jeśli sklep nie przyjmie Twojej płatności
 

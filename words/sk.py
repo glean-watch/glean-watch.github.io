@@ -247,7 +247,7 @@ Každý z týchto ciferníkov má v obchode Connect IQ Store druhú položku, sv
 
 ## Po skúšobnej dobe
 
-Po dvoch dňoch ciferník ukáže zamknutú obrazovku s časom a svojím Watch ID. Ak si ho chcete nechať, kúpte ciferník v obchode Connect IQ Store, alebo si kúpte [[unlock|odomykací kód]] na tejto stránke a zadajte ho v nastaveniach skúšobnej verzie v aplikácii Garmin Connect: odvtedy beží natrvalo, bez preinštalovania.
+Po dvoch dňoch ciferník ukáže zamknutú obrazovku bez času, len s QR kódom stránky na odomknutie a svojím Watch ID. Ak si ho chcete nechať, kúpte ciferník v obchode Connect IQ Store, alebo si kúpte [[unlock|odomykací kód]] na tejto stránke a zadajte ho v nastaveniach skúšobnej verzie v aplikácii Garmin Connect: odvtedy beží natrvalo, bez preinštalovania.
 
 ## Ak obchod neprijme vašu platbu
 

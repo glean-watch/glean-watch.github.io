@@ -247,7 +247,7 @@ Chacun de ces cadrans a une seconde fiche sur le Connect IQ Store, son édition 
 
 ## Après l'essai
 
-Au bout des deux jours, le cadran affiche un écran verrouillé avec l'heure et son Watch ID. Pour le garder, achetez le cadran sur le Connect IQ Store, ou achetez un [[unlock|code de déblocage]] sur ce site et saisissez-le dans les réglages de l'édition d'essai dans l'application Garmin Connect : il fonctionne dès lors pour de bon, sans rien réinstaller.
+Au bout des deux jours, le cadran affiche un écran verrouillé sans l'heure, avec seulement un code QR vers la page de déblocage et son Watch ID. Pour le garder, achetez le cadran sur le Connect IQ Store, ou achetez un [[unlock|code de déblocage]] sur ce site et saisissez-le dans les réglages de l'édition d'essai dans l'application Garmin Connect : il fonctionne dès lors pour de bon, sans rien réinstaller.
 
 ## Si le store ne peut pas prendre votre paiement
 

@@ -247,7 +247,7 @@ Var och en av de här urtavlorna har en andra sida i Connect IQ Store, sin grati
 
 ## Efter provperioden
 
-När de två dagarna har gått visar urtavlan en låst skärm med tiden och sitt Watch ID. Vill du behålla den köper du urtavlan i Connect IQ Store, eller köper en [[unlock|upplåsningskod]] på den här sajten och skriver in den i provversionens inställningar i Garmin Connect-appen: från och med då går den för gott, utan ominstallation.
+När de två dagarna har gått visar urtavlan en låst skärm utan tiden, bara med en QR-kod till upplåsningssidan och sitt Watch ID. Vill du behålla den köper du urtavlan i Connect IQ Store, eller köper en [[unlock|upplåsningskod]] på den här sajten och skriver in den i provversionens inställningar i Garmin Connect-appen: från och med då går den för gott, utan ominstallation.
 
 ## Om butiken inte tar emot din betalning
 

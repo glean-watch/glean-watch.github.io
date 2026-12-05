@@ -248,7 +248,7 @@ Each of these faces has a second listing on the Connect IQ Store, its free trial
 
 ## After the trial
 
-When the two days are over, the face shows a locked dial with the time and its watch ID. To keep it, buy the face on the Connect IQ Store, or buy an [[unlock|unlock code]] on this site and type it into the trial edition's settings in the Garmin Connect app: from then on it runs for good, with nothing to reinstall.
+When the two days are over, the face shows a locked dial with no time, only a QR code for the unlock page and its watch ID. To keep it, buy the face on the Connect IQ Store, or buy an [[unlock|unlock code]] on this site and type it into the trial edition's settings in the Garmin Connect app: from then on it runs for good, with nothing to reinstall.
 
 ## If the store cannot take your payment
 

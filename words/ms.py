@@ -247,7 +247,7 @@ Setiap muka jam ini mempunyai senarai kedua di Connect IQ Store, iaitu edisi per
 
 ## Selepas percubaan
 
-Apabila dua hari itu tamat, muka jam menunjukkan dail berkunci dengan masa dan ID jam tangannya. Untuk menyimpannya, beli muka jam di Connect IQ Store, atau beli [[unlock|kod buka kunci]] di laman ini dan taipkannya dalam tetapan edisi percubaan dalam aplikasi Garmin Connect: sejak itu ia berjalan untuk selamanya, tanpa perlu dipasang semula.
+Apabila dua hari itu tamat, muka jam menunjukkan dail berkunci tanpa masa, hanya kod QR ke halaman buka kunci dan ID jam tangannya. Untuk menyimpannya, beli muka jam di Connect IQ Store, atau beli [[unlock|kod buka kunci]] di laman ini dan taipkannya dalam tetapan edisi percubaan dalam aplikasi Garmin Connect: sejak itu ia berjalan untuk selamanya, tanpa perlu dipasang semula.
 
 ## Jika kedai tidak dapat menerima bayaran anda
 

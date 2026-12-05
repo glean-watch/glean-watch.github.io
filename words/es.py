@@ -248,7 +248,7 @@ Cada una de estas esferas tiene una segunda ficha en la Connect IQ Store, su edi
 
 ## Después de la prueba
 
-Pasados los dos días, la esfera muestra una pantalla bloqueada con la hora y su Watch ID. Para quedártela, compra la esfera en la Connect IQ Store, o compra un [[unlock|código de desbloqueo]] en este sitio y escríbelo en los ajustes de la edición de prueba en la app Garmin Connect: desde entonces funciona para siempre, sin reinstalar nada.
+Pasados los dos días, la esfera muestra una pantalla bloqueada sin la hora, solo con un código QR de la página de desbloqueo y su Watch ID. Para quedártela, compra la esfera en la Connect IQ Store, o compra un [[unlock|código de desbloqueo]] en este sitio y escríbelo en los ajustes de la edición de prueba en la app Garmin Connect: desde entonces funciona para siempre, sin reinstalar nada.
 
 ## Si la tienda no acepta tu pago
 

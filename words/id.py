@@ -247,7 +247,7 @@ Setiap tampilan jam ini punya listing kedua di Connect IQ Store, yaitu edisi uji
 
 ## Setelah uji coba
 
-Saat dua hari itu berakhir, tampilan jam menampilkan dial terkunci dengan waktu dan ID jam tangannya. Untuk mempertahankannya, beli tampilan jam di Connect IQ Store, atau beli [[unlock|kode buka kunci]] di situs ini dan ketik di pengaturan edisi uji coba di aplikasi Garmin Connect: sejak itu tampilan jam berjalan selamanya, tanpa perlu dipasang ulang.
+Saat dua hari itu berakhir, tampilan jam menampilkan dial terkunci tanpa waktu, hanya kode QR ke halaman pembuka kunci dan ID jam tangannya. Untuk mempertahankannya, beli tampilan jam di Connect IQ Store, atau beli [[unlock|kode buka kunci]] di situs ini dan ketik di pengaturan edisi uji coba di aplikasi Garmin Connect: sejak itu tampilan jam berjalan selamanya, tanpa perlu dipasang ulang.
 
 ## Jika toko tidak bisa menerima pembayaran Anda
 

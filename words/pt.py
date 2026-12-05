@@ -248,7 +248,7 @@ Cada um destes mostradores tem uma segunda página na Connect IQ Store, a sua ed
 
 ## Depois do teste
 
-Passados os dois dias, o mostrador exibe uma tela bloqueada com a hora e o seu Watch ID. Para ficar com ele, compre o mostrador na Connect IQ Store, ou compre um [[unlock|código de desbloqueio]] neste site e digite-o nas configurações da edição de teste no app Garmin Connect: a partir daí funciona para sempre, sem reinstalar nada.
+Passados os dois dias, o mostrador exibe uma tela bloqueada sem a hora, só com um código QR da página de desbloqueio e o seu Watch ID. Para ficar com ele, compre o mostrador na Connect IQ Store, ou compre um [[unlock|código de desbloqueio]] neste site e digite-o nas configurações da edição de teste no app Garmin Connect: a partir daí funciona para sempre, sem reinstalar nada.
 
 ## Se a loja não aceitar o seu pagamento
 

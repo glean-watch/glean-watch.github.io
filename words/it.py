@@ -247,7 +247,7 @@ Ognuno di questi quadranti ha una seconda scheda sul Connect IQ Store, la sua ed
 
 ## Dopo la prova
 
-Passati i due giorni, il quadrante mostra una schermata bloccata con l'ora e il suo Watch ID. Per tenerlo, acquista il quadrante sul Connect IQ Store, oppure acquista un [[unlock|codice di sblocco]] su questo sito e inseriscilo nelle impostazioni dell'edizione di prova nell'app Garmin Connect: da quel momento funziona per sempre, senza reinstallare nulla.
+Passati i due giorni, il quadrante mostra una schermata bloccata senza l'ora, solo con un codice QR per la pagina di sblocco e il suo Watch ID. Per tenerlo, acquista il quadrante sul Connect IQ Store, oppure acquista un [[unlock|codice di sblocco]] su questo sito e inseriscilo nelle impostazioni dell'edizione di prova nell'app Garmin Connect: da quel momento funziona per sempre, senza reinstallare nulla.
 
 ## Se lo store non accetta il tuo pagamento
 

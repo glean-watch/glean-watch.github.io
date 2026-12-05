@@ -248,7 +248,7 @@ Elk van deze wijzerplaten heeft een tweede vermelding in de Connect IQ Store, zi
 
 ## Na de proefperiode
 
-Na de twee dagen toont de wijzerplaat een vergrendeld scherm met de tijd en zijn Watch ID. Wil je hem houden, koop dan de wijzerplaat in de Connect IQ Store, of koop een [[unlock|ontgrendelcode]] op deze site en vul die in bij de instellingen van de proefversie in de Garmin Connect-app: vanaf dan draait hij voorgoed, zonder opnieuw te installeren.
+Na de twee dagen toont de wijzerplaat een vergrendeld scherm zonder de tijd, alleen met een QR-code naar de ontgrendelpagina en zijn Watch ID. Wil je hem houden, koop dan de wijzerplaat in de Connect IQ Store, of koop een [[unlock|ontgrendelcode]] op deze site en vul die in bij de instellingen van de proefversie in de Garmin Connect-app: vanaf dan draait hij voorgoed, zonder opnieuw te installeren.
 
 ## Als de store je betaling niet aanneemt
 

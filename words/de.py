@@ -247,7 +247,7 @@ Jedes dieser Zifferblätter hat im Connect IQ Store einen zweiten Eintrag, seine
 
 ## Nach dem Test
 
-Nach den zwei Tagen zeigt das Zifferblatt eine gesperrte Anzeige mit der Uhrzeit und seiner Watch ID. Um es zu behalten, kaufen Sie das Zifferblatt im Connect IQ Store oder einen [[unlock|Freischaltcode]] auf dieser Website und tragen ihn in den Einstellungen der Testversion in der Garmin Connect App ein: Von da an läuft es dauerhaft, ohne Neuinstallation.
+Nach den zwei Tagen zeigt das Zifferblatt eine gesperrte Anzeige ohne Uhrzeit, nur mit einem QR-Code zur Freischaltseite und seiner Watch ID. Um es zu behalten, kaufen Sie das Zifferblatt im Connect IQ Store oder einen [[unlock|Freischaltcode]] auf dieser Website und tragen ihn in den Einstellungen der Testversion in der Garmin Connect App ein: Von da an läuft es dauerhaft, ohne Neuinstallation.
 
 ## Wenn der Store Ihre Zahlung nicht annimmt
 
