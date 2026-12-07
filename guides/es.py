@@ -197,4 +197,205 @@ En estas esferas, la propia imagen te dice cuánto te queda:
 En cada esfera de Glean con datos, cualquier hueco puede mostrar Body Battery: elígela en los ajustes de la esfera, en la app Connect IQ Store. [[customize-garmin-watch-face|Cómo cambiar lo que muestra tu esfera]] lo explica. Una esfera la muestra en cualquier reloj que mida Body Battery.
 """,
     },
+    {
+        "slug": "garmin-forerunner-watch-faces",
+        "date": "2026-12-07",
+        "title": "Esferas para Garmin Forerunner 265, 965, 570 y 970 · Glean",
+        "h1": "Esferas para el Garmin Forerunner",
+        "description": "Esferas Connect IQ para cada Forerunner: qué va con el AMOLED de los 165, 265, 570, 965 y 970, "
+                       "con los 255 y 955 a pleno sol, y cuáles funcionan en los antiguos 245 y 945.",
+        "text": """
+Un Forerunner es un reloj para entrenar, y su esfera es lo que miras entre carrera y carrera: la hora, tu recuperación, cuánta energía le queda al día. Cada esfera de Glean funciona en los Forerunner 70, 165, 170, 255, 265, 570, 955, 965 y 970, en todos los tamaños y ediciones Music. Cuál le va al tuyo depende ante todo de su pantalla.
+
+## En los Forerunner con AMOLED
+
+Los Forerunner 70, 165, 170, 265, 570, 965 y 970 tienen pantalla AMOLED: negros profundos y toda la gama de color, así que las esferas construidas sobre una imagen lucen en ellos como en ningún otro. [[norrsken]] pone la hora sobre una aurora boreal, [[gren]] junto a un árbol fractal de luz de brasa, [[dyning]] junto a una ola que rompe. Cuando el reloj descansa, la pantalla siempre encendida deja fuera la imagen y conserva una versión sobria y atenuada de la esfera.
+
+[[cards:norrsken,gren,dyning]]
+
+## En los 255 y 955
+
+Los Forerunner 255 y 955 tienen pantalla memory-in-pixel: siempre encendida, muy legible a pleno sol, con 64 colores. Le van las esferas de cifras grandes y contraste claro: [[klar]] dibuja allí una hora oscura sobre fondo claro, [[stor]] tiene un tema Papel y [[tavla]] pone cuatro datos en letra grande bajo la hora. En esta pantalla los segundos siguen corriendo mientras el reloj descansa.
+
+[[cards:klar,stor,tavla]]
+
+## Datos para los días de entrenamiento
+
+Una esfera de datos reúne en una pantalla lo que consulta un corredor. [[lage]] da catorce datos alrededor de una hora grande, y cada uno te dice si vas por delante o por detrás de tu ritmo. [[kurva]] traza las últimas horas de tu frecuencia cardiaca, tu Body Battery y tu estrés. [[ruta]] pone cada dato en una baldosa de color intenso, legible con el brazo extendido. En cualquiera de ellas, un hueco puede mostrar tu tiempo de recuperación, y en los Forerunner más nuevos tu VO2 máx. y tu puntuación de sueño.
+
+[[cards:lage,kurva,ruta]]
+
+## Lo que añaden los Forerunner más nuevos
+
+- Pantalla táctil: en un Forerunner táctil, mantén pulsado un dato en una esfera de pago de Glean y el reloj abre su propio resumen para él; mantén pulsada la fecha para tu calendario.
+- VO2 máx. y puntuación de sueño, datos que los relojes antiguos no pueden dar a una esfera.
+- La memoria para llevar una imagen generada tras la esfera, por eso nuestras esferas con imagen necesitan un reloj más nuevo.
+
+## Los Forerunner 245, 645, 745 y 945
+
+Garmin no vende esferas de pago para estos relojes, así que nuestras esferas de pago no están en su tienda. Las gratuitas sí: [[vila]], [[fjaril]] y [[lykt]]. También las ediciones de prueba gratuitas de [[siffra]], [[kol]], [[gitter]] y [[flyg]]: instala una desde la tienda y, cuando acaben sus dos días, un [[unlock|código de desbloqueo]] de esta web la deja en tu reloj para siempre.
+
+[[cards:siffra,kol,vila]]
+
+La página de cada esfera indica los relojes en los que funciona, y [[install-garmin-watch-face|cómo instalar una esfera]] explica los pasos.
+""",
+    },
+    {
+        "slug": "garmin-weather-watch-face",
+        "date": "2026-12-07",
+        "title": "Esferas Garmin con el tiempo y la previsión · Glean",
+        "h1": "Esferas Garmin con el tiempo",
+        "description": "Esferas que muestran el tiempo: la temperatura, la máxima y la mínima del día, una previsión "
+                       "dibujada como paisaje, la salida y la puesta del sol, y por qué una esfera a veces muestra --.",
+        "text": """
+Un reloj Garmin recibe el tiempo de tu teléfono: Garmin Connect obtiene la previsión para donde estás y se la pasa al reloj al sincronizar. Una esfera puede mostrar todo eso, desde la temperatura de ahora hasta las próximas doce horas.
+
+## La previsión como imagen
+
+En [[prognos]] el paisaje es la previsión: una colina cuya cresta es la temperatura de las próximas doce horas, la hora más cálida en lo más alto, con trazos de lluvia sobre las horas que probablemente estén mojadas y, debajo, la temperatura dentro de tres, seis y nueve horas. [[dygn]] dibuja tu día como un anillo de 24 horas iluminado de la salida a la puesta del sol, bajo un cielo del color de la hora, con el tiempo y la máxima y la mínima del día. [[karta]] da ocho datos sobre un mapa topográfico oscuro, el tiempo entre ellos.
+
+[[cards:prognos,dygn,karta]]
+
+## El tiempo en su sitio
+
+Algunas esferas guardan un sitio para el tiempo junto a la hora. [[klar]] lo muestra al pie de su enorme hora apilada, junto a la fecha; [[tavla]] empieza con él en una de sus cuatro baldosas grandes; [[dag]] lo muestra bajo el día de la semana.
+
+[[cards:klar,tavla,dag]]
+
+## En cualquier hueco
+
+En cada esfera de Glean con datos, un hueco puede mostrar:
+
+- El tiempo: la temperatura de ahora, con un icono del cielo
+- La máxima y la mínima previstas del día, como 19°/9°
+- La próxima salida o puesta del sol
+
+Elígelos en los ajustes de la esfera; [[customize-garmin-watch-face|Cómo cambiar lo que muestra tu esfera]] lo explica. Las temperaturas siguen la unidad de tu reloj, y las esferas de pago te dejan elegir °C o °F solo para la esfera.
+
+## Un cielo que sigue al sol
+
+En [[fjell]], [[hav]], [[eng]], [[blom]] y [[lov]] el propio cielo dice el momento del día: pasa del alba al día, al atardecer y a la noche según dónde está de verdad el sol, calculado a partir de tu ubicación.
+
+[[cards:fjell,hav,eng]]
+
+## Cuando el tiempo muestra --
+
+Una esfera muestra -- donde no tiene nada cierto que mostrar, nunca una suposición. El tiempo aparece en cuanto el reloj recibe una previsión: mantén el teléfono conectado y Garmin Connect abierto, y comprueba que el resumen del tiempo del propio reloj lo muestra. La salida y la puesta del sol necesitan saber dónde estás, por la ubicación del tiempo o tu última actividad con GPS. La [[help|página de ayuda]] explica cada caso.
+""",
+    },
+    {
+        "slug": "garmin-moon-phase-watch-face",
+        "date": "2026-12-07",
+        "title": "Esferas Garmin con la fase lunar · Glean",
+        "h1": "Esferas Garmin con la fase lunar",
+        "description": "Esferas que muestran la luna en su fase real de esta noche, calculada en el reloj: en una ventana "
+                       "a las seis, junto a la fecha, sobre un cementerio, un campo de calabazas o el mar.",
+        "text": """
+Pocas esferas muestran la luna como está de verdad esta noche. Estas sí: cada una calcula la fase en el reloj, solo a partir de la fecha, y dibuja la luna desde un fino creciente hasta la llena y de vuelta. No necesita teléfono ni conexión, así que acierta en el sendero y en el mar.
+
+## En una ventana
+
+[[natt]] es una esfera analógica gótica: agujas color hueso sobre una placa oscura y, a las seis, una ventana semicircular al cielo nocturno, con la luna en su fase real. [[stjarna]] ilumina tu constelación del zodiaco en estrellas reales con tu Body Battery y pone la luna junto a la fecha; la pantalla siempre encendida conserva su borde iluminado.
+
+[[cards:natt,stjarna,raket]]
+
+[[raket]] hace volar un cohete alrededor de la esfera de la Tierra a la Luna mientras caminas, y lo posa junto a la luna, en la fase de esta noche, cuando cumples tu objetivo de pasos.
+
+## En un paisaje
+
+- [[hav]]: al anochecer el cielo pasa a Måne, la luna sobre el agua en su fase real, con su camino de luz en el mar.
+- [[dimma]]: un cementerio en una colina bajo la luna, cuya niebla se levanta a medida que se llena tu Body Battery. Es gratuita.
+- [[pumpa]]: un campo de calabazas bajo una luna de cosecha, cuyos farolillos se encienden mientras caminas. También es gratuita.
+
+[[cards:hav,dimma,pumpa]]
+
+## Por qué la luna
+
+La luna llena ilumina una carrera nocturna o una vuelta tardía a casa; la luna nueva da el cielo más oscuro para las estrellas. Pescadores, fotógrafos y jardineros se organizan según ella, y a algunos simplemente les gusta saberlo. La página de cada esfera indica los relojes en los que funciona, y [[install-garmin-watch-face|cómo instalar una esfera]] explica los pasos.
+""",
+    },
+    {
+        "slug": "easy-to-read-garmin-watch-face",
+        "date": "2026-12-07",
+        "title": "Esferas Garmin fáciles de leer: números grandes, sin gafas · Glean",
+        "h1": "Esferas Garmin fáciles de leer",
+        "description": "Esferas que lees sin gafas, a pleno sol o medio dormido: cifras grandes, mucho contraste, temas "
+                       "claros y un reloj del día que dice qué día es.",
+        "text": """
+La pantalla de un reloj es pequeña, y muchas esferas la llenan de letra pequeña. Estas están hechas para leerse con el brazo extendido, de un vistazo, sin gafas: cifras grandes, formas sencillas y mucho contraste, y nada en la esfera que no necesites.
+
+## Las cifras más grandes
+
+[[stor]] pone las horas sobre los minutos, cada línea casi un tercio de la altura de la pantalla: la lees desde el otro lado de la habitación. [[klar]] también las apila, el doble de altas de lo que permite una sola línea, con un dato a cada lado. [[siffra]] hace las cifras tan grandes como caben en la pantalla redonda, con un indicador a cada lado, y tiene una edición de prueba gratuita.
+
+[[cards:stor,klar,siffra]]
+
+## Cifras grandes y tus datos
+
+[[tavla]] pone la hora en una línea con cifras de señal de tráfico y, debajo, cuatro datos en letra grande sobre baldosas, con tu objetivo del día en el borde. [[rad]] mantiene las mismas cifras con dos datos en pastillas redondeadas. [[ruta]] da a cada dato una baldosa de color intenso, cada número tan grande como su baldosa permite.
+
+[[cards:tavla,rad,ruta]]
+
+## Analógica, sin gafas
+
+[[visare]] tiene doce números grandes alrededor de la esfera y dos agujas que no puedes confundir: una aguja horaria corta, ancha y blanca, y una minutera larga en color. Donde una aguja cruza un dato, se abre en contorno, para que nada quede oculto.
+
+## Un reloj del día
+
+[[dag]] te dice qué día es: MIÉRCOLES con todas sus letras a lo ancho de la pantalla y, debajo, MAÑANA, TARDE, ATARDECER o NOCHE, con la hora y la fecha. Está hecha para quien quiere saber el día de un vistazo, y para quien prepara un reloj para su padre, su madre o sus abuelos.
+
+[[cards:visare,dag]]
+
+## Clara u oscura
+
+Tavla, Rad, Stor, Visare y Dag tienen un tema Papel: cifras oscuras sobre fondo claro, para quien lee mejor así. En una pantalla memory-in-pixel, como la de un fēnix Solar, un Forerunner 255 o un Instinct, un fondo claro se lee mejor a pleno sol. En una pantalla AMOLED, las cifras claras sobre negro se leen mejor de noche.
+
+## Haz cualquier esfera más sencilla
+
+Menos se lee más rápido. En los ajustes de cualquier esfera, desactiva los datos que no necesitas, oculta los segundos y elige 12 o 24 horas; [[customize-garmin-watch-face|Cómo cambiar lo que muestra tu esfera]] lo explica. La [[big-numbers|página de números grandes]] muestra todas las esferas de cifras grandes.
+""",
+    },
+    {
+        "slug": "garmin-watch-face-battery-life",
+        "date": "2026-12-07",
+        "title": "¿Gastan batería las esferas de Garmin? Pantalla siempre encendida y autonomía · Glean",
+        "h1": "Las esferas y la batería de tu Garmin",
+        "description": "Lo que cuesta en batería una esfera Connect IQ, lo que cuesta la pantalla siempre encendida en un "
+                       "Garmin AMOLED y los ajustes que hacen durar más tu reloj.",
+        "text": """
+Una esfera de la Connect IQ Store funciona en tu reloj como las de Garmin: se dibuja una vez por minuto y duerme entre medias. Lo que decide tu batería es sobre todo la pantalla y los sensores, no la esfera. Pero en un reloj AMOLED un ajuste pesa más que todos los demás, y una esfera puede abaratarlo.
+
+## En un reloj AMOLED, lo que más pesa es la pantalla siempre encendida
+
+Un Venu, un vívoactive 5 o 6, un Forerunner 165, 265, 570, 965 o 970, un fēnix 8 AMOLED o un epix enciende él mismo cada píxel de su pantalla. Con la pantalla siempre encendida, mantiene parte de ellos encendidos todo el día y toda la noche, y las propias cifras de batería de Garmin para estos relojes bajan claramente con ella activada. Se cambia en los ajustes de pantalla del reloj. Desactivada, la pantalla se enciende cuando levantas la muñeca y se apaga cuando la bajas.
+
+## Lo que dibuja una esfera mientras el reloj descansa
+
+Si mantienes la pantalla siempre encendida, la esfera decide cuánto de la pantalla queda iluminado. Cada esfera de Glean dibuja para ello una esfera aparte, diseñada y no solo atenuada: sin la imagen, la hora en un trazo fino, unas pocas marcas. Cada una enciende menos de una décima parte de los píxeles, y muchas mucho menos: [[atelier]] mantiene sus agujas y cuatro índices en contorno al 1 %, [[artefact]] sus cifras como alambre fino al 1 %, [[fjell]] su silueta de montañas y la hora al 3 %, [[klar]] su hora apilada al 4 %.
+
+[[cards:atelier,artefact,klar]]
+
+## Esferas oscuras en AMOLED
+
+En una pantalla AMOLED un píxel negro está apagado, así que una esfera oscura gasta menos que una clara incluso con la pantalla encendida. Guarda los temas claros, como nuestros temas Papel, para las pantallas memory-in-pixel y el sol fuerte, y elige un tema oscuro en un reloj AMOLED.
+
+## En un reloj memory-in-pixel
+
+Un fēnix Solar, un Forerunner 255 o 955, un Instinct o un Enduro tienen una pantalla siempre encendida que casi no cuesta nada mostrar, así que allí no hay dilema. Una esfera con segundos se despierta cada segundo para redibujar una zona pequeña: Garmin le da para ello un presupuesto de energía estricto y detiene los segundos si una esfera lo supera. Desactiva los segundos en los ajustes de la esfera para ahorrar incluso eso.
+
+## Qué más lee una esfera
+
+Las esferas de Glean leen lo que el reloj ya tiene: el tiempo como mucho una vez por minuto, las gráficas del propio historial del reloj poco a poco. Ninguna pide tu ubicación, así que ninguna enciende el GPS.
+
+## Los ajustes que más ahorran
+
+- En AMOLED: la pantalla siempre encendida desactivada, o activada con una esfera cuya versión en reposo sea sobria.
+- En AMOLED: un tema oscuro.
+- Los segundos desactivados, en cualquier pantalla.
+- Menos brillo de pantalla, en los ajustes del reloj.
+- Pulse Ox todo el día, en los ajustes de salud del reloj, gasta más que cualquier esfera: cámbialo a durante el sueño o desactívalo.
+
+[[customize-garmin-watch-face|Cómo cambiar lo que muestra tu esfera]] explica los ajustes de una esfera.
+""",
+    },
 ]

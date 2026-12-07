@@ -197,4 +197,205 @@ Na těchto cifernících vám sám obrázek řekne, kolik vám zbývá:
 Na každém ciferníku Glean s údaji může kterékoli místo ukazovat Body Battery: vyberte ji v nastavení ciferníku v aplikaci Connect IQ Store. [[customize-garmin-watch-face|Jak změnit, co ukazuje ciferník]] vysvětluje jak. Ciferník ji ukazuje na všech hodinkách, které měří Body Battery.
 """,
     },
+    {
+        "slug": "garmin-forerunner-watch-faces",
+        "date": "2026-12-07",
+        "title": "Ciferníky pro Garmin Forerunner 265, 965, 570 a 970 · Glean",
+        "h1": "Ciferníky pro Garmin Forerunner",
+        "description": "Ciferníky Connect IQ pro každý Forerunner: co se hodí k AMOLED na 165, 265, 570, 965 a 970, "
+                       "k 255 a 955 na ostrém slunci a které běží na starších 245 a 945.",
+        "text": """
+Forerunner jsou hodinky na trénink a jejich ciferník je to, na co se díváte mezi běhy: čas, vaše regenerace, kolik energie dni ještě zbývá. Každý ciferník Glean běží na Forerunnerech 70, 165, 170, 255, 265, 570, 955, 965 a 970, v každé velikosti a edici Music. Který se hodí k vašim, záleží především na displeji.
+
+## Na Forerunnerech s AMOLED
+
+Forerunnery 70, 165, 170, 265, 570, 965 a 970 mají displej AMOLED: hlubokou černou a plnou škálu barev, takže ciferníky postavené na obrazu na nich vypadají nejlépe. [[norrsken]] dává čas nad polární záři, [[gren]] vedle fraktálového stromu ze žhnoucího světla, [[dyning]] vedle lámající se vlny. Když hodinky odpočívají, always-on vynechá obraz a ponechá úspornou, ztlumenou verzi ciferníku.
+
+[[cards:norrsken,gren,dyning]]
+
+## Na 255 a 955
+
+Forerunnery 255 a 955 mají displej memory-in-pixel: stále zapnutý, nejčitelnější na ostrém slunci, s 64 barvami. Hodí se k němu ciferníky s velkými číslicemi a jasným kontrastem: [[klar]] na něm kreslí tmavý čas na světlém pozadí, [[stor]] má motiv Papír a [[tavla]] dává pod čas čtyři údaje velkým písmem. Na tomto displeji sekundy běží dál, i když hodinky odpočívají.
+
+[[cards:klar,stor,tavla]]
+
+## Údaje na tréninkové dny
+
+Datový ciferník shrne na jednu obrazovku, co běžec kontroluje. [[lage]] dává čtrnáct údajů kolem velkého času a každý vám řekne, jestli jste před svým tempem, nebo za ním. [[kurva]] kreslí grafy posledních hodin vašeho tepu, Body Battery a stresu. [[ruta]] klade každý údaj na výraznou barevnou dlaždici, čitelnou na nataženou ruku. Na každém z nich může místo ukazovat váš čas regenerace a na novějších Forerunnerech i VO2 max a skóre spánku.
+
+[[cards:lage,kurva,ruta]]
+
+## Co přidávají novější Forerunnery
+
+- Dotyk: na Forerunneru s dotykovým displejem podržte údaj na placeném ciferníku Glean a hodinky pro něj otevřou svůj vlastní přehled; podržte datum pro kalendář.
+- VO2 max a skóre spánku, údaje, které starší hodinky ciferníku nedají.
+- Paměť na vygenerovaný obraz za ciferníkem, a proto naše ciferníky s obrazem potřebují novější hodinky.
+
+## Forerunner 245, 645, 745 a 945
+
+Garmin pro tyto hodinky neprodává placené ciferníky, takže naše placené pro ně v obchodě nejsou. Ty zdarma ano: [[vila]], [[fjaril]] a [[lykt]]. A také bezplatné zkušební edice ciferníků [[siffra]], [[kol]], [[gitter]] a [[flyg]]: nainstalujte jednu z obchodu a až uplynou její dva dny, [[unlock|odemykací kód]] z tohoto webu ji nechá na vašich hodinkách natrvalo.
+
+[[cards:siffra,kol,vila]]
+
+Stránka každého ciferníku uvádí hodinky, na kterých běží, a [[install-garmin-watch-face|jak nainstalovat ciferník]] vás provede kroky.
+""",
+    },
+    {
+        "slug": "garmin-weather-watch-face",
+        "date": "2026-12-07",
+        "title": "Ciferníky Garmin s počasím a předpovědí · Glean",
+        "h1": "Ciferníky Garmin s počasím",
+        "description": "Ciferníky, které ukazují počasí: teplotu, nejvyšší a nejnižší teplotu dne, předpověď nakreslenou "
+                       "jako krajinu, východ a západ slunce, a proč ciferník někdy ukazuje --.",
+        "text": """
+Hodinky Garmin dostávají počasí z telefonu: Garmin Connect stáhne předpověď pro místo, kde jste, a při synchronizaci ji předá hodinkám. Ciferník z ní může ukázat cokoli, od teploty teď po příštích dvanáct hodin.
+
+## Předpověď jako obraz
+
+V [[prognos]] je krajina předpovědí: kopec, jehož hřeben je teplota na příštích dvanáct hodin, nejteplejší hodina nejvýš, s čárkami deště nad hodinami, kdy asi bude pršet, a pod ním teplota za tři, šest a devět hodin. [[dygn]] kreslí váš den jako 24hodinový prstenec osvětlený od východu do západu slunce, pod oblohou v barvě dané hodiny, s počasím a nejvyšší a nejnižší teplotou dne. [[karta]] dává osm údajů na tmavé topografické mapě, mezi nimi počasí.
+
+[[cards:prognos,dygn,karta]]
+
+## Počasí na vlastním místě
+
+Některé ciferníky mají pro počasí stálé místo vedle času. [[klar]] ho ukazuje pod svým obrovským časem ve dvou řádcích, vedle data; [[tavla]] začíná s ním na jedné ze svých čtyř velkých dlaždic; [[dag]] ho ukazuje pod dnem v týdnu.
+
+[[cards:klar,tavla,dag]]
+
+## Na kterémkoli místě
+
+Na každém ciferníku Glean s údaji může místo ukazovat:
+
+- Počasí: teplotu teď, s ikonou oblohy
+- Předpovídanou nejvyšší a nejnižší teplotu dne, jako 19°/9°
+- Nejbližší východ nebo západ slunce
+
+Vyberte je v nastavení ciferníku; [[customize-garmin-watch-face|Jak změnit, co ukazuje ciferník]] vysvětluje jak. Teploty se řídí jednotkou vašich hodinek a placené ciferníky vám dovolí zvolit °C nebo °F jen pro ciferník.
+
+## Obloha, která sleduje slunce
+
+Na [[fjell]], [[hav]], [[eng]], [[blom]] a [[lov]] říká denní dobu samotná obloha: přechází od svítání přes den a soumrak do noci podle toho, kde slunce opravdu je, spočítaného z vaší polohy.
+
+[[cards:fjell,hav,eng]]
+
+## Když počasí ukazuje --
+
+Ciferník ukazuje -- tam, kde nemá nic pravdivého k ukázání, nikdy nehádá. Počasí se objeví, jakmile hodinky dostanou předpověď: mějte telefon připojený a Garmin Connect spuštěný a zkontrolujte, zda ho ukazuje vlastní přehled počasí na hodinkách. Východ a západ slunce potřebují vědět, kde jste, z místa počasí nebo z vaší poslední aktivity s GPS. [[help|Stránka nápovědy]] vysvětluje každý případ.
+""",
+    },
+    {
+        "slug": "garmin-moon-phase-watch-face",
+        "date": "2026-12-07",
+        "title": "Ciferníky Garmin s fází měsíce · Glean",
+        "h1": "Ciferníky Garmin s fází měsíce",
+        "description": "Ciferníky, které ukazují měsíc v jeho skutečné dnešní fázi, spočítané na hodinkách: v okénku na "
+                       "šesté, vedle data, nad hřbitovem, dýňovým polem nebo mořem.",
+        "text": """
+Málokterý ciferník ukazuje měsíc takový, jaký dnes v noci opravdu je. Tyto ano: každý spočítá fázi na hodinkách, jen z data, a nakreslí měsíc od tenkého srpku přes úplněk a zpět. Nepotřebuje telefon ani připojení, takže sedí i na stezce a na moři.
+
+## V okénku
+
+[[natt]] je gotický analogový ciferník: ručičky barvy kosti nad tmavou deskou a na šesté půlkruhové okénko do noční oblohy s měsícem ve skutečné fázi. [[stjarna]] rozsvítí vaše znamení zvěrokruhu skutečnými hvězdami podle Body Battery a dá měsíc vedle data; always-on ponechá jeho osvětlený okraj.
+
+[[cards:natt,stjarna,raket]]
+
+[[raket]] posílá raketu kolem ciferníku od Země k Měsíci, jak chodíte, a přistane s ní vedle měsíce, v dnešní fázi, když splníte cíl kroků.
+
+## V krajině
+
+- [[hav]]: po setmění se obloha změní na Måne, měsíc nad vodou ve skutečné fázi, se světelnou cestou na moři.
+- [[dimma]]: hřbitov na kopci pod měsícem, jehož mlha se zvedá, jak se vaše Body Battery plní. Je zdarma.
+- [[pumpa]]: dýňové pole pod měsícem sklizně, jehož lucerny se rozsvěcují, jak chodíte. I ten je zdarma.
+
+[[cards:hav,dimma,pumpa]]
+
+## Proč měsíc
+
+Úplněk osvětlí noční běh nebo pozdní cestu domů; nov dá nejtmavší oblohu pro hvězdy. Rybáři, fotografové a zahrádkáři se jím řídí a někdo to prostě rád ví. Stránka každého ciferníku uvádí hodinky, na kterých běží, a [[install-garmin-watch-face|jak nainstalovat ciferník]] vás provede kroky.
+""",
+    },
+    {
+        "slug": "easy-to-read-garmin-watch-face",
+        "date": "2026-12-07",
+        "title": "Dobře čitelné ciferníky Garmin: velké číslice, bez brýlí · Glean",
+        "h1": "Dobře čitelné ciferníky Garmin",
+        "description": "Ciferníky, které přečtete bez brýlí, na ostrém slunci i v polospánku: velké číslice, vysoký "
+                       "kontrast, světlé motivy a hodiny dne, které řeknou, jaký je den.",
+        "text": """
+Displej hodinek je malý a mnoho ciferníků ho zaplňuje drobným písmem. Tyto jsou udělané ke čtení na nataženou ruku, jedním pohledem, bez brýlí: velké číslice, jednoduché tvary a silný kontrast, a nic na ciferníku, co nepotřebujete.
+
+## Největší číslice
+
+[[stor]] dává hodiny nad minuty, každý řádek skoro na třetinu výšky displeje: přečtete ho z druhého konce pokoje. [[klar]] je také klade nad sebe, dvakrát vyšší, než dovolí jeden řádek, s údajem na každé straně. [[siffra]] dělá číslice tak velké, jak se vejdou na kulatý displej, s ukazatelem na každé straně, a má bezplatnou zkušební edici.
+
+[[cards:stor,klar,siffra]]
+
+## Velké číslice a vaše údaje
+
+[[tavla]] píše čas do jednoho řádku číslicemi jako z dopravních značek a pod něj čtyři údaje velkým písmem na dlaždicích, s denním cílem po obvodu. [[rad]] má stejné číslice se dvěma údaji v zaoblených polích. [[ruta]] dává každému údaji výraznou barevnou dlaždici, každé číslo tak velké, jak dlaždice dovolí.
+
+[[cards:tavla,rad,ruta]]
+
+## Analogově, bez brýlí
+
+[[visare]] má dvanáct velkých číslic kolem ciferníku a dvě ručičky, které si nespletete: krátkou, širokou bílou hodinovou a dlouhou minutovou v barvě. Kde ručička přechází přes údaj, otevře se na obrys, takže nic nezakryje.
+
+## Hodiny dne
+
+[[dag]] vám řekne, jaký je den: STŘEDA celým slovem přes displej a pod ní RÁNO, ODPOLEDNE, VEČER nebo NOC, s časem a datem. Je pro každého, kdo chce znát den jedním pohledem, a pro každého, kdo nastavuje hodinky rodičům nebo prarodičům.
+
+[[cards:visare,dag]]
+
+## Světlý, nebo tmavý
+
+Tavla, Rad, Stor, Visare a Dag mají motiv Papír: tmavé číslice na světlém pozadí, pro ty, kterým se tak čte lépe. Na displeji memory-in-pixel, jaký má fēnix Solar, Forerunner 255 nebo Instinct, se světlé pozadí nejlépe čte na ostrém slunci. Na displeji AMOLED se světlé číslice na černé nejlépe čtou v noci.
+
+## Zjednodušte kterýkoli ciferník
+
+Méně se čte rychleji. V nastavení kteréhokoli ciferníku vypněte údaje, které nepotřebujete, skryjte sekundy a zvolte 12 nebo 24 hodin; [[customize-garmin-watch-face|Jak změnit, co ukazuje ciferník]] vysvětluje jak. [[big-numbers|Stránka s velkými číslicemi]] ukazuje všechny ciferníky s velkými číslicemi.
+""",
+    },
+    {
+        "slug": "garmin-watch-face-battery-life",
+        "date": "2026-12-07",
+        "title": "Vybíjejí ciferníky baterii hodinek Garmin? Always-on a výdrž baterie · Glean",
+        "h1": "Ciferníky a baterie vašich hodinek Garmin",
+        "description": "Kolik baterie stojí ciferník Connect IQ, kolik stojí always-on displej na hodinkách Garmin s AMOLED "
+                       "a nastavení, se kterými hodinky vydrží déle.",
+        "text": """
+Ciferník z obchodu Connect IQ běží na vašich hodinkách jako ciferníky Garminu: kreslí se jednou za minutu a mezitím spí. O baterii rozhoduje hlavně displej a senzory, ne ciferník. Ale na hodinkách s AMOLED jedno nastavení znamená víc než všechna ostatní a ciferník ho může zlevnit.
+
+## Na hodinkách s AMOLED je nejdůležitější always-on
+
+Venu, vívoactive 5 nebo 6, Forerunner 165, 265, 570, 965 nebo 970, fēnix 8 AMOLED či epix rozsvěcují každý pixel displeje samy. S always-on displejem nechávají část z nich svítit celý den a celou noc a vlastní údaje Garminu o výdrži těchto hodinek s ním výrazně klesají. Přepnete ho v nastavení displeje hodinek. Když je vypnutý, displej se probudí, když zvednete zápěstí, a zhasne, když ho spustíte.
+
+## Co ciferník kreslí, když hodinky odpočívají
+
+Pokud always-on necháte zapnutý, o tom, kolik displeje svítí, rozhoduje ciferník. Každý ciferník Glean na to kreslí samostatný always-on ciferník, navržený, ne jen ztlumený: bez obrazu, čas tenkým písmem, pár značek. Každý rozsvítí méně než desetinu pixelů displeje a mnohé mnohem méně: [[atelier]] ponechá ručičky a čtyři indexy v obrysu při 1 %, [[artefact]] číslice jako tenký drát při 1 %, [[fjell]] siluetu hor a čas při 3 %, [[klar]] svůj čas ve dvou řádcích při 4 %.
+
+[[cards:atelier,artefact,klar]]
+
+## Tmavé ciferníky na AMOLED
+
+Na displeji AMOLED je černý pixel vypnutý, takže tmavý ciferník spotřebuje méně než světlý, i když je displej zapnutý. Světlé motivy, jako naše motivy Papír, si nechte pro displeje memory-in-pixel a ostré slunce a na hodinkách s AMOLED zvolte tmavý motiv.
+
+## Na hodinkách s memory-in-pixel
+
+fēnix Solar, Forerunner 255 nebo 955, Instinct či Enduro mají displej, který je stále zapnutý a skoro nic nestojí, takže always-on tam neřešíte. Ciferník, který ukazuje sekundy, se každou sekundu probudí, aby překreslil malé pole: Garmin mu na to dává přísný energetický rozpočet a sekundy zastaví, pokud ho ciferník překročí. Vypněte sekundy v nastavení ciferníku, abyste ušetřili i to.
+
+## Co ještě ciferník čte
+
+Ciferníky Glean čtou to, co hodinky už mají: počasí nejvýš jednou za minutu, grafy z vlastní historie hodinek po troškách. Žádný nežádá vaši polohu, takže žádný nezapíná GPS.
+
+## Nastavení, která ušetří nejvíc
+
+- Na AMOLED: always-on vypnutý, nebo zapnutý s ciferníkem, jehož always-on verze je úsporná.
+- Na AMOLED: tmavý motiv.
+- Sekundy vypnuté, na každém displeji.
+- Nižší jas displeje, v nastavení hodinek.
+- Pulse Ox celý den, v nastavení zdraví hodinek, stojí víc než kterýkoli ciferník: přepněte ho na během spánku, nebo ho vypněte.
+
+[[customize-garmin-watch-face|Jak změnit, co ukazuje ciferník]] vysvětluje nastavení ciferníku.
+""",
+    },
 ]

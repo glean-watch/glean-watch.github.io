@@ -197,4 +197,205 @@ Pada muka jam ini, gambar itu sendiri memberitahu berapa banyak yang tinggal:
 Pada setiap muka jam Glean yang mempunyai bacaan, mana-mana ruang boleh menunjukkan Body Battery: pilihnya dalam tetapan muka jam dalam aplikasi Connect IQ Store. [[customize-garmin-watch-face|Cara mengubah apa yang ditunjukkan oleh muka jam]] menerangkan caranya. Muka jam menunjukkannya pada mana-mana jam tangan yang mengukur Body Battery.
 """,
     },
+    {
+        "slug": "garmin-forerunner-watch-faces",
+        "date": "2026-12-07",
+        "title": "Muka Jam untuk Garmin Forerunner 265, 965, 570 dan 970 · Glean",
+        "h1": "Muka jam untuk Garmin Forerunner",
+        "description": "Muka jam Connect IQ untuk setiap Forerunner: yang sesuai dengan AMOLED 165, 265, 570, 965 dan 970, "
+                       "dengan 255 dan 955 di bawah matahari terik, dan yang berjalan pada 245 dan 945 yang lebih lama.",
+        "text": """
+Forerunner ialah jam tangan untuk berlatih, dan muka jamnya ialah apa yang anda lihat antara larian: masa, pemulihan anda, berapa banyak tenaga yang masih tinggal untuk hari itu. Setiap muka jam Glean berjalan pada Forerunner 70, 165, 170, 255, 265, 570, 955, 965 dan 970, dalam setiap saiz dan edisi Music. Yang mana sesuai dengan jam anda bergantung terutamanya pada skrinnya.
+
+## Pada Forerunner AMOLED
+
+Forerunner 70, 165, 170, 265, 570, 965 dan 970 mempunyai skrin AMOLED: hitam yang dalam dan julat warna penuh, jadi muka jam yang dibina atas gambar kelihatan paling cantik padanya. [[norrsken]] meletakkan masa di atas aurora utara, [[gren]] di sebelah pokok fraktal daripada cahaya bara, [[dyning]] di sebelah ombak yang memecah. Apabila jam berehat, paparan sentiasa hidup meninggalkan gambar itu dan menyimpan versi muka jam yang ringkas dan malap.
+
+[[cards:norrsken,gren,dyning]]
+
+## Pada 255 dan 955
+
+Forerunner 255 dan 955 mempunyai skrin memory-in-pixel: sentiasa hidup, paling mudah dibaca di bawah matahari terik, dengan 64 warna. Muka jam dengan angka besar dan kontras yang jelas sesuai dengannya: [[klar]] melukis masa gelap atas latar cerah di sana, [[stor]] mempunyai tema Paper, dan [[tavla]] meletakkan empat bacaan dalam huruf besar di bawah masa. Pada skrin ini saat terus berdetik semasa jam berehat.
+
+[[cards:klar,stor,tavla]]
+
+## Data untuk hari latihan
+
+Muka jam data mengumpul pada satu skrin apa yang diperiksa oleh pelari. [[lage]] memberi empat belas bacaan di sekeliling masa yang besar, dan setiap satu memberitahu sama ada anda mendahului atau ketinggalan daripada rentak anda. [[kurva]] melukis graf beberapa jam terakhir kadar jantung, Body Battery dan tekanan anda. [[ruta]] meletakkan setiap bacaan pada jubin berwarna terang, boleh dibaca sejauh lengan. Pada mana-mana satu daripadanya, satu ruang boleh menunjukkan masa pemulihan anda, dan pada Forerunner yang lebih baharu juga VO2 maks dan skor tidur.
+
+[[cards:lage,kurva,ruta]]
+
+## Apa yang ditambah oleh Forerunner yang lebih baharu
+
+- Sentuhan: pada Forerunner berskrin sentuh, sentuh dan tahan bacaan pada muka jam Glean berbayar dan jam itu membuka paparan ringkasnya sendiri untuk bacaan itu; tahan tarikh untuk kalendar anda.
+- VO2 maks dan skor tidur, bacaan yang tidak dapat diberikan oleh jam lama kepada muka jam.
+- Memori untuk membawa gambar yang dijana di belakang muka jam, sebab itulah muka jam bergambar kami memerlukan jam yang lebih baharu.
+
+## Forerunner 245, 645, 745 dan 945
+
+Garmin tidak menjual muka jam berbayar untuk jam ini, jadi muka jam berbayar kami tiada di kedainya untuk jam tersebut. Yang percuma ada: [[vila]], [[fjaril]] dan [[lykt]]. Begitu juga edisi percubaan percuma [[siffra]], [[kol]], [[gitter]] dan [[flyg]]: pasang satu dari kedai, dan apabila dua harinya tamat, [[unlock|kod buka kunci]] dari laman ini mengekalkannya pada jam anda untuk selamanya.
+
+[[cards:siffra,kol,vila]]
+
+Halaman setiap muka jam menyenaraikan jam tangan yang menjalankannya, dan [[install-garmin-watch-face|cara memasang muka jam]] menerangkan langkah-langkahnya.
+""",
+    },
+    {
+        "slug": "garmin-weather-watch-face",
+        "date": "2026-12-07",
+        "title": "Muka Jam Garmin dengan Cuaca dan Ramalan · Glean",
+        "h1": "Muka jam Garmin dengan cuaca",
+        "description": "Muka jam yang menunjukkan cuaca: suhu, suhu tertinggi dan terendah hari itu, ramalan yang dilukis "
+                       "sebagai pemandangan, matahari terbit dan terbenam, dan sebab muka jam kadang-kadang menunjukkan --.",
+        "text": """
+Jam tangan Garmin mendapat cuacanya daripada telefon anda: Garmin Connect mengambil ramalan untuk tempat anda berada dan menyerahkannya kepada jam apabila kedua-duanya diselaraskan. Muka jam boleh menunjukkan semua itu, daripada suhu sekarang hingga dua belas jam akan datang.
+
+## Ramalan sebagai gambar
+
+Dalam [[prognos]], pemandangan itu ialah ramalan: sebuah bukit yang rabungnya ialah suhu untuk dua belas jam akan datang, jam paling panas di tempat paling tinggi, dengan garis hujan di atas jam yang mungkin basah dan di bawahnya suhu tiga, enam dan sembilan jam lagi. [[dygn]] melukis hari anda sebagai gelang 24 jam yang diterangi dari matahari terbit hingga terbenam, di bawah langit berwarna mengikut jam, dengan cuaca serta suhu tertinggi dan terendah hari itu. [[karta]] memberi lapan bacaan di atas peta topografi gelap, termasuk cuaca.
+
+[[cards:prognos,dygn,karta]]
+
+## Cuaca di tempatnya sendiri
+
+Sesetengah muka jam menyimpan tempat untuk cuaca di sebelah masa. [[klar]] menunjukkannya di kaki masanya yang besar bertingkat, di sebelah tarikh; [[tavla]] bermula dengannya pada salah satu daripada empat jubin besarnya; [[dag]] menunjukkannya di bawah hari dalam minggu.
+
+[[cards:klar,tavla,dag]]
+
+## Di mana-mana ruang
+
+Pada setiap muka jam Glean yang mempunyai bacaan, satu ruang boleh menunjukkan:
+
+- Cuaca: suhu sekarang, dengan ikon untuk langit
+- Ramalan suhu tertinggi dan terendah hari itu, sebagai 19°/9°
+- Matahari terbit atau terbenam yang seterusnya
+
+Pilihnya dalam tetapan muka jam; [[customize-garmin-watch-face|Cara mengubah apa yang ditunjukkan oleh muka jam]] menerangkan caranya. Suhu mengikut unit jam anda, dan muka jam berbayar membolehkan anda memilih °C atau °F untuk muka jam itu sahaja.
+
+## Langit yang mengikut matahari
+
+Pada [[fjell]], [[hav]], [[eng]], [[blom]] dan [[lov]], langit itu sendiri memberitahu waktu: ia beralih dari subuh ke siang, senja dan malam mengikut kedudukan sebenar matahari, yang dikira daripada lokasi anda.
+
+[[cards:fjell,hav,eng]]
+
+## Apabila cuaca menunjukkan --
+
+Muka jam menunjukkan -- di tempat yang tiada apa-apa yang benar untuk ditunjukkan, tidak pernah meneka. Cuaca muncul sebaik sahaja jam menerima ramalan: pastikan telefon bersambung dan Garmin Connect berjalan, dan semak sama ada paparan ringkas cuaca jam itu sendiri menunjukkannya. Matahari terbit dan terbenam perlu tahu di mana anda berada, daripada lokasi cuaca atau aktiviti terakhir anda dengan GPS. [[help|Halaman bantuan]] menerangkan setiap keadaan.
+""",
+    },
+    {
+        "slug": "garmin-moon-phase-watch-face",
+        "date": "2026-12-07",
+        "title": "Muka Jam Garmin dengan Fasa Bulan · Glean",
+        "h1": "Muka jam Garmin dengan fasa bulan",
+        "description": "Muka jam yang menunjukkan bulan dalam fasa sebenar malam ini, dikira pada jam: dalam tingkap pada "
+                       "pukul enam, di sebelah tarikh, di atas tanah perkuburan, ladang labu atau laut.",
+        "text": """
+Tidak banyak muka jam menunjukkan bulan sebagaimana ia sebenarnya malam ini. Yang ini menunjukkannya: setiap satu mengira fasa pada jam, daripada tarikh sahaja, dan melukis bulan dari sabit yang nipis hingga purnama dan kembali semula. Ia tidak memerlukan telefon atau sambungan, jadi ia tepat di denai dan di laut.
+
+## Dalam tingkap
+
+[[natt]] ialah muka jam analog gotik: jarum berwarna tulang di atas plat gelap, dan pada pukul enam sebuah tingkap separuh bulat ke langit malam, dengan bulan dalam fasa sebenarnya. [[stjarna]] menyalakan buruj zodiak anda dengan bintang sebenar mengikut Body Battery anda dan meletakkan bulan di sebelah tarikh; paparan sentiasa hidup menyimpan tepinya yang bercahaya.
+
+[[cards:natt,stjarna,raket]]
+
+[[raket]] menerbangkan roket mengelilingi muka jam dari Bumi ke Bulan semasa anda berjalan, dan mendaratkannya di sebelah bulan, dalam fasa malam ini, apabila sasaran langkah anda tercapai.
+
+## Dalam pemandangan
+
+- [[hav]]: selepas gelap, langit bertukar kepada Måne, bulan di atas air dalam fasa sebenarnya, dengan jalur cahayanya di laut.
+- [[dimma]]: tanah perkuburan di atas bukit di bawah bulan, kabusnya terangkat apabila Body Battery anda penuh. Ia percuma.
+- [[pumpa]]: ladang labu di bawah bulan menuai, tanglung labunya menyala semasa anda berjalan. Ia juga percuma.
+
+[[cards:hav,dimma,pumpa]]
+
+## Mengapa bulan
+
+Bulan purnama menerangi larian malam atau perjalanan pulang yang lewat; anak bulan memberi langit paling gelap untuk melihat bintang. Pemancing, jurugambar dan pekebun merancang mengikutnya, dan ada orang yang sekadar suka tahu. Halaman setiap muka jam menyenaraikan jam tangan yang menjalankannya, dan [[install-garmin-watch-face|cara memasang muka jam]] menerangkan langkah-langkahnya.
+""",
+    },
+    {
+        "slug": "easy-to-read-garmin-watch-face",
+        "date": "2026-12-07",
+        "title": "Muka Jam Garmin yang Mudah Dibaca: Angka Besar, Tanpa Cermin Mata · Glean",
+        "h1": "Muka jam Garmin yang mudah dibaca",
+        "description": "Muka jam yang anda baca tanpa cermin mata, di bawah matahari terik atau separuh tidur: angka besar, "
+                       "kontras tinggi, tema cerah dan jam hari yang memberitahu hari apa.",
+        "text": """
+Skrin jam tangan kecil, dan banyak muka jam mengisinya dengan tulisan kecil. Yang ini dibuat untuk dibaca sejauh lengan, sekali pandang, tanpa cermin mata: angka besar, bentuk ringkas dan kontras yang kuat, dan tiada apa-apa pada muka jam yang anda tidak perlukan.
+
+## Angka paling besar
+
+[[stor]] meletakkan jam di atas minit, setiap baris hampir satu pertiga ketinggian skrin: anda boleh membacanya dari seberang bilik. [[klar]] juga menyusunnya bertingkat, dua kali lebih tinggi daripada yang dibenarkan oleh satu baris, dengan satu bacaan di setiap sisi. [[siffra]] menjadikan angka sebesar yang dapat dimuatkan oleh skrin bulat, dengan tolok di setiap sisi, dan mempunyai edisi percubaan percuma.
+
+[[cards:stor,klar,siffra]]
+
+## Angka besar dan data anda
+
+[[tavla]] meletakkan masa pada satu baris dalam angka gaya papan tanda jalan dan di bawahnya empat bacaan dalam huruf besar pada jubin, dengan sasaran hari anda di sekeliling tepi. [[rad]] mengekalkan angka yang sama dengan dua bacaan dalam kotak bulat. [[ruta]] memberi setiap bacaan jubin berwarna terang, setiap nombor sebesar yang dibenarkan oleh jubinnya.
+
+[[cards:tavla,rad,ruta]]
+
+## Analog, tanpa cermin mata
+
+[[visare]] mempunyai dua belas angka besar di sekeliling muka jam dan dua jarum yang tidak mungkin anda keliru: jarum jam yang pendek, lebar dan putih, dan jarum minit yang panjang berwarna. Di mana jarum melintasi bacaan, ia terbuka menjadi garis luar, supaya tiada apa yang tersembunyi.
+
+## Jam hari
+
+[[dag]] memberitahu hari apa: nama hari ditulis penuh merentasi skrin, dan di bawahnya sama ada pagi, petang, senja atau malam, dengan masa dan tarikh. Ia dibuat untuk sesiapa yang suka tahu hari dengan sekali pandang, dan untuk sesiapa yang menyediakan jam untuk ibu bapa atau datuk nenek.
+
+[[cards:visare,dag]]
+
+## Cerah atau gelap
+
+Tavla, Rad, Stor, Visare dan Dag masing-masing mempunyai tema Paper: angka gelap atas latar cerah, untuk sesiapa yang membaca lebih baik begitu. Pada skrin memory-in-pixel, seperti pada fēnix Solar, Forerunner 255 atau Instinct, latar cerah paling mudah dibaca di bawah matahari terik. Pada skrin AMOLED, angka cerah atas hitam paling mudah dibaca pada waktu malam.
+
+## Jadikan mana-mana muka jam lebih ringkas
+
+Lebih sedikit lebih cepat dibaca. Dalam tetapan mana-mana muka jam, matikan bacaan yang anda tidak perlukan, sembunyikan saat dan pilih 12 atau 24 jam; [[customize-garmin-watch-face|Cara mengubah apa yang ditunjukkan oleh muka jam]] menerangkan caranya. [[big-numbers|Halaman angka besar]] menunjukkan setiap muka jam dengan angka besar.
+""",
+    },
+    {
+        "slug": "garmin-watch-face-battery-life",
+        "date": "2026-12-07",
+        "title": "Adakah Muka Jam Menghabiskan Bateri Garmin? Paparan Sentiasa Hidup · Glean",
+        "h1": "Muka jam dan bateri Garmin anda",
+        "description": "Berapa banyak bateri yang digunakan oleh muka jam Connect IQ, kos paparan sentiasa hidup pada Garmin "
+                       "AMOLED, dan tetapan yang membuat jam anda tahan lebih lama.",
+        "text": """
+Muka jam dari Connect IQ Store berjalan pada jam anda seperti muka jam Garmin sendiri: ia dilukis sekali seminit dan tidur di antaranya. Yang menentukan bateri anda kebanyakannya skrin dan penderia, bukan muka jam. Tetapi pada jam AMOLED satu tetapan lebih penting daripada semua yang lain, dan muka jam boleh menjadikannya lebih jimat.
+
+## Pada jam AMOLED, paparan sentiasa hidup yang paling penting
+
+Venu, vívoactive 5 atau 6, Forerunner 165, 265, 570, 965 atau 970, fēnix 8 AMOLED atau epix menyalakan sendiri setiap piksel skrinnya. Dengan paparan sentiasa hidup, sebahagian daripadanya kekal menyala sepanjang hari dan malam, dan angka bateri Garmin sendiri untuk jam ini menurun dengan ketara apabila ia dihidupkan. Anda menukarnya dalam tetapan paparan jam. Apabila dimatikan, skrin menyala apabila anda mengangkat pergelangan tangan dan padam semula apabila anda menurunkannya.
+
+## Apa yang dilukis muka jam semasa jam berehat
+
+Jika anda mengekalkan paparan sentiasa hidup, muka jam yang menentukan berapa banyak skrin yang kekal menyala. Setiap muka jam Glean melukis muka jam sentiasa hidup yang berasingan untuknya, direka dan bukan sekadar dimalapkan: tanpa gambar, masa dalam huruf nipis, beberapa tanda. Setiap satu menyalakan kurang daripada satu persepuluh piksel skrin, dan banyak yang jauh lebih sedikit: [[atelier]] mengekalkan jarum dan empat indeksnya dalam garis luar pada 1%, [[artefact]] angkanya seperti dawai halus pada 1%, [[fjell]] siluet gunung dan masa pada 3%, [[klar]] masanya yang bertingkat pada 4%.
+
+[[cards:atelier,artefact,klar]]
+
+## Muka jam gelap pada AMOLED
+
+Pada skrin AMOLED piksel hitam dimatikan, jadi muka jam gelap menggunakan kurang daripada yang cerah walaupun skrin menyala. Simpan tema cerah, seperti tema Paper kami, untuk skrin memory-in-pixel dan matahari terik, dan pilih tema gelap pada jam AMOLED.
+
+## Pada jam memory-in-pixel
+
+fēnix Solar, Forerunner 255 atau 955, Instinct atau Enduro mempunyai skrin yang sentiasa hidup dan hampir tidak memerlukan kos untuk dipaparkan, jadi paparan sentiasa hidup bukan persoalan di sana. Muka jam yang menunjukkan saat bangun setiap saat untuk melukis semula kotak kecil: Garmin memberinya bajet tenaga yang ketat untuk itu dan menghentikan saat jika muka jam melebihinya. Matikan saat dalam tetapan muka jam untuk menjimatkan itu juga.
+
+## Apa lagi yang dibaca oleh muka jam
+
+Muka jam Glean membaca apa yang sudah ada pada jam: cuaca paling banyak sekali seminit, graf daripada sejarah jam itu sendiri sedikit demi sedikit. Tiada satu pun yang meminta lokasi anda, jadi tiada satu pun yang menghidupkan GPS.
+
+## Tetapan yang paling menjimatkan
+
+- Pada AMOLED: paparan sentiasa hidup dimatikan, atau dihidupkan dengan muka jam yang paparan sentiasa hidupnya ringkas.
+- Pada AMOLED: tema gelap.
+- Saat dimatikan, pada mana-mana skrin.
+- Kecerahan skrin yang lebih rendah, dalam tetapan jam itu sendiri.
+- Pulse Ox sepanjang hari, dalam tetapan kesihatan jam, menggunakan lebih banyak daripada mana-mana muka jam: tukar kepada semasa tidur, atau matikan.
+
+[[customize-garmin-watch-face|Cara mengubah apa yang ditunjukkan oleh muka jam]] menerangkan tetapan muka jam.
+""",
+    },
 ]

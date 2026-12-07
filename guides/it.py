@@ -197,4 +197,205 @@ Su questi quadranti è l'immagine stessa a dirti quanta ne resta:
 Su ogni quadrante Glean con dati, qualsiasi spazio può mostrare la Body Battery: sceglila nelle impostazioni del quadrante, nell'app Connect IQ Store. [[customize-garmin-watch-face|Come cambiare ciò che mostra il quadrante]] spiega come. Un quadrante la mostra su qualsiasi orologio che misuri la Body Battery.
 """,
     },
+    {
+        "slug": "garmin-forerunner-watch-faces",
+        "date": "2026-12-07",
+        "title": "Quadranti per Garmin Forerunner 265, 965, 570 e 970 · Glean",
+        "h1": "Quadranti per il Garmin Forerunner",
+        "description": "Quadranti Connect IQ per ogni Forerunner: cosa si adatta all'AMOLED di 165, 265, 570, 965 e 970, "
+                       "ai 255 e 955 in pieno sole, e quali funzionano sui vecchi 245 e 945.",
+        "text": """
+Un Forerunner è un orologio per allenarsi, e il suo quadrante è ciò che guardi tra una corsa e l'altra: l'ora, il recupero, quanta energia resta alla giornata. Ogni quadrante Glean funziona sui Forerunner 70, 165, 170, 255, 265, 570, 955, 965 e 970, in ogni misura ed edizione Music. Quale si adatta al tuo dipende prima di tutto dallo schermo.
+
+## Sui Forerunner AMOLED
+
+I Forerunner 70, 165, 170, 265, 570, 965 e 970 hanno schermi AMOLED: neri profondi e tutta la gamma dei colori, quindi i quadranti costruiti su un'immagine danno il meglio su di loro. [[norrsken]] mette l'ora sopra l'aurora boreale, [[gren]] accanto a un albero frattale di luce di brace, [[dyning]] accanto a un'onda che si frange. Quando l'orologio riposa, il display sempre attivo lascia fuori l'immagine e tiene una versione sobria e attenuata del quadrante.
+
+[[cards:norrsken,gren,dyning]]
+
+## Sui 255 e 955
+
+I Forerunner 255 e 955 hanno uno schermo memory-in-pixel: sempre acceso, leggibilissimo in pieno sole, con 64 colori. Gli si addicono quadranti con cifre grandi e contrasto netto: [[klar]] vi disegna un'ora scura su fondo chiaro, [[stor]] ha un tema Carta e [[tavla]] mette quattro dati in caratteri grandi sotto l'ora. Su questo schermo i secondi continuano a scorrere mentre l'orologio riposa.
+
+[[cards:klar,stor,tavla]]
+
+## Dati per i giorni di allenamento
+
+Un quadrante di dati raccoglie in una schermata ciò che controlla un runner. [[lage]] dà quattordici dati attorno a un'ora grande, e ognuno ti dice se sei avanti o indietro rispetto al tuo ritmo. [[kurva]] traccia le ultime ore di frequenza cardiaca, Body Battery e stress. [[ruta]] mette ogni dato su una piastrella di colore deciso, leggibile a braccio teso. Su ognuno di essi uno spazio può mostrare il tempo di recupero, e sui Forerunner più recenti il VO2 max e il punteggio del sonno.
+
+[[cards:lage,kurva,ruta]]
+
+## Cosa aggiungono i Forerunner più recenti
+
+- Il touch: su un Forerunner touch, tieni premuto un dato su un quadrante Glean a pagamento e l'orologio apre il proprio riepilogo per quel dato; tieni premuta la data per il calendario.
+- VO2 max e punteggio del sonno, dati che gli orologi più vecchi non possono dare a un quadrante.
+- La memoria per portare un'immagine generata dietro il quadrante, ed è per questo che i nostri quadranti con immagine richiedono un orologio più recente.
+
+## I Forerunner 245, 645, 745 e 945
+
+Garmin non vende quadranti a pagamento per questi orologi, quindi i nostri quadranti a pagamento non sono nel loro store. Quelli gratuiti sì: [[vila]], [[fjaril]] e [[lykt]]. E anche le edizioni di prova gratuite di [[siffra]], [[kol]], [[gitter]] e [[flyg]]: installane una dallo store e, finiti i suoi due giorni, un [[unlock|codice di sblocco]] da questo sito la tiene sul tuo orologio per sempre.
+
+[[cards:siffra,kol,vila]]
+
+La pagina di ogni quadrante elenca gli orologi su cui funziona, e [[install-garmin-watch-face|come installare un quadrante]] spiega i passaggi.
+""",
+    },
+    {
+        "slug": "garmin-weather-watch-face",
+        "date": "2026-12-07",
+        "title": "Quadranti Garmin con meteo e previsioni · Glean",
+        "h1": "Quadranti Garmin con il meteo",
+        "description": "Quadranti che mostrano il meteo: la temperatura, la massima e la minima del giorno, una previsione "
+                       "disegnata come paesaggio, alba e tramonto, e perché a volte un quadrante mostra --.",
+        "text": """
+Un orologio Garmin riceve il meteo dal telefono: Garmin Connect scarica la previsione per il luogo in cui sei e la passa all'orologio quando si sincronizzano. Un quadrante può mostrarne tutto, dalla temperatura di adesso alle prossime dodici ore.
+
+## La previsione come immagine
+
+In [[prognos]] il paesaggio è la previsione: una collina il cui crinale è la temperatura delle prossime dodici ore, l'ora più calda in alto, con tratti di pioggia sopra le ore che saranno probabilmente bagnate e, sotto, la temperatura fra tre, sei e nove ore. [[dygn]] disegna la tua giornata come un anello di 24 ore illuminato dall'alba al tramonto, sotto un cielo del colore dell'ora, con il meteo e la massima e la minima del giorno. [[karta]] dà otto dati su una mappa topografica scura, il meteo tra questi.
+
+[[cards:prognos,dygn,karta]]
+
+## Il meteo al suo posto
+
+Alcuni quadranti tengono un posto per il meteo accanto all'ora. [[klar]] lo mostra ai piedi della sua enorme ora sovrapposta, accanto alla data; [[tavla]] parte con il meteo su una delle sue quattro grandi piastrelle; [[dag]] lo mostra sotto il giorno della settimana.
+
+[[cards:klar,tavla,dag]]
+
+## In qualsiasi spazio
+
+Su ogni quadrante Glean con dati, uno spazio può mostrare:
+
+- Il meteo: la temperatura di adesso, con un'icona per il cielo
+- La massima e la minima previste del giorno, come 19°/9°
+- La prossima alba o il prossimo tramonto
+
+Sceglili nelle impostazioni del quadrante; [[customize-garmin-watch-face|Come cambiare ciò che mostra il quadrante]] spiega come. Le temperature seguono l'unità del tuo orologio, e i quadranti a pagamento ti lasciano scegliere °C o °F solo per il quadrante.
+
+## Un cielo che segue il sole
+
+Su [[fjell]], [[hav]], [[eng]], [[blom]] e [[lov]] è il cielo stesso a dire il momento della giornata: passa dall'alba al giorno, al tramonto e alla notte secondo la posizione reale del sole, calcolata dalla tua posizione.
+
+[[cards:fjell,hav,eng]]
+
+## Quando il meteo mostra --
+
+Un quadrante mostra -- dove non ha nulla di vero da mostrare, mai una stima. Il meteo compare appena l'orologio ha ricevuto una previsione: tieni il telefono connesso e Garmin Connect attivo, e controlla che il riepilogo meteo dell'orologio lo mostri. Alba e tramonto hanno bisogno di sapere dove sei, dalla località del meteo o dall'ultima attività con GPS. La [[help|pagina di aiuto]] spiega ogni caso.
+""",
+    },
+    {
+        "slug": "garmin-moon-phase-watch-face",
+        "date": "2026-12-07",
+        "title": "Quadranti Garmin con la fase lunare · Glean",
+        "h1": "Quadranti Garmin con la fase lunare",
+        "description": "Quadranti che mostrano la luna nella sua vera fase di stanotte, calcolata sull'orologio: in una "
+                       "finestra a ore sei, accanto alla data, sopra un cimitero, un campo di zucche o il mare.",
+        "text": """
+Pochi quadranti mostrano la luna com'è davvero stanotte. Questi sì: ognuno calcola la fase sull'orologio, partendo solo dalla data, e disegna la luna da una sottile falce fino alla luna piena e ritorno. Non servono telefono né connessione, quindi è giusta anche sul sentiero e in mare.
+
+## In una finestra
+
+[[natt]] è un quadrante analogico gotico: lancette color osso su una piastra scura e, a ore sei, una finestra semicircolare sul cielo notturno, con la luna nella sua vera fase. [[stjarna]] accende la tua costellazione dello zodiaco in stelle vere con la tua Body Battery e mette la luna accanto alla data; il display sempre attivo ne tiene il bordo illuminato.
+
+[[cards:natt,stjarna,raket]]
+
+[[raket]] fa volare un razzo attorno al quadrante dalla Terra alla Luna mentre cammini, e lo posa accanto alla luna, nella fase di stanotte, quando raggiungi l'obiettivo di passi.
+
+## In un paesaggio
+
+- [[hav]]: dopo il tramonto il cielo diventa Måne, la luna sull'acqua nella sua vera fase, con la sua scia di luce sul mare.
+- [[dimma]]: un cimitero su una collina sotto la luna, la cui nebbia si alza man mano che la tua Body Battery si riempie. È gratuito.
+- [[pumpa]]: un campo di zucche sotto una luna del raccolto, le cui lanterne si accendono mentre cammini. Anche questo è gratuito.
+
+[[cards:hav,dimma,pumpa]]
+
+## Perché la luna
+
+La luna piena illumina una corsa notturna o un rientro tardi; la luna nuova dà il cielo più buio per le stelle. Pescatori, fotografi e giardinieri si regolano su di lei, e ad alcuni piace semplicemente saperlo. La pagina di ogni quadrante elenca gli orologi su cui funziona, e [[install-garmin-watch-face|come installare un quadrante]] spiega i passaggi.
+""",
+    },
+    {
+        "slug": "easy-to-read-garmin-watch-face",
+        "date": "2026-12-07",
+        "title": "Quadranti Garmin facili da leggere: numeri grandi, senza occhiali · Glean",
+        "h1": "Quadranti Garmin facili da leggere",
+        "description": "Quadranti che leggi senza occhiali, in pieno sole o mezzo addormentato: cifre grandi, contrasto "
+                       "forte, temi chiari e un orologio del giorno che dice che giorno è.",
+        "text": """
+Lo schermo di un orologio è piccolo, e molti quadranti lo riempiono di caratteri minuti. Questi sono fatti per essere letti a braccio teso, con un'occhiata, senza occhiali: cifre grandi, forme semplici, contrasto forte, e niente sul quadrante che non ti serva.
+
+## Le cifre più grandi
+
+[[stor]] mette le ore sopra i minuti, ogni riga quasi un terzo dell'altezza dello schermo: lo leggi dall'altro capo della stanza. [[klar]] le sovrappone anche lui, alte il doppio di quanto consenta una sola riga, con un dato per lato. [[siffra]] fa le cifre grandi quanto lo schermo rotondo le contiene, con un indicatore su ogni lato, e ha un'edizione di prova gratuita.
+
+[[cards:stor,klar,siffra]]
+
+## Cifre grandi e i tuoi dati
+
+[[tavla]] scrive l'ora su una riga in cifre da cartello stradale e sotto quattro dati in caratteri grandi su piastrelle, con il tuo obiettivo del giorno sul bordo. [[rad]] tiene le stesse cifre con due dati in capsule arrotondate. [[ruta]] dà a ogni dato una piastrella di colore deciso, ogni numero grande quanto la sua piastrella permette.
+
+[[cards:tavla,rad,ruta]]
+
+## Analogico, senza occhiali
+
+[[visare]] ha dodici grandi numeri attorno al quadrante e due lancette che non puoi confondere: una lancetta delle ore corta, larga e bianca, e una lunga lancetta dei minuti a colori. Dove una lancetta incrocia un dato si apre in un contorno, così niente resta nascosto.
+
+## Un orologio del giorno
+
+[[dag]] ti dice che giorno è: MERCOLEDÌ per intero su tutto lo schermo e, sotto, MATTINA, POMERIGGIO, SERA o NOTTE, con l'ora e la data. È fatto per chi ama sapere il giorno con un'occhiata, e per chi prepara un orologio per un genitore o un nonno.
+
+[[cards:visare,dag]]
+
+## Chiaro o scuro
+
+Tavla, Rad, Stor, Visare e Dag hanno ciascuno un tema Carta: cifre scure su fondo chiaro, per chi legge meglio così. Su uno schermo memory-in-pixel, come quello di un fēnix Solar, di un Forerunner 255 o di un Instinct, un fondo chiaro si legge meglio in pieno sole. Su uno schermo AMOLED, cifre chiare sul nero si leggono meglio di notte.
+
+## Rendere più semplice qualsiasi quadrante
+
+Meno cose si leggono più in fretta. Nelle impostazioni di qualsiasi quadrante, spegni i dati che non ti servono, nascondi i secondi e scegli 12 o 24 ore; [[customize-garmin-watch-face|Come cambiare ciò che mostra il quadrante]] spiega come. La [[big-numbers|pagina dei numeri grandi]] mostra tutti i quadranti con cifre grandi.
+""",
+    },
+    {
+        "slug": "garmin-watch-face-battery-life",
+        "date": "2026-12-07",
+        "title": "I quadranti scaricano la batteria di un Garmin? Display sempre attivo · Glean",
+        "h1": "I quadranti e la batteria del tuo Garmin",
+        "description": "Quanto costa in batteria un quadrante Connect IQ, quanto costa il display sempre attivo su un "
+                       "Garmin AMOLED, e le impostazioni che fanno durare di più il tuo orologio.",
+        "text": """
+Un quadrante del Connect IQ Store funziona sul tuo orologio come quelli di Garmin: viene disegnato una volta al minuto e dorme nel frattempo. A decidere la batteria sono soprattutto lo schermo e i sensori, non il quadrante. Ma su un orologio AMOLED un'impostazione conta più di tutte le altre, e un quadrante può renderla meno costosa.
+
+## Su un orologio AMOLED conta soprattutto il display sempre attivo
+
+Un Venu, un vívoactive 5 o 6, un Forerunner 165, 265, 570, 965 o 970, un fēnix 8 AMOLED o un epix accende da sé ogni pixel dello schermo. Con il display sempre attivo ne tiene accesi alcuni tutto il giorno e tutta la notte, e i dati di autonomia di Garmin stessa per questi orologi calano nettamente quando è attivo. Lo cambi nelle impostazioni del display dell'orologio. Spento, lo schermo si accende quando alzi il polso e torna buio quando lo abbassi.
+
+## Cosa disegna un quadrante mentre l'orologio riposa
+
+Se tieni il display sempre attivo, è il quadrante a decidere quanta parte dello schermo resta accesa. Ogni quadrante Glean disegna per questo un quadrante a parte, progettato e non solo attenuato: senza l'immagine, l'ora in un peso leggero, pochi segni. Ognuno accende meno di un decimo dei pixel dello schermo, e molti molto meno: [[atelier]] tiene lancette e quattro indici in contorno all'1%, [[artefact]] le sue cifre come filo sottile all'1%, [[fjell]] il profilo dei monti e l'ora al 3%, [[klar]] la sua ora sovrapposta al 4%.
+
+[[cards:atelier,artefact,klar]]
+
+## Quadranti scuri su AMOLED
+
+Su uno schermo AMOLED un pixel nero è spento, quindi un quadrante scuro consuma meno di uno chiaro anche a schermo acceso. Tieni i temi chiari, come i nostri temi Carta, per gli schermi memory-in-pixel e il pieno sole, e scegli un tema scuro su un orologio AMOLED.
+
+## Su un orologio memory-in-pixel
+
+Un fēnix Solar, un Forerunner 255 o 955, un Instinct o un Enduro ha uno schermo sempre acceso che non costa quasi nulla mostrare, quindi lì il display sempre attivo non è una questione. Un quadrante con i secondi si sveglia ogni secondo per ridisegnare una piccola area: Garmin gli dà un budget di energia rigoroso e ferma i secondi se un quadrante lo supera. Spegni i secondi nelle impostazioni del quadrante per risparmiare anche quello.
+
+## Cos'altro legge un quadrante
+
+I quadranti Glean leggono ciò che l'orologio ha già: il meteo al massimo una volta al minuto, i grafici dalla cronologia dell'orologio un po' alla volta. Nessuno chiede la tua posizione, quindi nessuno accende il GPS.
+
+## Le impostazioni che fanno risparmiare di più
+
+- Su AMOLED: display sempre attivo spento, oppure acceso con un quadrante il cui display sempre attivo sia sobrio.
+- Su AMOLED: un tema scuro.
+- Secondi spenti, su qualsiasi schermo.
+- Una luminosità più bassa, nelle impostazioni dell'orologio.
+- Pulse Ox tutto il giorno, nelle impostazioni salute dell'orologio, costa più di qualsiasi quadrante: impostalo su durante il sonno, o spegnilo.
+
+[[customize-garmin-watch-face|Come cambiare ciò che mostra il quadrante]] spiega le impostazioni di un quadrante.
+""",
+    },
 ]

@@ -207,4 +207,205 @@ On these faces the picture itself tells you how much you have left:
 On every Glean face with readings, any slot can show Body Battery: choose it in the face's settings in the Connect IQ Store app. [[customize-garmin-watch-face|Changing what your watch face shows]] goes through it. A face shows it on any watch that measures Body Battery.
 """,
     },
+    {
+        "slug": "garmin-forerunner-watch-faces",
+        "date": "2026-12-07",
+        "title": "Watch Faces for the Garmin Forerunner 265, 965, 570 and 970 · Glean",
+        "h1": "Watch faces for the Garmin Forerunner",
+        "description": "Connect IQ watch faces for every Forerunner: what suits the AMOLED 165, 265, 570, 965 and "
+                       "970, the 255 and 955 in bright sun, and which faces run on the older 245 and 945.",
+        "text": """
+A Forerunner is a watch for training, and its face is what you look at between runs: the time, your recovery, how much energy the day has left. Every Glean face runs on the Forerunner 70, 165, 170, 255, 265, 570, 955, 965 and 970, in every size and Music edition. Which face suits yours depends first on its screen.
+
+## On the AMOLED Forerunners
+
+The Forerunner 70, 165, 170, 265, 570, 965 and 970 have AMOLED screens: deep blacks and the full range of colour, so faces built on a picture look their best on them. [[norrsken]] puts the time over the northern lights, [[gren]] beside a fractal tree of ember light, [[dyning]] beside a breaking wave. When the watch rests, always-on leaves the picture out and keeps a sparse, dim version of the dial.
+
+[[cards:norrsken,gren,dyning]]
+
+## On the 255 and 955
+
+The Forerunner 255 and 955 have a memory-in-pixel screen: always on, best in bright sun, with 64 colours. Faces of large figures and clear contrast suit it: [[klar]] draws a dark time on a bright ground there, [[stor]] has a Paper theme, and [[tavla]] puts four readings in big type under the time. On this screen the seconds keep ticking while the watch rests.
+
+[[cards:klar,stor,tavla]]
+
+## Data for training days
+
+A data face puts what a runner checks on one screen. [[lage]] gives fourteen readings around a big time, each telling you whether you are ahead of your pace or behind it. [[kurva]] charts the last hours of your heart rate, Body Battery and stress. [[ruta]] sets each reading on a bold colour tile, readable at arm's length. On any of them, a slot can show your recovery time, and on newer Forerunners your VO2 max and sleep score.
+
+[[cards:lage,kurva,ruta]]
+
+## What the newer Forerunners add
+
+- Touch: on a Forerunner with a touch screen, hold a reading on a paid Glean face and the watch opens its own glance for it; hold the date for your calendar.
+- VO2 max and sleep score, readings that older watches cannot give a face.
+- The memory to carry a generated picture behind the dial, which is why our picture faces need a newer watch.
+
+## The Forerunner 245, 645, 745 and 945
+
+Garmin sells no paid faces for these, so our paid faces are not on their store. The free ones are: [[vila]], [[sida]], [[fjaril]] and [[lykt]]. So are the free trial editions of [[siffra]], [[kol]], [[gitter]] and [[flyg]]: install one from the store, and when its two days are over, an [[unlock|unlock code]] from this site keeps it on your watch for good.
+
+[[cards:siffra,kol,vila]]
+
+Every face's page lists the watches it runs on, and [[install-garmin-watch-face|how to install a watch face]] goes through the steps.
+""",
+    },
+    {
+        "slug": "garmin-weather-watch-face",
+        "date": "2026-12-07",
+        "title": "Garmin Watch Faces With the Weather and Forecast · Glean",
+        "h1": "Garmin watch faces with the weather",
+        "description": "Watch faces that show the weather: the temperature, the day's high and low, a forecast "
+                       "drawn as a landscape, sunrise and sunset, and why a face sometimes shows --.",
+        "text": """
+A Garmin watch gets its weather from your phone: Garmin Connect fetches the forecast for where you are and passes it to the watch when they sync. A watch face can show any of it, from the temperature now to the next twelve hours.
+
+## The forecast as a picture
+
+In [[prognos]] the landscape is the forecast: a hill whose ridge is the temperature for the next twelve hours, the warmest hour highest, with streaks of rain over the hours likely to be wet and the temperature three, six and nine hours ahead under it. [[dygn]] draws your day as a 24-hour ring lit from sunrise to sunset, under a sky the colour of the hour, with the weather and the day's high and low. [[karta]] gives eight readings over a dark topographic map, the weather among them.
+
+[[cards:prognos,dygn,karta]]
+
+## The weather in its own place
+
+Some faces keep a place for the weather beside the time. [[klar]] shows it at the foot of its huge stacked time, beside the date; [[tavla]] starts with it on one of its four big tiles; [[dag]] shows it under the day of the week.
+
+[[cards:klar,tavla,dag]]
+
+## In any slot
+
+On every Glean face with readings, a slot can show:
+
+- The weather: the temperature now, with an icon for the sky
+- The day's forecast high and low, as 19°/9°
+- The next sunrise or sunset
+
+Choose them in the face's settings; [[customize-garmin-watch-face|changing what your watch face shows]] goes through it. Temperatures follow your watch's unit, and the paid faces let you choose °C or °F for the face alone.
+
+## A sky that follows the sun
+
+On [[fjell]], [[hav]], [[eng]], [[blom]] and [[lov]] the sky itself tells the time of day: it moves from dawn through day and dusk to night with where the sun really is, worked out from your location.
+
+[[cards:fjell,hav,eng]]
+
+## When the weather shows --
+
+A face shows -- where it has nothing true to show, never a guess. The weather appears once the watch has received a forecast: keep the phone connected and Garmin Connect running, and check that the watch's own weather glance shows it. Sunrise and sunset need to know where you are, from the weather's location or your last activity with GPS. The [[help|help page]] explains each case.
+""",
+    },
+    {
+        "slug": "garmin-moon-phase-watch-face",
+        "date": "2026-12-07",
+        "title": "Garmin Watch Faces With the Moon Phase · Glean",
+        "h1": "Garmin watch faces with the moon phase",
+        "description": "Watch faces that show the moon in tonight's real phase, worked out on the watch: in a "
+                       "window at six, beside the date, over a graveyard, a pumpkin patch or the sea.",
+        "text": """
+Few watch faces show the moon as it really is tonight. These do: each works out the phase on the watch, from the date alone, and draws the moon from a thin sliver through full and back. It needs no phone and no connection, so it is right on the trail and at sea.
+
+## In a window
+
+[[natt]] is a gothic analog dial: bone-white hands over a dark plate, and at six a half-round window onto the night sky, with the moon in its real phase. [[stjarna]] lights your zodiac constellation in real stars with your Body Battery, and puts the moon beside the date; always-on keeps the moon's lit edge.
+
+[[cards:natt,stjarna,raket]]
+
+[[raket]] flies a rocket round the dial from the Earth to the moon as you walk, and lands it beside the moon, in tonight's phase, when your step goal is met.
+
+## In a landscape
+
+- [[hav]]: after dark the sky turns to Måne, the moon over the water in its real phase with its path of light on the sea.
+- [[dimma]]: a graveyard on a hill under the moon, its fog lifting as your Body Battery fills. It is free.
+- [[pumpa]]: a pumpkin patch under a harvest moon, whose jack-o'-lanterns light as you walk. It is free too.
+
+[[cards:hav,dimma,pumpa]]
+
+## Why the moon
+
+A full moon lights a night run or a late walk home; a new moon makes the darkest sky for the stars. Anglers, photographers and gardeners plan by it, and some people simply like to know. Every face's page lists the watches it runs on, and [[install-garmin-watch-face|how to install a watch face]] goes through the steps.
+""",
+    },
+    {
+        "slug": "easy-to-read-garmin-watch-face",
+        "date": "2026-12-07",
+        "title": "Easy-to-Read Garmin Watch Faces: Big Numbers, No Glasses · Glean",
+        "h1": "Easy-to-read Garmin watch faces",
+        "description": "Watch faces you can read without your glasses, in bright sun or half asleep: big figures, "
+                       "high contrast, light themes, and a day clock that says what day it is.",
+        "text": """
+A watch screen is small, and many faces fill it with small type. These are made to be read at arm's length, at a glance, without your glasses: big figures, plain shapes and strong contrast, and nothing on the dial that you do not need.
+
+## The biggest figures
+
+[[stor]] sets the hours over the minutes, each nearly a third of the screen's height: you can read it across a room. [[klar]] stacks them too, twice as tall as one line allows, with a reading either side. [[siffra]] makes the figures as big as the round screen holds, with a gauge down each side, and has a free trial edition.
+
+[[cards:stor,klar,siffra]]
+
+## Big figures and your data
+
+[[tavla]] puts the time on one line in road-sign figures and four readings in big type on tiles under it, with your day's goal round the rim. [[rad]] keeps the same figures with two readings in rounded chips. [[ruta]] gives every reading a bold colour tile, each number as large as its tile allows.
+
+[[cards:tavla,rad,ruta]]
+
+## Analog, without glasses
+
+[[visare]] has twelve big numerals round the dial and two hands you cannot mix up: a short, broad white hour hand and a long minute hand in colour. Where a hand crosses a reading it opens to an outline, so nothing is hidden.
+
+## A day clock
+
+[[dag]] tells you what day it is: WEDNESDAY in full across the screen, and under it MORNING, AFTERNOON, EVENING or NIGHT, with the time and the date. It is made for anyone who likes to know the day at a glance, and for anyone setting up a watch for a parent or a grandparent.
+
+[[cards:visare,dag]]
+
+## Light or dark
+
+Tavla, Rad, Stor, Visare and Dag each have a Paper theme: dark figures on a light ground, for anyone who reads better that way. On a memory-in-pixel screen, such as a fēnix Solar, a Forerunner 255 or an Instinct, a light ground reads best in bright sun. On an AMOLED screen, light figures on black read best at night.
+
+## Make any face easier
+
+Fewer things read faster. In any face's settings, switch off the readings you do not need, hide the seconds and choose 12 or 24 hours; [[customize-garmin-watch-face|changing what your watch face shows]] goes through it. The [[big-numbers|big numbers page]] shows every face with big figures.
+""",
+    },
+    {
+        "slug": "garmin-watch-face-battery-life",
+        "date": "2026-12-07",
+        "title": "Do Watch Faces Drain a Garmin's Battery? Always-On and Battery Life · Glean",
+        "h1": "Watch faces and your Garmin's battery",
+        "description": "What a Connect IQ watch face costs in battery, what always-on display costs on an AMOLED "
+                       "Garmin, and the settings that make your watch last longer.",
+        "text": """
+A face from the Connect IQ Store runs on your watch as Garmin's own faces do: it is drawn once a minute and sleeps in between. What decides your battery is mostly the screen and the sensors, not the face. But on an AMOLED watch one setting matters more than any other, and a face can make it cheaper.
+
+## On an AMOLED watch, always-on is the big one
+
+A Venu, a vívoactive 5 or 6, a Forerunner 165, 265, 570, 965 or 970, a fēnix 8 AMOLED or an epix lights each pixel of its screen itself. With always-on display, it keeps lighting some of them all day and all night, and Garmin's own battery figures for these watches drop sharply with it on. You switch it in the watch's display settings. With it off, the screen wakes when you raise your wrist and goes dark again when you lower it.
+
+## What a face draws while the watch rests
+
+If you keep always-on, the face decides how much of the screen stays lit. Every Glean face draws a separate always-on dial for it, designed rather than dimmed: the picture left out, the time in a light weight, a few marks. Every one lights less than a tenth of the screen's pixels, and many far fewer: [[atelier]] keeps its hands and four indices in outline at 1%, [[artefact]] its numerals as thin wire at 1%, [[fjell]] its skyline and the time at 3%, [[klar]] its stacked time at 4%.
+
+[[cards:atelier,artefact,klar]]
+
+## Dark faces on AMOLED
+
+On an AMOLED screen a black pixel is switched off, so a dark face spends less than a light one even while the screen is awake. Keep the light themes, such as our Paper themes, for memory-in-pixel screens and bright sun, and choose a dark theme on an AMOLED watch.
+
+## On a memory-in-pixel watch
+
+A fēnix Solar, a Forerunner 255 or 955, an Instinct or an Enduro has a screen that is always on and costs almost nothing to show, so always-on is no question there. A face that shows seconds wakes every second to redraw a small box: Garmin gives it a strict power budget for that and stops the seconds if a face goes over it. Turn the seconds off in a face's settings to save even that.
+
+## What else a face reads
+
+Glean faces read what the watch already has: the weather at most once a minute, charts from the watch's own history a little at a time. None of them asks for your position, so none of them turns on GPS.
+
+## The settings that save most
+
+- On AMOLED: always-on off, or kept on with a face whose always-on dial is sparse.
+- On AMOLED: a dark theme.
+- Seconds off, on any screen.
+- A lower screen brightness, in the watch's own settings.
+- Pulse Ox all day, in the watch's health settings, costs more than any face: switch it to during sleep, or off.
+
+[[customize-garmin-watch-face|Changing what your watch face shows]] goes through a face's settings.
+""",
+    },
 ]
