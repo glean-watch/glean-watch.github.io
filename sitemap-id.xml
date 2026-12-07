@@ -93,4 +93,10 @@
   <url><loc>https://glean-watch.github.io/id/faces/data/</loc></url>
   <url><loc>https://glean-watch.github.io/id/faces/instinct/</loc></url>
   <url><loc>https://glean-watch.github.io/id/faces/halloween/</loc></url>
+  <url><loc>https://glean-watch.github.io/id/guides/</loc></url>
+  <url><loc>https://glean-watch.github.io/id/guides/install-garmin-watch-face/</loc></url>
+  <url><loc>https://glean-watch.github.io/id/guides/customize-garmin-watch-face/</loc></url>
+  <url><loc>https://glean-watch.github.io/id/guides/garmin-instinct-watch-faces/</loc></url>
+  <url><loc>https://glean-watch.github.io/id/guides/garmin-fenix-8-watch-faces/</loc></url>
+  <url><loc>https://glean-watch.github.io/id/guides/body-battery-watch-face/</loc></url>
 </urlset>
