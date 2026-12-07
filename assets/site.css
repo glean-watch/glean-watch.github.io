@@ -151,6 +151,20 @@ details.works .watches { margin-top: .25rem; }
 
 .face-text, .prose { max-width: 70ch; padding-bottom: 3rem; }
 .guide { border-top: 1px solid var(--rule); padding-top: .5rem; }
+/* A guide: words at reading width, its faces' cards across the column. */
+.article { max-width: none; padding-bottom: 1rem; }
+.article > :not(.grid) { max-width: 70ch; }
+.article .grid { margin: 1.5rem 0 1.75rem; }
+.article ol, .article ul:not(.grid) { padding-left: 1.4rem; }
+.article li { margin: .35rem 0; }
+.more-guides { max-width: 70ch; border-top: 1px solid var(--rule); padding: .5rem 0 3rem; }
+.more-guides ul { padding-left: 1.2rem; }
+.more-guides li { margin: .4rem 0; }
+.guide-list { list-style: none; margin: 0 0 3rem; padding: 0; display: grid; gap: 1rem; grid-template-columns: repeat(auto-fill, minmax(20rem, 1fr)); }
+.guide-list a { display: block; height: 100%; padding: 1.1rem 1.2rem; background: var(--card); border-radius: 12px; text-decoration: none; box-shadow: 0 1px 2px rgba(31, 28, 24, .08); transition: box-shadow .15s, transform .15s; }
+.guide-list a:hover { box-shadow: 0 6px 18px rgba(31, 28, 24, .12); transform: translateY(-2px); }
+.guide-list .name { display: block; font: 500 1.2rem/1.25 var(--display); color: var(--ink); margin-bottom: .35rem; }
+.guide-list .pitch { display: block; color: var(--body); font-size: .95rem; }
 .guide h2:first-child { margin-top: 1.5rem; }
 .lead { font: 400 1.3rem/1.45 var(--display); color: var(--ink); }
 .settings { width: 100%; border-collapse: collapse; font-size: .95rem; }
@@ -357,9 +371,10 @@ details.works .watches { margin-top: .25rem; }
   .more .grid::-webkit-scrollbar { display: none; }
   .more .card { flex: 0 0 44%; scroll-snap-align: start; }
 }
-/* The narrowest phones leave Facebook and Instagram to the footer. */
-@media (max-width: 24rem) {
-  .top .facebook, .top .instagram { display: none; }
+/* Phones leave Facebook, Instagram and Privacy to the footer, so Guides
+   and Help fit beside the wordmark on one line in every language. */
+@media (max-width: 30rem) {
+  .top .facebook, .top .instagram, .top .privacy { display: none; }
 }
 @media (prefers-reduced-motion: reduce) {
   .thumb::before { transition: none; }

@@ -102,6 +102,9 @@ DESCRIPTION_MAX = 160  # a translated page's description, cut at a word
 # name the default words), another list page's slug, help or help#anchor,
 # unlock. {n} is the page's count of faces. Everything else is escaped.
 LINK = re.compile(r"\[\[([a-z0-9#-]+)(?:\|([^\]]+))?\]\]")
+# A guide's cards, a block of its own: [[cards:kol,gitter,flyg]].
+CARDS = re.compile(r"\[\[cards:([a-z0-9-]+(?:,[a-z0-9-]+)*)\]\]")
+GUIDE_KEYS = {"slug", "date", "title", "h1", "description", "text"}
 
 
 def esc(s):
@@ -121,6 +124,12 @@ def load(site):
         mod = importlib.util.module_from_spec(spec)
         spec.loader.exec_module(mod)
         data["words"][f.stem] = mod.PAGES
+    data["guides"] = {}
+    for f in sorted((site / "guides").glob("*.py")):
+        spec = importlib.util.spec_from_file_location("guides_" + f.stem.replace("-", "_"), f)
+        mod = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(mod)
+        data["guides"][f.stem] = list(mod.GUIDES)
     return data
 
 
@@ -199,11 +208,16 @@ def page(site, current, title, description, path, og_image, main, scripts="", le
     `tabs` the sections' hrefs, tab_hrefs(), English's when not given;
     `data` names the languages the header's menu offers."""
     nav = {("tab_" if k in SECTIONS else "nav_") + k:
-           (' aria-current="page"' if k == current else "") for k in SECTIONS + ("help", "privacy")}
+           (' aria-current="page"' if k == current else "") for k in SECTIONS + ("help", "privacy", "guides")}
     words = {"t_" + k: esc(i18n.t(lang, k)) for k in
              ("faces", "apps", "games", "help", "privacy", "coffee", "kofi", "on_facebook",
               "on_instagram", "trademark")}
     hrefs = {"href_" + s: (tabs or {}).get(s, "/" + TAB[s]) for s in SECTIONS}
+    # The header's Guides link, once there are guides.
+    guides_link = ""
+    if data is not None and guides_of(data, "en"):
+        guides_link = '<a href="%s"%s>%s</a>\n    ' % (guides_href(data, lang), nav["nav_guides"],
+                                                       esc(i18n.t(lang, "guides")))
     # The unlock page's tab, beside the sections, once the site sells codes.
     unlock_tab = ""
     if data is not None and "unlock" in data:
@@ -217,7 +231,7 @@ def page(site, current, title, description, path, og_image, main, scripts="", le
         lang=lang, title=esc(title), description=esc(description), canonical=esc(BASE + path),
         og_image=esc(BASE + og_image), main=main, scripts=scripts, legal=legal,
         head=head + alternate_links(alternates), languages=language_line(lang, alternates),
-        menu=menu, **nav, **words, **hrefs)
+        menu=menu, guides_link=guides_link, **nav, **words, **hrefs)
 
 
 def tab_hrefs(data, lang):
@@ -614,42 +628,150 @@ def list_pages(data, lang):
     return out + list(filters(data, lang))
 
 
+def blocks(data, lang, text, n=0, where=""):
+    """`text` as HTML blocks: "## " a heading, lines all "- " a list, lines
+    all "1. " a numbered one, a block that is only [[cards:a,b]] those
+    faces', apps' or games' cards, anything else a paragraph. A link is
+    [[target]] or [[target|words]]: a face, app or game by slug (its name
+    the default words), a list page, a guide, help or help#anchor, unlock.
+    {n} is `n`. Everything else is escaped; a link the language does not
+    have stops the build, naming `where`."""
+    every = {}
+    for section in SECTIONS:
+        for r in items(data, section, lang):
+            every[r["slug"]] = (section, r)
+    pages = set(list_pages(data, lang))
+    guides = {g["slug"] for g in data.get("guides", {}).get(lang, [])}
+
+    def stop(target, why):
+        raise SystemExit("build: %s links %r, %s" % (where, target, why))
+
+    def link(target, words):
+        if target in every:
+            section, r = every[target]
+            href, words = "%s%s/%s/" % (pre(lang), section, target), words or r["name"]
+        elif target in pages and words:
+            href = cat_path(lang, target)
+        elif target in guides and words:
+            href = "%sguides/%s/" % (pre(lang), target)
+        elif (target == "help" or target.startswith("help#")) and words:
+            href = target.replace("help", "help/", 1)
+        elif target == "unlock" and words and "unlock" in data:
+            href = "unlock/"
+        else:
+            stop(target, "which /%s does not have%s" % (pre(lang), "" if words else " (or gives no words)"))
+        return '<a href="/%s">%s</a>' % (esc(href), esc(words))
+
+    def inline(s):
+        # LINK.split gives text, target, words, text, ...: the text escaped,
+        # each link built from its own escaped parts.
+        parts = LINK.split(" ".join(s.split()).replace("{n}", str(n)))
+        return "".join(esc(parts[i]) if i % 3 == 0 else link(parts[i], parts[i + 1]) if i % 3 == 1 else ""
+                       for i in range(len(parts)))
+
+    out = []
+    for block in re.split(r"\n\s*\n", text.strip()):
+        lines = [x.strip() for x in block.strip().splitlines()]
+        cards = CARDS.fullmatch(" ".join(lines))
+        if cards:
+            chosen = []
+            for s in cards.group(1).split(","):
+                if s not in every:
+                    stop(s, "a card /%s does not have" % pre(lang))
+                chosen.append(every[s])
+            out.append('<ul class="grid" role="list">\n%s\n</ul>'
+                       % "\n".join(card(sec, r, True, lang) for sec, r in chosen))
+        elif all(x.startswith("- ") for x in lines):
+            out.append("<ul>%s</ul>" % "".join("<li>%s</li>" % inline(x[2:]) for x in lines))
+        elif all(re.match(r"\d+\. ", x) for x in lines):
+            out.append("<ol>%s</ol>" % "".join("<li>%s</li>" % inline(x.split(" ", 1)[1]) for x in lines))
+        elif lines[0].startswith("## "):
+            out.append("<h2>%s</h2>" % inline(" ".join(lines)[3:]))
+        else:
+            out.append("<p>%s</p>" % inline(" ".join(lines)))
+    return out
+
+
 def guide(data, slug, lang, n):
     """A list page's own words under its grid, or nothing while it has none.
     A link to a face or page the language does not have stops the build."""
     text = data.get("words", {}).get(lang, {}).get(slug)
     if not text:
         return ""
-    faces = {f["slug"]: f["name"] for f in items(data, "faces", lang)}
-    pages = set(list_pages(data, lang))
-
-    def link(target, words):
-        if target in faces:
-            href, words = cat_path(lang, target), words or faces[target]
-        elif target in pages and words:
-            href = cat_path(lang, target)
-        elif (target == "help" or target.startswith("help#")) and words:
-            href = target.replace("help", "help/", 1)
-        elif target == "unlock" and words and "unlock" in data:
-            href = "unlock/"
-        else:
-            raise SystemExit("build: words/%s.py's %s links %r, which /%s does not have%s"
-                             % (lang, slug, target, pre(lang), "" if words else " (or gives no words)"))
-        return '<a href="/%s">%s</a>' % (esc(href), esc(words))
-
-    out = []
-    for block in re.split(r"\n\s*\n", text.strip()):
-        block = " ".join(block.split()).replace("{n}", str(n))
-        tag = "p"
-        if block.startswith("## "):
-            tag, block = "h2", block[3:]
-        # LINK.split gives text, target, words, text, ...: the text escaped,
-        # each link built from its own escaped parts.
-        parts = LINK.split(block)
-        html_ = "".join(esc(parts[i]) if i % 3 == 0 else link(parts[i], parts[i + 1]) if i % 3 == 1 else ""
-                        for i in range(len(parts)))
-        out.append("<%s>%s</%s>" % (tag, html_, tag))
+    out = blocks(data, lang, text, n, "words/%s.py's %s" % (lang, slug))
     return '\n<section class="prose guide">\n%s\n</section>' % "\n".join(out)
+
+
+def guides_of(data, lang):
+    """The guides `lang` has, in the order its guides/<code>.py lists them."""
+    return data.get("guides", {}).get(lang, [])
+
+
+def guide_langs(data, slug):
+    """{code: path} of a guide in every language that has it."""
+    return {lang: "%sguides/%s/" % (pre(lang), slug) for lang in i18n.CODES
+            if any(g["slug"] == slug for g in guides_of(data, lang))}
+
+
+def guides_href(data, lang):
+    """The header's Guides link: the guides in `lang`, else in English."""
+    return "/%sguides/" % (pre(lang) if guides_of(data, lang) else "")
+
+
+def guide_image(data, g, lang):
+    """A guide's picture for og:image and its Article: the first card's
+    first picture, else the newest face's hero."""
+    every = {r["slug"]: r for s in SECTIONS for r in items(data, s, lang)}
+    m = CARDS.search(g["text"])
+    if m and m.group(1).split(",")[0] in every:
+        return every[m.group(1).split(",")[0]]["images"][0]["file"]
+    return data["faces"][0]["hero"]["file"]
+
+
+def guide_page(site, data, g, lang="en"):
+    """A guide: a question people ask a search engine, answered, with the
+    faces that answer it as cards between the words."""
+    path = "%sguides/%s/" % (pre(lang), g["slug"])
+    image = guide_image(data, g, lang)
+    body = blocks(data, lang, g["text"], where="guides/%s.py's %s" % (lang, g["slug"]))
+    others = [o for o in guides_of(data, lang) if o["slug"] != g["slug"]]
+    more = ""
+    if others:
+        more = ('<section class="more-guides">\n<h2>%s</h2>\n<ul>\n%s\n</ul>\n</section>'
+                % (esc(i18n.t(lang, "more_guides")),
+                   "\n".join('<li><a href="/%sguides/%s/">%s</a></li>' % (pre(lang), esc(o["slug"]), esc(o["h1"]))
+                             for o in others)))
+    main = ('<a class="back" href="/%sguides/"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">'
+            '<path d="M15 5l-7 7 7 7"/></svg>%s</a>\n<article class="prose article">\n<h1>%s</h1>\n'
+            '<p class="lead">%s</p>\n%s\n</article>\n%s'
+            % (pre(lang), esc(i18n.t(lang, "guides")), esc(g["h1"]), esc(g["description"]),
+               "\n".join(body), more))
+    head = jsonld([
+        {"@type": "Article", "headline": g["h1"], "description": g["description"],
+         "inLanguage": lang, "image": BASE + image, "datePublished": g["date"],
+         "dateModified": g.get("updated", g["date"]), "mainEntityOfPage": BASE + path,
+         "author": {"@id": BASE + "#org"}, "publisher": {"@id": BASE + "#org"}},
+        {"@type": "BreadcrumbList", "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": i18n.t(lang, "guides"),
+             "item": BASE + pre(lang) + "guides/"},
+            {"@type": "ListItem", "position": 2, "name": g["h1"], "item": BASE + path}]}])
+    return page(site, "guides", g["title"], g["description"], path, image, main,
+                legal=legal_line(data), head=head, lang=lang, alternates=guide_langs(data, g["slug"]),
+                tabs=tab_hrefs(data, lang), data=data)
+
+
+def guides_index(site, data, lang="en"):
+    """Every guide in `lang`, its question and its answer in a line."""
+    listed = "\n".join(
+        '<li><a href="/%sguides/%s/"><span class="name">%s</span><span class="pitch">%s</span></a></li>'
+        % (pre(lang), esc(g["slug"]), esc(g["h1"]), esc(g["description"])) for g in guides_of(data, lang))
+    main = ('<section class="intro">\n  <h1>%s</h1>\n  <p>%s</p>\n</section>\n'
+            '<ul class="guide-list" role="list">\n%s\n</ul>'
+            % (esc(i18n.t(lang, "guides")), esc(i18n.t(lang, "guides_desc")), listed))
+    alternates = {code: "%sguides/" % pre(code) for code in i18n.CODES if guides_of(data, code)}
+    return page(site, "guides", i18n.t(lang, "guides_title"), i18n.t(lang, "guides_desc"),
+                pre(lang) + "guides/", data["faces"][0]["hero"]["file"], main, legal=legal_line(data),
+                lang=lang, alternates=alternates, tabs=tab_hrefs(data, lang), data=data)
 
 
 def watch_count(lines):
@@ -1026,6 +1148,22 @@ def check(site, data):
             if slug not in have:
                 raise SystemExit("build: words/%s.py has words for %r, a page /%s does not have"
                                  % (lang, slug, pre(lang)))
+    english = {g.get("slug") for g in guides_of(data, "en")}
+    for lang, guides in data.get("guides", {}).items():
+        if lang not in i18n.CODES:
+            raise SystemExit("build: guides/%s.py is in a language i18n.py has no words for" % lang)
+        slugs = [g.get("slug") for g in guides]
+        for g in guides:
+            if set(g) - {"updated"} != GUIDE_KEYS:
+                raise SystemExit("build: guides/%s.py: a guide has %s, expected %s"
+                                 % (lang, sorted(g), sorted(GUIDE_KEYS)))
+            if not SLUG.fullmatch(str(g["slug"])) or slugs.count(g["slug"]) > 1:
+                raise SystemExit("build: guides/%s.py: the slug %r is unsafe or used twice" % (lang, g["slug"]))
+            if g["slug"] not in english:
+                raise SystemExit("build: guides/%s.py has %r, which English does not" % (lang, g["slug"]))
+            for k in ("date", "updated"):
+                if k in g and not re.fullmatch(r"\d{4}-\d\d-\d\d", str(g[k])):
+                    raise SystemExit("build: guides/%s.py: %s's %s is not YYYY-MM-DD" % (lang, g["slug"], k))
     # A section commented out, a draft, is no section.
     privacy = re.sub(r"<!--.*?-->", "", (Path(site) / "templates" / "privacy.html")
                      .read_text(encoding="utf-8"), flags=re.S)
@@ -1092,6 +1230,14 @@ def build(site=HERE):
                 p = cat_path(lang, slug)
                 _write(site / p / "index.html", theme_page(site, data, slug, members, lang))
                 paths.append(p)
+        if guides_of(data, lang):
+            _write(site / pre(lang) / "guides" / "index.html", guides_index(site, data, lang))
+            paths.append(pre(lang) + "guides/")
+            for g in guides_of(data, lang):
+                p = "%sguides/%s/" % (pre(lang), g["slug"])
+                _write(site / p / "index.html", guide_page(site, data, g, lang))
+                paths.append(p)
+    _prune(site / "guides", {g["slug"] for g in guides_of(data, "en")})
     _write(site / "help" / "index.html", help_page(site, data))
     _write(site / "privacy" / "index.html", privacy_page(site, data))
     _write(site / "404.html", not_found(site, data))

@@ -37,6 +37,9 @@ A_TO_Z = tuple(sorted(CODES, key=_a_to_z))
 
 T = {
     "en": {
+        "guides": 'Guides', "guides_title": 'Garmin Watch Face Guides · Glean',
+        "guides_desc": 'How to install a Garmin watch face, choose one for your watch, and get the most from it.',
+        "more_guides": 'More guides',
         "faces": "Faces", "apps": "Apps", "games": "Games", "help": "Help", "privacy": "Privacy",
         "home_h1": "Garmin watch faces worth a second look.",
         "home_line": "{n} watch faces for Garmin {lines} and more, on the Connect IQ Store.",
@@ -91,6 +94,9 @@ T = {
         "language": "Language",
     },
     "pl": {
+        "guides": 'Poradniki', "guides_title": 'Poradniki o tarczach zegarków Garmin · Glean',
+        "guides_desc": 'Jak zainstalować tarczę na zegarku Garmin, wybrać ją do swojego modelu i wycisnąć z niej najwięcej.',
+        "more_guides": 'Więcej poradników',
         "faces": "Tarcze", "apps": "Aplikacje", "games": "Gry", "help": "Pomoc", "privacy": "Prywatność",
         "home_h1": "Tarcze do zegarków Garmin warte drugiego spojrzenia.",
         "home_line": "Tarcze do zegarków Garmin {lines} i innych, w sklepie Connect IQ.",
@@ -145,6 +151,9 @@ T = {
         "language": "Język",
     },
     "de": {
+        "guides": 'Ratgeber', "guides_title": 'Ratgeber zu Garmin-Zifferblättern · Glean',
+        "guides_desc": 'Wie Sie ein Garmin-Zifferblatt installieren, das passende für Ihre Uhr finden und das Beste daraus machen.',
+        "more_guides": 'Weitere Ratgeber',
         "faces": "Zifferblätter", "apps": "Apps", "games": "Spiele", "help": "Hilfe",
         "privacy": "Datenschutz",
         "home_h1": "Garmin-Zifferblätter, die einen zweiten Blick wert sind.",
@@ -200,6 +209,9 @@ T = {
         "language": "Sprache",
     },
     "fr": {
+        "guides": 'Guides', "guides_title": 'Guides des cadrans Garmin · Glean',
+        "guides_desc": 'Comment installer un cadran sur une montre Garmin, choisir celui qui convient à votre montre et en tirer le meilleur.',
+        "more_guides": 'Autres guides',
         "faces": "Cadrans", "apps": "Applis", "games": "Jeux", "help": "Aide",
         "privacy": "Confidentialité",
         "home_h1": "Des cadrans Garmin qui méritent un second regard.",
@@ -256,6 +268,9 @@ T = {
         "language": "Langue",
     },
     "es": {
+        "guides": 'Guías', "guides_title": 'Guías de esferas para Garmin · Glean',
+        "guides_desc": 'Cómo instalar una esfera en un reloj Garmin, elegir la adecuada para tu reloj y sacarle el máximo partido.',
+        "more_guides": 'Más guías',
         "faces": "Esferas", "apps": "Apps", "games": "Juegos", "help": "Ayuda", "privacy": "Privacidad",
         "home_h1": "Esferas Garmin que merecen una segunda mirada.",
         "home_line": "Esferas para relojes Garmin {lines} y más, en la Connect IQ Store.",
@@ -310,6 +325,9 @@ T = {
         "language": "Idioma",
     },
     "it": {
+        "guides": 'Guide', "guides_title": 'Guide ai quadranti Garmin · Glean',
+        "guides_desc": 'Come installare un quadrante su un orologio Garmin, sceglierne uno adatto al tuo orologio e sfruttarlo al meglio.',
+        "more_guides": 'Altre guide',
         "faces": "Quadranti", "apps": "App", "games": "Giochi", "help": "Aiuto", "privacy": "Privacy",
         "home_h1": "Quadranti Garmin che meritano un secondo sguardo.",
         "home_line": "Quadranti per orologi Garmin {lines} e altri, sul Connect IQ Store.",
@@ -364,6 +382,9 @@ T = {
         "language": "Lingua",
     },
     "nl": {
+        "guides": 'Gidsen', "guides_title": 'Gidsen voor Garmin-wijzerplaten · Glean',
+        "guides_desc": 'Hoe je een wijzerplaat op een Garmin-horloge installeert, er een kiest die bij je horloge past en er alles uithaalt.',
+        "more_guides": 'Meer gidsen',
         "faces": "Wijzerplaten", "apps": "Apps", "games": "Spellen", "help": "Help", "privacy": "Privacy",
         "home_h1": "Garmin-wijzerplaten die een tweede blik waard zijn.",
         "home_line": "Wijzerplaten voor Garmin {lines} en meer, in de Connect IQ Store.",
@@ -418,6 +439,9 @@ T = {
         "language": "Taal",
     },
     "pt": {
+        "guides": 'Guias', "guides_title": 'Guias de mostradores Garmin · Glean',
+        "guides_desc": 'Como instalar um mostrador num relógio Garmin, escolher o certo para o seu relógio e tirar o máximo partido dele.',
+        "more_guides": 'Mais guias',
         "faces": "Mostradores", "apps": "Apps", "games": "Jogos", "help": "Ajuda",
         "privacy": "Privacidade",
         "home_h1": "Mostradores Garmin que merecem um segundo olhar.",
@@ -473,6 +497,9 @@ T = {
         "language": "Idioma",
     },
     "sk": {
+        "guides": 'Návody', "guides_title": 'Návody k ciferníkom Garmin · Glean',
+        "guides_desc": 'Ako nainštalovať ciferník do hodiniek Garmin, vybrať ten správny pre vaše hodinky a vyťažiť z neho maximum.',
+        "more_guides": 'Ďalšie návody',
         "faces": "Ciferníky", "apps": "Aplikácie", "games": "Hry", "help": "Pomoc", "privacy": "Súkromie",
         "home_h1": "Ciferníky pre hodinky Garmin, ktoré stoja za druhý pohľad.",
         "home_line": "Ciferníky pre hodinky Garmin {lines} a ďalšie, v obchode Connect IQ Store.",
@@ -527,6 +554,9 @@ T = {
         "language": "Jazyk",
     },
     "cs": {
+        "guides": 'Návody', "guides_title": 'Návody k ciferníkům Garmin · Glean',
+        "guides_desc": 'Jak nainstalovat ciferník do hodinek Garmin, vybrat ten pravý pro vaše hodinky a vytěžit z něj maximum.',
+        "more_guides": 'Další návody',
         "faces": "Ciferníky", "apps": "Aplikace", "games": "Hry", "help": "Nápověda", "privacy": "Soukromí",
         "home_h1": "Ciferníky pro hodinky Garmin, které stojí za druhý pohled.",
         "home_line": "Ciferníky pro hodinky Garmin {lines} a další, v obchodě Connect IQ Store.",
@@ -581,6 +611,9 @@ T = {
         "language": "Jazyk",
     },
     "sv": {
+        "guides": 'Guider', "guides_title": 'Guider om urtavlor för Garmin · Glean',
+        "guides_desc": 'Hur du installerar en urtavla på en Garmin-klocka, väljer en som passar din klocka och får ut det mesta av den.',
+        "more_guides": 'Fler guider',
         "faces": "Urtavlor", "apps": "Appar", "games": "Spel", "help": "Hjälp", "privacy": "Integritet",
         "home_h1": "Urtavlor för Garmin värda en andra blick.",
         "home_line": "Urtavlor för Garmin {lines} och fler, i Connect IQ Store.",
@@ -635,6 +668,9 @@ T = {
         "language": "Språk",
     },
     "zh-cn": {
+        "guides": '指南', "guides_title": 'Garmin 表盘指南 · Glean',
+        "guides_desc": '如何在 Garmin 手表上安装表盘、为你的手表挑选合适的表盘，并充分利用它。',
+        "more_guides": '更多指南',
         "faces": "表盘", "apps": "应用", "games": "游戏", "help": "帮助", "privacy": "隐私",
         "home_h1": "值得再看一眼的 Garmin 表盘。",
         "home_line": "适用于 Garmin {lines} 等手表的表盘，尽在 Connect IQ 商店。",
@@ -689,6 +725,9 @@ T = {
         "language": "语言",
     },
     "zh-tw": {
+        "guides": '指南', "guides_title": 'Garmin 錶面指南 · Glean',
+        "guides_desc": '如何在 Garmin 手錶上安裝錶面、為你的手錶挑選合適的錶面，並充分運用它。',
+        "more_guides": '更多指南',
         "faces": "錶面", "apps": "應用程式", "games": "遊戲", "help": "說明", "privacy": "隱私",
         "home_h1": "值得再看一眼的 Garmin 錶面。",
         "home_line": "適用於 Garmin {lines} 等手錶的錶面，盡在 Connect IQ 商店。",
@@ -743,6 +782,9 @@ T = {
         "language": "語言",
     },
     "ms": {
+        "guides": 'Panduan', "guides_title": 'Panduan Muka Jam Garmin · Glean',
+        "guides_desc": 'Cara memasang muka jam pada jam tangan Garmin, memilih yang sesuai untuk jam anda dan memanfaatkannya sepenuhnya.',
+        "more_guides": 'Lagi panduan',
         "faces": "Muka jam", "apps": "Aplikasi", "games": "Permainan", "help": "Bantuan", "privacy": "Privasi",
         "home_h1": "Muka jam Garmin yang layak dilihat dua kali.",
         "home_line": "Muka jam untuk Garmin {lines} dan banyak lagi, di Connect IQ Store.",
@@ -797,6 +839,9 @@ T = {
         "language": "Bahasa",
     },
     "id": {
+        "guides": 'Panduan', "guides_title": 'Panduan Tampilan Jam Garmin · Glean',
+        "guides_desc": 'Cara memasang tampilan jam di jam tangan Garmin, memilih yang cocok untuk jam Anda, dan memaksimalkannya.',
+        "more_guides": 'Panduan lainnya',
         "faces": "Tampilan jam", "apps": "Aplikasi", "games": "Game", "help": "Bantuan", "privacy": "Privasi",
         "home_h1": "Tampilan jam Garmin yang layak dilihat dua kali.",
         "home_line": "Tampilan jam untuk Garmin {lines} dan lainnya, di Connect IQ Store.",

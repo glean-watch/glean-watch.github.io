@@ -260,7 +260,8 @@ class BuildTest(unittest.TestCase):
     def test_the_header_keeps_help_and_privacy(self):
         for name, text in self.pages.items():
             nav = re.search(r'<nav aria-label="Main">(.*?)</nav>', text, re.S).group(1)
-            self.assertEqual(re.findall(r'<a href="(/\w+/)"[^>]*>(\w+)</a>', nav),
+            # Privacy carries a class: phones leave it to the footer.
+            self.assertEqual(re.findall(r'<a (?:class="\w+" )?href="(/\w+/)"[^>]*>(\w+)</a>', nav),
                              [("/help/", "Help"), ("/privacy/", "Privacy")], name)
 
     def test_the_nav_marks_the_current_page(self):
@@ -1023,6 +1024,124 @@ class GuideTest(unittest.TestCase):
         write_words(self.site, "de", {"stylish": "Stil."})
         with self.assertRaises(SystemExit):
             build.build(self.site)
+
+
+def write_guides(site, lang, guides):
+    """guides/<lang>.py holding `guides` as its GUIDES."""
+    (site / "guides").mkdir(exist_ok=True)
+    (site / "guides" / (lang + ".py")).write_text("GUIDES = %r\n" % (guides,), encoding="utf-8")
+
+
+def a_guide(slug="install-garmin-watch-face", text="Intro & more.", **kw):
+    return dict({"slug": slug, "date": "2026-12-07", "title": "How to <install> · Glean",
+                 "h1": "How to install", "description": "Install a face.", "text": text}, **kw)
+
+
+class GuidesPageTest(unittest.TestCase):
+    """A guide is a page of its own under /guides/: its words, the faces it
+    names as cards and links, Article data, and the index listing it."""
+
+    TEXT = """
+Lead & words with [[lykt]].
+
+## Steps
+
+1. Open the [[help#install|help]].
+2. Choose [[lykt|the pumpkin]].
+
+- One
+- Two
+
+[[cards:lykt,stjarna]]
+"""
+
+    def setUp(self):
+        self.site, self.data = make_site()
+        self.addCleanup(shutil.rmtree, self.site, ignore_errors=True)
+
+    def test_no_guides_no_link(self):
+        build.build(self.site)
+        self.assertFalse((self.site / "guides").exists())
+        self.assertNotIn('href="/guides/"', pages(self.site)["index.html"])
+
+    def test_a_guide_page(self):
+        write_guides(self.site, "en", [a_guide(text=self.TEXT), a_guide("second", h1="Second")])
+        paths = build.build(self.site)
+        self.assertIn("guides/", paths)
+        self.assertIn("guides/install-garmin-watch-face/", paths)
+        html = pages(self.site)["guides/install-garmin-watch-face/index.html"]
+        self.assertIn("<title>How to &lt;install&gt; · Glean</title>", html)
+        self.assertIn("<h1>How to install</h1>", html)
+        self.assertIn('<p class="lead">Install a face.</p>', html)
+        self.assertIn('<p>Lead &amp; words with <a href="/faces/lykt/">', html)
+        self.assertIn('<ol><li>Open the <a href="/help/#install">help</a>.</li>'
+                      '<li>Choose <a href="/faces/lykt/">the pumpkin</a>.</li></ol>', html)
+        self.assertIn("<ul><li>One</li><li>Two</li></ul>", html)
+        cards = re.search(r'<ul class="grid" role="list">(.*?)</ul>', html, re.S).group(1)
+        self.assertEqual(re.findall(r'<a href="/faces/([a-z]+)/">', cards), ["lykt", "stjarna"])
+        self.assertIn('<a href="/guides/second/">Second</a>', html)  # more guides
+        graph = ld(html)["@graph"]
+        art = next(g for g in graph if g["@type"] == "Article")
+        self.assertEqual((art["headline"], art["datePublished"], art["dateModified"]),
+                         ("How to install", "2026-12-07", "2026-12-07"))
+        self.assertTrue(art["image"].endswith("/img/lykt/" + self.data["faces"][1]["images"][0]["file"].split("/")[-1]))
+        index = pages(self.site)["guides/index.html"]
+        self.assertIn('href="/guides/install-garmin-watch-face/"', index)
+        self.assertIn('href="/guides/second/"', index)
+        # Every page's header links the guides, the guides' own marked.
+        self.assertIn('<a href="/guides/">', pages(self.site)["index.html"])
+        self.assertIn('<a href="/guides/" aria-current="page">', index)
+
+    def test_every_link_resolves(self):
+        write_guides(self.site, "en", [a_guide(text=self.TEXT)])
+        build.build(self.site)
+        html = pages(self.site)["guides/install-garmin-watch-face/index.html"]
+        for href in re.findall(r'href="(/[^"]*)"', html):
+            if not href.startswith("/assets/"):
+                self.assertTrue(resolve(self.site, href).exists(), href)
+
+    def test_a_link_the_site_lacks_stops_the_build(self):
+        for text in ("See [[nope]].", "[[cards:lykt,nope]]", "[[help]] with no words"):
+            write_guides(self.site, "en", [a_guide(text=text)])
+            with self.assertRaises(SystemExit):
+                build.build(self.site)
+
+    def test_a_guide_must_be_whole_and_english_first(self):
+        bad = ([a_guide(h1=None) | {"h1": "x", "extra": 1}], [a_guide(slug="Bad slug")],
+               [a_guide(), a_guide()], [a_guide(date="7 Dec")])
+        for guides in bad:
+            write_guides(self.site, "en", guides)
+            with self.assertRaises(SystemExit):
+                build.build(self.site)
+        write_guides(self.site, "en", [a_guide()])
+        write_guides(self.site, "de", [a_guide("only-german")])
+        with_german(self.site)
+        with self.assertRaises(SystemExit):
+            build.build(self.site)
+
+    def test_a_translated_guide(self):
+        with_german(self.site)
+        write_guides(self.site, "en", [a_guide(text="See [[lykt]].")])
+        write_guides(self.site, "de", [a_guide(text="Siehe [[lykt]].", h1="Installieren")])
+        paths = build.build(self.site)
+        self.assertIn("de/guides/install-garmin-watch-face/", paths)
+        de = pages(self.site)["de/guides/install-garmin-watch-face/index.html"]
+        self.assertIn('<a href="/de/faces/lykt/">', de)
+        self.assertIn('hreflang="en" href="https://glean-watch.github.io/guides/install-garmin-watch-face/"', de)
+        en = pages(self.site)["guides/install-garmin-watch-face/index.html"]
+        self.assertIn('hreflang="de" href="https://glean-watch.github.io/de/guides/install-garmin-watch-face/"', en)
+        # The German pages' header links the German guides.
+        self.assertIn('<a href="/de/guides/">', pages(self.site)["de/index.html"])
+        self.assertIn("de/guides/install-garmin-watch-face/",
+                      (self.site / "sitemap-de.xml").read_text(encoding="utf-8"))
+
+    def test_a_guide_removed_leaves_the_site(self):
+        write_guides(self.site, "en", [a_guide(), a_guide("second")])
+        build.build(self.site)
+        write_guides(self.site, "en", [a_guide()])
+        build.build(self.site)
+        self.assertFalse((self.site / "guides" / "second").exists())
+        self.assertTrue((self.site / "guides" / "en.py").exists())
 
 
 class SiteWordsTest(unittest.TestCase):
