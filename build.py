@@ -282,7 +282,7 @@ def unlock_page(site, data):
     listed = {f["slug"]: f for f in data["faces"]}
     options = '<option value="" selected disabled>Choose your face</option>\n' + "\n".join(
         '<option value="%s" data-price="%s" data-img="/%s" data-sub="%s">%s · %s</option>'
-        % (esc(f["slug"]), esc(f["price"]), esc(listed[f["slug"]]["icon"]["file"]),
+        % (esc(f["slug"]), esc(f["price"]), esc(small(listed[f["slug"]]["icon"])),
            esc(listed[f["slug"]].get("subtitle") or ""), esc(f["name"]), esc(usd(f["usd"])))
         for f in u["faces"])
     # Each price is its face's tile: its icon, name and price, a link that
@@ -309,9 +309,34 @@ def legal_page(site, data, name, title, description):
                 data["faces"][0]["hero"]["file"], main, "", legal_line(data), data=data)
 
 
-def img(pic, alt, lazy, cls=None):
-    return ('<img%s src="/%s" width="%d" height="%d" alt="%s"%s>'
-            % (' class="%s"' % cls if cls else "", esc(pic["file"]), int(pic["w"]),
+# How wide each picture is drawn, for srcset to pick its WebP copy: a card
+# is a third of the 1100 px column, half below 900 px, all of it below 480;
+# the gallery is 560 px, about 470 px beside the words from 60rem, the whole
+# width below 40rem; thumbnails and icons are their own squares.
+SIZES = {
+    "card": "(max-width: 480px) calc(100vw - 32px), (max-width: 900px) calc(50vw - 28px), 344px",
+    "slide": "(max-width: 640px) calc(100vw - 32px), (max-width: 960px) 560px, 470px",
+    "thumb": "72px",
+    "icon": "96px",
+}
+
+
+def small(pic):
+    """The smallest copy of a picture: its first WebP, else its JPEG."""
+    return (pic.get("srcset") or [pic])[0]["file"]
+
+
+def img(pic, alt, lazy, cls=None, sizes="icon"):
+    """The JPEG as src, for anything that cannot take WebP; the WebP copies
+    site_export writes beside it as srcset, which every browser that can
+    reads first."""
+    srcset = ""
+    if pic.get("srcset"):
+        srcset = ' srcset="%s" sizes="%s"' % (
+            ", ".join("/%s %dw" % (esc(s["file"]), int(s["w"])) for s in pic["srcset"]),
+            SIZES[sizes])
+    return ('<img%s src="/%s"%s width="%d" height="%d" alt="%s"%s>'
+            % (' class="%s"' % cls if cls else "", esc(pic["file"]), srcset, int(pic["w"]),
                int(pic["h"]), esc(alt), ' loading="lazy"' if lazy else ""))
 
 
@@ -343,7 +368,7 @@ def card(section, item, lazy, lang="en"):
         alt, pitch = "%s – %s" % (item["name"], noun(lang, section, item)), item["subtitle"]
     return ('<li class="card"><a href="/%s%s/%s/">%s<span class="cat">%s</span>'
             '<span class="name">%s</span><span class="pitch">%s</span></a></li>'
-            % (pre(lang), section, esc(item["slug"]), img(shot, alt, lazy),
+            % (pre(lang), section, esc(item["slug"]), img(shot, alt, lazy, sizes="card"),
                esc(label(section, item, lang)), esc(item["name"]), esc(pitch)))
 
 
@@ -819,12 +844,12 @@ def item_page(site, data, section, item, lang="en"):
         '<li class="slide" id="shot-%d" aria-roledescription="slide" aria-label="%d%s%d" '
         'data-caption="%s"><a href="/%s">%s</a></li>'
         % (i + 1, i + 1, " of " if lang == "en" else " / ", n, esc(cap(i, s)), esc(s["file"]),
-           img(s, alt(i, s), i > 0))
+           img(s, alt(i, s), i > 0, sizes="slide"))
         for i, s in enumerate(shots))
     thumbs = "\n".join(
         '<li><a class="thumb" href="#shot-%d" aria-label="%s">%s</a></li>'
         % (i + 1, esc("%s: %s" % (i18n.t(lang, "picture", i=i + 1), cap(i, s)) if lang == "en"
-                      else cap(i, s)), img(s, "", False)) for i, s in enumerate(shots))
+                      else cap(i, s)), img(s, "", False, sizes="thumb")) for i, s in enumerate(shots))
     lab = esc(label(section, item, lang))
     if section == "faces" and item["category"] in cats and cat_records(data, item["category"], lang):
         lab = '<a href="/%s">%s</a>' % (cat_path(lang, cats[item["category"]]), lab)

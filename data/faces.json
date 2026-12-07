@@ -79,37 +79,93 @@
           "file": "img/nyar/01_hero.jpg",
           "alt": "Nyar: the face on the watch",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/nyar/01_hero-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/nyar/01_hero.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/nyar/02_features.jpg",
           "alt": "Nyar: what every part of the dial shows",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/nyar/02_features-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/nyar/02_features.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/nyar/03_themes.jpg",
           "alt": "Nyar: the four themes",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/nyar/03_themes-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/nyar/03_themes.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/nyar/04_devices.jpg",
           "alt": "Nyar: both kinds of screen and always-on",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/nyar/04_devices-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/nyar/04_devices.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/nyar/05_detail.jpg",
           "alt": "Nyar: the countdown and the goal bar",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/nyar/05_detail-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/nyar/05_detail.webp",
+              "w": 720
+            }
+          ]
         }
       ],
       "icon": {
         "file": "img/nyar/icon_500.jpg",
         "w": 500,
-        "h": 500
+        "h": 500,
+        "srcset": [
+          {
+            "file": "img/nyar/icon_500-160.webp",
+            "w": 160
+          }
+        ]
       },
       "hero": {
         "file": "img/nyar/hero_1440x720.jpg",
@@ -317,37 +373,93 @@
           "file": "img/renar/01_hero.jpg",
           "alt": "Renar: the face on the watch",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/renar/01_hero-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/renar/01_hero.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/renar/02_features.jpg",
           "alt": "Renar: what every part of the dial shows",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/renar/02_features-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/renar/02_features.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/renar/03_themes.jpg",
           "alt": "Renar: the four themes",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/renar/03_themes-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/renar/03_themes.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/renar/04_devices.jpg",
           "alt": "Renar: both kinds of screen and always-on",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/renar/04_devices-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/renar/04_devices.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/renar/05_detail.jpg",
           "alt": "Renar: the countdown and the goal bar",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/renar/05_detail-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/renar/05_detail.webp",
+              "w": 720
+            }
+          ]
         }
       ],
       "icon": {
         "file": "img/renar/icon_500.jpg",
         "w": 500,
-        "h": 500
+        "h": 500,
+        "srcset": [
+          {
+            "file": "img/renar/icon_500-160.webp",
+            "w": 160
+          }
+        ]
       },
       "hero": {
         "file": "img/renar/hero_1440x720.jpg",
@@ -556,37 +668,93 @@
           "file": "img/siffra/01_hero.jpg",
           "alt": "Siffra: the face on the watch",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/siffra/01_hero-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/siffra/01_hero.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/siffra/02_features.jpg",
           "alt": "Siffra: what every part of the dial shows",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/siffra/02_features-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/siffra/02_features.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/siffra/03_themes.jpg",
           "alt": "Siffra: the five themes and night reds",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/siffra/03_themes-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/siffra/03_themes.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/siffra/04_devices.jpg",
           "alt": "Siffra: both kinds of screen and always-on",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/siffra/04_devices-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/siffra/04_devices.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/siffra/05_detail.jpg",
           "alt": "Siffra: from day to night",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/siffra/05_detail-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/siffra/05_detail.webp",
+              "w": 720
+            }
+          ]
         }
       ],
       "icon": {
         "file": "img/siffra/icon_500.jpg",
         "w": 500,
-        "h": 500
+        "h": 500,
+        "srcset": [
+          {
+            "file": "img/siffra/icon_500-160.webp",
+            "w": 160
+          }
+        ]
       },
       "hero": {
         "file": "img/siffra/hero_1440x720.jpg",
@@ -794,37 +962,93 @@
           "file": "img/flyg/01_hero.jpg",
           "alt": "Flyg: the face on the watch",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/flyg/01_hero-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/flyg/01_hero.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/flyg/02_features.jpg",
           "alt": "Flyg: what every part of the dial shows",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/flyg/02_features-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/flyg/02_features.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/flyg/03_themes.jpg",
           "alt": "Flyg: the three bugs",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/flyg/03_themes-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/flyg/03_themes.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/flyg/04_devices.jpg",
           "alt": "Flyg: both kinds of round screen and always-on",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/flyg/04_devices-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/flyg/04_devices.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/flyg/05_detail.jpg",
           "alt": "Flyg: the black-and-white panel",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/flyg/05_detail-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/flyg/05_detail.webp",
+              "w": 720
+            }
+          ]
         }
       ],
       "icon": {
         "file": "img/flyg/icon_500.jpg",
         "w": 500,
-        "h": 500
+        "h": 500,
+        "srcset": [
+          {
+            "file": "img/flyg/icon_500-160.webp",
+            "w": 160
+          }
+        ]
       },
       "hero": {
         "file": "img/flyg/hero_1440x720.jpg",
@@ -1034,37 +1258,93 @@
           "file": "img/gitter/01_hero.jpg",
           "alt": "Gitter: the face on the watch",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/gitter/01_hero-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/gitter/01_hero.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/gitter/02_features.jpg",
           "alt": "Gitter: what every part of the dial shows",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/gitter/02_features-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/gitter/02_features.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/gitter/03_themes.jpg",
           "alt": "Gitter: the six accents",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/gitter/03_themes-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/gitter/03_themes.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/gitter/04_devices.jpg",
           "alt": "Gitter: both kinds of round screen and always-on",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/gitter/04_devices-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/gitter/04_devices.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/gitter/05_detail.jpg",
           "alt": "Gitter: the black-and-white panel",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/gitter/05_detail-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/gitter/05_detail.webp",
+              "w": 720
+            }
+          ]
         }
       ],
       "icon": {
         "file": "img/gitter/icon_500.jpg",
         "w": 500,
-        "h": 500
+        "h": 500,
+        "srcset": [
+          {
+            "file": "img/gitter/icon_500-160.webp",
+            "w": 160
+          }
+        ]
       },
       "hero": {
         "file": "img/gitter/hero_1440x720.jpg",
@@ -1280,37 +1560,93 @@
           "file": "img/kol/01_hero.jpg",
           "alt": "Kol: the face on the watch",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/kol/01_hero-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/kol/01_hero.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/kol/02_features.jpg",
           "alt": "Kol: what every part of the dial shows",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/kol/02_features-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/kol/02_features.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/kol/03_themes.jpg",
           "alt": "Kol: the six colourways",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/kol/03_themes-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/kol/03_themes.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/kol/04_devices.jpg",
           "alt": "Kol: both kinds of round screen and always-on",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/kol/04_devices-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/kol/04_devices.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/kol/05_detail.jpg",
           "alt": "Kol: the black-and-white panel",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/kol/05_detail-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/kol/05_detail.webp",
+              "w": 720
+            }
+          ]
         }
       ],
       "icon": {
         "file": "img/kol/icon_500.jpg",
         "w": 500,
-        "h": 500
+        "h": 500,
+        "srcset": [
+          {
+            "file": "img/kol/icon_500-160.webp",
+            "w": 160
+          }
+        ]
       },
       "hero": {
         "file": "img/kol/hero_1440x720.jpg",
@@ -1538,37 +1874,93 @@
           "file": "img/glob/01_hero.jpg",
           "alt": "Glob: the face on the watch",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/glob/01_hero-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/glob/01_hero.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/glob/02_features.jpg",
           "alt": "Glob: what every part of the dial shows",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/glob/02_features-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/glob/02_features.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/glob/03_themes.jpg",
           "alt": "Glob: the four themes",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/glob/03_themes-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/glob/03_themes.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/glob/04_devices.jpg",
           "alt": "Glob: both kinds of screen and always-on",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/glob/04_devices-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/glob/04_devices.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/glob/05_detail.jpg",
           "alt": "Glob: the countdown and the goal bar",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/glob/05_detail-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/glob/05_detail.webp",
+              "w": 720
+            }
+          ]
         }
       ],
       "icon": {
         "file": "img/glob/icon_500.jpg",
         "w": 500,
-        "h": 500
+        "h": 500,
+        "srcset": [
+          {
+            "file": "img/glob/icon_500-160.webp",
+            "w": 160
+          }
+        ]
       },
       "hero": {
         "file": "img/glob/hero_1440x720.jpg",
@@ -1776,37 +2168,93 @@
           "file": "img/julnatt/01_hero.jpg",
           "alt": "Julnatt: the face on the watch",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/julnatt/01_hero-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/julnatt/01_hero.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/julnatt/02_features.jpg",
           "alt": "Julnatt: what every part of the dial shows",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/julnatt/02_features-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/julnatt/02_features.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/julnatt/03_themes.jpg",
           "alt": "Julnatt: the four themes",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/julnatt/03_themes-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/julnatt/03_themes.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/julnatt/04_devices.jpg",
           "alt": "Julnatt: both kinds of screen and always-on",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/julnatt/04_devices-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/julnatt/04_devices.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/julnatt/05_detail.jpg",
           "alt": "Julnatt: the countdown and the goal bar",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/julnatt/05_detail-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/julnatt/05_detail.webp",
+              "w": 720
+            }
+          ]
         }
       ],
       "icon": {
         "file": "img/julnatt/icon_500.jpg",
         "w": 500,
-        "h": 500
+        "h": 500,
+        "srcset": [
+          {
+            "file": "img/julnatt/icon_500-160.webp",
+            "w": 160
+          }
+        ]
       },
       "hero": {
         "file": "img/julnatt/hero_1440x720.jpg",
@@ -2026,37 +2474,93 @@
           "file": "img/snemand/01_hero.jpg",
           "alt": "Snemand: the face on the watch",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/snemand/01_hero-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/snemand/01_hero.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/snemand/02_features.jpg",
           "alt": "Snemand: what every part of the dial shows",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/snemand/02_features-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/snemand/02_features.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/snemand/03_themes.jpg",
           "alt": "Snemand: the three themes",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/snemand/03_themes-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/snemand/03_themes.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/snemand/04_devices.jpg",
           "alt": "Snemand: both kinds of screen and always-on",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/snemand/04_devices-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/snemand/04_devices.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/snemand/05_detail.jpg",
           "alt": "Snemand: the countdown and the readings",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/snemand/05_detail-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/snemand/05_detail.webp",
+              "w": 720
+            }
+          ]
         }
       ],
       "icon": {
         "file": "img/snemand/icon_500.jpg",
         "w": 500,
-        "h": 500
+        "h": 500,
+        "srcset": [
+          {
+            "file": "img/snemand/icon_500-160.webp",
+            "w": 160
+          }
+        ]
       },
       "hero": {
         "file": "img/snemand/hero_1440x720.jpg",
@@ -2276,37 +2780,93 @@
           "file": "img/tomte/01_hero.jpg",
           "alt": "Tomte: the face on the watch",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/tomte/01_hero-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/tomte/01_hero.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/tomte/02_features.jpg",
           "alt": "Tomte: what every part of the dial shows",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/tomte/02_features-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/tomte/02_features.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/tomte/03_themes.jpg",
           "alt": "Tomte: the three themes",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/tomte/03_themes-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/tomte/03_themes.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/tomte/04_devices.jpg",
           "alt": "Tomte: both kinds of screen and always-on",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/tomte/04_devices-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/tomte/04_devices.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/tomte/05_detail.jpg",
           "alt": "Tomte: the countdown and the readings",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/tomte/05_detail-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/tomte/05_detail.webp",
+              "w": 720
+            }
+          ]
         }
       ],
       "icon": {
         "file": "img/tomte/icon_500.jpg",
         "w": 500,
-        "h": 500
+        "h": 500,
+        "srcset": [
+          {
+            "file": "img/tomte/icon_500-160.webp",
+            "w": 160
+          }
+        ]
       },
       "hero": {
         "file": "img/tomte/hero_1440x720.jpg",
@@ -2527,37 +3087,93 @@
           "file": "img/knut/01_hero.jpg",
           "alt": "Knut: on the wrist: the name and what it shows",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/knut/01_hero-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/knut/01_hero.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/knut/02_features.jpg",
           "alt": "Knut: the dial and its twenty sources",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/knut/02_features-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/knut/02_features.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/knut/03_themes.jpg",
           "alt": "Knut: the themes and the time's own colours",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/knut/03_themes-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/knut/03_themes.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/knut/04_devices.jpg",
           "alt": "Knut: outdoors: on the wrist, in daylight",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/knut/04_devices-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/knut/04_devices.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/knut/05_detail.jpg",
           "alt": "Knut: always-on in three levels",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/knut/05_detail-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/knut/05_detail.webp",
+              "w": 720
+            }
+          ]
         }
       ],
       "icon": {
         "file": "img/knut/icon_500.jpg",
         "w": 500,
-        "h": 500
+        "h": 500,
+        "srcset": [
+          {
+            "file": "img/knut/icon_500-160.webp",
+            "w": 160
+          }
+        ]
       },
       "hero": {
         "file": "img/knut/hero_1440x720.jpg",
@@ -2765,37 +3381,93 @@
           "file": "img/norrsken/01_hero.jpg",
           "alt": "Norrsken: the face on the watch",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/norrsken/01_hero-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/norrsken/01_hero.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/norrsken/02_features.jpg",
           "alt": "Norrsken: what every part of the dial shows",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/norrsken/02_features-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/norrsken/02_features.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/norrsken/03_themes.jpg",
           "alt": "Norrsken: the four themes",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/norrsken/03_themes-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/norrsken/03_themes.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/norrsken/04_devices.jpg",
           "alt": "Norrsken: both kinds of screen and always-on",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/norrsken/04_devices-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/norrsken/04_devices.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/norrsken/05_detail.jpg",
           "alt": "Norrsken: the goal bar through a day",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/norrsken/05_detail-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/norrsken/05_detail.webp",
+              "w": 720
+            }
+          ]
         }
       ],
       "icon": {
         "file": "img/norrsken/icon_500.jpg",
         "w": 500,
-        "h": 500
+        "h": 500,
+        "srcset": [
+          {
+            "file": "img/norrsken/icon_500-160.webp",
+            "w": 160
+          }
+        ]
       },
       "hero": {
         "file": "img/norrsken/hero_1440x720.jpg",
@@ -3012,37 +3684,93 @@
           "file": "img/ormbunke/01_hero.jpg",
           "alt": "Ormbunke: the face on the watch",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/ormbunke/01_hero-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/ormbunke/01_hero.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/ormbunke/02_features.jpg",
           "alt": "Ormbunke: what every part of the dial shows",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/ormbunke/02_features-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/ormbunke/02_features.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/ormbunke/03_themes.jpg",
           "alt": "Ormbunke: the three themes",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/ormbunke/03_themes-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/ormbunke/03_themes.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/ormbunke/04_devices.jpg",
           "alt": "Ormbunke: both kinds of screen and always-on",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/ormbunke/04_devices-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/ormbunke/04_devices.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/ormbunke/05_detail.jpg",
           "alt": "Ormbunke: the dial through the day",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/ormbunke/05_detail-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/ormbunke/05_detail.webp",
+              "w": 720
+            }
+          ]
         }
       ],
       "icon": {
         "file": "img/ormbunke/icon_500.jpg",
         "w": 500,
-        "h": 500
+        "h": 500,
+        "srcset": [
+          {
+            "file": "img/ormbunke/icon_500-160.webp",
+            "w": 160
+          }
+        ]
       },
       "hero": {
         "file": "img/ormbunke/hero_1440x720.jpg",
@@ -3259,37 +3987,93 @@
           "file": "img/dyning/01_hero.jpg",
           "alt": "Dyning: the face on the watch",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/dyning/01_hero-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/dyning/01_hero.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/dyning/02_features.jpg",
           "alt": "Dyning: what every part of the dial shows",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/dyning/02_features-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/dyning/02_features.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/dyning/03_themes.jpg",
           "alt": "Dyning: the three themes",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/dyning/03_themes-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/dyning/03_themes.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/dyning/04_devices.jpg",
           "alt": "Dyning: both kinds of screen and always-on",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/dyning/04_devices-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/dyning/04_devices.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/dyning/05_detail.jpg",
           "alt": "Dyning: the dial through the day",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/dyning/05_detail-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/dyning/05_detail.webp",
+              "w": 720
+            }
+          ]
         }
       ],
       "icon": {
         "file": "img/dyning/icon_500.jpg",
         "w": 500,
-        "h": 500
+        "h": 500,
+        "srcset": [
+          {
+            "file": "img/dyning/icon_500-160.webp",
+            "w": 160
+          }
+        ]
       },
       "hero": {
         "file": "img/dyning/hero_1440x720.jpg",
@@ -3506,37 +4290,93 @@
           "file": "img/gren/01_hero.jpg",
           "alt": "Gren: the face on the watch",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/gren/01_hero-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/gren/01_hero.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/gren/02_features.jpg",
           "alt": "Gren: what every part of the dial shows",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/gren/02_features-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/gren/02_features.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/gren/03_themes.jpg",
           "alt": "Gren: the three themes",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/gren/03_themes-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/gren/03_themes.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/gren/04_devices.jpg",
           "alt": "Gren: both kinds of screen and always-on",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/gren/04_devices-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/gren/04_devices.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/gren/05_detail.jpg",
           "alt": "Gren: the dial through the day",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/gren/05_detail-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/gren/05_detail.webp",
+              "w": 720
+            }
+          ]
         }
       ],
       "icon": {
         "file": "img/gren/icon_500.jpg",
         "w": 500,
-        "h": 500
+        "h": 500,
+        "srcset": [
+          {
+            "file": "img/gren/icon_500-160.webp",
+            "w": 160
+          }
+        ]
       },
       "hero": {
         "file": "img/gren/hero_1440x720.jpg",
@@ -3748,37 +4588,93 @@
           "file": "img/dag/01_hero.jpg",
           "alt": "Dag: the face on the watch",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/dag/01_hero-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/dag/01_hero.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/dag/02_features.jpg",
           "alt": "Dag: what every part of the dial shows",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/dag/02_features-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/dag/02_features.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/dag/03_themes.jpg",
           "alt": "Dag: the six themes",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/dag/03_themes-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/dag/03_themes.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/dag/04_devices.jpg",
           "alt": "Dag: both kinds of screen and always-on",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/dag/04_devices-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/dag/04_devices.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/dag/05_detail.jpg",
           "alt": "Dag: the dial through the week",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/dag/05_detail-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/dag/05_detail.webp",
+              "w": 720
+            }
+          ]
         }
       ],
       "icon": {
         "file": "img/dag/icon_500.jpg",
         "w": 500,
-        "h": 500
+        "h": 500,
+        "srcset": [
+          {
+            "file": "img/dag/icon_500-160.webp",
+            "w": 160
+          }
+        ]
       },
       "hero": {
         "file": "img/dag/hero_1440x720.jpg",
@@ -4004,37 +4900,93 @@
           "file": "img/visare/01_hero.jpg",
           "alt": "Visare: the face on the watch",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/visare/01_hero-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/visare/01_hero.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/visare/02_features.jpg",
           "alt": "Visare: what every part of the dial shows",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/visare/02_features-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/visare/02_features.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/visare/03_themes.jpg",
           "alt": "Visare: the six themes",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/visare/03_themes-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/visare/03_themes.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/visare/04_devices.jpg",
           "alt": "Visare: both kinds of screen and always-on",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/visare/04_devices-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/visare/04_devices.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/visare/05_detail.jpg",
           "alt": "Visare: the three numeral styles",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/visare/05_detail-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/visare/05_detail.webp",
+              "w": 720
+            }
+          ]
         }
       ],
       "icon": {
         "file": "img/visare/icon_500.jpg",
         "w": 500,
-        "h": 500
+        "h": 500,
+        "srcset": [
+          {
+            "file": "img/visare/icon_500-160.webp",
+            "w": 160
+          }
+        ]
       },
       "hero": {
         "file": "img/visare/hero_1440x720.jpg",
@@ -4260,37 +5212,93 @@
           "file": "img/tavla/01_hero.jpg",
           "alt": "Tavla: the face on the watch",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/tavla/01_hero-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/tavla/01_hero.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/tavla/02_features.jpg",
           "alt": "Tavla: what every part of the dial shows",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/tavla/02_features-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/tavla/02_features.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/tavla/03_themes.jpg",
           "alt": "Tavla: the six themes",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/tavla/03_themes-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/tavla/03_themes.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/tavla/04_devices.jpg",
           "alt": "Tavla: both kinds of screen and always-on",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/tavla/04_devices-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/tavla/04_devices.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/tavla/05_detail.jpg",
           "alt": "Tavla: the goal ring through a day",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/tavla/05_detail-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/tavla/05_detail.webp",
+              "w": 720
+            }
+          ]
         }
       ],
       "icon": {
         "file": "img/tavla/icon_500.jpg",
         "w": 500,
-        "h": 500
+        "h": 500,
+        "srcset": [
+          {
+            "file": "img/tavla/icon_500-160.webp",
+            "w": 160
+          }
+        ]
       },
       "hero": {
         "file": "img/tavla/hero_1440x720.jpg",
@@ -4510,37 +5518,93 @@
           "file": "img/prognos/01_hero.jpg",
           "alt": "Prognos: the face on the watch",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/prognos/01_hero-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/prognos/01_hero.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/prognos/02_features.jpg",
           "alt": "Prognos: what every part of the dial shows",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/prognos/02_features-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/prognos/02_features.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/prognos/03_themes.jpg",
           "alt": "Prognos: the five themes",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/prognos/03_themes-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/prognos/03_themes.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/prognos/04_devices.jpg",
           "alt": "Prognos: both kinds of screen and always-on",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/prognos/04_devices-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/prognos/04_devices.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/prognos/05_detail.jpg",
           "alt": "Prognos: the ridge through the day",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/prognos/05_detail-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/prognos/05_detail.webp",
+              "w": 720
+            }
+          ]
         }
       ],
       "icon": {
         "file": "img/prognos/icon_500.jpg",
         "w": 500,
-        "h": 500
+        "h": 500,
+        "srcset": [
+          {
+            "file": "img/prognos/icon_500-160.webp",
+            "w": 160
+          }
+        ]
       },
       "hero": {
         "file": "img/prognos/hero_1440x720.jpg",
@@ -4746,37 +5810,93 @@
           "file": "img/ruta/01_hero.jpg",
           "alt": "Ruta: the face on the watch",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/ruta/01_hero-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/ruta/01_hero.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/ruta/02_features.jpg",
           "alt": "Ruta: what every part of the dial shows",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/ruta/02_features-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/ruta/02_features.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/ruta/03_themes.jpg",
           "alt": "Ruta: the five themes",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/ruta/03_themes-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/ruta/03_themes.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/ruta/04_devices.jpg",
           "alt": "Ruta: both kinds of screen and always-on",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/ruta/04_devices-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/ruta/04_devices.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/ruta/05_detail.jpg",
           "alt": "Ruta: the bar through the day",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/ruta/05_detail-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/ruta/05_detail.webp",
+              "w": 720
+            }
+          ]
         }
       ],
       "icon": {
         "file": "img/ruta/icon_500.jpg",
         "w": 500,
-        "h": 500
+        "h": 500,
+        "srcset": [
+          {
+            "file": "img/ruta/icon_500-160.webp",
+            "w": 160
+          }
+        ]
       },
       "hero": {
         "file": "img/ruta/hero_1440x720.jpg",
@@ -4988,37 +6108,93 @@
           "file": "img/dygn/01_hero.jpg",
           "alt": "Dygn: the face on the watch",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/dygn/01_hero-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/dygn/01_hero.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/dygn/02_features.jpg",
           "alt": "Dygn: what every part of the dial shows",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/dygn/02_features-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/dygn/02_features.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/dygn/03_themes.jpg",
           "alt": "Dygn: the five themes",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/dygn/03_themes-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/dygn/03_themes.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/dygn/04_devices.jpg",
           "alt": "Dygn: both kinds of screen and always-on",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/dygn/04_devices-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/dygn/04_devices.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/dygn/05_detail.jpg",
           "alt": "Dygn: the sky through the day",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/dygn/05_detail-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/dygn/05_detail.webp",
+              "w": 720
+            }
+          ]
         }
       ],
       "icon": {
         "file": "img/dygn/icon_500.jpg",
         "w": 500,
-        "h": 500
+        "h": 500,
+        "srcset": [
+          {
+            "file": "img/dygn/icon_500-160.webp",
+            "w": 160
+          }
+        ]
       },
       "hero": {
         "file": "img/dygn/hero_1440x720.jpg",
@@ -5238,37 +6414,93 @@
           "file": "img/karta/01_hero.jpg",
           "alt": "Karta: the face on the watch",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/karta/01_hero-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/karta/01_hero.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/karta/02_features.jpg",
           "alt": "Karta: what every part of the dial shows",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/karta/02_features-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/karta/02_features.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/karta/03_themes.jpg",
           "alt": "Karta: the five themes",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/karta/03_themes-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/karta/03_themes.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/karta/04_devices.jpg",
           "alt": "Karta: both kinds of screen and always-on",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/karta/04_devices-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/karta/04_devices.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/karta/05_detail.jpg",
           "alt": "Karta: the gauge through the day",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/karta/05_detail-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/karta/05_detail.webp",
+              "w": 720
+            }
+          ]
         }
       ],
       "icon": {
         "file": "img/karta/icon_500.jpg",
         "w": 500,
-        "h": 500
+        "h": 500,
+        "srcset": [
+          {
+            "file": "img/karta/icon_500-160.webp",
+            "w": 160
+          }
+        ]
       },
       "hero": {
         "file": "img/karta/hero_1440x720.jpg",
@@ -5491,37 +6723,93 @@
           "file": "img/frost/01_hero.jpg",
           "alt": "Frost: the face on the watch",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/frost/01_hero-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/frost/01_hero.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/frost/02_features.jpg",
           "alt": "Frost: what every part of the dial shows",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/frost/02_features-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/frost/02_features.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/frost/03_themes.jpg",
           "alt": "Frost: the five dials",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/frost/03_themes-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/frost/03_themes.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/frost/04_devices.jpg",
           "alt": "Frost: both kinds of screen and always-on",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/frost/04_devices-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/frost/04_devices.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/frost/05_detail.jpg",
           "alt": "Frost: the snowflake through the day",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/frost/05_detail-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/frost/05_detail.webp",
+              "w": 720
+            }
+          ]
         }
       ],
       "icon": {
         "file": "img/frost/icon_500.jpg",
         "w": 500,
-        "h": 500
+        "h": 500,
+        "srcset": [
+          {
+            "file": "img/frost/icon_500-160.webp",
+            "w": 160
+          }
+        ]
       },
       "hero": {
         "file": "img/frost/hero_1440x720.jpg",
@@ -5742,37 +7030,93 @@
           "file": "img/kofta/01_hero.jpg",
           "alt": "Kofta: the face on the watch",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/kofta/01_hero-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/kofta/01_hero.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/kofta/02_features.jpg",
           "alt": "Kofta: what every part of the dial shows",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/kofta/02_features-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/kofta/02_features.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/kofta/03_themes.jpg",
           "alt": "Kofta: the five sweaters",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/kofta/03_themes-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/kofta/03_themes.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/kofta/04_devices.jpg",
           "alt": "Kofta: both kinds of screen and always-on",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/kofta/04_devices-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/kofta/04_devices.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/kofta/05_detail.jpg",
           "alt": "Kofta: the band knitting through the day",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/kofta/05_detail-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/kofta/05_detail.webp",
+              "w": 720
+            }
+          ]
         }
       ],
       "icon": {
         "file": "img/kofta/icon_500.jpg",
         "w": 500,
-        "h": 500
+        "h": 500,
+        "srcset": [
+          {
+            "file": "img/kofta/icon_500-160.webp",
+            "w": 160
+          }
+        ]
       },
       "hero": {
         "file": "img/kofta/hero_1440x720.jpg",
@@ -6008,37 +7352,93 @@
           "file": "img/gran/01_hero.jpg",
           "alt": "Gran: the face on the watch",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/gran/01_hero-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/gran/01_hero.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/gran/02_features.jpg",
           "alt": "Gran: what every part of the dial shows",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/gran/02_features-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/gran/02_features.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/gran/03_themes.jpg",
           "alt": "Gran: the five themes",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/gran/03_themes-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/gran/03_themes.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/gran/04_devices.jpg",
           "alt": "Gran: both kinds of screen and always-on",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/gran/04_devices-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/gran/04_devices.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/gran/05_detail.jpg",
           "alt": "Gran: the lights through the day",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/gran/05_detail-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/gran/05_detail.webp",
+              "w": 720
+            }
+          ]
         }
       ],
       "icon": {
         "file": "img/gran/icon_500.jpg",
         "w": 500,
-        "h": 500
+        "h": 500,
+        "srcset": [
+          {
+            "file": "img/gran/icon_500-160.webp",
+            "w": 160
+          }
+        ]
       },
       "hero": {
         "file": "img/gran/hero_1440x720.jpg",
@@ -6239,37 +7639,93 @@
           "file": "img/lage/01_hero.jpg",
           "alt": "Lage Pro: the face on a wrist",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/lage/01_hero-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/lage/01_hero.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/lage/02_features.jpg",
           "alt": "Lage Pro: what every part of the dial shows",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/lage/02_features-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/lage/02_features.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/lage/03_themes.jpg",
           "alt": "Lage Pro: the five themes, on a wrist",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/lage/03_themes-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/lage/03_themes.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/lage/04_devices.jpg",
           "alt": "Lage Pro: the five themes outdoors",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/lage/04_devices-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/lage/04_devices.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/lage/05_detail.jpg",
           "alt": "Lage Pro: the pace through a day",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/lage/05_detail-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/lage/05_detail.webp",
+              "w": 720
+            }
+          ]
         }
       ],
       "icon": {
         "file": "img/lage/icon_500.jpg",
         "w": 500,
-        "h": 500
+        "h": 500,
+        "srcset": [
+          {
+            "file": "img/lage/icon_500-160.webp",
+            "w": 160
+          }
+        ]
       },
       "hero": {
         "file": "img/lage/hero_1440x720.jpg",
@@ -6468,37 +7924,93 @@
           "file": "img/rad/01_hero.jpg",
           "alt": "Rad: the face on the watch",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/rad/01_hero-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/rad/01_hero.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/rad/02_features.jpg",
           "alt": "Rad: what every part of the dial shows",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/rad/02_features-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/rad/02_features.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/rad/03_themes.jpg",
           "alt": "Rad: the six themes",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/rad/03_themes-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/rad/03_themes.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/rad/04_devices.jpg",
           "alt": "Rad: both kinds of screen and always-on",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/rad/04_devices-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/rad/04_devices.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/rad/05_detail.jpg",
           "alt": "Rad: the goal bar through a day",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/rad/05_detail-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/rad/05_detail.webp",
+              "w": 720
+            }
+          ]
         }
       ],
       "icon": {
         "file": "img/rad/icon_500.jpg",
         "w": 500,
-        "h": 500
+        "h": 500,
+        "srcset": [
+          {
+            "file": "img/rad/icon_500-160.webp",
+            "w": 160
+          }
+        ]
       },
       "hero": {
         "file": "img/rad/hero_1440x720.jpg",
@@ -6702,37 +8214,93 @@
           "file": "img/stor/01_hero.jpg",
           "alt": "Stor: the face on the watch",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/stor/01_hero-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/stor/01_hero.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/stor/02_features.jpg",
           "alt": "Stor: what every part of the dial shows",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/stor/02_features-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/stor/02_features.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/stor/03_themes.jpg",
           "alt": "Stor: the six themes",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/stor/03_themes-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/stor/03_themes.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/stor/04_devices.jpg",
           "alt": "Stor: both kinds of screen and always-on",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/stor/04_devices-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/stor/04_devices.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/stor/05_detail.jpg",
           "alt": "Stor: the goal bar through a day",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/stor/05_detail-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/stor/05_detail.webp",
+              "w": 720
+            }
+          ]
         }
       ],
       "icon": {
         "file": "img/stor/icon_500.jpg",
         "w": 500,
-        "h": 500
+        "h": 500,
+        "srcset": [
+          {
+            "file": "img/stor/icon_500-160.webp",
+            "w": 160
+          }
+        ]
       },
       "hero": {
         "file": "img/stor/hero_1440x720.jpg",
@@ -6929,37 +8497,93 @@
           "file": "img/vila/01_hero.jpg",
           "alt": "Vila: the face on the watch",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/vila/01_hero-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/vila/01_hero.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/vila/02_features.jpg",
           "alt": "Vila: what every part of the dial shows",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/vila/02_features-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/vila/02_features.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/vila/03_themes.jpg",
           "alt": "Vila: the five papers",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/vila/03_themes-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/vila/03_themes.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/vila/04_devices.jpg",
           "alt": "Vila: both kinds of screen and always-on",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/vila/04_devices-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/vila/04_devices.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/vila/05_detail.jpg",
           "alt": "Vila: the sand through a day",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/vila/05_detail-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/vila/05_detail.webp",
+              "w": 720
+            }
+          ]
         }
       ],
       "icon": {
         "file": "img/vila/icon_500.jpg",
         "w": 500,
-        "h": 500
+        "h": 500,
+        "srcset": [
+          {
+            "file": "img/vila/icon_500-160.webp",
+            "w": 160
+          }
+        ]
       },
       "hero": {
         "file": "img/vila/hero_1440x720.jpg",
@@ -7027,37 +8651,93 @@
           "file": "img/sida/01_hero.jpg",
           "alt": "Sida: the face on the watch",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/sida/01_hero-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/sida/01_hero.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/sida/02_features.jpg",
           "alt": "Sida: what every part of the dial shows",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/sida/02_features-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/sida/02_features.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/sida/03_themes.jpg",
           "alt": "Sida: the five pages",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/sida/03_themes-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/sida/03_themes.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/sida/04_devices.jpg",
           "alt": "Sida: both kinds of screen and always-on",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/sida/04_devices-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/sida/04_devices.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/sida/05_detail.jpg",
           "alt": "Sida: the page through a day",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/sida/05_detail-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/sida/05_detail.webp",
+              "w": 720
+            }
+          ]
         }
       ],
       "icon": {
         "file": "img/sida/icon_500.jpg",
         "w": 500,
-        "h": 500
+        "h": 500,
+        "srcset": [
+          {
+            "file": "img/sida/icon_500-160.webp",
+            "w": 160
+          }
+        ]
       },
       "hero": {
         "file": "img/sida/hero_1440x720.jpg",
@@ -7137,37 +8817,93 @@
           "file": "img/vik/01_hero.jpg",
           "alt": "Vik: the face on the watch",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/vik/01_hero-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/vik/01_hero.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/vik/02_features.jpg",
           "alt": "Vik: what every part of the dial shows",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/vik/02_features-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/vik/02_features.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/vik/03_themes.jpg",
           "alt": "Vik: the five themes",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/vik/03_themes-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/vik/03_themes.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/vik/04_devices.jpg",
           "alt": "Vik: both kinds of screen and always-on",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/vik/04_devices-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/vik/04_devices.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/vik/05_detail.jpg",
           "alt": "Vik: the longship through a day",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/vik/05_detail-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/vik/05_detail.webp",
+              "w": 720
+            }
+          ]
         }
       ],
       "icon": {
         "file": "img/vik/icon_500.jpg",
         "w": 500,
-        "h": 500
+        "h": 500,
+        "srcset": [
+          {
+            "file": "img/vik/icon_500-160.webp",
+            "w": 160
+          }
+        ]
       },
       "hero": {
         "file": "img/vik/hero_1440x720.jpg",
@@ -7364,37 +9100,93 @@
           "file": "img/skold/01_hero.jpg",
           "alt": "Sköld: the face on the watch",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/skold/01_hero-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/skold/01_hero.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/skold/02_features.jpg",
           "alt": "Sköld: what every part of the dial shows",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/skold/02_features-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/skold/02_features.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/skold/03_themes.jpg",
           "alt": "Sköld: the five paints",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/skold/03_themes-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/skold/03_themes.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/skold/04_devices.jpg",
           "alt": "Sköld: both kinds of screen and always-on",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/skold/04_devices-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/skold/04_devices.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/skold/05_detail.jpg",
           "alt": "Sköld: the runes through a day",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/skold/05_detail-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/skold/05_detail.webp",
+              "w": 720
+            }
+          ]
         }
       ],
       "icon": {
         "file": "img/skold/icon_500.jpg",
         "w": 500,
-        "h": 500
+        "h": 500,
+        "srcset": [
+          {
+            "file": "img/skold/icon_500-160.webp",
+            "w": 160
+          }
+        ]
       },
       "hero": {
         "file": "img/skold/hero_1440x720.jpg",
@@ -7610,37 +9402,93 @@
           "file": "img/stad/01_hero.jpg",
           "alt": "Stad: the face on the watch",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/stad/01_hero-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/stad/01_hero.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/stad/02_features.jpg",
           "alt": "Stad: what every part of the dial shows",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/stad/02_features-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/stad/02_features.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/stad/03_themes.jpg",
           "alt": "Stad: the five themes",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/stad/03_themes-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/stad/03_themes.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/stad/04_devices.jpg",
           "alt": "Stad: both kinds of screen and always-on",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/stad/04_devices-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/stad/04_devices.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/stad/05_detail.jpg",
           "alt": "Stad: the stars through a day",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/stad/05_detail-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/stad/05_detail.webp",
+              "w": 720
+            }
+          ]
         }
       ],
       "icon": {
         "file": "img/stad/icon_500.jpg",
         "w": 500,
-        "h": 500
+        "h": 500,
+        "srcset": [
+          {
+            "file": "img/stad/icon_500-160.webp",
+            "w": 160
+          }
+        ]
       },
       "hero": {
         "file": "img/stad/hero_1440x720.jpg",
@@ -7838,37 +9686,93 @@
           "file": "img/kust/01_hero.jpg",
           "alt": "Kust: the face on the watch",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/kust/01_hero-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/kust/01_hero.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/kust/02_features.jpg",
           "alt": "Kust: what every part of the dial shows",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/kust/02_features-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/kust/02_features.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/kust/03_themes.jpg",
           "alt": "Kust: the five themes",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/kust/03_themes-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/kust/03_themes.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/kust/04_devices.jpg",
           "alt": "Kust: both kinds of screen and always-on",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/kust/04_devices-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/kust/04_devices.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/kust/05_detail.jpg",
           "alt": "Kust: the sun through a day",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/kust/05_detail-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/kust/05_detail.webp",
+              "w": 720
+            }
+          ]
         }
       ],
       "icon": {
         "file": "img/kust/icon_500.jpg",
         "w": 500,
-        "h": 500
+        "h": 500,
+        "srcset": [
+          {
+            "file": "img/kust/icon_500-160.webp",
+            "w": 160
+          }
+        ]
       },
       "hero": {
         "file": "img/kust/hero_1440x720.jpg",
@@ -8075,37 +9979,93 @@
           "file": "img/dack/01_hero.jpg",
           "alt": "Däck: the face on the watch",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/dack/01_hero-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/dack/01_hero.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/dack/02_features.jpg",
           "alt": "Däck: what every part of the dial shows",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/dack/02_features-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/dack/02_features.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/dack/03_themes.jpg",
           "alt": "Däck: the five themes",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/dack/03_themes-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/dack/03_themes.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/dack/04_devices.jpg",
           "alt": "Däck: both kinds of screen and always-on",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/dack/04_devices-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/dack/04_devices.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/dack/05_detail.jpg",
           "alt": "Däck: the band through a day",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/dack/05_detail-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/dack/05_detail.webp",
+              "w": 720
+            }
+          ]
         }
       ],
       "icon": {
         "file": "img/dack/icon_500.jpg",
         "w": 500,
-        "h": 500
+        "h": 500,
+        "srcset": [
+          {
+            "file": "img/dack/icon_500-160.webp",
+            "w": 160
+          }
+        ]
       },
       "hero": {
         "file": "img/dack/hero_1440x720.jpg",
@@ -8308,37 +10268,93 @@
           "file": "img/bana/01_hero.jpg",
           "alt": "Bana: the face on the watch",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/bana/01_hero-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/bana/01_hero.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/bana/02_features.jpg",
           "alt": "Bana: what every part of the dial shows",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/bana/02_features-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/bana/02_features.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/bana/03_themes.jpg",
           "alt": "Bana: the five themes",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/bana/03_themes-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/bana/03_themes.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/bana/04_devices.jpg",
           "alt": "Bana: both kinds of screen and always-on",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/bana/04_devices-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/bana/04_devices.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/bana/05_detail.jpg",
           "alt": "Bana: the car round the hour",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/bana/05_detail-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/bana/05_detail.webp",
+              "w": 720
+            }
+          ]
         }
       ],
       "icon": {
         "file": "img/bana/icon_500.jpg",
         "w": 500,
-        "h": 500
+        "h": 500,
+        "srcset": [
+          {
+            "file": "img/bana/icon_500-160.webp",
+            "w": 160
+          }
+        ]
       },
       "hero": {
         "file": "img/bana/hero_1440x720.jpg",
@@ -8553,37 +10569,93 @@
           "file": "img/varv/01_hero.jpg",
           "alt": "Varv: the face on the watch",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/varv/01_hero-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/varv/01_hero.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/varv/02_features.jpg",
           "alt": "Varv: what every part of the dial shows",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/varv/02_features-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/varv/02_features.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/varv/03_themes.jpg",
           "alt": "Varv: the five themes",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/varv/03_themes-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/varv/03_themes.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/varv/04_devices.jpg",
           "alt": "Varv: both kinds of screen and always-on",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/varv/04_devices-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/varv/04_devices.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/varv/05_detail.jpg",
           "alt": "Varv: the sectors through a day",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/varv/05_detail-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/varv/05_detail.webp",
+              "w": 720
+            }
+          ]
         }
       ],
       "icon": {
         "file": "img/varv/icon_500.jpg",
         "w": 500,
-        "h": 500
+        "h": 500,
+        "srcset": [
+          {
+            "file": "img/varv/icon_500-160.webp",
+            "w": 160
+          }
+        ]
       },
       "hero": {
         "file": "img/varv/hero_1440x720.jpg",
@@ -8795,37 +10867,93 @@
           "file": "img/ratt/01_hero.jpg",
           "alt": "Ratt: the face on the watch",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/ratt/01_hero-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/ratt/01_hero.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/ratt/02_features.jpg",
           "alt": "Ratt: what every part of the dial shows",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/ratt/02_features-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/ratt/02_features.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/ratt/03_themes.jpg",
           "alt": "Ratt: the five themes",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/ratt/03_themes-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/ratt/03_themes.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/ratt/04_devices.jpg",
           "alt": "Ratt: both kinds of screen and always-on",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/ratt/04_devices-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/ratt/04_devices.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/ratt/05_detail.jpg",
           "alt": "Ratt: the shift lights through a day",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/ratt/05_detail-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/ratt/05_detail.webp",
+              "w": 720
+            }
+          ]
         }
       ],
       "icon": {
         "file": "img/ratt/icon_500.jpg",
         "w": 500,
-        "h": 500
+        "h": 500,
+        "srcset": [
+          {
+            "file": "img/ratt/icon_500-160.webp",
+            "w": 160
+          }
+        ]
       },
       "hero": {
         "file": "img/ratt/hero_1440x720.jpg",
@@ -9036,37 +11164,93 @@
           "file": "img/glimt/01_hero.jpg",
           "alt": "Glimt: the face on the watch",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/glimt/01_hero-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/glimt/01_hero.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/glimt/02_features.jpg",
           "alt": "Glimt: what every part of the dial shows",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/glimt/02_features-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/glimt/02_features.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/glimt/03_themes.jpg",
           "alt": "Glimt: the five themes",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/glimt/03_themes-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/glimt/03_themes.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/glimt/04_devices.jpg",
           "alt": "Glimt: both kinds of screen and always-on",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/glimt/04_devices-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/glimt/04_devices.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/glimt/05_detail.jpg",
           "alt": "Glimt: the greeting through a day",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/glimt/05_detail-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/glimt/05_detail.webp",
+              "w": 720
+            }
+          ]
         }
       ],
       "icon": {
         "file": "img/glimt/icon_500.jpg",
         "w": 500,
-        "h": 500
+        "h": 500,
+        "srcset": [
+          {
+            "file": "img/glimt/icon_500-160.webp",
+            "w": 160
+          }
+        ]
       },
       "hero": {
         "file": "img/glimt/hero_1440x720.jpg",
@@ -9276,37 +11460,93 @@
           "file": "img/kod/01_hero.jpg",
           "alt": "Kod: the face on the watch",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/kod/01_hero-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/kod/01_hero.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/kod/02_features.jpg",
           "alt": "Kod: what every part of the dial shows",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/kod/02_features-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/kod/02_features.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/kod/03_themes.jpg",
           "alt": "Kod: the five themes",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/kod/03_themes-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/kod/03_themes.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/kod/04_devices.jpg",
           "alt": "Kod: both kinds of screen and always-on",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/kod/04_devices-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/kod/04_devices.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/kod/05_detail.jpg",
           "alt": "Kod: the hour, a goal met and the light theme",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/kod/05_detail-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/kod/05_detail.webp",
+              "w": 720
+            }
+          ]
         }
       ],
       "icon": {
         "file": "img/kod/icon_500.jpg",
         "w": 500,
-        "h": 500
+        "h": 500,
+        "srcset": [
+          {
+            "file": "img/kod/icon_500-160.webp",
+            "w": 160
+          }
+        ]
       },
       "hero": {
         "file": "img/kod/hero_1440x720.jpg",
@@ -9505,37 +11745,93 @@
           "file": "img/tanke/01_hero.jpg",
           "alt": "Tanke: the face on the watch",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/tanke/01_hero-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/tanke/01_hero.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/tanke/02_features.jpg",
           "alt": "Tanke: what every part of the dial shows",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/tanke/02_features-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/tanke/02_features.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/tanke/03_themes.jpg",
           "alt": "Tanke: the five themes",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/tanke/03_themes-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/tanke/03_themes.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/tanke/04_devices.jpg",
           "alt": "Tanke: both kinds of screen and always-on",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/tanke/04_devices-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/tanke/04_devices.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/tanke/05_detail.jpg",
           "alt": "Tanke: the to-do list through a day",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/tanke/05_detail-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/tanke/05_detail.webp",
+              "w": 720
+            }
+          ]
         }
       ],
       "icon": {
         "file": "img/tanke/icon_500.jpg",
         "w": 500,
-        "h": 500
+        "h": 500,
+        "srcset": [
+          {
+            "file": "img/tanke/icon_500-160.webp",
+            "w": 160
+          }
+        ]
       },
       "hero": {
         "file": "img/tanke/hero_1440x720.jpg",
@@ -9743,37 +12039,93 @@
           "file": "img/horisont/01_hero.jpg",
           "alt": "Horisont: the face on the watch",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/horisont/01_hero-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/horisont/01_hero.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/horisont/02_features.jpg",
           "alt": "Horisont: what every part of the dial shows",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/horisont/02_features-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/horisont/02_features.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/horisont/03_themes.jpg",
           "alt": "Horisont: the five themes",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/horisont/03_themes-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/horisont/03_themes.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/horisont/04_devices.jpg",
           "alt": "Horisont: both kinds of screen and always-on",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/horisont/04_devices-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/horisont/04_devices.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/horisont/05_detail.jpg",
           "alt": "Horisont: the horizon at three moments of a day",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/horisont/05_detail-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/horisont/05_detail.webp",
+              "w": 720
+            }
+          ]
         }
       ],
       "icon": {
         "file": "img/horisont/icon_500.jpg",
         "w": 500,
-        "h": 500
+        "h": 500,
+        "srcset": [
+          {
+            "file": "img/horisont/icon_500-160.webp",
+            "w": 160
+          }
+        ]
       },
       "hero": {
         "file": "img/horisont/hero_1440x720.jpg",
@@ -9977,37 +12329,93 @@
           "file": "img/logg/01_hero.jpg",
           "alt": "Logg: the face on the watch",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/logg/01_hero-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/logg/01_hero.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/logg/02_features.jpg",
           "alt": "Logg: what every part of the dial shows",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/logg/02_features-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/logg/02_features.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/logg/03_themes.jpg",
           "alt": "Logg: the five themes",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/logg/03_themes-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/logg/03_themes.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/logg/04_devices.jpg",
           "alt": "Logg: both kinds of screen and always-on",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/logg/04_devices-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/logg/04_devices.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/logg/05_detail.jpg",
           "alt": "Logg: three sets of lines",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/logg/05_detail-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/logg/05_detail.webp",
+              "w": 720
+            }
+          ]
         }
       ],
       "icon": {
         "file": "img/logg/icon_500.jpg",
         "w": 500,
-        "h": 500
+        "h": 500,
+        "srcset": [
+          {
+            "file": "img/logg/icon_500-160.webp",
+            "w": 160
+          }
+        ]
       },
       "hero": {
         "file": "img/logg/hero_1440x720.jpg",
@@ -10231,37 +12639,93 @@
           "file": "img/matare/01_hero.jpg",
           "alt": "Mätare: the face on the watch",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/matare/01_hero-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/matare/01_hero.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/matare/02_features.jpg",
           "alt": "Mätare: what every part of the dial shows",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/matare/02_features-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/matare/02_features.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/matare/03_themes.jpg",
           "alt": "Mätare: the five themes",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/matare/03_themes-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/matare/03_themes.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/matare/04_devices.jpg",
           "alt": "Mätare: both kinds of screen and always-on",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/matare/04_devices-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/matare/04_devices.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/matare/05_detail.jpg",
           "alt": "Mätare: the gauges through the day",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/matare/05_detail-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/matare/05_detail.webp",
+              "w": 720
+            }
+          ]
         }
       ],
       "icon": {
         "file": "img/matare/icon_500.jpg",
         "w": 500,
-        "h": 500
+        "h": 500,
+        "srcset": [
+          {
+            "file": "img/matare/icon_500-160.webp",
+            "w": 160
+          }
+        ]
       },
       "hero": {
         "file": "img/matare/hero_1440x720.jpg",
@@ -10455,37 +12919,93 @@
           "file": "img/vecka/01_hero.jpg",
           "alt": "Vecka: the face on the watch",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/vecka/01_hero-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/vecka/01_hero.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/vecka/02_features.jpg",
           "alt": "Vecka: what every part of the dial shows",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/vecka/02_features-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/vecka/02_features.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/vecka/03_themes.jpg",
           "alt": "Vecka: the five themes",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/vecka/03_themes-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/vecka/03_themes.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/vecka/04_devices.jpg",
           "alt": "Vecka: both kinds of screen and always-on",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/vecka/04_devices-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/vecka/04_devices.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/vecka/05_detail.jpg",
           "alt": "Vecka: three measures in the bars",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/vecka/05_detail-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/vecka/05_detail.webp",
+              "w": 720
+            }
+          ]
         }
       ],
       "icon": {
         "file": "img/vecka/icon_500.jpg",
         "w": 500,
-        "h": 500
+        "h": 500,
+        "srcset": [
+          {
+            "file": "img/vecka/icon_500-160.webp",
+            "w": 160
+          }
+        ]
       },
       "hero": {
         "file": "img/vecka/hero_1440x720.jpg",
@@ -10697,37 +13217,93 @@
           "file": "img/kurva/01_hero.jpg",
           "alt": "Kurva: the face on the watch",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/kurva/01_hero-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/kurva/01_hero.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/kurva/02_features.jpg",
           "alt": "Kurva: what every part of the dial shows",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/kurva/02_features-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/kurva/02_features.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/kurva/03_themes.jpg",
           "alt": "Kurva: the five themes",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/kurva/03_themes-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/kurva/03_themes.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/kurva/04_devices.jpg",
           "alt": "Kurva: both kinds of screen and always-on",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/kurva/04_devices-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/kurva/04_devices.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/kurva/05_detail.jpg",
           "alt": "Kurva: the charts over three spans",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/kurva/05_detail-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/kurva/05_detail.webp",
+              "w": 720
+            }
+          ]
         }
       ],
       "icon": {
         "file": "img/kurva/icon_500.jpg",
         "w": 500,
-        "h": 500
+        "h": 500,
+        "srcset": [
+          {
+            "file": "img/kurva/icon_500-160.webp",
+            "w": 160
+          }
+        ]
       },
       "hero": {
         "file": "img/kurva/hero_1440x720.jpg",
@@ -10946,37 +13522,93 @@
           "file": "img/klotter/01_hero.jpg",
           "alt": "Klotter: the face on the watch",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/klotter/01_hero-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/klotter/01_hero.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/klotter/02_features.jpg",
           "alt": "Klotter: what every part of the dial shows",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/klotter/02_features-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/klotter/02_features.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/klotter/03_themes.jpg",
           "alt": "Klotter: the five papers",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/klotter/03_themes-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/klotter/03_themes.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/klotter/04_devices.jpg",
           "alt": "Klotter: both kinds of screen and always-on",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/klotter/04_devices-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/klotter/04_devices.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/klotter/05_detail.jpg",
           "alt": "Klotter: the page through the day",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/klotter/05_detail-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/klotter/05_detail.webp",
+              "w": 720
+            }
+          ]
         }
       ],
       "icon": {
         "file": "img/klotter/icon_500.jpg",
         "w": 500,
-        "h": 500
+        "h": 500,
+        "srcset": [
+          {
+            "file": "img/klotter/icon_500-160.webp",
+            "w": 160
+          }
+        ]
       },
       "hero": {
         "file": "img/klotter/hero_1440x720.jpg",
@@ -11188,37 +13820,93 @@
           "file": "img/hoppa/01_hero.jpg",
           "alt": "Hoppa: the face on the watch",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/hoppa/01_hero-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/hoppa/01_hero.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/hoppa/02_features.jpg",
           "alt": "Hoppa: what every part of the dial shows",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/hoppa/02_features-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/hoppa/02_features.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/hoppa/03_themes.jpg",
           "alt": "Hoppa: the five worlds",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/hoppa/03_themes-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/hoppa/03_themes.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/hoppa/04_devices.jpg",
           "alt": "Hoppa: both kinds of screen and always-on",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/hoppa/04_devices-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/hoppa/04_devices.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/hoppa/05_detail.jpg",
           "alt": "Hoppa: the level through the day",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/hoppa/05_detail-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/hoppa/05_detail.webp",
+              "w": 720
+            }
+          ]
         }
       ],
       "icon": {
         "file": "img/hoppa/icon_500.jpg",
         "w": 500,
-        "h": 500
+        "h": 500,
+        "srcset": [
+          {
+            "file": "img/hoppa/icon_500-160.webp",
+            "w": 160
+          }
+        ]
       },
       "hero": {
         "file": "img/hoppa/hero_1440x720.jpg",
@@ -11425,37 +14113,93 @@
           "file": "img/raket/01_hero.jpg",
           "alt": "Raket: the face on the watch",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/raket/01_hero-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/raket/01_hero.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/raket/02_features.jpg",
           "alt": "Raket: what every part of the dial shows",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/raket/02_features-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/raket/02_features.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/raket/03_themes.jpg",
           "alt": "Raket: the five missions",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/raket/03_themes-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/raket/03_themes.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/raket/04_devices.jpg",
           "alt": "Raket: both kinds of screen and always-on",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/raket/04_devices-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/raket/04_devices.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/raket/05_detail.jpg",
           "alt": "Raket: the flight through the day",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/raket/05_detail-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/raket/05_detail.webp",
+              "w": 720
+            }
+          ]
         }
       ],
       "icon": {
         "file": "img/raket/icon_500.jpg",
         "w": 500,
-        "h": 500
+        "h": 500,
+        "srcset": [
+          {
+            "file": "img/raket/icon_500-160.webp",
+            "w": 160
+          }
+        ]
       },
       "hero": {
         "file": "img/raket/hero_1440x720.jpg",
@@ -11672,37 +14416,93 @@
           "file": "img/kompis/01_hero.jpg",
           "alt": "Kompis: the face on the watch",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/kompis/01_hero-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/kompis/01_hero.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/kompis/02_features.jpg",
           "alt": "Kompis: what every part of the dial shows",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/kompis/02_features-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/kompis/02_features.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/kompis/03_themes.jpg",
           "alt": "Kompis: the five colours",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/kompis/03_themes-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/kompis/03_themes.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/kompis/04_devices.jpg",
           "alt": "Kompis: both kinds of screen and always-on",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/kompis/04_devices-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/kompis/04_devices.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/kompis/05_detail.jpg",
           "alt": "Kompis: Kompis through the day",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/kompis/05_detail-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/kompis/05_detail.webp",
+              "w": 720
+            }
+          ]
         }
       ],
       "icon": {
         "file": "img/kompis/icon_500.jpg",
         "w": 500,
-        "h": 500
+        "h": 500,
+        "srcset": [
+          {
+            "file": "img/kompis/icon_500-160.webp",
+            "w": 160
+          }
+        ]
       },
       "hero": {
         "file": "img/kompis/hero_1440x720.jpg",
@@ -11910,37 +14710,93 @@
           "file": "img/parla/01_hero.jpg",
           "alt": "Pärla: the face on the watch",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/parla/01_hero-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/parla/01_hero.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/parla/02_features.jpg",
           "alt": "Pärla: what every part of the dial shows",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/parla/02_features-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/parla/02_features.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/parla/03_themes.jpg",
           "alt": "Pärla: the five dials",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/parla/03_themes-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/parla/03_themes.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/parla/04_devices.jpg",
           "alt": "Pärla: both kinds of screen and always-on",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/parla/04_devices-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/parla/04_devices.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/parla/05_detail.jpg",
           "alt": "Pärla: the sub-dial through the day",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/parla/05_detail-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/parla/05_detail.webp",
+              "w": 720
+            }
+          ]
         }
       ],
       "icon": {
         "file": "img/parla/icon_500.jpg",
         "w": 500,
-        "h": 500
+        "h": 500,
+        "srcset": [
+          {
+            "file": "img/parla/icon_500-160.webp",
+            "w": 160
+          }
+        ]
       },
       "hero": {
         "file": "img/parla/hero_1440x720.jpg",
@@ -12152,37 +15008,93 @@
           "file": "img/stjarna/01_hero.jpg",
           "alt": "Stjärna: the face on the watch",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/stjarna/01_hero-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/stjarna/01_hero.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/stjarna/02_features.jpg",
           "alt": "Stjärna: what every part of the dial shows",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/stjarna/02_features-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/stjarna/02_features.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/stjarna/03_themes.jpg",
           "alt": "Stjärna: the five skies",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/stjarna/03_themes-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/stjarna/03_themes.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/stjarna/04_devices.jpg",
           "alt": "Stjärna: both kinds of screen and always-on",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/stjarna/04_devices-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/stjarna/04_devices.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/stjarna/05_detail.jpg",
           "alt": "Stjärna: three of the twelve signs",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/stjarna/05_detail-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/stjarna/05_detail.webp",
+              "w": 720
+            }
+          ]
         }
       ],
       "icon": {
         "file": "img/stjarna/icon_500.jpg",
         "w": 500,
-        "h": 500
+        "h": 500,
+        "srcset": [
+          {
+            "file": "img/stjarna/icon_500-160.webp",
+            "w": 160
+          }
+        ]
       },
       "hero": {
         "file": "img/stjarna/hero_1440x720.jpg",
@@ -12371,37 +15283,93 @@
           "file": "img/fjaril/01_hero.jpg",
           "alt": "Fjäril: the face on the watch",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/fjaril/01_hero-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/fjaril/01_hero.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/fjaril/02_features.jpg",
           "alt": "Fjäril: what every part of the dial shows",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/fjaril/02_features-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/fjaril/02_features.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/fjaril/03_themes.jpg",
           "alt": "Fjäril: the five butterflies",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/fjaril/03_themes-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/fjaril/03_themes.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/fjaril/04_devices.jpg",
           "alt": "Fjäril: both kinds of screen and always-on",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/fjaril/04_devices-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/fjaril/04_devices.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/fjaril/05_detail.jpg",
           "alt": "Fjäril: the wings through the day",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/fjaril/05_detail-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/fjaril/05_detail.webp",
+              "w": 720
+            }
+          ]
         }
       ],
       "icon": {
         "file": "img/fjaril/icon_500.jpg",
         "w": 500,
-        "h": 500
+        "h": 500,
+        "srcset": [
+          {
+            "file": "img/fjaril/icon_500-160.webp",
+            "w": 160
+          }
+        ]
       },
       "hero": {
         "file": "img/fjaril/hero_1440x720.jpg",
@@ -12481,37 +15449,93 @@
           "file": "img/krans/01_hero.jpg",
           "alt": "Krans: the face on the watch",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/krans/01_hero-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/krans/01_hero.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/krans/02_features.jpg",
           "alt": "Krans: what every part of the dial shows",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/krans/02_features-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/krans/02_features.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/krans/03_themes.jpg",
           "alt": "Krans: the five wreaths",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/krans/03_themes-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/krans/03_themes.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/krans/04_devices.jpg",
           "alt": "Krans: both kinds of screen and always-on",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/krans/04_devices-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/krans/04_devices.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/krans/05_detail.jpg",
           "alt": "Krans: the wreath through the day",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/krans/05_detail-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/krans/05_detail.webp",
+              "w": 720
+            }
+          ]
         }
       ],
       "icon": {
         "file": "img/krans/icon_500.jpg",
         "w": 500,
-        "h": 500
+        "h": 500,
+        "srcset": [
+          {
+            "file": "img/krans/icon_500-160.webp",
+            "w": 160
+          }
+        ]
       },
       "hero": {
         "file": "img/krans/hero_1440x720.jpg",
@@ -12718,37 +15742,93 @@
           "file": "img/lov/01_hero.jpg",
           "alt": "Löv: the face on the watch",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/lov/01_hero-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/lov/01_hero.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/lov/02_features.jpg",
           "alt": "Löv: what every part of the dial shows",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/lov/02_features-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/lov/02_features.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/lov/03_themes.jpg",
           "alt": "Löv: the five skies",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/lov/03_themes-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/lov/03_themes.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/lov/04_devices.jpg",
           "alt": "Löv: both kinds of screen and always-on",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/lov/04_devices-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/lov/04_devices.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/lov/05_detail.jpg",
           "alt": "Löv: the bough through the day",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/lov/05_detail-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/lov/05_detail.webp",
+              "w": 720
+            }
+          ]
         }
       ],
       "icon": {
         "file": "img/lov/icon_500.jpg",
         "w": 500,
-        "h": 500
+        "h": 500,
+        "srcset": [
+          {
+            "file": "img/lov/icon_500-160.webp",
+            "w": 160
+          }
+        ]
       },
       "hero": {
         "file": "img/lov/hero_1440x720.jpg",
@@ -12939,37 +16019,93 @@
           "file": "img/natt/01_hero.jpg",
           "alt": "Natt: the face on the watch",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/natt/01_hero-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/natt/01_hero.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/natt/02_features.jpg",
           "alt": "Natt: what every part of the dial shows",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/natt/02_features-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/natt/02_features.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/natt/03_themes.jpg",
           "alt": "Natt: the five plates",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/natt/03_themes-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/natt/03_themes.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/natt/04_devices.jpg",
           "alt": "Natt: both kinds of screen and always-on",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/natt/04_devices-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/natt/04_devices.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/natt/05_detail.jpg",
           "alt": "Natt: the moon through the month",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/natt/05_detail-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/natt/05_detail.webp",
+              "w": 720
+            }
+          ]
         }
       ],
       "icon": {
         "file": "img/natt/icon_500.jpg",
         "w": 500,
-        "h": 500
+        "h": 500,
+        "srcset": [
+          {
+            "file": "img/natt/icon_500-160.webp",
+            "w": 160
+          }
+        ]
       },
       "hero": {
         "file": "img/natt/hero_1440x720.jpg",
@@ -13162,37 +16298,93 @@
           "file": "img/lykt/01_hero.jpg",
           "alt": "Lykt: the face on the watch",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/lykt/01_hero-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/lykt/01_hero.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/lykt/02_features.jpg",
           "alt": "Lykt: what every part of the dial shows",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/lykt/02_features-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/lykt/02_features.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/lykt/03_themes.jpg",
           "alt": "Lykt: the five pumpkins",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/lykt/03_themes-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/lykt/03_themes.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/lykt/04_devices.jpg",
           "alt": "Lykt: both kinds of screen and always-on",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/lykt/04_devices-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/lykt/04_devices.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/lykt/05_detail.jpg",
           "alt": "Lykt: the candle through the day",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/lykt/05_detail-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/lykt/05_detail.webp",
+              "w": 720
+            }
+          ]
         }
       ],
       "icon": {
         "file": "img/lykt/icon_500.jpg",
         "w": 500,
-        "h": 500
+        "h": 500,
+        "srcset": [
+          {
+            "file": "img/lykt/icon_500-160.webp",
+            "w": 160
+          }
+        ]
       },
       "hero": {
         "file": "img/lykt/hero_1440x720.jpg",
@@ -13255,37 +16447,93 @@
           "file": "img/dimma/01_hero.jpg",
           "alt": "Dimma: the face on the watch",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/dimma/01_hero-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/dimma/01_hero.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/dimma/02_features.jpg",
           "alt": "Dimma: what every part of the dial shows",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/dimma/02_features-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/dimma/02_features.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/dimma/03_themes.jpg",
           "alt": "Dimma: the five nights",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/dimma/03_themes-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/dimma/03_themes.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/dimma/04_devices.jpg",
           "alt": "Dimma: both kinds of screen and always-on",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/dimma/04_devices-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/dimma/04_devices.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/dimma/05_detail.jpg",
           "alt": "Dimma: the fog through the day",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/dimma/05_detail-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/dimma/05_detail.webp",
+              "w": 720
+            }
+          ]
         }
       ],
       "icon": {
         "file": "img/dimma/icon_500.jpg",
         "w": 500,
-        "h": 500
+        "h": 500,
+        "srcset": [
+          {
+            "file": "img/dimma/icon_500-160.webp",
+            "w": 160
+          }
+        ]
       },
       "hero": {
         "file": "img/dimma/hero_1440x720.jpg",
@@ -13477,37 +16725,93 @@
           "file": "img/pumpa/01_hero.jpg",
           "alt": "Pumpa: the face on the watch",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/pumpa/01_hero-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/pumpa/01_hero.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/pumpa/02_features.jpg",
           "alt": "Pumpa: what every part of the dial shows",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/pumpa/02_features-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/pumpa/02_features.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/pumpa/03_themes.jpg",
           "alt": "Pumpa: the five skies",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/pumpa/03_themes-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/pumpa/03_themes.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/pumpa/04_devices.jpg",
           "alt": "Pumpa: both kinds of screen and always-on",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/pumpa/04_devices-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/pumpa/04_devices.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/pumpa/05_detail.jpg",
           "alt": "Pumpa: the lanterns through the day",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/pumpa/05_detail-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/pumpa/05_detail.webp",
+              "w": 720
+            }
+          ]
         }
       ],
       "icon": {
         "file": "img/pumpa/icon_500.jpg",
         "w": 500,
-        "h": 500
+        "h": 500,
+        "srcset": [
+          {
+            "file": "img/pumpa/icon_500-160.webp",
+            "w": 160
+          }
+        ]
       },
       "hero": {
         "file": "img/pumpa/hero_1440x720.jpg",
@@ -13710,37 +17014,93 @@
           "file": "img/eng/01_hero.jpg",
           "alt": "Eng: the face on the watch",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/eng/01_hero-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/eng/01_hero.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/eng/02_features.jpg",
           "alt": "Eng: what every part of the dial shows",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/eng/02_features-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/eng/02_features.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/eng/03_themes.jpg",
           "alt": "Eng: the five skies",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/eng/03_themes-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/eng/03_themes.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/eng/04_devices.jpg",
           "alt": "Eng: both kinds of screen and always-on",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/eng/04_devices-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/eng/04_devices.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/eng/05_detail.jpg",
           "alt": "Eng: the bloom through the day",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/eng/05_detail-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/eng/05_detail.webp",
+              "w": 720
+            }
+          ]
         }
       ],
       "icon": {
         "file": "img/eng/icon_500.jpg",
         "w": 500,
-        "h": 500
+        "h": 500,
+        "srcset": [
+          {
+            "file": "img/eng/icon_500-160.webp",
+            "w": 160
+          }
+        ]
       },
       "hero": {
         "file": "img/eng/hero_1440x720.jpg",
@@ -13937,37 +17297,93 @@
           "file": "img/blom/01_hero.jpg",
           "alt": "Blom: the face on the watch",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/blom/01_hero-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/blom/01_hero.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/blom/02_features.jpg",
           "alt": "Blom: what every part of the dial shows",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/blom/02_features-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/blom/02_features.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/blom/03_themes.jpg",
           "alt": "Blom: the five skies",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/blom/03_themes-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/blom/03_themes.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/blom/04_devices.jpg",
           "alt": "Blom: both kinds of screen and always-on",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/blom/04_devices-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/blom/04_devices.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/blom/05_detail.jpg",
           "alt": "Blom: the blossom through the day",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/blom/05_detail-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/blom/05_detail.webp",
+              "w": 720
+            }
+          ]
         }
       ],
       "icon": {
         "file": "img/blom/icon_500.jpg",
         "w": 500,
-        "h": 500
+        "h": 500,
+        "srcset": [
+          {
+            "file": "img/blom/icon_500-160.webp",
+            "w": 160
+          }
+        ]
       },
       "hero": {
         "file": "img/blom/hero_1440x720.jpg",
@@ -14164,37 +17580,93 @@
           "file": "img/hav/01_hero.jpg",
           "alt": "Hav: the face on the watch",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/hav/01_hero-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/hav/01_hero.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/hav/02_features.jpg",
           "alt": "Hav: what every part of the dial shows",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/hav/02_features-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/hav/02_features.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/hav/03_themes.jpg",
           "alt": "Hav: the five skies",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/hav/03_themes-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/hav/03_themes.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/hav/04_devices.jpg",
           "alt": "Hav: both kinds of screen and always-on",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/hav/04_devices-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/hav/04_devices.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/hav/05_detail.jpg",
           "alt": "Hav: the tide through the day",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/hav/05_detail-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/hav/05_detail.webp",
+              "w": 720
+            }
+          ]
         }
       ],
       "icon": {
         "file": "img/hav/icon_500.jpg",
         "w": 500,
-        "h": 500
+        "h": 500,
+        "srcset": [
+          {
+            "file": "img/hav/icon_500-160.webp",
+            "w": 160
+          }
+        ]
       },
       "hero": {
         "file": "img/hav/hero_1440x720.jpg",
@@ -14393,37 +17865,93 @@
           "file": "img/fjell/01_hero.jpg",
           "alt": "Fjell: the face on the watch",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/fjell/01_hero-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/fjell/01_hero.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/fjell/02_features.jpg",
           "alt": "Fjell: what every part of the dial shows",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/fjell/02_features-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/fjell/02_features.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/fjell/03_themes.jpg",
           "alt": "Fjell: the six skies",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/fjell/03_themes-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/fjell/03_themes.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/fjell/04_devices.jpg",
           "alt": "Fjell: both watches and always-on",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/fjell/04_devices-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/fjell/04_devices.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/fjell/05_detail.jpg",
           "alt": "Fjell: the snowline through the day",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/fjell/05_detail-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/fjell/05_detail.webp",
+              "w": 720
+            }
+          ]
         }
       ],
       "icon": {
         "file": "img/fjell/icon_500.jpg",
         "w": 500,
-        "h": 500
+        "h": 500,
+        "srcset": [
+          {
+            "file": "img/fjell/icon_500-160.webp",
+            "w": 160
+          }
+        ]
       },
       "hero": {
         "file": "img/fjell/hero_1440x720.jpg",
@@ -14635,37 +18163,93 @@
           "file": "img/klar/01_hero.jpg",
           "alt": "Klar: the face on the watch",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/klar/01_hero-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/klar/01_hero.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/klar/02_features.jpg",
           "alt": "Klar: what every part of the dial shows",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/klar/02_features-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/klar/02_features.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/klar/03_themes.jpg",
           "alt": "Klar: the six minute colours",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/klar/03_themes-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/klar/03_themes.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/klar/04_devices.jpg",
           "alt": "Klar: both watches and always-on",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/klar/04_devices-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/klar/04_devices.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/klar/05_detail.jpg",
           "alt": "Klar: both polarities and always-on",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/klar/05_detail-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/klar/05_detail.webp",
+              "w": 720
+            }
+          ]
         }
       ],
       "icon": {
         "file": "img/klar/icon_500.jpg",
         "w": 500,
-        "h": 500
+        "h": 500,
+        "srcset": [
+          {
+            "file": "img/klar/icon_500-160.webp",
+            "w": 160
+          }
+        ]
       },
       "hero": {
         "file": "img/klar/hero_1440x720.jpg",
@@ -14874,37 +18458,93 @@
           "file": "img/artefact/01_hero.jpg",
           "alt": "Artefact: the face on the watch",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/artefact/01_hero-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/artefact/01_hero.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/artefact/02_features.jpg",
           "alt": "Artefact: what every part of the dial shows",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/artefact/02_features-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/artefact/02_features.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/artefact/03_themes.jpg",
           "alt": "Artefact: the five tube colours",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/artefact/03_themes-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/artefact/03_themes.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/artefact/04_devices.jpg",
           "alt": "Artefact: both watches and always-on",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/artefact/04_devices-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/artefact/04_devices.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/artefact/05_detail.jpg",
           "alt": "Artefact: the three case finishes",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/artefact/05_detail-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/artefact/05_detail.webp",
+              "w": 720
+            }
+          ]
         }
       ],
       "icon": {
         "file": "img/artefact/icon_500.jpg",
         "w": 500,
-        "h": 500
+        "h": 500,
+        "srcset": [
+          {
+            "file": "img/artefact/icon_500-160.webp",
+            "w": 160
+          }
+        ]
       },
       "hero": {
         "file": "img/artefact/hero_1440x720.jpg",
@@ -15117,37 +18757,93 @@
           "file": "img/ringar/01_hero.jpg",
           "alt": "Ringar: the face on the watch",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/ringar/01_hero-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/ringar/01_hero.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/ringar/02_features.jpg",
           "alt": "Ringar: what every part of the dial shows",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/ringar/02_features-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/ringar/02_features.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/ringar/03_themes.jpg",
           "alt": "Ringar: the eight themes",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/ringar/03_themes-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/ringar/03_themes.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/ringar/04_devices.jpg",
           "alt": "Ringar: both watches and always-on",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/ringar/04_devices-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/ringar/04_devices.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/ringar/05_detail.jpg",
           "alt": "Ringar: the rings through a day",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/ringar/05_detail-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/ringar/05_detail.webp",
+              "w": 720
+            }
+          ]
         }
       ],
       "icon": {
         "file": "img/ringar/icon_500.jpg",
         "w": 500,
-        "h": 500
+        "h": 500,
+        "srcset": [
+          {
+            "file": "img/ringar/icon_500-160.webp",
+            "w": 160
+          }
+        ]
       },
       "hero": {
         "file": "img/ringar/hero_1440x720.jpg",
@@ -15352,37 +19048,93 @@
           "file": "img/datum/01_hero.jpg",
           "alt": "Datum: the face on the watch",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/datum/01_hero-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/datum/01_hero.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/datum/02_features.jpg",
           "alt": "Datum: what every part of the dial shows",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/datum/02_features-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/datum/02_features.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/datum/03_themes.jpg",
           "alt": "Datum: the six accents",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/datum/03_themes-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/datum/03_themes.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/datum/04_devices.jpg",
           "alt": "Datum: both watches and always-on",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/datum/04_devices-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/datum/04_devices.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/datum/05_detail.jpg",
           "alt": "Datum: three set-ups: everyday, outdoor, training",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/datum/05_detail-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/datum/05_detail.webp",
+              "w": 720
+            }
+          ]
         }
       ],
       "icon": {
         "file": "img/datum/icon_500.jpg",
         "w": 500,
-        "h": 500
+        "h": 500,
+        "srcset": [
+          {
+            "file": "img/datum/icon_500-160.webp",
+            "w": 160
+          }
+        ]
       },
       "hero": {
         "file": "img/datum/hero_1440x720.jpg",
@@ -15591,37 +19343,93 @@
           "file": "img/blackline/01_hero.jpg",
           "alt": "Blackline: the face on the watch",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/blackline/01_hero-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/blackline/01_hero.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/blackline/02_features.jpg",
           "alt": "Blackline: what every part of the dial shows",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/blackline/02_features-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/blackline/02_features.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/blackline/03_themes.jpg",
           "alt": "Blackline: the six readout colours",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/blackline/03_themes-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/blackline/03_themes.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/blackline/04_devices.jpg",
           "alt": "Blackline: both watches and always-on",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/blackline/04_devices-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/blackline/04_devices.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/blackline/05_detail.jpg",
           "alt": "Blackline: day, dusk and night",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/blackline/05_detail-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/blackline/05_detail.webp",
+              "w": 720
+            }
+          ]
         }
       ],
       "icon": {
         "file": "img/blackline/icon_500.jpg",
         "w": 500,
-        "h": 500
+        "h": 500,
+        "srcset": [
+          {
+            "file": "img/blackline/icon_500-160.webp",
+            "w": 160
+          }
+        ]
       },
       "hero": {
         "file": "img/blackline/hero_1440x720.jpg",
@@ -15813,37 +19621,93 @@
           "file": "img/atelier/01_hero.jpg",
           "alt": "Atelier: the face on the watch",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/atelier/01_hero-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/atelier/01_hero.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/atelier/02_features.jpg",
           "alt": "Atelier: what every part of the dial shows",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/atelier/02_features-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/atelier/02_features.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/atelier/03_themes.jpg",
           "alt": "Atelier: the six dial colours",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/atelier/03_themes-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/atelier/03_themes.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/atelier/04_devices.jpg",
           "alt": "Atelier: both watches and always-on",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/atelier/04_devices-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/atelier/04_devices.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/atelier/05_detail.jpg",
           "alt": "Atelier: AMOLED, memory-in-pixel and always-on",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/atelier/05_detail-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/atelier/05_detail.webp",
+              "w": 720
+            }
+          ]
         }
       ],
       "icon": {
         "file": "img/atelier/icon_500.jpg",
         "w": 500,
-        "h": 500
+        "h": 500,
+        "srcset": [
+          {
+            "file": "img/atelier/icon_500-160.webp",
+            "w": 160
+          }
+        ]
       },
       "hero": {
         "file": "img/atelier/hero_1440x720.jpg",
@@ -16174,37 +20038,93 @@
           "file": "img/ljus/01_hero.jpg",
           "alt": "Ljus: the count down to the golden hour on a watch, and the name",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/ljus/01_hero-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/ljus/01_hero.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/ljus/02_day.jpg",
           "alt": "Ljus: today's light as a list, with the bearings",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/ljus/02_day-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/ljus/02_day.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/ljus/03_moon.jpg",
           "alt": "Ljus: the moon's page",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/ljus/03_moon-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/ljus/03_moon.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/ljus/04_glance.jpg",
           "alt": "Ljus: the glance",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/ljus/04_glance-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/ljus/04_glance.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/ljus/05_devices.jpg",
           "alt": "Ljus: a button watch and a touch watch",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/ljus/05_devices-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/ljus/05_devices.webp",
+              "w": 720
+            }
+          ]
         }
       ],
       "icon": {
         "file": "img/ljus/icon_500.jpg",
         "w": 500,
-        "h": 500
+        "h": 500,
+        "srcset": [
+          {
+            "file": "img/ljus/icon_500-160.webp",
+            "w": 160
+          }
+        ]
       },
       "hero": {
         "file": "img/ljus/hero_1440x720.jpg",
@@ -16389,37 +20309,93 @@
           "file": "img/one-more-step/01_hero.jpg",
           "alt": "One More Step: the ring on the watch, and the wordmark",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/one-more-step/01_hero-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/one-more-step/01_hero.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/one-more-step/02_features.jpg",
           "alt": "One More Step: the ring, with what each part of it says",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/one-more-step/02_features-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/one-more-step/02_features.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/one-more-step/03_goals.jpg",
           "alt": "One More Step: a goal reached, and the list of goals",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/one-more-step/03_goals-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/one-more-step/03_goals.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/one-more-step/04_devices.jpg",
           "alt": "One More Step: a memory-in-pixel and an AMOLED watch",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/one-more-step/04_devices-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/one-more-step/04_devices.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/one-more-step/05_glance.jpg",
           "alt": "One More Step: the glance and the details",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/one-more-step/05_glance-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/one-more-step/05_glance.webp",
+              "w": 720
+            }
+          ]
         }
       ],
       "icon": {
         "file": "img/one-more-step/icon_500.jpg",
         "w": 500,
-        "h": 500
+        "h": 500,
+        "srcset": [
+          {
+            "file": "img/one-more-step/icon_500-160.webp",
+            "w": 160
+          }
+        ]
       },
       "hero": {
         "file": "img/one-more-step/hero_1440x720.jpg",
@@ -16617,37 +20593,93 @@
           "file": "img/stargazing/01_hero.jpg",
           "alt": "Stargazing Forecast: the night summary on a watch, and the name",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/stargazing/01_hero-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/stargazing/01_hero.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/stargazing/02_verdicts.jpg",
           "alt": "Stargazing Forecast: three verdicts for one night",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/stargazing/02_verdicts-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/stargazing/02_verdicts.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/stargazing/03_timeline.jpg",
           "alt": "Stargazing Forecast: the night, dusk to dawn, with the best windows",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/stargazing/03_timeline-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/stargazing/03_timeline.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/stargazing/04_glance.jpg",
           "alt": "Stargazing Forecast: the glance, and the details page",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/stargazing/04_glance-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/stargazing/04_glance.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/stargazing/05_devices.jpg",
           "alt": "Stargazing Forecast: a button watch and a touch watch",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/stargazing/05_devices-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/stargazing/05_devices.webp",
+              "w": 720
+            }
+          ]
         }
       ],
       "icon": {
         "file": "img/stargazing/icon_500.jpg",
         "w": 500,
-        "h": 500
+        "h": 500,
+        "srcset": [
+          {
+            "file": "img/stargazing/icon_500-160.webp",
+            "w": 160
+          }
+        ]
       },
       "hero": {
         "file": "img/stargazing/hero_1440x720.jpg",
@@ -16826,37 +20858,93 @@
           "file": "img/ring-match/01_hero.jpg",
           "alt": "Gem Crush: the board on a watch, and the wordmark",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/ring-match/01_hero-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/ring-match/01_hero.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/ring-match/02_features.jpg",
           "alt": "Gem Crush: turn a ring, line up three",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/ring-match/02_features-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/ring-match/02_features.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/ring-match/03_daily.jpg",
           "alt": "Gem Crush: the start screen: one board a day, free play",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/ring-match/03_daily-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/ring-match/03_daily.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/ring-match/04_devices.jpg",
           "alt": "Gem Crush: a button watch and a touch watch",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/ring-match/04_devices-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/ring-match/04_devices.webp",
+              "w": 720
+            }
+          ]
         },
         {
           "file": "img/ring-match/05_steps.jpg",
           "alt": "Gem Crush: steps charge a ring clear; no lives, no ads",
           "w": 720,
-          "h": 720
+          "h": 720,
+          "srcset": [
+            {
+              "file": "img/ring-match/05_steps-360.webp",
+              "w": 360
+            },
+            {
+              "file": "img/ring-match/05_steps.webp",
+              "w": 720
+            }
+          ]
         }
       ],
       "icon": {
         "file": "img/ring-match/icon_500.jpg",
         "w": 500,
-        "h": 500
+        "h": 500,
+        "srcset": [
+          {
+            "file": "img/ring-match/icon_500-160.webp",
+            "w": 160
+          }
+        ]
       },
       "hero": {
         "file": "img/ring-match/hero_1440x720.jpg",

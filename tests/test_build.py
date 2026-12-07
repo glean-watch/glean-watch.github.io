@@ -371,6 +371,30 @@ class ProseTest(unittest.TestCase):
         self.assertEqual(build.prose(["One.", "Two."]), "<p>One.</p>\n<p>Two.</p>")
 
 
+class SrcsetTest(unittest.TestCase):
+    """A picture with WebP copies loads them through srcset, the JPEG kept as
+    src; one without stays a plain img."""
+    PIC = {"file": "img/gren/01_hero.jpg", "w": 720, "h": 720,
+           "srcset": [{"file": "img/gren/01_hero-360.webp", "w": 360},
+                      {"file": "img/gren/01_hero.webp", "w": 720}]}
+
+    def test_webp_copies_as_srcset(self):
+        html = build.img(self.PIC, "Gren", True, sizes="card")
+        self.assertIn(' src="/img/gren/01_hero.jpg"', html)
+        self.assertIn(' srcset="/img/gren/01_hero-360.webp 360w, /img/gren/01_hero.webp 720w"', html)
+        self.assertIn(' sizes="%s"' % build.SIZES["card"], html)
+        self.assertIn('loading="lazy"', html)
+
+    def test_no_copies_no_srcset(self):
+        html = build.img({"file": "img/gren/icon_500.jpg", "w": 500, "h": 500}, "", False)
+        self.assertNotIn("srcset", html)
+        self.assertNotIn("sizes", html)
+
+    def test_the_smallest_copy(self):
+        self.assertEqual(build.small(self.PIC), "img/gren/01_hero-360.webp")
+        self.assertEqual(build.small({"file": "img/gren/icon_500.jpg"}), "img/gren/icon_500.jpg")
+
+
 class AppsTest(unittest.TestCase):
     def setUp(self):
         self.site, self.data = make_site(with_apps())
