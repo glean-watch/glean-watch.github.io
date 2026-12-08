@@ -1,4 +1,33 @@
 {
+  "varfest": {
+    "name": "Varfest",
+    "subtitle": "Čínsky Nový rok, odpočet, lampióny",
+    "full": [
+      "Ciferník na Čínsky Nový rok s veľkými číslicami a odpočtom do Lunárneho Nového roka: červené lampióny žiaria v noci nad starou uličkou, za veľkým, ľahko čitateľným časom, dátumom a údajmi, ktoré si kontrolujete každý deň. Pripravený na 6. februára 2027, rok Kozy, a na každý ďalší Sviatok jari.",
+      "CIFERNÍK",
+      "• Červené lampióny nad starou uličkou, škridlové strechy a kvety slivky",
+      "• Čas na jednom riadku, taký široký, ako to okrúhly displej dovolí",
+      "• Hodiny bielou, dvojbodka a minúty vo farbe témy",
+      "• Každá číslica s obrysom, ostrá na lampiónoch aj nočnej oblohe",
+      "• Dátum v jazyku hodiniek pod časom, vedľa neho sekundy",
+      "• Batéria a upozornenia hore",
+      "ODPOČÍTAVANIE A ÚDAJE",
+      "• Odpočet do Lunárneho Nového roka: malý lampión a zostávajúce dni",
+      "• Počas sviatkov iba lampión, od Nového roka po Sviatok lampiónov",
+      "• Potom dni do ďalšieho, s dátumami do roku 2038 zabudovanými",
+      "• Na začiatok vedľa srdcový tep, alebo ktorýkoľvek z 20 zdrojov: počasie, kroky, Body Battery, skóre spánku a ďalšie",
+      "• Cieľový pruh pre kroky, poschodia, minúty intenzity, Body Battery, batériu alebo stres",
+      "PODĽA SEBA",
+      "• 4 témy: Zlatá, Červená, Nefrit, Kvet",
+      "• Alebo obrázok vypnite pre čierny ciferník",
+      "• 12 alebo 24 hodín alebo podľa hodiniek; °C alebo °F",
+      "NA HODINKÁCH",
+      "• Podržte údaj alebo pruh cieľa a otvorí sa jeho prehľad v hodinkách",
+      "• Podržte dátum alebo odpočítavanie a otvorí sa kalendár",
+      "• V režime vždy zapnutého displeja ostáva čas tenkým písmom na čiernej",
+      "• Na displejoch MIP bežia sekundy aj pri spustenom zápästí"
+    ]
+  },
   "nyar": {
     "name": "Nyar",
     "subtitle": "Odpočítavanie Nového roka, ohňostroj",

@@ -1,4 +1,33 @@
 {
+  "varfest": {
+    "name": "Varfest",
+    "subtitle": "Chiński Nowy Rok, Odliczanie, Lampiony",
+    "full": [
+      "Tarcza na Chiński Nowy Rok z dużymi cyframi i odliczaniem do Księżycowego Nowego Roku: czerwone lampiony świecą nad starą uliczką nocą, za dużą, czytelną godziną, datą i danymi, które sprawdzasz każdego dnia. Gotowa na 6 lutego 2027, Rok Kozy, i na każde kolejne Święto Wiosny.",
+      "TARCZA",
+      "• Czerwone lampiony rozwieszone nad starą uliczką, dachówki na okapach i kwiat śliwy",
+      "• Godzina w jednej linii, tak szeroka, jak pozwala okrągły ekran",
+      "• Godziny na biało, dwukropek i minuty w kolorze motywu",
+      "• Każda cyfra z obrysem, ostra na tle lampionów i nocnego nieba",
+      "• Data w języku zegarka pod godziną, obok sekundy",
+      "• Bateria i powiadomienia u góry",
+      "ODLICZANIE I POLA DANYCH",
+      "• Odliczanie do Księżycowego Nowego Roku: mały lampion i liczba dni",
+      "• Sam lampion przez całe święto, od Nowego Roku do Święta Lampionów",
+      "• Potem dni do kolejnego, z datami do 2038 roku wbudowanymi",
+      "• Na start obok tętno, albo dowolne z 20 źródeł: pogoda, kroki, Body Battery, wynik snu i więcej",
+      "• Pasek celu dla kroków, pięter, minut intensywności, Body Battery, baterii lub stresu",
+      "PO SWOJEMU",
+      "• 4 motywy: Złoty, Czerwony, Jadeit, Kwiat",
+      "• Albo wyłącz obraz dla czarnej tarczy",
+      "• 12 lub 24 godziny albo jak w zegarku; °C lub °F",
+      "NA ZEGARKU",
+      "• Przytrzymaj pole lub pasek celu, by otworzyć jego podgląd w zegarku",
+      "• Przytrzymaj datę lub odliczanie, by otworzyć kalendarz",
+      "• Tryb Zawsze włączony pokazuje godzinę cienkim krojem na czerni",
+      "• Na ekranach MIP sekundy biegną także przy opuszczonym nadgarstku"
+    ]
+  },
   "nyar": {
     "name": "Nyar",
     "subtitle": "Odliczanie do Nowego Roku, fajerwerki",

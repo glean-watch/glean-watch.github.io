@@ -1,4 +1,33 @@
 {
+  "varfest": {
+    "name": "Varfest",
+    "subtitle": "Kinesiskt nyår, nedräkning, lyktor",
+    "full": [
+      "Urtavla för kinesiskt nyår med stora siffror och en nedräkning till månnyåret: röda lyktor lyser över en gammal gränd i natten, bakom en stor, lättläst tid, datumet och de data du kollar varje dag. Redo för 6 februari 2027, Getens år, och varje vårfest därefter.",
+      "URTAVLAN",
+      "• Röda lyktor uppspända över en gammal gränd, tegeltak och plommonblom",
+      "• Tiden på en rad, så bred som den runda skärmen tillåter",
+      "• Timmar i vitt, kolon och minuter i temats färg",
+      "• Varje siffra konturerad, skarp mot lyktorna och natthimlen",
+      "• Datumet på klockans språk under tiden, sekunderna bredvid",
+      "• Batteri och aviseringar överst",
+      "NEDRÄKNING OCH VÄRDEN",
+      "• En nedräkning till månnyåret: en liten lykta och dagarna kvar",
+      "• Lyktan ensam under festen, från nyårsdagen till lyktfesten",
+      "• Sedan dagarna till nästa år, med datumen fram till 2038 inbyggda",
+      "• Pulsen bredvid till att börja med, eller någon av 20 källor: väder, steg, Body Battery, sömnpoäng med mera",
+      "• En målstapel för steg, våningar, intensitetsminuter, Body Battery, batteri eller stress",
+      "GÖR DEN TILL DIN",
+      "• 4 teman: Guld, Röd, Jade, Blom",
+      "• Eller stäng av bilden för en enkel svart urtavla",
+      "• 12 eller 24 timmar, eller som klockan är inställd; °C eller °F",
+      "PÅ DIN KLOCKA",
+      "• Håll på ett värde eller målstapeln för att öppna dess översikt på klockan",
+      "• Håll på datumet eller nedräkningen för att öppna din kalender",
+      "• Alltid på behåller tiden i en lätt vikt på svart",
+      "• På MIP-skärmar fortsätter sekunderna med handleden nere"
+    ]
+  },
   "nyar": {
     "name": "Nyar",
     "subtitle": "Nedräkning till nyår, fyrverkerier",

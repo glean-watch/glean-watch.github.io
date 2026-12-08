@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url><loc>https://glean-watch.github.io/</loc></url>
+  <url><loc>https://glean-watch.github.io/faces/varfest/</loc><image:image><image:loc>https://glean-watch.github.io/img/varfest/01_hero.jpg</image:loc></image:image><image:image><image:loc>https://glean-watch.github.io/img/varfest/02_features.jpg</image:loc></image:image><image:image><image:loc>https://glean-watch.github.io/img/varfest/03_themes.jpg</image:loc></image:image><image:image><image:loc>https://glean-watch.github.io/img/varfest/04_devices.jpg</image:loc></image:image><image:image><image:loc>https://glean-watch.github.io/img/varfest/05_detail.jpg</image:loc></image:image></url>
   <url><loc>https://glean-watch.github.io/faces/nyar/</loc><image:image><image:loc>https://glean-watch.github.io/img/nyar/01_hero.jpg</image:loc></image:image><image:image><image:loc>https://glean-watch.github.io/img/nyar/02_features.jpg</image:loc></image:image><image:image><image:loc>https://glean-watch.github.io/img/nyar/03_themes.jpg</image:loc></image:image><image:image><image:loc>https://glean-watch.github.io/img/nyar/04_devices.jpg</image:loc></image:image><image:image><image:loc>https://glean-watch.github.io/img/nyar/05_detail.jpg</image:loc></image:image></url>
   <url><loc>https://glean-watch.github.io/faces/renar/</loc><image:image><image:loc>https://glean-watch.github.io/img/renar/01_hero.jpg</image:loc></image:image><image:image><image:loc>https://glean-watch.github.io/img/renar/02_features.jpg</image:loc></image:image><image:image><image:loc>https://glean-watch.github.io/img/renar/03_themes.jpg</image:loc></image:image><image:image><image:loc>https://glean-watch.github.io/img/renar/04_devices.jpg</image:loc></image:image><image:image><image:loc>https://glean-watch.github.io/img/renar/05_detail.jpg</image:loc></image:image></url>
   <url><loc>https://glean-watch.github.io/faces/siffra/</loc><image:image><image:loc>https://glean-watch.github.io/img/siffra/01_hero.jpg</image:loc></image:image><image:image><image:loc>https://glean-watch.github.io/img/siffra/02_features.jpg</image:loc></image:image><image:image><image:loc>https://glean-watch.github.io/img/siffra/03_themes.jpg</image:loc></image:image><image:image><image:loc>https://glean-watch.github.io/img/siffra/04_devices.jpg</image:loc></image:image><image:image><image:loc>https://glean-watch.github.io/img/siffra/05_detail.jpg</image:loc></image:image></url>
@@ -105,6 +106,7 @@
   <url><loc>https://glean-watch.github.io/guides/easy-to-read-garmin-watch-face/</loc></url>
   <url><loc>https://glean-watch.github.io/guides/garmin-watch-face-battery-life/</loc></url>
   <url><loc>https://glean-watch.github.io/pl/</loc></url>
+  <url><loc>https://glean-watch.github.io/pl/faces/varfest/</loc></url>
   <url><loc>https://glean-watch.github.io/pl/faces/nyar/</loc></url>
   <url><loc>https://glean-watch.github.io/pl/faces/renar/</loc></url>
   <url><loc>https://glean-watch.github.io/pl/faces/siffra/</loc></url>
@@ -208,6 +210,7 @@
   <url><loc>https://glean-watch.github.io/pl/guides/easy-to-read-garmin-watch-face/</loc></url>
   <url><loc>https://glean-watch.github.io/pl/guides/garmin-watch-face-battery-life/</loc></url>
   <url><loc>https://glean-watch.github.io/de/</loc></url>
+  <url><loc>https://glean-watch.github.io/de/faces/varfest/</loc></url>
   <url><loc>https://glean-watch.github.io/de/faces/nyar/</loc></url>
   <url><loc>https://glean-watch.github.io/de/faces/renar/</loc></url>
   <url><loc>https://glean-watch.github.io/de/faces/siffra/</loc></url>
@@ -311,6 +314,7 @@
   <url><loc>https://glean-watch.github.io/de/guides/easy-to-read-garmin-watch-face/</loc></url>
   <url><loc>https://glean-watch.github.io/de/guides/garmin-watch-face-battery-life/</loc></url>
   <url><loc>https://glean-watch.github.io/fr/</loc></url>
+  <url><loc>https://glean-watch.github.io/fr/faces/varfest/</loc></url>
   <url><loc>https://glean-watch.github.io/fr/faces/nyar/</loc></url>
   <url><loc>https://glean-watch.github.io/fr/faces/renar/</loc></url>
   <url><loc>https://glean-watch.github.io/fr/faces/siffra/</loc></url>
@@ -414,6 +418,7 @@
   <url><loc>https://glean-watch.github.io/fr/guides/easy-to-read-garmin-watch-face/</loc></url>
   <url><loc>https://glean-watch.github.io/fr/guides/garmin-watch-face-battery-life/</loc></url>
   <url><loc>https://glean-watch.github.io/es/</loc></url>
+  <url><loc>https://glean-watch.github.io/es/faces/varfest/</loc></url>
   <url><loc>https://glean-watch.github.io/es/faces/nyar/</loc></url>
   <url><loc>https://glean-watch.github.io/es/faces/renar/</loc></url>
   <url><loc>https://glean-watch.github.io/es/faces/siffra/</loc></url>
@@ -517,6 +522,7 @@
   <url><loc>https://glean-watch.github.io/es/guides/easy-to-read-garmin-watch-face/</loc></url>
   <url><loc>https://glean-watch.github.io/es/guides/garmin-watch-face-battery-life/</loc></url>
   <url><loc>https://glean-watch.github.io/it/</loc></url>
+  <url><loc>https://glean-watch.github.io/it/faces/varfest/</loc></url>
   <url><loc>https://glean-watch.github.io/it/faces/nyar/</loc></url>
   <url><loc>https://glean-watch.github.io/it/faces/renar/</loc></url>
   <url><loc>https://glean-watch.github.io/it/faces/siffra/</loc></url>
@@ -620,6 +626,7 @@
   <url><loc>https://glean-watch.github.io/it/guides/easy-to-read-garmin-watch-face/</loc></url>
   <url><loc>https://glean-watch.github.io/it/guides/garmin-watch-face-battery-life/</loc></url>
   <url><loc>https://glean-watch.github.io/nl/</loc></url>
+  <url><loc>https://glean-watch.github.io/nl/faces/varfest/</loc></url>
   <url><loc>https://glean-watch.github.io/nl/faces/nyar/</loc></url>
   <url><loc>https://glean-watch.github.io/nl/faces/renar/</loc></url>
   <url><loc>https://glean-watch.github.io/nl/faces/siffra/</loc></url>
@@ -723,6 +730,7 @@
   <url><loc>https://glean-watch.github.io/nl/guides/easy-to-read-garmin-watch-face/</loc></url>
   <url><loc>https://glean-watch.github.io/nl/guides/garmin-watch-face-battery-life/</loc></url>
   <url><loc>https://glean-watch.github.io/pt/</loc></url>
+  <url><loc>https://glean-watch.github.io/pt/faces/varfest/</loc></url>
   <url><loc>https://glean-watch.github.io/pt/faces/nyar/</loc></url>
   <url><loc>https://glean-watch.github.io/pt/faces/renar/</loc></url>
   <url><loc>https://glean-watch.github.io/pt/faces/siffra/</loc></url>
@@ -826,6 +834,7 @@
   <url><loc>https://glean-watch.github.io/pt/guides/easy-to-read-garmin-watch-face/</loc></url>
   <url><loc>https://glean-watch.github.io/pt/guides/garmin-watch-face-battery-life/</loc></url>
   <url><loc>https://glean-watch.github.io/sk/</loc></url>
+  <url><loc>https://glean-watch.github.io/sk/faces/varfest/</loc></url>
   <url><loc>https://glean-watch.github.io/sk/faces/nyar/</loc></url>
   <url><loc>https://glean-watch.github.io/sk/faces/renar/</loc></url>
   <url><loc>https://glean-watch.github.io/sk/faces/siffra/</loc></url>
@@ -929,6 +938,7 @@
   <url><loc>https://glean-watch.github.io/sk/guides/easy-to-read-garmin-watch-face/</loc></url>
   <url><loc>https://glean-watch.github.io/sk/guides/garmin-watch-face-battery-life/</loc></url>
   <url><loc>https://glean-watch.github.io/cs/</loc></url>
+  <url><loc>https://glean-watch.github.io/cs/faces/varfest/</loc></url>
   <url><loc>https://glean-watch.github.io/cs/faces/nyar/</loc></url>
   <url><loc>https://glean-watch.github.io/cs/faces/renar/</loc></url>
   <url><loc>https://glean-watch.github.io/cs/faces/siffra/</loc></url>
@@ -1032,6 +1042,7 @@
   <url><loc>https://glean-watch.github.io/cs/guides/easy-to-read-garmin-watch-face/</loc></url>
   <url><loc>https://glean-watch.github.io/cs/guides/garmin-watch-face-battery-life/</loc></url>
   <url><loc>https://glean-watch.github.io/sv/</loc></url>
+  <url><loc>https://glean-watch.github.io/sv/faces/varfest/</loc></url>
   <url><loc>https://glean-watch.github.io/sv/faces/nyar/</loc></url>
   <url><loc>https://glean-watch.github.io/sv/faces/renar/</loc></url>
   <url><loc>https://glean-watch.github.io/sv/faces/siffra/</loc></url>
@@ -1136,6 +1147,7 @@
   <url><loc>https://glean-watch.github.io/sv/guides/easy-to-read-garmin-watch-face/</loc></url>
   <url><loc>https://glean-watch.github.io/sv/guides/garmin-watch-face-battery-life/</loc></url>
   <url><loc>https://glean-watch.github.io/zh-cn/</loc></url>
+  <url><loc>https://glean-watch.github.io/zh-cn/faces/varfest/</loc></url>
   <url><loc>https://glean-watch.github.io/zh-cn/faces/nyar/</loc></url>
   <url><loc>https://glean-watch.github.io/zh-cn/faces/renar/</loc></url>
   <url><loc>https://glean-watch.github.io/zh-cn/faces/siffra/</loc></url>
@@ -1240,6 +1252,7 @@
   <url><loc>https://glean-watch.github.io/zh-cn/guides/easy-to-read-garmin-watch-face/</loc></url>
   <url><loc>https://glean-watch.github.io/zh-cn/guides/garmin-watch-face-battery-life/</loc></url>
   <url><loc>https://glean-watch.github.io/zh-tw/</loc></url>
+  <url><loc>https://glean-watch.github.io/zh-tw/faces/varfest/</loc></url>
   <url><loc>https://glean-watch.github.io/zh-tw/faces/nyar/</loc></url>
   <url><loc>https://glean-watch.github.io/zh-tw/faces/renar/</loc></url>
   <url><loc>https://glean-watch.github.io/zh-tw/faces/siffra/</loc></url>
@@ -1344,6 +1357,7 @@
   <url><loc>https://glean-watch.github.io/zh-tw/guides/easy-to-read-garmin-watch-face/</loc></url>
   <url><loc>https://glean-watch.github.io/zh-tw/guides/garmin-watch-face-battery-life/</loc></url>
   <url><loc>https://glean-watch.github.io/ms/</loc></url>
+  <url><loc>https://glean-watch.github.io/ms/faces/varfest/</loc></url>
   <url><loc>https://glean-watch.github.io/ms/faces/nyar/</loc></url>
   <url><loc>https://glean-watch.github.io/ms/faces/renar/</loc></url>
   <url><loc>https://glean-watch.github.io/ms/faces/siffra/</loc></url>
@@ -1448,6 +1462,7 @@
   <url><loc>https://glean-watch.github.io/ms/guides/easy-to-read-garmin-watch-face/</loc></url>
   <url><loc>https://glean-watch.github.io/ms/guides/garmin-watch-face-battery-life/</loc></url>
   <url><loc>https://glean-watch.github.io/id/</loc></url>
+  <url><loc>https://glean-watch.github.io/id/faces/varfest/</loc></url>
   <url><loc>https://glean-watch.github.io/id/faces/nyar/</loc></url>
   <url><loc>https://glean-watch.github.io/id/faces/renar/</loc></url>
   <url><loc>https://glean-watch.github.io/id/faces/siffra/</loc></url>

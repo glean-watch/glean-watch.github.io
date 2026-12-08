@@ -1,4 +1,33 @@
 {
+  "varfest": {
+    "name": "Varfest",
+    "subtitle": "Chinesisches Neujahr Countdown, Laternen",
+    "full": [
+      "Zifferblatt zum Chinesischen Neujahr mit großen Ziffern und einem Countdown zum Mondneujahr: rote Laternen leuchten nachts über einer alten Gasse, hinter einer großen, gut lesbaren Uhrzeit, dem Datum und den Daten, die du jeden Tag prüfst. Bereit für den 6. Februar 2027, das Jahr der Ziege, und jedes Frühlingsfest danach.",
+      "AUF DEM ZIFFERBLATT",
+      "• Rote Laternen über einer alten Gasse, Ziegeldächer und Pflaumenblüten",
+      "• Die Uhrzeit in einer Zeile, so breit, wie das runde Display erlaubt",
+      "• Stunden in Weiß, Doppelpunkt und Minuten in der Farbe deines Themas",
+      "• Jede Ziffer umrandet, scharf vor den Laternen und dem Nachthimmel",
+      "• Das Datum in der Sprache deiner Uhr unter der Zeit, die Sekunden daneben",
+      "• Akku und Hinweise oben",
+      "COUNTDOWN UND WERTE",
+      "• Ein Countdown zum Mondneujahr: eine kleine Laterne und die verbleibenden Tage",
+      "• Die Laterne allein während des Festes, vom Neujahrstag bis zum Laternenfest",
+      "• Danach die Tage bis zum nächsten, mit den Daten bis 2038 eingebaut",
+      "• Zu Beginn daneben die Herzfrequenz, oder eine von 20 Quellen: Wetter, Schritte, Body Battery, Schlafwert und mehr",
+      "• Ein Zielbalken für Schritte, Etagen, Intensitätsminuten, Body Battery, Akku oder Stress",
+      "PERSÖNLICH ANPASSEN",
+      "• 4 Themen: Gold, Rot, Jade, Blüte",
+      "• Oder schalten Sie das Bild aus für ein schlichtes schwarzes Zifferblatt",
+      "• 12 oder 24 Stunden oder wie die Uhr eingestellt ist; °C oder °F",
+      "AUF IHRER UHR",
+      "• Halten Sie einen Wert oder den Zielbalken gedrückt, um seinen Glance auf der Uhr zu öffnen",
+      "• Halten Sie das Datum oder den Countdown gedrückt, um Ihren Kalender zu öffnen",
+      "• Always-on zeigt die Uhrzeit in einem leichten Schnitt auf Schwarz",
+      "• Auf MIP-Displays laufen die Sekunden auch bei gesenktem Handgelenk weiter"
+    ]
+  },
   "nyar": {
     "name": "Nyar",
     "subtitle": "Silvester-Countdown, Feuerwerk",

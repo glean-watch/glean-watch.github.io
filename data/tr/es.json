@@ -1,4 +1,33 @@
 {
+  "varfest": {
+    "name": "Varfest",
+    "subtitle": "Año Nuevo Chino, Cuenta Atrás, Faroles",
+    "full": [
+      "Esfera de Año Nuevo Chino con números grandes y una cuenta atrás hasta el Año Nuevo Lunar: faroles rojos brillan de noche sobre una vieja callejuela, detrás de una hora grande y fácil de leer, la fecha y los datos que consultas cada día. Lista para el 6 de febrero de 2027, año de la Cabra, y para cada Fiesta de la Primavera después.",
+      "LA ESFERA",
+      "• Faroles rojos colgados sobre una vieja callejuela, tejados de teja y flor de ciruelo",
+      "• La hora en una línea, tan ancha como permite la pantalla redonda",
+      "• Las horas en blanco, los dos puntos y los minutos en el color del tema",
+      "• Cada cifra perfilada, nítida sobre los faroles y el cielo nocturno",
+      "• La fecha en el idioma de tu reloj bajo la hora, los segundos al lado",
+      "• Batería y avisos arriba",
+      "CUENTA ATRÁS Y DATOS",
+      "• Una cuenta atrás hasta el Año Nuevo Lunar: un pequeño farol y los días que faltan",
+      "• El farol solo durante la fiesta, del día de Año Nuevo a la Fiesta de los Faroles",
+      "• Después, los días hasta el siguiente, con las fechas hasta 2038 incluidas",
+      "• Al principio, la frecuencia cardiaca al lado, o cualquiera de 20 fuentes: tiempo, pasos, Body Battery, puntuación de sueño y más",
+      "• Una barra de objetivo para pasos, pisos, minutos de intensidad, Body Battery, batería o estrés",
+      "A TU GUSTO",
+      "• 4 temas: Oro, Rojo, Jade, Flor",
+      "• O apaga la imagen para una esfera negra",
+      "• 12 o 24 horas, o como el reloj; °C o °F",
+      "EN TU RELOJ",
+      "• Mantén pulsado un dato o la barra para abrir su vista en el reloj",
+      "• Mantén pulsada la fecha o la cuenta atrás para abrir el calendario",
+      "• El modo siempre activo mantiene la hora en un trazo fino, sobre negro",
+      "• En las pantallas MIP los segundos siguen con la muñeca bajada"
+    ]
+  },
   "nyar": {
     "name": "Nyar",
     "subtitle": "Cuenta atrás Año Nuevo, fuegos artificiales",

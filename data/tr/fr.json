@@ -1,4 +1,33 @@
 {
+  "varfest": {
+    "name": "Varfest",
+    "subtitle": "Nouvel An chinois, compte à rebours",
+    "full": [
+      "Cadran du Nouvel An chinois aux grands chiffres, avec un compte à rebours jusqu'au Nouvel An lunaire : des lanternes rouges brillent la nuit au-dessus d'une vieille ruelle, derrière une heure grande et lisible, la date et les données que vous consultez chaque jour. Prêt pour le 6 février 2027, année de la Chèvre, et pour chaque fête du Printemps suivante.",
+      "LE CADRAN",
+      "• Des lanternes rouges suspendues au-dessus d'une vieille ruelle, des toits de tuiles et des fleurs de prunier",
+      "• L'heure sur une ligne, aussi large que l'écran rond le permet",
+      "• Les heures en blanc, les deux-points et les minutes dans la couleur du thème",
+      "• Chaque chiffre cerné, net sur les lanternes et le ciel de nuit",
+      "• La date dans la langue de votre montre sous l'heure, les secondes à côté",
+      "• Batterie et alertes en haut",
+      "COMPTE À REBOURS ET DONNÉES",
+      "• Un compte à rebours jusqu'au Nouvel An lunaire : une petite lanterne et les jours restants",
+      "• La lanterne seule pendant la fête, du jour de l'An à la fête des Lanternes",
+      "• Puis les jours jusqu'à l'année suivante, avec les dates jusqu'en 2038 intégrées",
+      "• La fréquence cardiaque à côté pour commencer, ou l'une de 20 sources : météo, pas, Body Battery, score de sommeil et plus",
+      "• Une barre d'objectif pour les pas, les étages, les minutes intensives, la Body Battery, la batterie ou le stress",
+      "À VOTRE GOÛT",
+      "• 4 thèmes : Or, Rouge, Jade, Fleur",
+      "• Ou coupez l'image pour un cadran noir sobre",
+      "• 12 ou 24 heures ou comme la montre ; °C ou °F",
+      "SUR VOTRE MONTRE",
+      "• Appuyez longuement sur une donnée ou sur la barre pour ouvrir son aperçu sur la montre",
+      "• Appuyez longuement sur la date ou le compte à rebours pour ouvrir le calendrier",
+      "• Le mode toujours activé garde l'heure dans un style fin, sur fond noir",
+      "• Sur les écrans MIP, les secondes continuent poignet baissé"
+    ]
+  },
   "nyar": {
     "name": "Nyar",
     "subtitle": "Compte à rebours Nouvel An, feux d'artifice",

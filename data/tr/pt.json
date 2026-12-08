@@ -1,4 +1,33 @@
 {
+  "varfest": {
+    "name": "Varfest",
+    "subtitle": "Ano Novo Chinês, contagem, lanternas",
+    "full": [
+      "Mostrador de Ano Novo Chinês com números grandes e uma contagem até ao Ano Novo Lunar: lanternas vermelhas brilham à noite sobre uma velha ruela, atrás de uma hora grande e fácil de ler, a data e os dados que consulta todos os dias. Pronto para 6 de fevereiro de 2027, ano da Cabra, e para cada Festa da Primavera seguinte.",
+      "O MOSTRADOR",
+      "• Lanternas vermelhas penduradas sobre uma velha ruela, telhados de telha e flor de ameixeira",
+      "• A hora numa linha, tão larga quanto o ecrã redondo permite",
+      "• As horas a branco, os dois pontos e os minutos na cor do tema",
+      "• Cada algarismo contornado, nítido sobre as lanternas e o céu noturno",
+      "• A data no idioma do relógio sob a hora, os segundos ao lado",
+      "• Bateria e alertas no topo",
+      "CONTAGEM E DADOS",
+      "• Uma contagem até ao Ano Novo Lunar: uma pequena lanterna e os dias que faltam",
+      "• A lanterna sozinha durante a festa, do dia de Ano Novo à Festa das Lanternas",
+      "• Depois, os dias até ao seguinte, com as datas até 2038 incluídas",
+      "• Para começar, a frequência cardíaca ao lado, ou qualquer uma de 20 fontes: tempo, passos, Body Battery, pontuação do sono e mais",
+      "• Uma barra de objetivo para passos, pisos, minutos de intensidade, Body Battery, bateria ou stress",
+      "DO SEU JEITO",
+      "• 4 temas: Ouro, Vermelho, Jade, Flor",
+      "• Ou desligue a imagem para um mostrador preto",
+      "• 12 ou 24 horas, ou como o relógio; °C ou °F",
+      "NO SEU RELÓGIO",
+      "• Toque e segure um dado ou a barra de meta para abrir sua visualização no relógio",
+      "• Toque e segure a data ou a contagem para abrir o calendário",
+      "• O modo sempre ativo mantém a hora em traço fino, sobre o preto",
+      "• Nas telas MIP os segundos continuam com o pulso abaixado"
+    ]
+  },
   "nyar": {
     "name": "Nyar",
     "subtitle": "Contagem Ano Novo, fogos de artifício",

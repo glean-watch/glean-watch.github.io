@@ -1,4 +1,33 @@
 {
+  "varfest": {
+    "name": "Varfest",
+    "subtitle": "Hitung Mundur Imlek, Lampion Merah",
+    "full": [
+      "Tampilan jam Imlek dengan angka besar dan hitung mundur menuju Tahun Baru Imlek: lampion merah menyala di malam hari di atas gang tua, di belakang waktu yang besar dan mudah dibaca, tanggal, dan data yang Anda cek setiap hari. Siap untuk 6 Februari 2027, Tahun Kambing, dan setiap Imlek sesudahnya.",
+      "DIAL",
+      "• Lampion merah tergantung di atas gang tua, atap genteng, dan bunga plum",
+      "• Waktu dalam satu baris, selebar yang dimungkinkan layar bundar",
+      "• Jam berwarna putih, titik dua dan menit dalam warna tema Anda",
+      "• Setiap angka bergaris tepi, tetap tajam di atas lampion dan langit malam",
+      "• Tanggal dalam bahasa jam tangan Anda di bawah waktu, detiknya di samping",
+      "• Baterai dan peringatan di bagian atas",
+      "HITUNG MUNDUR DAN DATA",
+      "• Hitung mundur menuju Imlek: lampion kecil dan sisa harinya",
+      "• Hanya lampion selama perayaan, dari hari pertama Imlek hingga Cap Go Meh",
+      "• Lalu hari menuju tahun berikutnya, dengan tanggal hingga 2038 sudah tertanam",
+      "• Detak jantung di sampingnya sebagai awal, atau salah satu dari 20 sumber: cuaca, langkah, Body Battery, skor tidur, dan lainnya",
+      "• Bar target untuk langkah, lantai, menit intensitas, Body Battery, baterai, atau stres",
+      "SESUAIKAN SENDIRI",
+      "• 4 tema: Emas, Merah, Giok, Bunga",
+      "• Atau matikan gambar untuk dial hitam polos",
+      "• 12 atau 24 jam, atau sesuai pengaturan jam Anda; °C atau °F",
+      "DI JAM TANGAN ANDA",
+      "• Tekan lama data atau bar target untuk membuka glance-nya di jam tangan Anda",
+      "• Tekan lama tanggal atau hitung mundur untuk membuka kalender Anda",
+      "• Mode selalu aktif mempertahankan waktu dengan ketebalan tipis di atas hitam",
+      "• Di layar MIP detik tetap berjalan meski pergelangan tangan diturunkan"
+    ]
+  },
   "nyar": {
     "name": "Nyar",
     "subtitle": "Hitung Mundur Tahun Baru, Kembang Api",

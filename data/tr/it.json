@@ -1,4 +1,33 @@
 {
+  "varfest": {
+    "name": "Varfest",
+    "subtitle": "Capodanno cinese, countdown, lanterne",
+    "full": [
+      "Quadrante del Capodanno cinese con numeri grandi e un conto alla rovescia al Capodanno lunare: lanterne rosse brillano di notte sopra un vecchio vicolo, dietro un'ora grande e facile da leggere, la data e i dati che controlli ogni giorno. Pronto per il 6 febbraio 2027, anno della Capra, e per ogni Festa di Primavera successiva.",
+      "IL QUADRANTE",
+      "• Lanterne rosse appese sopra un vecchio vicolo, tetti di tegole e fiori di pruno",
+      "• L'ora su una riga, larga quanto lo schermo rotondo consente",
+      "• Ore in bianco, due punti e minuti nel colore del tema",
+      "• Ogni cifra contornata, nitida sulle lanterne e sul cielo notturno",
+      "• La data nella lingua dell'orologio sotto l'ora, i secondi accanto",
+      "• Batteria e avvisi in alto",
+      "CONTO ALLA ROVESCIA E DATI",
+      "• Un conto alla rovescia al Capodanno lunare: una piccola lanterna e i giorni che mancano",
+      "• La lanterna da sola durante la festa, dal Capodanno alla Festa delle Lanterne",
+      "• Poi i giorni al successivo, con le date fino al 2038 già incluse",
+      "• All'inizio la frequenza cardiaca accanto, o una qualsiasi di 20 fonti: meteo, passi, Body Battery, punteggio del sonno e altro",
+      "• Una barra dell'obiettivo per passi, piani, minuti di intensità, Body Battery, batteria o stress",
+      "A TUO GUSTO",
+      "• 4 temi: Oro, Rosso, Giada, Fiore",
+      "• Oppure spegni l'immagine per un quadrante nero",
+      "• 12 o 24 ore, o come l'orologio; °C o °F",
+      "SUL TUO OROLOGIO",
+      "• Tieni premuto un dato o la barra per aprirne l'anteprima sull'orologio",
+      "• Tieni premuta la data o il conto alla rovescia per aprire il calendario",
+      "• La modalità sempre attiva mantiene l'ora in un tratto sottile sul nero",
+      "• Sugli schermi MIP i secondi continuano a polso abbassato"
+    ]
+  },
   "nyar": {
     "name": "Nyar",
     "subtitle": "Countdown Capodanno, fuochi d'artificio",
