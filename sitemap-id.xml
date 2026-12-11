@@ -1,6 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url><loc>https://glean-watch.github.io/id/</loc></url>
+  <url><loc>https://glean-watch.github.io/id/faces/halsduk/</loc></url>
+  <url><loc>https://glean-watch.github.io/id/faces/randig/</loc></url>
+  <url><loc>https://glean-watch.github.io/id/faces/plan/</loc></url>
   <url><loc>https://glean-watch.github.io/id/faces/varfest/</loc></url>
   <url><loc>https://glean-watch.github.io/id/faces/nyar/</loc></url>
   <url><loc>https://glean-watch.github.io/id/faces/renar/</loc></url>
@@ -79,8 +82,8 @@
   <url><loc>https://glean-watch.github.io/id/games/ring-match/</loc></url>
   <url><loc>https://glean-watch.github.io/id/faces/paid/</loc></url>
   <url><loc>https://glean-watch.github.io/id/faces/trial/</loc></url>
-  <url><loc>https://glean-watch.github.io/id/faces/digital/</loc></url>
   <url><loc>https://glean-watch.github.io/id/faces/fun/</loc></url>
+  <url><loc>https://glean-watch.github.io/id/faces/digital/</loc></url>
   <url><loc>https://glean-watch.github.io/id/faces/nature/</loc></url>
   <url><loc>https://glean-watch.github.io/id/faces/analog/</loc></url>
   <url><loc>https://glean-watch.github.io/id/faces/simple/</loc></url>
