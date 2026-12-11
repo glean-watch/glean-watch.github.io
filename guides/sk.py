@@ -769,7 +769,7 @@ Ciferník, ktorý sa zastavil, alebo písmená IQ s výkričníkom tam, kde má 
 
 Ciferník je vtedy poctivý, nie pokazený: ešte nemá nič pravdivé na ukázanie. Počasie sa objaví, keď hodinky dostanú predpoveď z telefónu; východ a západ slnka, keď budú vedieť, kde ste. [[help|Stránka pomoci]] vysvetľuje každý prípad a [[garmin-watch-face-icons-explained|čo znamená každá ikona]] zvyšok ciferníka.
 
-## Skúšobná verzia hlási Skúšobná doba skončila
+## Skúšobná verzia hlási „Skúšobná doba skončila“
 
 Bezplatná skúšobná verzia spustí celý ciferník na dva dni, potom sa zamkne a ukáže QR kód. Ak si ciferník chcete ponechať, kúpte ho v obchode alebo si tu zaobstarajte [[unlock|odomykací kód]].
 """,

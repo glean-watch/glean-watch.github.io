@@ -769,7 +769,7 @@ Tarcza, która stanęła, albo litery IQ z wykrzyknikiem tam, gdzie powinna być
 
 To znak, że tarcza jest uczciwa, a nie zepsuta: nie ma jeszcze nic prawdziwego do pokazania. Pogoda pojawi się, gdy zegarek dostanie prognozę z telefonu; wschód i zachód słońca, gdy będzie wiedział, gdzie jesteś. [[help|Strona pomocy]] wyjaśnia każdy przypadek, a [[garmin-watch-face-icons-explained|co oznacza każda ikona]] resztę tarczy.
 
-## Wersja próbna pokazuje Koniec okresu próbnego
+## Wersja próbna pokazuje „Koniec okresu próbnego”
 
 Darmowa wersja próbna uruchamia całą tarczę na dwa dni, potem się blokuje i pokazuje kod QR. Aby zachować tarczę, kup ją w sklepie albo zdobądź [[unlock|kod odblokowujący]] tutaj.
 """,
