@@ -40,6 +40,10 @@ Na tej samej liście zainstalowanych tarcz w aplikacji wybierz tarczę i usuń j
 ## Gdy coś pokazuje --
 
 Tarcza pokazuje -- tam, gdzie nie ma jeszcze nic prawdziwego do pokazania: pogodę, dopóki zegarek nie dostanie prognozy przez Garmin Connect w telefonie, wschód i zachód słońca, dopóki zegarek nie wie, gdzie jesteś. [[help|Strona pomocy]] (po angielsku) wyjaśnia każdy przypadek.
+
+## Gdy tarcza nie chce się zainstalować
+
+Tarcza, która zostaje w kolejce albo nigdy nie pojawia się na liście w zegarku, jeszcze do niego nie dotarła: [[garmin-watch-face-not-showing|tarcza, która nie chce się zainstalować ani pokazać]] omawia rozwiązania.
 """,
     },
     {
@@ -200,7 +204,8 @@ Na każdej tarczy Glean z odczytami każde pole może pokazać Body Battery: wyb
     {
         "slug": "garmin-forerunner-watch-faces",
         "date": "2026-12-07",
-        "title": "Tarcze do zegarka Garmin Forerunner 265, 965, 570 i 970 · Glean",
+        "title": "Tarcze do Garmin Forerunner 255, 265, 955 i każdego modelu · Glean",
+        "updated": "2026-12-11",
         "h1": "Tarcze do zegarka Garmin Forerunner",
         "description": "Tarcze Connect IQ do każdego Forerunnera: co pasuje do AMOLED w modelach 165, 265, 570, 965 "
                        "i 970, co do 255 i 955 w ostrym słońcu i które tarcze działają na starszych 245 i 945.",
@@ -396,6 +401,610 @@ Tarcze Glean czytają to, co zegarek już ma: pogodę najwyżej raz na minutę, 
 - Pulse Ox przez cały dzień, w ustawieniach zdrowia zegarka, kosztuje więcej niż jakakolwiek tarcza: przełącz go na czas snu albo wyłącz.
 
 [[customize-garmin-watch-face|Jak zmienić to, co pokazuje tarcza]] omawia ustawienia tarczy.
+""",
+    },
+    {
+        "slug": "garmin-watch-face-icons-explained",
+        "date": "2026-12-11",
+        "title": "Ikony i symbole na tarczy zegarka Garmin: co oznaczają · Glean",
+        "h1": "Ikony i symbole na tarczy zegarka Garmin: co oznaczają",
+        "description": "Co oznaczają małe obrazki na tarczy zegarka Garmin: serce, ślady stóp, płomień, błyskawica, "
+                       "schody, telefon, dzwonek i księżyc, i dlaczego odczyt pokazuje --.",
+        "text": """
+Na tarczy jest miejsce na liczbę, ale nie na słowo, które mówi, czym ona jest. Dlatego tarcze oznaczają każdy odczyt małym obrazkiem: serce przy tętnie, ślady stóp przy krokach. Większość tarcz, także tarcze Garmina, używa podobnych obrazków dla tych samych rzeczy, choć każda rysuje je po swojemu. Oto, co oznaczają, tak jak rysują je nasze tarcze.
+
+## Odczyty
+
+- Serce: Twoje tętno teraz, w uderzeniach na minutę.
+- Ślady stóp: dzisiejsze kroki.
+- Płomień: kalorie spalone dzisiaj.
+- Kręta trasa: dzisiejszy dystans, w kilometrach lub milach, zależnie od ustawień zegarka.
+- Schody: piętra pokonane dzisiaj.
+- Stoper: minuty intensywności w tym tygodniu, czyli minuty umiarkowanej lub intensywnej aktywności, które Garmin liczy do tygodniowego celu.
+- Błyskawica: Body Battery, szacunek Garmina, ile energii masz w zapasie, od 0 do 100.
+- Głowa z zębatką: stres, od 0 do 100; poniżej 25 to odpoczynek.
+- Góry: wysokość, w metrach lub stopach.
+- Wskaźnik ze skalą: ciśnienie barometryczne.
+- Płuca: oddech, liczba oddechów na minutę.
+- Kropla z napisem O2: Pulse Ox, natlenienie krwi.
+- Klepsydra: czas regeneracji, czyli godziny do chwili, gdy znów jesteś gotowy na ciężki trening.
+- Serce przecięte pasami: VO2 max, miara Twojej wydolności według Garmina.
+- Sierp księżyca: wynik snu z ostatniej nocy, na 100.
+
+## Pogoda i słońce
+
+- Słońce, chmury, deszcz, śnieg, burza lub mgła: pogoda teraz, z temperaturą obok.
+- Termometr: prognoza najwyższej i najniższej temperatury dnia, zapisana jako 19°/9°.
+- Słońce na horyzoncie: najbliższy wschód słońca, z promieniami, albo najbliższy zachód, połowa słońca chowająca się pod linię.
+
+## Symbole u góry
+
+Niektóre symbole to nie odczyty, lecz stan zegarka, a dobrze zrobiona tarcza pokazuje je tylko wtedy, gdy mają coś do powiedzenia:
+
+- Bateria: naładowanie zegarka, jako wypełnienie, często z procentem.
+- Przekreślony symbol Bluetooth albo telefon: telefon nie jest połączony, więc nie przychodzą powiadomienia ani pogoda.
+- Dzwonek, często z liczbą: czekające powiadomienia.
+- Koło z poziomą kreską, a na wielu tarczach sierp księżyca: włączony tryb Nie przeszkadzać.
+- Budzik: ustawiony alarm.
+
+Na naszych tarczach księżyc zawsze oznacza wynik snu, a tryb Nie przeszkadzać zawsze koło z kreską, więc tych dwóch nie da się pomylić.
+
+## Skróty zamiast obrazków
+
+Kilka tarcz oznacza odczyty krótkimi słowami, jak terminal albo przyrząd pomiarowy: HR to tętno, STP kroki, CAL kalorie, FLR piętra, BOD Body Battery, STR stres, ELV wysokość, PRS ciśnienie, TMP temperatura, SUN wschód lub zachód słońca, REC regeneracja, SLP wynik snu. [[logg]] czyta się jak terminal; [[blackline]] oznacza każde ze swoich sześciu pól ikoną nad odczytem w kroju szablonowym.
+
+[[cards:datum,blackline,matare]]
+
+## Gdy odczyt pokazuje --
+
+Dwie kreski znaczą, że tarcza nie ma jeszcze nic prawdziwego do pokazania i nie będzie zgadywać: pogody, dopóki zegarek nie dostanie prognozy z telefonu, wschodu i zachodu słońca, dopóki nie wie, gdzie jesteś, VO2 max, dopóki nie przebiegniesz lub nie przejdziesz na zewnątrz dość, by Garmin mógł go wyliczyć. [[help|Strona pomocy]] wyjaśnia każdy przypadek.
+
+## Wybierz, co pokazuje każde miejsce
+
+Na każdej tarczy Glean z odczytami każde miejsce może pokazać jeden z nawet dwudziestu odczytów albo zostać puste, a jego obrazek zmienia się zgodnie z Twoim wyborem: [[customize-garmin-watch-face|jak zmienić to, co pokazuje tarcza]] omawia to krok po kroku. Ikony stanu na tarczach Garmina opisuje instrukcja Twojego zegarka.
+""",
+    },
+    {
+        "slug": "garmin-fenix-9-watch-faces",
+        "date": "2026-12-11",
+        "title": "Tarcze do Garmin fēnix 9, fēnix 9 Pro i Pro Solar · Glean",
+        "h1": "Tarcze do zegarka Garmin fēnix 9",
+        "description": "Tarcze Connect IQ do każdego fēnixa 9: AMOLED 43, 47 i 51 mm, Pro z ekranem 51 mm, "
+                       "ekran memory-in-pixel wersji Pro Solar i jak zmienić tarczę.",
+        "text": """
+Każda tarcza Glean działa na każdym fēnixie 9: fēnix 9 w rozmiarach 43, 47 i 51 mm, fēnix 9 Pro w 43, 47 i 51 mm oraz fēnix 9 Pro Solar w 47 i 51 mm. Mają między sobą cztery ekrany, a każda tarcza jest narysowana dla każdego z nich, z krojem i cyframi zrobionymi pod ten rozmiar, a nie rozciągniętymi z innego.
+
+## Jaki ekran ma Twój fēnix 9
+
+- fēnix 9 i fēnix 9 Pro, 43 mm: AMOLED, 416 na 416 pikseli.
+- fēnix 9 47 i 51 mm oraz fēnix 9 Pro 47 mm: AMOLED, 454 na 454.
+- fēnix 9 Pro 51 mm: AMOLED, 466 na 466, największy ekran ze wszystkich zegarków, na których działają nasze tarcze.
+- fēnix 9 Pro Solar 47 i 51 mm: memory-in-pixel, 260 i 280 pikseli, zawsze włączony i najczytelniejszy w ostrym słońcu.
+
+## Zmień tarczę na fēnixie 9
+
+1. Zainstaluj tarczę z aplikacji Connect IQ Store w telefonie, z fēnixem 9 wybranym u góry: [[install-garmin-watch-face|jak zainstalować tarczę]] omawia to krok po kroku.
+2. Na zegarku, na tarczy, przytrzymaj przycisk MENU (środkowy po lewej) i wybierz tarczę zegarka.
+3. Przewiń do tarczy i wybierz ją. Jej ustawienia są w telefonie, w aplikacji Connect IQ Store.
+
+## Na AMOLED
+
+Tarcze zbudowane na obrazie najlepiej wyglądają na głębokiej czerni AMOLED: zorza [[norrsken]] nad zaśnieżonymi górami, fraktalne drzewo z żarzącego się światła [[gren]], załamująca się fala [[dyning]]. Gdy zegarek odpoczywa, tryb always-on pomija obraz i zostawia oszczędną tarczę, co ma znaczenie na zegarku noszonym przez kilka dni w górach: [[garmin-watch-face-battery-life|ile baterii kosztuje tarcza]] to wyjaśnia.
+
+[[cards:norrsken,gren,dyning]]
+
+## Na Pro Solar
+
+Ekran memory-in-pixel wersji Pro Solar pokazuje 64 kolory i potrzebuje światła, zamiast je zużywać. Najczytelniejsze są na nim tarcze z dużymi cyframi i mocnym kontrastem: [[klar]], [[stor]] z motywem Papier i [[kol]], taktyczny panel na tkanym karbonie. Tutaj sekundy tykają dalej, gdy opuścisz nadgarstek.
+
+[[cards:klar,stor,kol]]
+
+## Dane na długie dni w terenie
+
+fēnix to zegarek na dni w górach, a tarcza z danymi stawia wszystko, co sprawdzasz, na jednym ekranie. [[karta]] kładzie odczyty i wskaźnik na obrzeżu na ciemnej mapie topograficznej; [[lage]] daje każdemu odczytowi werdykt, przed planem czy za nim; [[blackline]] ma u góry taśmę kierunku na żywo, kompas na samej tarczy; a [[flyg]] odczytuje Twoją wysokość jak wysokościomierz pilota.
+
+[[cards:karta,lage,blackline]]
+
+## Co dodaje fēnix 9
+
+- Dotyk: przytrzymaj odczyt na płatnej tarczy Glean, a zegarek otworzy własny podgląd tego odczytu; przytrzymaj datę, by otworzyć kalendarz.
+- VO2 max i wynik snu jako odczyty, obok tętna, Body Battery, stresu i reszty: [[garmin-watch-face-icons-explained|co oznacza każda ikona]].
+- Pamięć, która mieści wygenerowany obraz pod tarczą.
+
+Przesiadasz się z fēnixa 8? [[garmin-fenix-8-watch-faces|Tarcze do fēnixa 8]] pokazują, co do niego pasuje; kupiona tarcza działa też na nowym zegarku, bez ponownej zapłaty.
+""",
+    },
+    {
+        "slug": "garmin-venu-watch-faces",
+        "date": "2026-12-11",
+        "title": "Tarcze do Garmin Venu 4, Venu 3 i Venu 2 · Glean",
+        "h1": "Tarcze do zegarka Garmin Venu",
+        "description": "Tarcze Connect IQ do Venu 4, Venu 3, 3S, Venu 2, 2S i 2 Plus: jak zmienić tarczę, które "
+                       "tarcze pasują do ekranu AMOLED i ile kosztuje tryb always-on.",
+        "text": """
+Venu to codzienny smartwatch Garmina z jasnym ekranem AMOLED, na którym tarcza wygląda najlepiej. Każda tarcza Glean działa na Venu 4 41 i 45 mm, Venu 3 i 3S oraz Venu 2, 2S i 2 Plus, narysowana dla rozmiaru każdego ekranu.
+
+## Zmień tarczę na Venu
+
+1. Zainstaluj tarczę z aplikacji Connect IQ Store w telefonie, z Venu wybranym u góry: [[install-garmin-watch-face|jak zainstalować tarczę]] omawia to krok po kroku.
+2. Na zegarku dotknij tarczy i przytrzymaj albo otwórz ustawienia zegarka i wybierz tarczę zegarka.
+3. Przesuń do tarczy i wybierz ją. Jej ustawienia są w telefonie, w aplikacji Connect IQ Store.
+
+## Tarcze zrobione dla AMOLED
+
+Ekran Venu pokazuje głęboką czerń i pełną gamę kolorów. [[norrsken]] stawia duże cyfry nad zorzą polarną; [[blom]] gałąź wiśni, której kwiaty są Twoim Body Battery, pod niebem, które idzie za słońcem; [[glimt]] delikatne powitanie w gradiencie błękitu, fioletu i różu.
+
+[[cards:norrsken,blom,glimt]]
+
+## Eleganckie tarcze dla mniejszego Venu
+
+Na Venu 4 41 mm, Venu 3S i Venu 2S tarcza z drobnymi detalami wygląda jak biżuteria. [[parla]] ma tarczę z masy perłowej, wskazówki w kolorze różowego złota i szlifowane kamienie przy godzinach; [[krans]] wieniec róż, który otwiera kwiat za każdą dwunastą część celu kroków; [[stjarna]] Twój gwiazdozbiór zodiaku w prawdziwych gwiazdach, z księżycem w prawdziwej fazie.
+
+[[cards:parla,krans,stjarna]]
+
+## Always-on na Venu
+
+Z trybem always-on Venu trzyma część ekranu podświetloną, gdy nie patrzysz, a bateria wyczerpuje się wyraźnie szybciej. Każda tarcza Glean rysuje własną oszczędną tarczę always-on, która świeci mniej niż jedną dziesiątą pikseli ekranu, i pomija obraz. Wyłącz always-on, a tarcza obudzi się, gdy podniesiesz nadgarstek. [[garmin-watch-face-battery-life|Tarcze a bateria Twojego zegarka Garmin]] omawia to dokładnie.
+
+## Dotknij i przytrzymaj
+
+Na Venu 3 lub 4 dotknij i przytrzymaj odczyt na płatnej tarczy Glean, a zegarek otworzy własny podgląd tego odczytu ze wszystkimi szczegółami; przytrzymaj datę, by otworzyć kalendarz. Venu 3 i 4 dają też tarczy wynik snu i VO2 max.
+
+## Które Venu
+
+Pierwsze Venu obsługuje tylko darmowe tarcze i darmowe wersje próbne, bo Garmin nie sprzedaje na nie płatnych tarcz. Venu Sq i Venu X1 mają prostokątne ekrany, a nasze tarcze są rysowane dla okrągłych.
+
+Gdy coś nie wyświetla się tak, jak powinno, [[garmin-watch-face-not-showing|tarcza, która nie chce się zainstalować ani pokazać]] podaje rozwiązania.
+""",
+    },
+    {
+        "slug": "garmin-vivoactive-watch-faces",
+        "date": "2026-12-11",
+        "title": "Tarcze do Garmin vívoactive 6 i vívoactive 5 · Glean",
+        "h1": "Tarcze do zegarka Garmin vívoactive",
+        "description": "Tarcze Connect IQ do vívoactive 6 i vívoactive 5: jak zmienić tarczę, tarcze pasujące "
+                       "do jasnego ekranu AMOLED i które działają na vívoactive 4.",
+        "text": """
+vívoactive 5 i 6 mają ten sam ekran: jasny, okrągły AMOLED 390 na 390 pikseli, z dotykiem i dwoma przyciskami. Każda tarcza Glean działa na obu, narysowana dla tego ekranu.
+
+## Zmień tarczę na vívoactive 5 lub 6
+
+1. Zainstaluj tarczę z aplikacji Connect IQ Store w telefonie, z vívoactive wybranym u góry: [[install-garmin-watch-face|jak zainstalować tarczę]] omawia to krok po kroku.
+2. Na zegarku dotknij tarczy i przytrzymaj albo otwórz ustawienia zegarka i wybierz tarczę zegarka.
+3. Przesuń do tarczy i wybierz ją. Jej ustawienia są w telefonie, w aplikacji Connect IQ Store.
+
+Jeśli tarcza nie chce się zmienić albo nowej tarczy nie ma na liście, instalacja zwykle jeszcze nie dotarła do zegarka: [[garmin-watch-face-not-showing|tarcza, która nie chce się zainstalować ani pokazać]] podaje rozwiązania.
+
+## Tarcze na jasny ekran
+
+AMOLED vívoactive sprawia, że kolory świecą. [[lov]] to gałąź klonu, której jesienne liście są Twoim Body Battery i opadają, gdy dzień zużywa energię; [[raket]] prowadzi rakietę wokół tarczy na Księżyc, gdy chodzisz; [[kompis]] to mały zwierzak, którego nastrój idzie za Twoim Body Battery.
+
+[[cards:lov,raket,kompis]]
+
+## Na każdy dzień i każdy trening
+
+vívoactive nosi się do wszystkiego, a te tarcze pokazują cały dzień jednym spojrzeniem: [[ringar]] stawia trzy pierścienie celów wokół dużej, spokojnej godziny; [[ruta]] kładzie odczyty na wyrazistych kolorowych kafelkach, czytelnych z odległości wyciągniętej ręki; [[vecka]] rysuje Twój tydzień jako siedem słupków na tle celu.
+
+[[cards:ringar,ruta,vecka]]
+
+## Dotknij i przytrzymaj
+
+Dotknij i przytrzymaj odczyt na płatnej tarczy Glean, a zegarek otworzy własny podgląd tego odczytu ze wszystkimi szczegółami; przytrzymaj datę, by otworzyć kalendarz.
+
+## Bateria
+
+Na vívoactive z AMOLED o baterii decyduje tryb always-on, bardziej niż jakakolwiek tarcza. Każda tarcza Glean rysuje własną oszczędną tarczę always-on; gdy always-on jest wyłączony, tarcza budzi się, gdy podnosisz nadgarstek. [[garmin-watch-face-battery-life|Tarcze a bateria Twojego zegarka Garmin]] to wyjaśnia.
+
+## vívoactive 4, 4S i 3 Music
+
+Garmin nie sprzedaje na nie płatnych tarcz, więc naszych płatnych tarcz nie ma dla nich w sklepie. Są za to darmowe tarcze, [[vila]], [[fjaril]] i [[lykt]], a także darmowe wersje próbne tarcz [[siffra]], [[kol]], [[gitter]] i [[flyg]]: gdy miną dwa dni próby, [[unlock|kod odblokowujący]] z tej strony zostawi tarczę na zegarku.
+""",
+    },
+    {
+        "slug": "garmin-forerunner-165-watch-faces",
+        "date": "2026-12-11",
+        "title": "Tarcze do Garmin Forerunner 165, 170 i 70 · Glean",
+        "h1": "Tarcze do zegarka Garmin Forerunner 165",
+        "description": "Tarcze Connect IQ do Forerunnera 165 i 165 Music oraz 170 i 70 z tym samym ekranem: "
+                       "jak zmienić tarczę i które pasują do biegowego zegarka z AMOLED.",
+        "text": """
+Forerunner 165 wprowadził ekran AMOLED do najtańszego biegowego zegarka Garmina: 390 na 390 pikseli, jasny i ostry. Forerunnery 170 i 70 mają ten sam ekran, a każda tarcza Glean działa na wszystkich trzech, także w wersjach Music, narysowana dla tego rozmiaru.
+
+## Zmień tarczę na Forerunnerze 165
+
+1. Zainstaluj tarczę z aplikacji Connect IQ Store w telefonie, z Forerunnerem wybranym u góry: [[install-garmin-watch-face|jak zainstalować tarczę]] omawia to krok po kroku.
+2. Na zegarku, na tarczy, przytrzymaj przycisk UP (ma też napis MENU) i wybierz tarczę zegarka.
+3. Przewiń do tarczy i wybierz ją. Jej ustawienia są w telefonie, w aplikacji Connect IQ Store.
+
+## Duże i czytelne między biegami
+
+Na zegarku tej wielkości tarcza, którą odczytasz jednym spojrzeniem w biegu, jest warta wiele. [[tavla]] stawia godzinę cyframi jak ze znaków drogowych, a pod nią cztery odczyty dużym krojem; [[siffra]] robi cyfry tak duże, jak mieści okrągły ekran, i ma darmową wersję próbną; [[klar]] stawia godziny nad minutami.
+
+[[cards:tavla,siffra,klar]]
+
+## Dane treningowe na tarczy
+
+Ustaw pole na czas regeneracji, a zobaczysz, kiedy znów jesteś gotowy na ciężki trening; tętno, Body Battery i stres pokazują, jak idzie dzień. [[lage]] daje każdemu odczytowi werdykt, przed planem czy za nim; [[kurva]] rysuje wykresy ostatnich godzin tętna, Body Battery i stresu; [[vecka]] rysuje Twój tydzień jako siedem słupków na tle celu. Więcej w przewodniku [[garmin-running-watch-face|tarcze dla biegaczy]].
+
+[[cards:lage,kurva,vecka]]
+
+## Obraz na AMOLED
+
+Ekran 165 dobrze oddaje też kolor: zorza polarna [[norrsken]], fraktalne drzewo z żarzącego się światła [[gren]], neonowy zachód słońca nad morzem [[kust]].
+
+[[cards:norrsken,gren,kust]]
+
+## Dotyk i bateria
+
+Forerunner 165 ma ekran dotykowy: przytrzymaj odczyt na płatnej tarczy Glean, a zegarek otworzy własny podgląd tego odczytu; przytrzymaj datę, by otworzyć kalendarz. Z trybem always-on bateria wyczerpuje się szybciej; każda tarcza Glean rysuje własną oszczędną tarczę always-on, a [[garmin-watch-face-battery-life|tarcze a bateria Twojego zegarka Garmin]] wyjaśnia ten wybór.
+
+[[garmin-forerunner-watch-faces|Przewodnik po Forerunnerach]] obejmuje wszystkie pozostałe Forerunnery, a [[garmin-forerunner-970-watch-faces|przewodnik po Forerunnerze 970]] flagowy model.
+""",
+    },
+    {
+        "slug": "garmin-forerunner-970-watch-faces",
+        "date": "2026-12-11",
+        "title": "Tarcze do Garmin Forerunner 970, 965 i 570 · Glean",
+        "h1": "Tarcze do zegarka Garmin Forerunner 970",
+        "description": "Tarcze Connect IQ do Forerunnera 970 oraz 965 i 570 47 mm z tym samym ekranem: jak zmienić "
+                       "tarczę, tarcze z danymi do treningu i obrazy na AMOLED.",
+        "text": """
+Forerunner 970 to flagowy biegowy zegarek Garmina z ekranem AMOLED 454 na 454 piksele; Forerunner 965 i 570 47 mm mają ten sam, a 570 42 mm ma ekran 390 pikseli. Każda tarcza Glean działa na nich wszystkich, narysowana dla każdego rozmiaru.
+
+## Zmień tarczę na Forerunnerze 970
+
+1. Zainstaluj tarczę z aplikacji Connect IQ Store w telefonie, z Forerunnerem wybranym u góry: [[install-garmin-watch-face|jak zainstalować tarczę]] omawia to krok po kroku.
+2. Na zegarku, na tarczy, przytrzymaj przycisk UP (ma też napis MENU) i wybierz tarczę zegarka; albo dotknij samej tarczy i przytrzymaj.
+3. Przewiń do tarczy i wybierz ją. Jej ustawienia są w telefonie, w aplikacji Connect IQ Store.
+
+## Dane na blok treningowy
+
+Zegarek do poważnego treningu zasługuje na tarczę, która pokazuje, gdzie jesteś. [[lage]] daje każdemu odczytowi wokół dużej godziny werdykt: przed Twoim tempem czy za nim, w górę czy w dół. [[knut]] ma sześć odczytów, dwa wskaźniki celu oraz wczoraj, dziś i jutro wewnątrz plecionego sznura. [[logg]] pokazuje siedem linii danych, każdą z paskiem do celu albo dwugodzinnym minywykresem.
+
+[[cards:lage,knut,logg]]
+
+Każde pole może pokazać czas regeneracji, VO2 max albo wynik snu, odczyty, które 970 daje tarczy, a starsze zegarki nie: [[garmin-watch-face-icons-explained|co oznacza każda ikona]]. Więcej w przewodniku [[garmin-running-watch-face|tarcze dla biegaczy]].
+
+## Obraz na dużym AMOLED
+
+Ekran 970 jest dość duży i ostry na tarczę zbudowaną na obrazie: zorza [[norrsken]], załamująca się fala turkusowego światła [[dyning]], fraktalna paproć [[ormbunke]].
+
+[[cards:norrsken,dyning,ormbunke]]
+
+## Dotyk i bateria
+
+Przytrzymaj odczyt na płatnej tarczy Glean, a zegarek otworzy własny podgląd tego odczytu; przytrzymaj datę, by otworzyć kalendarz. Z trybem always-on bateria wyczerpuje się szybciej, dlatego każda tarcza Glean rysuje własną oszczędną tarczę always-on: [[garmin-watch-face-battery-life|tarcze a bateria Twojego zegarka Garmin]] to wyjaśnia.
+
+[[garmin-forerunner-watch-faces|Przewodnik po Forerunnerach]] obejmuje wszystkie pozostałe Forerunnery, a [[garmin-forerunner-165-watch-faces|przewodnik po Forerunnerze 165]] mniejszy AMOLED.
+""",
+    },
+    {
+        "slug": "garmin-fenix-7-epix-watch-faces",
+        "date": "2026-12-11",
+        "title": "Tarcze do Garmin fēnix 7 i epix (Gen 2, Pro) · Glean",
+        "h1": "Tarcze do zegarka Garmin fēnix 7 i epix",
+        "description": "Tarcze Connect IQ do fēnixa 7, 7S, 7X i Pro oraz epix Gen 2 i epix Pro: jak zmienić tarczę, "
+                       "co pasuje do memory-in-pixel i AMOLED i jakie dane na niej pokazać.",
+        "text": """
+fēnix 7 i epix (Gen 2) to ten sam zegarek z dwoma rodzajami ekranu: fēnix 7 ma ekran memory-in-pixel, zawsze włączony i najczytelniejszy w słońcu, a epix AMOLED. Każda tarcza Glean działa na nich wszystkich, od fēnixa 7S po epix Pro 51 mm, narysowana dla każdego ekranu.
+
+## Jaki ekran ma Twój zegarek
+
+- fēnix 7S i 7S Pro: memory-in-pixel, 240 pikseli.
+- fēnix 7 i 7 Pro: memory-in-pixel, 260 pikseli.
+- fēnix 7X i 7X Pro, a także Enduro 2 i tactix 7: memory-in-pixel, 280 pikseli.
+- epix Pro 42 mm: AMOLED, 390 pikseli. epix (Gen 2) i epix Pro 47 mm: 416. epix Pro 51 mm: 454.
+
+## Zmień tarczę
+
+1. Zainstaluj tarczę z aplikacji Connect IQ Store w telefonie, z Twoim zegarkiem wybranym u góry: [[install-garmin-watch-face|jak zainstalować tarczę]] omawia to krok po kroku.
+2. Na zegarku, na tarczy, przytrzymaj przycisk MENU (środkowy po lewej) i wybierz tarczę zegarka.
+3. Przewiń do tarczy i wybierz ją. Jej ustawienia są w telefonie, w aplikacji Connect IQ Store.
+
+## Na fēnixie 7
+
+Memory-in-pixel pokazuje 64 kolory i najlepiej czyta się go w jasnym świetle, więc pasują do niego tarcze z dużymi cyframi i mocnym kontrastem, a sekundy tykają dalej, gdy opuścisz nadgarstek. [[klar]] rysuje ciemną godzinę na jasnym tle; [[blackline]] to taktyczny przyrząd z taśmą kierunku na żywo, czyli kompasem u góry tarczy; [[fjell]] to góra, która pokrywa się śniegiem, gdy się ruszasz, pod niebem, które idzie za słońcem.
+
+[[cards:klar,blackline,fjell]]
+
+## Na epixie
+
+AMOLED epixa sprawia, że obraz świeci: zorza polarna [[norrsken]], gotycka tarcza [[natt]] z księżycem w prawdziwej fazie, fraktalne drzewo z żarzącego się światła [[gren]]. Gdy zegarek odpoczywa, tryb always-on zostawia oszczędną tarczę i pomija obraz: [[garmin-watch-face-battery-life|ile baterii kosztuje tarcza]] to wyjaśnia.
+
+[[cards:norrsken,natt,gren]]
+
+## Pola danych
+
+fēnix pokazuje dużo, a tarcza z danymi układa to tak, żeby dało się to odczytać: [[datum]] stawia odczyty wokół dużej, czytelnej godziny; [[karta]] kładzie odczyty i wskaźnik na obrzeżu na ciemnej mapie topograficznej; [[kol]] daje bardzo dużą godzinę, dwa łukowe wskaźniki i pięć odczytów na tkanym karbonie. Każdy odczyt jest oznaczony ikoną: [[garmin-watch-face-icons-explained|co oznacza każda ikona]].
+
+[[cards:datum,karta,kol]]
+
+## Dotyk na fēnixie 7 i epixie
+
+Oba mają ekran dotykowy: przytrzymaj odczyt na płatnej tarczy Glean, a zegarek otworzy własny podgląd tego odczytu; przytrzymaj datę, by otworzyć kalendarz. Przesiądziesz się później na fēnixa 8 lub 9? Kupiona tarcza pójdzie z Tobą: zobacz [[garmin-fenix-8-watch-faces|fēnix 8]] i [[garmin-fenix-9-watch-faces|fēnix 9]].
+""",
+    },
+    {
+        "slug": "garmin-watch-face-not-showing",
+        "date": "2026-12-11",
+        "title": "Tarcza Garmin nie instaluje się, nie pokazuje lub czeka w kolejce · Glean",
+        "h1": "Gdy tarcza zegarka Garmin nie chce się zainstalować, pokazać ani zmienić",
+        "description": "Co zrobić, gdy tarcza Connect IQ utknęła w kolejce, nie instaluje się, nie ma jej na liście "
+                       "w zegarku, nie chce się zmienić, pokazuje -- albo symbol IQ.",
+        "text": """
+Instalacja tarczy biegnie z aplikacji Connect IQ Store, przez Garmin Connect i Bluetooth, do zegarka. Gdy tarcza się nie pojawia, któryś z tych kroków jeszcze się nie odbył. Oto najczęstsze przyczyny, w kolejności, w jakiej warto je sprawdzać.
+
+## Utknęła w kolejce albo się nie instaluje
+
+Tarcza, która jest w kolejce, czeka na synchronizację zegarka. Trafi na niego przy następnej synchronizacji z Garmin Connect w telefonie.
+
+1. Trzymaj zegarek blisko telefonu, z włączonym Bluetooth.
+2. Otwórz Garmin Connect w telefonie i zsynchronizuj zegarek ręcznie: przeciągnij w dół na ekranie głównym albo użyj przycisku synchronizacji na stronie urządzenia.
+3. Nie zamykaj Garmin Connect, dopóki synchronizacja się nie skończy; tarcza zajmuje minutę lub dwie.
+4. Wciąż w kolejce? Uruchom ponownie zegarek i telefon, a potem zsynchronizuj jeszcze raz.
+
+Obie aplikacje powinny być aktualne, oprogramowanie zegarka też: starsza wersja aplikacji Connect IQ Store albo oprogramowania to częsta przyczyna.
+
+## Tarczy nie ma na liście w zegarku
+
+Na tarczy otwórz listę tarcz (przytrzymaj MENU lub UP i wybierz tarczę zegarka albo, na zegarku dotykowym, dotknij tarczy i przytrzymaj). Jeśli nowej tarczy tam nie ma, instalacja nie dotarła do zegarka: zsynchronizuj jak wyżej. Sprawdź też, czy urządzenie wybrane u góry aplikacji Connect IQ Store to zegarek, który masz na ręce: gdy masz kilka urządzeń Garmin, tarcza może trafić na inne.
+
+## Zegarek jest pełny
+
+Zegarek mieści ograniczoną liczbę tarcz, aplikacji i widżetów. Gdy jest pełny, nowa już się nie zmieści. W aplikacji Connect IQ Store otwórz zainstalowane tarcze zegarka i usuń te, których już nie nosisz, a potem zsynchronizuj. Kupioną tarczę możesz zainstalować ponownie w każdej chwili, bez ponownej zapłaty.
+
+## Tarcza nie chce się zmienić
+
+Tarcza wybrana na zegarku to ta, którą zegarek nosi. Jeśli wraca poprzednia albo lista się nie przesuwa, uruchom zegarek ponownie. Na zegarku dotykowym sprawdź, czy ekran dotykowy nie jest zablokowany.
+
+## Ustawienia, które nie działają
+
+Ustawienia tarczy zapisuje się w telefonie, a na zegarek trafiają przy następnej synchronizacji. Zapisz je w aplikacji Connect IQ Store, trzymaj zegarek blisko i zsynchronizuj. Jeśli dalej ich nie widać, przełącz na inną tarczę i z powrotem, a tarcza wczyta ustawienia od nowa.
+
+## Tarcza zamarła albo pokazuje symbol IQ
+
+Tarcza, która stanęła, albo litery IQ z wykrzyknikiem tam, gdzie powinna być tarcza, znaczą, że tarcza napotkała błąd. Najpierw uruchom zegarek ponownie. Jeśli to się powtórzy, sprawdź w sklepie, czy jest aktualizacja tarczy, a jeśli nie ma, napisz do jej twórcy przez kontakt na jej stronie w sklepie, jak wyjaśnia [[help#contact|strona pomocy]]: naprawiamy to, co zostanie zgłoszone.
+
+## Odczyt pokazuje --
+
+To znak, że tarcza jest uczciwa, a nie zepsuta: nie ma jeszcze nic prawdziwego do pokazania. Pogoda pojawi się, gdy zegarek dostanie prognozę z telefonu; wschód i zachód słońca, gdy będzie wiedział, gdzie jesteś. [[help|Strona pomocy]] wyjaśnia każdy przypadek, a [[garmin-watch-face-icons-explained|co oznacza każda ikona]] resztę tarczy.
+
+## Wersja próbna pokazuje Koniec okresu próbnego
+
+Darmowa wersja próbna uruchamia całą tarczę na dwa dni, potem się blokuje i pokazuje kod QR. Aby zachować tarczę, kup ją w sklepie albo zdobądź [[unlock|kod odblokowujący]] tutaj.
+""",
+    },
+    {
+        "slug": "garmin-sunrise-sunset-watch-face",
+        "date": "2026-12-11",
+        "title": "Tarcze zegarka Garmin z godziną wschodu i zachodu słońca · Glean",
+        "h1": "Tarcze zegarka Garmin ze wschodem i zachodem słońca",
+        "description": "Tarcze, które pokazują wschód i zachód słońca: jako godzinę w dowolnym polu, 24-godzinny "
+                       "pierścień dnia, łuk światła, niebo za słońcem i złotą godzinę dla fotografów.",
+        "text": """
+Twój Garmin wie, kiedy słońce wschodzi i zachodzi tam, gdzie jesteś, a tarcza może to pokazać: jako godzinę najbliższego wschodu lub zachodu, jako światło całego dnia narysowane wokół tarczy albo jako niebo w kolorze tej godziny. Nie potrzebuje do tego GPS: tarcza używa miejsca, dla którego zegarek ma pogodę, albo miejsca Twojej ostatniej aktywności.
+
+## Światło całego dnia
+
+[[dygn]] rysuje Twój dzień jako 24-godzinny pierścień z południem u góry: dzisiejsze światło dzienne ciepło podświetlone od wschodu do zachodu słońca, słońce w miejscu obecnej godziny, a u dołu dzisiejszy wschód i zachód albo czas dnia, który został. [[blackline]] ma wzdłuż dolnego obrzeża łuk dnia, który wypełnia się od wschodu do zachodu słońca, pod taśmą kierunku na żywo.
+
+[[cards:dygn,blackline]]
+
+## Niebo, które idzie za słońcem
+
+Na tych krajobrazach samo niebo mówi, gdzie jest słońce: świt, dzień, zmierzch i noc, wyliczone z Twojej lokalizacji, nigdy tylko z zegara.
+
+- [[fjell]]: góra, która pokrywa się śniegiem, gdy się ruszasz.
+- [[hav]]: zatoczka, której przypływ jest Twoim Body Battery, z księżycem nad wodą po zmroku.
+- [[eng]], [[blom]] i [[lov]]: pole lawendy, gałąź wiśni i gałąź klonu.
+
+[[cards:fjell,hav,eng]]
+
+## Najbliższy wschód lub zachód w dowolnym polu
+
+Na każdej tarczy Glean z odczytami każde pole może pokazać najbliższy wschód lub zachód słońca: rano nadchodzący zachód, po zmroku najbliższy wschód, oznaczone słońcem na horyzoncie. Wybierz to w ustawieniach tarczy: [[customize-garmin-watch-face|jak zmienić to, co pokazuje tarcza]] omawia to krok po kroku. [[siffra]] po zachodzie słońca zmienia też cyfry na nocną czerwień, by oszczędzić oczy w ciemności.
+
+## Złota i niebieska godzina
+
+Dla fotografów [[ljus]] to widżet poświęcony samemu światłu: odliczanie do złotej i niebieskiej godziny w podglądzie, dzisiejsze światło wokół tarczy i kompas wskazujący zachód słońca.
+
+[[cards:ljus,siffra]]
+
+## Gdy wschód słońca pokazuje --
+
+Tarcza pokazuje --, dopóki nie wie, gdzie jesteś, zamiast zgadywać. Pozwól zegarkowi odebrać pogodę przez Garmin Connect w telefonie albo zapisz aktywność na zewnątrz z GPS, a godziny się pojawią. [[help|Strona pomocy]] to wyjaśnia.
+""",
+    },
+    {
+        "slug": "garmin-watch-face-with-seconds",
+        "date": "2026-12-11",
+        "title": "Tarcze zegarka Garmin z sekundami i sekundnikiem · Glean",
+        "h1": "Tarcze zegarka Garmin z sekundami",
+        "description": "Tarcze z sekundami w cyfrach albo z płynnym sekundnikiem: dlaczego na niektórych ekranach "
+                       "sekundy stają, gdy opuścisz nadgarstek, i ile kosztują baterii.",
+        "text": """
+Wiele tarcz Connect IQ pokazuje tylko godziny i minuty. Każda płatna tarcza Glean może pokazywać sekundy i ma ustawienie, by je wyłączyć. To, czy biegną dalej, gdy opuścisz nadgarstek, zależy od ekranu zegarka.
+
+## Sekundnik
+
+Na tych tarczach analogowych sekundy mają własną wskazówkę:
+
+- [[visare]]: smukły sekundnik z okrągłą przeciwwagą, który tyka albo płynie, na tarczy z dwunastoma dużymi cyframi.
+- [[frost]]: sekundnik z przeciwwagą w kształcie płatka śniegu, tykający albo płynący, nad tarczą z lodu.
+- [[matare]]: sekundnik, który tyka albo płynie wokół skali minutowej, nad trzema wskaźnikami przyrządów.
+- [[atelier]]: mały sekundnik płynący na szóstej, we własnym liczniku, jak w zegarku wizytowym.
+- [[flyg]]: pomarańczowy znacznik, który obiega obrzeże razem z sekundami, na wysokościomierzu pilota.
+
+[[cards:visare,frost,matare]]
+
+## Sekundy w cyfrach
+
+Tarcze cyfrowe stawiają sekundy obok godziny albo pod nią: [[kol]] obok ogromnej białej godziny na tkanym karbonie, [[knut]] obok godziny z numerem tygodnia, a [[datum]] z sekundami na żywo przy dacie. [[artefact]] co sekundę pulsuje neonowym dwukropkiem między lampami nixie.
+
+[[cards:kol,knut,artefact]]
+
+## Dlaczego sekundy stają, gdy opuścisz nadgarstek
+
+- Na ekranie memory-in-pixel, jak w fēnixie 7, fēnixie Solar, Forerunnerze 255 czy Instinkcie, sekundy biegną cały czas: Garmin pozwala tarczy co sekundę przerysować mały fragment ekranu, w ścisłym budżecie energii.
+- Na ekranie AMOLED, jak w Venu, vívoactive 5, Forerunnerze 165 lub 970, fēnixie 8 czy epixie, sekundy są widoczne, gdy ekran jest aktywny. Ekran always-on je pomija, by oszczędzić wyświetlacz i baterię.
+
+## Ile kosztują sekundy
+
+Bardzo mało na ekranie memory-in-pixel, bo tarcza przerysowuje tylko małe pole sekund. Jeśli chcesz wycisnąć z baterii każdą godzinę, wyłącz je w ustawieniach tarczy: [[garmin-watch-face-battery-life|tarcze a bateria Twojego zegarka Garmin]] podaje inne ustawienia, które znaczą więcej.
+
+[[customize-garmin-watch-face|Jak zmienić to, co pokazuje tarcza]] omawia ustawienia tarczy, a strona [[analog|tarcz analogowych]] pokazuje wszystkie tarcze ze wskazówkami.
+""",
+    },
+    {
+        "slug": "garmin-running-watch-face",
+        "date": "2026-12-11",
+        "title": "Najlepsze tarcze zegarka Garmin dla biegaczy · Glean",
+        "h1": "Tarcze zegarka Garmin dla biegaczy",
+        "description": "Tarcze do biegania: czas regeneracji, VO2 max, tętno, Body Battery i aktywność z całego "
+                       "tygodnia na jednym ekranie, a do tego duże cyfry czytelne w ruchu.",
+        "text": """
+Podczas biegu zegarek pokazuje ekrany aktywności, nie tarczę. Tarcza to to, na co patrzysz przez resztę dnia: czy się zregenerowałeś, jak idzie tydzień, ile energii zostało na wieczorny trening. Te tarcze zbierają to na jednym ekranie.
+
+## Odczyty, które liczą się dla biegacza
+
+Na każdej tarczy Glean z odczytami każde pole może pokazać jeden z nawet dwudziestu odczytów. Dla biegacza przydatne są:
+
+- Czas regeneracji: godziny do chwili, gdy znów jesteś gotowy na ciężki trening.
+- VO2 max: miara Twojej wydolności według Garmina, na zegarkach, które ją podają.
+- Tętno teraz oraz Body Battery i stres, by wiedzieć, na ile jesteś dziś gotowy.
+- Wynik snu, by wiedzieć, jak minęła noc.
+- Minuty intensywności w tym tygodniu, dzisiejszy dystans i kroki.
+
+Na obecnych zegarkach pole Dystans może też pokazać dystans przebiegnięty w tym tygodniu, liczony od pierwszego dnia tygodnia ustawionego w zegarku. [[customize-garmin-watch-face|Jak zmienić to, co pokazuje tarcza]] omawia to krok po kroku, a [[garmin-watch-face-icons-explained|co oznacza każda ikona]] obrazki obok odczytów.
+
+## Tarcze zbudowane na Twoich danych
+
+[[lage]] daje każdemu odczytowi wokół dużej godziny werdykt, przed Twoim tempem czy za nim, nad wykresem ostatnich godzin. [[kurva]] rysuje wykresy tętna, Body Battery, stresu i ciśnienia z ostatnich godzin, każdy z najwyższą i najniższą wartością. [[vecka]] rysuje Twój tydzień jako siedem słupków, każdy dzień na tle celu, a dni zeszłego tygodnia, które jeszcze przed Tobą, w konturze, więc zawsze jest co pobić.
+
+[[cards:lage,kurva,vecka]]
+
+## Czytelne w ruchu
+
+Na rozgrzewkowym truchcie albo w drodze do domu tarcza czytelna jednym spojrzeniem jest warta więcej niż gęsta. [[tavla]] stawia godzinę cyframi jak ze znaków drogowych z czterema odczytami dużym krojem; [[ruta]] kładzie każdy odczyt na wyrazistym kolorowym kafelku; [[ringar]] stawia trzy pierścienie celów wokół dużej, spokojnej godziny.
+
+[[cards:tavla,ruta,ringar]]
+
+## Każdy krok gdzieś się liczy
+
+[[one-more-step]] dodaje dystans, który Twój zegarek mierzy każdego dnia, do podróży dookoła równika, 40 075 km, ze słynnymi odległościami do minięcia po drodze: liczą się do niej wszystkie Twoje biegi i spacery.
+
+Przewodniki po [[garmin-forerunner-watch-faces|Forerunnerach]], [[garmin-forerunner-165-watch-faces|Forerunnerze 165]] i [[garmin-forerunner-970-watch-faces|Forerunnerze 970]] pokazują, co pasuje do każdego ekranu.
+""",
+    },
+    {
+        "slug": "garmin-analog-watch-face",
+        "date": "2026-12-11",
+        "title": "Najlepsze analogowe tarcze do Garmina: klasyczne wskazówki i dane · Glean",
+        "h1": "Analogowe tarcze do zegarka Garmin",
+        "description": "Analogowe tarcze Connect IQ z prawdziwymi wskazówkami: zegarek wizytowy, czytelna tarcza, "
+                       "panel przyrządów, wysokościomierz pilota i więcej, z Twoimi odczytami wokół.",
+        "text": """
+Tarczę analogową odczytujesz jednym spojrzeniem, z kąta wskazówek, zanim przeczytasz choćby jedną cyfrę. Te tarcze są narysowane jak prawdziwe tarcze zegarków, każda z własnym charakterem, i trzymają Twoje odczyty pod ręką wokół wskazówek.
+
+## Klasycznie i elegancko
+
+[[atelier]] to zegarek wizytowy na smartwatchu: tarcza z promienistym giloszem, polerowane wskazówki dauphine, okienko dnia i daty oraz trzy liczniki, z Twoim imieniem lub inicjałami pod dwunastką. [[parla]] to biżuteria: tarcza z masy perłowej, wskazówki w kolorze różowego złota i szlifowany kamień przy każdej godzinie. [[frost]] to zimowa tarcza z lodu z kryształowymi indeksami i płatkiem śniegu w środku, który rośnie z Twoimi krokami.
+
+[[cards:atelier,parla,frost]]
+
+## Czytelnie
+
+[[visare]] ma dwanaście dużych cyfr i dwie wskazówki, których nie pomylisz: krótką, szeroką białą godzinową i długą minutową w kolorze. Jest zrobiona do czytania bez okularów.
+
+## Przyrządy
+
+[[matare]] to panel przyrządów: trzy wskaźniki ze skalami i igłami, cztery odczyty w rogach i wskazówki obrysowane konturem, czytelne nad wszystkim. [[flyg]] to wysokościomierz pilota, z szerokimi białymi wskazówkami i Twoją wysokością w okienkach; ma darmową wersję próbną. [[dack]] to koło wyścigowe widziane z boku, którego opona wypełnia się Twoimi krokami.
+
+[[cards:matare,flyg,dack]]
+
+## Z historią
+
+[[natt]] to gotycka tarcza z księżycem w prawdziwej fazie w okienku na szóstej. [[skold]] to okrągła wikińska tarcza bojowa, której 24 runy rozświetlają się jedna po drugiej, gdy kroki zbliżają się do celu.
+
+[[cards:natt,skold,visare]]
+
+## Sekundy i tarcza always-on
+
+Większość tych tarcz ma sekundnik, tykający albo płynący, albo wyłączony: [[garmin-watch-face-with-seconds|tarcze z sekundami]] wyjaśniają, kiedy biegnie. Na zegarku z AMOLED w spoczynku każda zostawia oszczędną tarczę ze wskazówkami w konturze; [[atelier]] świeci zaledwie 1% ekranu.
+
+Strona [[analog|tarcz analogowych]] pokazuje je wszystkie razem.
+""",
+    },
+    {
+        "slug": "minimalist-garmin-watch-face",
+        "date": "2026-12-11",
+        "title": "Proste, minimalistyczne tarcze do zegarka Garmin · Glean",
+        "h1": "Proste, minimalistyczne tarcze do zegarka Garmin",
+        "description": "Czyste tarcze Connect IQ bez niczego zbędnego: szwajcarska siatka, duże cyfry, horyzont "
+                       "planety, trzy spokojne pierścienie i jak uprościć każdą tarczę.",
+        "text": """
+Minimalistyczna tarcza pokazuje najpierw godzinę, a wszystko inne wycisza. Te są tak narysowane: każda z jednym mocnym pomysłem, z dużą ilością czerni i odczytami tylko tam, gdzie o nie poprosisz.
+
+## Godzina i niewiele więcej
+
+[[stor]] stawia godziny nad minutami cyframi tak wysokimi, jak pozwala zegarek. [[klar]] też układa godzinę piętrowo, tak dużą, jak pozwala ekran, z odczytem po każdej stronie. [[siffra]] robi cyfry tak duże, jak mieści okrągły ekran, ze wskaźnikiem po każdej stronie; ma darmową wersję próbną.
+
+[[cards:stor,klar,siffra]]
+
+## Design, który zauważysz
+
+[[gitter]] to szwajcarski styl typograficzny na nadgarstku: sześciokolumnowa siatka, grube godziny nad minutami w Twoim kolorze akcentu, trzy odczyty w komórkach siatki. [[horisont]] ma ciemną planetę wschodzącą nad tarczą, której horyzont to cienka linia światła rosnąca z Twoimi krokami, w czerni i bieli albo w jednym z czterech odcieni. [[ringar]] stawia trzy spokojne pierścienie celów wokół dużej godziny.
+
+[[cards:gitter,horisont,ringar]]
+
+## Cicho jak papier
+
+Darmową [[vila]] czyta się jak czytnik e-booków: duża szeryfowa godzina nad grawerowaną klepsydrą, w której piasek przesypuje się, gdy chodzisz.
+
+[[cards:vila]]
+
+## Każdą tarczę można uprościć
+
+Każda tarcza Glean pozwala w ustawieniach wyłączyć odczyty, jeden po drugim, i ukryć sekundy. Mniej rzeczy czyta się szybciej, a bateria zużywa się trochę wolniej: [[customize-garmin-watch-face|jak zmienić to, co pokazuje tarcza]] omawia to krok po kroku. Strona [[simple|prostych tarcz]] pokazuje je wszystkie razem, a [[easy-to-read-garmin-watch-face|czytelne tarcze]] te zrobione do czytania bez okularów.
+""",
+    },
+    {
+        "slug": "garmin-christmas-tree-watch-face",
+        "date": "2026-12-11",
+        "title": "Tarcze z choinką do zegarka Garmin, z odliczaniem do Świąt · Glean",
+        "h1": "Tarcze z choinką do zegarka Garmin",
+        "description": "Choinka na Twoim Garminie: świerk, którego lampki zapalają się z krokami, wielka choinka na "
+                       "zaśnieżonym rynku i śnieżna kula do wypróbowania za darmo, z odliczaniem do Świąt.",
+        "text": """
+Choinka na nadgarstku na cały grudzień, a pod nią liczba dni do Bożego Narodzenia. Każda z tych tarcz działa na okrągłych zegarkach Garmin, od fēnixa i Forerunnera po Venu i vívoactive, i sama odlicza dni.
+
+## Choinka, która świeci z Twoimi krokami
+
+[[gran]] to ubrany świerk w śnieżną noc. Jego 24 lampki zapalają się jedna po drugiej, gdy przybywa kroków, a gwiazda na czubku zapala się, gdy osiągniesz cel, z liczbą dni do Świąt pod choinką.
+
+## Wielka choinka na rynku
+
+[[julnatt]] stawia duże, czytelne cyfry nad magiczną Wigilią: wielka rozświetlona choinka na zaśnieżonym rynku, odliczanie do Świąt, wybrany przez Ciebie odczyt i pasek celu.
+
+[[cards:gran,julnatt]]
+
+## Śnieżna kula do wypróbowania za darmo
+
+[[glob]] to śnieżna kula na nadgarstku: zaśnieżona chatka, jej choinka i sanie Mikołaja pod złotym brokatem, z dużą godziną, odliczaniem do Świąt i Twoimi danymi. Ma darmową wersję próbną: zainstaluj ją ze sklepu, a cała tarcza działa przez dwa dni, zanim zdecydujesz. Aby ją zachować, kup ją w sklepie albo zdobądź [[unlock|kod odblokowujący]] tutaj.
+
+[[cards:glob]]
+
+## Jak dodać tarczę z choinką do zegarka Garmin
+
+1. W telefonie otwórz aplikację Connect IQ Store, z Twoim zegarkiem wybranym u góry.
+2. Wyszukaj tarczę po nazwie albo otwórz ją z jej strony tutaj i wybierz przycisk sklepu.
+3. Zainstaluj ją, trzymaj zegarek blisko telefonu podczas synchronizacji, a potem wybierz ją na zegarku z listy tarcz.
+
+[[install-garmin-watch-face|Jak zainstalować tarczę]] omawia każdy krok.
+
+## Więcej na sezon
+
+Sanie Mikołaja na tle księżyca, sam Mikołaj, rodzina bałwanów i świąteczny sweter: strona [[christmas|świątecznych tarcz]] pokazuje je wszystkie.
 """,
     },
 ]

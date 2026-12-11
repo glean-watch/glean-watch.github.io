@@ -40,6 +40,10 @@ Nello stesso elenco dei quadranti installati nell'app, scegli il quadrante ed el
 ## Quando qualcosa mostra --
 
 Un quadrante mostra -- dove non ha ancora nulla di vero da mostrare: il meteo finché l'orologio non riceve una previsione tramite Garmin Connect sul telefono, alba e tramonto finché l'orologio non sa dove sei. La [[help|pagina di aiuto]] (in inglese) spiega ogni caso.
+
+## Quando un quadrante non si installa
+
+Un quadrante che resta in coda, o che non compare mai nell'elenco sull'orologio, non lo ha ancora raggiunto: [[garmin-watch-face-not-showing|un quadrante che non si installa o non compare]] spiega le soluzioni.
 """,
     },
     {
@@ -200,7 +204,8 @@ Su ogni quadrante Glean con dati, qualsiasi spazio può mostrare la Body Battery
     {
         "slug": "garmin-forerunner-watch-faces",
         "date": "2026-12-07",
-        "title": "Quadranti per Garmin Forerunner 265, 965, 570 e 970 · Glean",
+        "title": "Quadranti per Garmin Forerunner 255, 265, 955 e ogni modello · Glean",
+        "updated": "2026-12-11",
         "h1": "Quadranti per il Garmin Forerunner",
         "description": "Quadranti Connect IQ per ogni Forerunner: cosa si adatta all'AMOLED di 165, 265, 570, 965 e 970, "
                        "ai 255 e 955 in pieno sole, e quali funzionano sui vecchi 245 e 945.",
@@ -396,6 +401,610 @@ I quadranti Glean leggono ciò che l'orologio ha già: il meteo al massimo una v
 - Pulse Ox tutto il giorno, nelle impostazioni salute dell'orologio, costa più di qualsiasi quadrante: impostalo su durante il sonno, o spegnilo.
 
 [[customize-garmin-watch-face|Come cambiare ciò che mostra il quadrante]] spiega le impostazioni di un quadrante.
+""",
+    },
+    {
+        "slug": "garmin-watch-face-icons-explained",
+        "date": "2026-12-11",
+        "title": "Icone e simboli dei quadranti Garmin: cosa significano · Glean",
+        "h1": "Icone e simboli dei quadranti Garmin spiegati",
+        "description": "Cosa significano i piccoli disegni su un quadrante Garmin: cuore, impronte, fiamma, fulmine, "
+                       "scale, telefono, campanella e luna, e perché un dato mostra --.",
+        "text": """
+Un quadrante ha spazio per un numero, non per la parola che dice cos'è. Così i quadranti segnano ogni dato con un piccolo disegno: un cuore per la frequenza cardiaca, delle impronte per i passi. La maggior parte dei quadranti, compresi quelli di Garmin, usa disegni dello stesso tipo per le stesse cose, anche se ognuno li disegna a modo suo. Ecco cosa significano, così come li disegnano i nostri quadranti.
+
+## I dati
+
+- Un cuore: la frequenza cardiaca di adesso, in battiti al minuto.
+- Delle impronte: i passi di oggi.
+- Una fiamma: le calorie bruciate oggi.
+- Un percorso tortuoso: la distanza di oggi, in chilometri o miglia secondo l'impostazione dell'orologio.
+- Delle scale: i piani saliti oggi.
+- Un cronometro: i minuti di intensità della settimana, i minuti di attività moderata o intensa che Garmin conta verso un obiettivo settimanale.
+- Un fulmine: la Body Battery, la stima di Garmin dell'energia che hai in riserva, da 0 a 100.
+- Una testa con un ingranaggio: lo stress, da 0 a 100; sotto 25 è riposo.
+- Delle montagne: l'altitudine, in metri o piedi.
+- Un quadrante con lancetta: la pressione barometrica.
+- Dei polmoni: la respirazione, i tuoi respiri al minuto.
+- Una goccia con la scritta O2: Pulse Ox, l'ossigeno nel sangue.
+- Una clessidra: il tempo di recupero, le ore che mancano prima di essere pronto per un allenamento duro.
+- Un cuore attraversato da bande: il VO2 max, la misura di Garmin della tua forma fisica.
+- Una falce di luna: il punteggio del sonno, la notte scorsa su 100.
+
+## Il meteo e il sole
+
+- Un sole, nuvole, pioggia, neve, un temporale o nebbia: il meteo di adesso, con la temperatura accanto.
+- Un termometro: la massima e la minima previste del giorno, scritte come 19°/9°.
+- Un sole sull'orizzonte: la prossima alba, con i suoi raggi, o il prossimo tramonto, un mezzo sole che scende sotto la linea.
+
+## I simboli in alto
+
+Alcuni simboli non sono dati ma lo stato dell'orologio, e un quadrante fatto bene li mostra solo quando hanno qualcosa da dire:
+
+- Una batteria: la carica dell'orologio, il suo livello e spesso una percentuale.
+- Un simbolo Bluetooth barrato, o un telefono: il telefono non è connesso, quindi non arrivano né notifiche né meteo.
+- Una campanella, spesso con un numero: notifiche in attesa.
+- Un cerchio con una barra, o su molti quadranti una falce di luna: è attivo il Non disturbare.
+- Una sveglia: è impostata una sveglia.
+
+Sui nostri quadranti una luna significa sempre punteggio del sonno e il Non disturbare è sempre il cerchio con la barra, così i due non si confondono mai.
+
+## Parole brevi al posto dei disegni
+
+Alcuni quadranti segnano i dati con parole brevi, come un terminale o uno strumento: HR per la frequenza cardiaca, STP i passi, CAL le calorie, FLR i piani, BOD la Body Battery, STR lo stress, ELV l'altitudine, PRS la pressione, TMP la temperatura, SUN alba o tramonto, REC il recupero, SLP il punteggio del sonno. [[logg]] si legge come un terminale; [[blackline]] segna ciascuno dei suoi sei campi con la sua icona sopra una lettura in stencil.
+
+[[cards:datum,blackline,matare]]
+
+## Quando un dato mostra --
+
+Due trattini significano che il quadrante non ha ancora nulla di vero da mostrare, e non tira a indovinare: il meteo finché l'orologio non ha una previsione dal telefono, alba e tramonto finché non sa dove sei, il VO2 max finché non hai corso o camminato all'aperto abbastanza perché Garmin lo calcoli. La [[help|pagina di aiuto]] (in inglese) spiega ogni caso.
+
+## Scegli cosa mostra ogni spazio
+
+Su ogni quadrante Glean con dati, ogni spazio può mostrare uno tra fino a venti dati, oppure restare vuoto, e il suo disegno segue ciò che scegli: [[customize-garmin-watch-face|come cambiare ciò che mostra il quadrante]] spiega come. Il manuale del tuo orologio elenca le icone di stato dei quadranti di Garmin.
+""",
+    },
+    {
+        "slug": "garmin-fenix-9-watch-faces",
+        "date": "2026-12-11",
+        "title": "Quadranti per Garmin fēnix 9, fēnix 9 Pro e Pro Solar · Glean",
+        "h1": "Quadranti per il Garmin fēnix 9",
+        "description": "Quadranti Connect IQ per ogni fēnix 9: l'AMOLED da 43, 47 e 51 mm, il Pro e il suo schermo da "
+                       "51 mm, lo schermo memory-in-pixel del Pro Solar, e come cambiare quadrante.",
+        "text": """
+Ogni quadrante Glean funziona su ogni fēnix 9: il fēnix 9 da 43, 47 e 51 mm, il fēnix 9 Pro da 43, 47 e 51 mm e il fēnix 9 Pro Solar da 47 e 51 mm. Tra loro ci sono quattro schermi, e ogni quadrante è disegnato per ciascuno, con caratteri e cifre fatti per quella misura invece che allungati da un'altra.
+
+## Quale schermo ha il tuo fēnix 9
+
+- fēnix 9 e fēnix 9 Pro, 43 mm: AMOLED, 416 per 416 pixel.
+- fēnix 9 da 47 e 51 mm, e fēnix 9 Pro da 47 mm: AMOLED, 454 per 454.
+- fēnix 9 Pro da 51 mm: AMOLED, 466 per 466, lo schermo più grande di tutti gli orologi su cui funzionano i nostri quadranti.
+- fēnix 9 Pro Solar da 47 e 51 mm: memory-in-pixel, 260 e 280 pixel, sempre acceso e al meglio in pieno sole.
+
+## Cambiare quadrante su un fēnix 9
+
+1. Installa il quadrante dall'app Connect IQ Store sul telefono, con il tuo fēnix 9 selezionato in alto: [[install-garmin-watch-face|come installare un quadrante]] spiega come.
+2. Sull'orologio, dal quadrante, tieni premuto il tasto MENU (quello centrale a sinistra) e scegli Quadrante.
+3. Scorri fino al quadrante e selezionalo. Le sue impostazioni sono sul telefono, nell'app Connect IQ Store.
+
+## Sull'AMOLED
+
+I quadranti costruiti su un'immagine danno il meglio sui neri profondi dell'AMOLED: l'aurora di [[norrsken]] sopra montagne innevate, l'albero frattale di luce di brace di [[gren]], l'onda che si frange di [[dyning]]. Quando l'orologio riposa, il display sempre attivo lascia fuori l'immagine e tiene acceso un quadrante essenziale, cosa che conta su un orologio che porti per giorni in montagna: [[garmin-watch-face-battery-life|quanto costa un quadrante in batteria]] lo spiega.
+
+[[cards:norrsken,gren,dyning]]
+
+## Sul Pro Solar
+
+Lo schermo memory-in-pixel del Pro Solar mostra 64 colori e ha bisogno di luce invece di consumarla. Su di lui si leggono meglio i quadranti con cifre grandi e contrasto forte: [[klar]], [[stor]] con il suo tema Carta e [[kol]], un pannello tattico su carbonio intrecciato. Qui i secondi continuano a scorrere anche con il polso abbassato.
+
+[[cards:klar,stor,kol]]
+
+## Dati per le lunghe giornate fuori
+
+Il fēnix è fatto per le giornate in montagna, e un quadrante di dati mette ciò che controlli su un solo schermo. [[karta]] posa i tuoi dati e un indicatore sul bordo su una mappa topografica scura; [[lage]] dà a ogni dato un verdetto, avanti o indietro; [[blackline]] fa scorrere in alto un nastro della direzione in tempo reale, una bussola sul quadrante stesso; e [[flyg]] legge la tua quota come l'altimetro di un pilota.
+
+[[cards:karta,lage,blackline]]
+
+## Cosa aggiunge il fēnix 9
+
+- Il touch: tieni premuto un dato su un quadrante Glean a pagamento e l'orologio apre il proprio riepilogo; tieni premuta la data per il calendario.
+- VO2 max e punteggio del sonno come dati, accanto a frequenza cardiaca, Body Battery, stress e il resto: [[garmin-watch-face-icons-explained|cosa significa ogni icona]].
+- La memoria per portare un'immagine generata dietro il quadrante.
+
+Arrivi da un fēnix 8? [[garmin-fenix-8-watch-faces|Quadranti per il fēnix 8]] mostra cosa gli si addice; un quadrante che hai acquistato funziona anche sul nuovo orologio, senza pagare due volte.
+""",
+    },
+    {
+        "slug": "garmin-venu-watch-faces",
+        "date": "2026-12-11",
+        "title": "Quadranti per Garmin Venu 4, Venu 3 e Venu 2 · Glean",
+        "h1": "Quadranti per il Garmin Venu",
+        "description": "Quadranti Connect IQ per Venu 4, Venu 3, 3S, Venu 2, 2S e 2 Plus: come cambiare quadrante, "
+                       "quali si addicono allo schermo AMOLED e quanto costa il display sempre attivo.",
+        "text": """
+Il Venu è lo smartwatch di tutti i giorni di Garmin, con uno schermo AMOLED luminoso che mostra un quadrante al suo meglio. Ogni quadrante Glean funziona sul Venu 4 da 41 e 45 mm, sui Venu 3 e 3S e sui Venu 2, 2S e 2 Plus, disegnato per la misura di ciascuno schermo.
+
+## Cambiare quadrante su un Venu
+
+1. Installa il quadrante dall'app Connect IQ Store sul telefono, con il tuo Venu selezionato in alto: [[install-garmin-watch-face|come installare un quadrante]] spiega come.
+2. Sull'orologio, tieni premuto il quadrante, oppure apri le impostazioni dell'orologio e scegli Quadrante.
+3. Scorri fino al quadrante e selezionalo. Le sue impostazioni sono sul telefono, nell'app Connect IQ Store.
+
+## Quadranti fatti per l'AMOLED
+
+Lo schermo di un Venu mostra neri profondi e tutta la gamma dei colori. [[norrsken]] mette cifre grandi sopra l'aurora boreale; [[blom]] un ramo di ciliegio i cui fiori sono la tua Body Battery, sotto un cielo che segue il sole; [[glimt]] un saluto delicato su una sfumatura blu, viola e rosa.
+
+[[cards:norrsken,blom,glimt]]
+
+## Quadranti eleganti per i Venu più piccoli
+
+Sul Venu 4 da 41 mm, sul Venu 3S e sul Venu 2S, un quadrante con dettagli fini si porta come un gioiello. [[parla]] ha un quadrante di madreperla con lancette in oro rosa e pietre tagliate alle ore; [[krans]] una ghirlanda di rose che apre un fiore per ogni dodicesimo del tuo obiettivo di passi; [[stjarna]] la tua costellazione dello zodiaco in stelle vere, con la luna nella sua vera fase.
+
+[[cards:parla,krans,stjarna]]
+
+## Il display sempre attivo su un Venu
+
+Con il display sempre attivo, un Venu tiene accesa una parte dello schermo mentre non lo guardi, e la batteria si scarica sensibilmente più in fretta. Ogni quadrante Glean disegna il proprio quadrante sempre attivo essenziale, che accende meno di un decimo dei pixel dello schermo, e lascia fuori l'immagine. Spegni il display sempre attivo e il quadrante si accende quando alzi il polso. [[garmin-watch-face-battery-life|I quadranti e la batteria del tuo Garmin]] spiega tutto.
+
+## Tieni premuto
+
+Su un Venu 3 o 4, tieni premuto un dato su un quadrante Glean a pagamento e l'orologio apre il proprio riepilogo per quel dato, con tutti i dettagli; tieni premuta la data per aprire il calendario. I Venu 3 e 4 danno a un quadrante anche il punteggio del sonno e il VO2 max.
+
+## Quali Venu
+
+Il Venu originale fa funzionare solo i quadranti gratuiti e le edizioni di prova gratuite, perché Garmin non vende quadranti a pagamento per lui. Il Venu Sq e il Venu X1 hanno schermi rettangolari, e i nostri quadranti sono disegnati per quelli rotondi.
+
+Quando qualcosa non si vede come dovrebbe, [[garmin-watch-face-not-showing|un quadrante che non si installa o non compare]] ha le soluzioni.
+""",
+    },
+    {
+        "slug": "garmin-vivoactive-watch-faces",
+        "date": "2026-12-11",
+        "title": "Quadranti per Garmin vívoactive 6 e vívoactive 5 · Glean",
+        "h1": "Quadranti per il Garmin vívoactive",
+        "description": "Quadranti Connect IQ per vívoactive 6 e vívoactive 5: come cambiare quadrante, quadranti per "
+                       "il luminoso schermo AMOLED, e quali funzionano sul vívoactive 4.",
+        "text": """
+I vívoactive 5 e 6 condividono lo stesso schermo: un AMOLED rotondo e luminoso da 390 per 390 pixel, con touch e due tasti. Ogni quadrante Glean funziona su entrambi, disegnato per quello schermo.
+
+## Cambiare quadrante su un vívoactive 5 o 6
+
+1. Installa il quadrante dall'app Connect IQ Store sul telefono, con il tuo vívoactive selezionato in alto: [[install-garmin-watch-face|come installare un quadrante]] spiega come.
+2. Sull'orologio, tieni premuto il quadrante, oppure apri le impostazioni dell'orologio e scegli Quadrante.
+3. Scorri fino al quadrante e selezionalo. Le sue impostazioni sono sul telefono, nell'app Connect IQ Store.
+
+Se il quadrante non cambia, o il nuovo quadrante non è nell'elenco, di solito l'installazione non ha ancora raggiunto l'orologio: [[garmin-watch-face-not-showing|un quadrante che non si installa o non compare]] ha le soluzioni.
+
+## Quadranti per lo schermo luminoso
+
+L'AMOLED del vívoactive fa brillare i colori. [[lov]] è un ramo d'acero le cui foglie d'autunno sono la tua Body Battery, e cadono man mano che la giornata spende la tua energia; [[raket]] fa volare un razzo attorno al quadrante fino alla luna mentre cammini; [[kompis]] tiene un piccolo animaletto il cui umore segue la tua Body Battery.
+
+[[cards:lov,raket,kompis]]
+
+## Per ogni giorno e ogni allenamento
+
+Il vívoactive si porta per tutto, e questi quadranti ti danno la giornata con un'occhiata: [[ringar]] mette tre anelli obiettivo attorno a un'ora grande e calma; [[ruta]] mette i tuoi dati su piastrelle di colore deciso, leggibili a braccio teso; [[vecka]] disegna la tua settimana in sette barre rispetto al tuo obiettivo.
+
+[[cards:ringar,ruta,vecka]]
+
+## Tieni premuto
+
+Tieni premuto un dato su un quadrante Glean a pagamento e l'orologio apre il proprio riepilogo per quel dato, con tutti i dettagli; tieni premuta la data per il calendario.
+
+## Batteria
+
+Su un vívoactive AMOLED è il display sempre attivo a decidere la batteria, più di qualsiasi quadrante. Ogni quadrante Glean disegna il proprio quadrante sempre attivo essenziale; con il display sempre attivo spento, il quadrante si accende quando alzi il polso. [[garmin-watch-face-battery-life|I quadranti e la batteria del tuo Garmin]] lo spiega.
+
+## I vívoactive 4, 4S e 3 Music
+
+Garmin non vende quadranti a pagamento per questi orologi, quindi i nostri quadranti a pagamento non sono nel loro store. Quelli gratuiti sì, [[vila]], [[fjaril]] e [[lykt]], e anche le edizioni di prova gratuite di [[siffra]], [[kol]], [[gitter]] e [[flyg]]: finiti i due giorni di una prova, un [[unlock|codice di sblocco]] da questo sito la tiene.
+""",
+    },
+    {
+        "slug": "garmin-forerunner-165-watch-faces",
+        "date": "2026-12-11",
+        "title": "Quadranti per Garmin Forerunner 165, 170 e 70 · Glean",
+        "h1": "Quadranti per il Garmin Forerunner 165",
+        "description": "Quadranti Connect IQ per Forerunner 165 e 165 Music, e per i 170 e 70 che ne condividono lo "
+                       "schermo: come cambiare quadrante e quali si addicono a un orologio da corsa AMOLED.",
+        "text": """
+Il Forerunner 165 ha portato uno schermo AMOLED sull'orologio da corsa più accessibile di Garmin: 390 per 390 pixel, luminoso e nitido. I Forerunner 170 e 70 hanno lo stesso schermo, e ogni quadrante Glean funziona su tutti e tre, edizioni Music comprese, disegnato per quella misura.
+
+## Cambiare quadrante su un Forerunner 165
+
+1. Installa il quadrante dall'app Connect IQ Store sul telefono, con il tuo Forerunner selezionato in alto: [[install-garmin-watch-face|come installare un quadrante]] spiega come.
+2. Sull'orologio, dal quadrante, tieni premuto il tasto UP (che riporta anche MENU) e scegli Quadrante.
+3. Scorri fino al quadrante e selezionalo. Le sue impostazioni sono sul telefono, nell'app Connect IQ Store.
+
+## Grande e chiaro tra una corsa e l'altra
+
+Su un orologio di queste dimensioni, un quadrante che si legge con un'occhiata in piena falcata vale molto. [[tavla]] scrive l'ora in cifre da cartello stradale con quattro dati in caratteri grandi sotto; [[siffra]] fa le cifre grandi quanto lo schermo rotondo le contiene, e ha un'edizione di prova gratuita; [[klar]] impila le ore sopra i minuti.
+
+[[cards:tavla,siffra,klar]]
+
+## Dati di allenamento sul quadrante
+
+Imposta uno spazio sul tempo di recupero e vedi quando sarai pronto per un allenamento duro; frequenza cardiaca, Body Battery e stress mostrano come sta andando la giornata. [[lage]] dà a ogni dato un verdetto, avanti o indietro; [[kurva]] traccia le ultime ore di frequenza cardiaca, Body Battery e stress; [[vecka]] disegna la tua settimana in sette barre rispetto al tuo obiettivo. [[garmin-running-watch-face|Quadranti per chi corre]] ne ha altri.
+
+[[cards:lage,kurva,vecka]]
+
+## Un'immagine sull'AMOLED
+
+Lo schermo del 165 rende giustizia anche ai colori: l'aurora boreale di [[norrsken]], l'albero frattale di luce di brace di [[gren]], il tramonto al neon sul mare di [[kust]].
+
+[[cards:norrsken,gren,kust]]
+
+## Touch e batteria
+
+Il Forerunner 165 ha uno schermo touch: tieni premuto un dato su un quadrante Glean a pagamento e l'orologio apre il proprio riepilogo per quel dato, e tieni premuta la data per il calendario. Con il display sempre attivo la batteria si scarica più in fretta; ogni quadrante Glean disegna il proprio quadrante sempre attivo essenziale, e [[garmin-watch-face-battery-life|i quadranti e la batteria del tuo Garmin]] spiega la scelta.
+
+La [[garmin-forerunner-watch-faces|guida Forerunner]] copre tutti gli altri Forerunner, e la [[garmin-forerunner-970-watch-faces|guida al Forerunner 970]] il modello di punta.
+""",
+    },
+    {
+        "slug": "garmin-forerunner-970-watch-faces",
+        "date": "2026-12-11",
+        "title": "Quadranti per Garmin Forerunner 970, 965 e 570 · Glean",
+        "h1": "Quadranti per il Garmin Forerunner 970",
+        "description": "Quadranti Connect IQ per il Forerunner 970 e per i 965 e 570 da 47 mm che ne condividono lo "
+                       "schermo: come cambiare quadrante, quadranti di dati e immagini per l'AMOLED.",
+        "text": """
+Il Forerunner 970 è l'orologio da corsa di punta di Garmin, con uno schermo AMOLED da 454 per 454 pixel; il Forerunner 965 e il 570 da 47 mm lo condividono, e il 570 da 42 mm ne ha uno da 390 pixel. Ogni quadrante Glean funziona su tutti, disegnato per ciascuna misura.
+
+## Cambiare quadrante su un Forerunner 970
+
+1. Installa il quadrante dall'app Connect IQ Store sul telefono, con il tuo Forerunner selezionato in alto: [[install-garmin-watch-face|come installare un quadrante]] spiega come.
+2. Sull'orologio, dal quadrante, tieni premuto il tasto UP (che riporta anche MENU) e scegli Quadrante; oppure tieni premuto il quadrante stesso.
+3. Scorri fino al quadrante e selezionalo. Le sue impostazioni sono sul telefono, nell'app Connect IQ Store.
+
+## Dati per un blocco di allenamento
+
+Un orologio per allenarsi sul serio merita un quadrante che mostri a che punto sei. [[lage]] dà un verdetto a ogni dato attorno alla sua ora grande: avanti o indietro rispetto al tuo ritmo, in salita o in discesa. [[knut]] ha sei dati, due indicatori di obiettivo e ieri, oggi e domani dentro un cordoncino intrecciato. [[logg]] mostra sette righe di dati, ognuna con una barra verso il suo obiettivo o una minicurva delle ultime due ore.
+
+[[cards:lage,knut,logg]]
+
+Qualsiasi spazio può mostrare il tempo di recupero, il VO2 max o il punteggio del sonno, i dati che il 970 dà a un quadrante e che gli orologi più vecchi non possono dare: [[garmin-watch-face-icons-explained|cosa significa ogni icona]]. [[garmin-running-watch-face|Quadranti per chi corre]] ne ha altri.
+
+## Un'immagine sul grande AMOLED
+
+Lo schermo del 970 è grande e nitido abbastanza per un quadrante costruito su un'immagine: l'aurora di [[norrsken]], l'onda di luce verde acqua che si frange di [[dyning]], la felce frattale di [[ormbunke]].
+
+[[cards:norrsken,dyning,ormbunke]]
+
+## Touch e batteria
+
+Tieni premuto un dato su un quadrante Glean a pagamento e l'orologio apre il proprio riepilogo per quel dato; tieni premuta la data per il calendario. Con il display sempre attivo la batteria si scarica più in fretta, per questo ogni quadrante Glean disegna il proprio quadrante sempre attivo essenziale: [[garmin-watch-face-battery-life|i quadranti e la batteria del tuo Garmin]] lo spiega.
+
+La [[garmin-forerunner-watch-faces|guida Forerunner]] copre tutti gli altri Forerunner, e la [[garmin-forerunner-165-watch-faces|guida al Forerunner 165]] l'AMOLED più piccolo.
+""",
+    },
+    {
+        "slug": "garmin-fenix-7-epix-watch-faces",
+        "date": "2026-12-11",
+        "title": "Quadranti per Garmin fēnix 7 ed epix (Gen 2, Pro) · Glean",
+        "h1": "Quadranti per i Garmin fēnix 7 ed epix",
+        "description": "Quadranti Connect IQ per fēnix 7, 7S, 7X e Pro, ed epix Gen 2 ed epix Pro: come cambiare "
+                       "quadrante, cosa si addice a memory-in-pixel e AMOLED, e i dati sul quadrante.",
+        "text": """
+Il fēnix 7 e l'epix (Gen 2) sono lo stesso orologio con due tipi di schermo: il fēnix 7 uno schermo memory-in-pixel, sempre acceso e al meglio alla luce del sole, l'epix un AMOLED. Ogni quadrante Glean funziona su tutti, dal fēnix 7S all'epix Pro da 51 mm, disegnato per ciascuno schermo.
+
+## Quale schermo ha il tuo
+
+- fēnix 7S e 7S Pro: memory-in-pixel, 240 pixel.
+- fēnix 7 e 7 Pro: memory-in-pixel, 260 pixel.
+- fēnix 7X e 7X Pro, con l'Enduro 2 e il tactix 7: memory-in-pixel, 280 pixel.
+- epix Pro da 42 mm: AMOLED, 390 pixel. epix (Gen 2) ed epix Pro da 47 mm: 416. epix Pro da 51 mm: 454.
+
+## Cambiare quadrante
+
+1. Installa il quadrante dall'app Connect IQ Store sul telefono, con il tuo orologio selezionato in alto: [[install-garmin-watch-face|come installare un quadrante]] spiega come.
+2. Sull'orologio, dal quadrante, tieni premuto il tasto MENU (quello centrale a sinistra) e scegli Quadrante.
+3. Scorri fino al quadrante e selezionalo. Le sue impostazioni sono sul telefono, nell'app Connect IQ Store.
+
+## Su un fēnix 7
+
+Il memory-in-pixel mostra 64 colori e si legge al meglio in piena luce, quindi gli si addicono quadranti con cifre grandi e contrasto forte, e i secondi continuano a scorrere con il polso abbassato. [[klar]] disegna un'ora scura su fondo chiaro; [[blackline]] è uno strumento tattico con un nastro della direzione in tempo reale, una bussola in cima al quadrante; [[fjell]] è una montagna che si riempie di neve man mano che ti muovi, sotto un cielo che segue il sole.
+
+[[cards:klar,blackline,fjell]]
+
+## Su un epix
+
+L'AMOLED dell'epix fa brillare un'immagine: l'aurora boreale di [[norrsken]], il quadrante gotico di [[natt]] con la luna nella sua vera fase, l'albero frattale di luce di brace di [[gren]]. Quando riposa, il display sempre attivo tiene acceso un quadrante essenziale e lascia fuori l'immagine: [[garmin-watch-face-battery-life|quanto costa un quadrante in batteria]] lo spiega.
+
+[[cards:norrsken,natt,gren]]
+
+## I dati
+
+Un fēnix mostra molto, e un quadrante di dati lo dispone in modo che tu possa leggerlo: [[datum]] mette i suoi dati attorno a un'ora grande e chiara; [[karta]] posa i tuoi dati e un indicatore sul bordo su una mappa topografica scura; [[kol]] dà un'ora grandissima, due indicatori ad arco e cinque dati su carbonio intrecciato. Ogni dato è segnato dalla sua icona: [[garmin-watch-face-icons-explained|cosa significa ogni icona]].
+
+[[cards:datum,karta,kol]]
+
+## Il touch su fēnix 7 ed epix
+
+Entrambi hanno uno schermo touch: tieni premuto un dato su un quadrante Glean a pagamento e l'orologio apre il proprio riepilogo; tieni premuta la data per il calendario. Passerai più avanti a un fēnix 8 o 9? Un quadrante che hai acquistato viene con te: vedi [[garmin-fenix-8-watch-faces|il fēnix 8]] e [[garmin-fenix-9-watch-faces|il fēnix 9]].
+""",
+    },
+    {
+        "slug": "garmin-watch-face-not-showing",
+        "date": "2026-12-11",
+        "title": "Quadrante Garmin che non si installa, non compare o in coda · Glean",
+        "h1": "Quando un quadrante Garmin non si installa, non compare o non cambia",
+        "description": "Cosa fare quando un quadrante Connect IQ resta in coda, non si installa, non è nell'elenco "
+                       "sull'orologio, non cambia, mostra -- o un simbolo IQ.",
+        "text": """
+L'installazione di un quadrante passa dall'app Connect IQ Store, attraverso Garmin Connect e il Bluetooth, fino all'orologio. Quando un quadrante non compare, uno di questi passaggi non è ancora avvenuto. Queste sono le cause abituali, nell'ordine in cui conviene controllarle.
+
+## Bloccato in coda, o non si installa
+
+Un quadrante che risulta in coda sta aspettando che l'orologio si sincronizzi. Passa all'orologio alla sua prossima sincronizzazione con Garmin Connect sul telefono.
+
+1. Tieni l'orologio vicino al telefono, con il Bluetooth attivo.
+2. Apri Garmin Connect sul telefono e sincronizza l'orologio a mano: trascina verso il basso nella schermata principale, o usa il pulsante di sincronizzazione nella pagina del tuo dispositivo.
+3. Lascia Garmin Connect aperto finché la sincronizzazione non finisce; un quadrante richiede un minuto o due.
+4. Ancora in coda? Riavvia l'orologio e il telefono, poi sincronizza di nuovo.
+
+Entrambe le app dovrebbero essere aggiornate, e anche il firmware dell'orologio: un'app Connect IQ Store o un firmware vecchi sono una causa frequente.
+
+## Il quadrante non è nell'elenco sull'orologio
+
+Dal quadrante, apri l'elenco dei quadranti (tieni premuto MENU o UP e scegli Quadrante, oppure tieni premuto il quadrante su un orologio touch). Se il nuovo quadrante non c'è, l'installazione non ha raggiunto l'orologio: sincronizza come sopra. Controlla anche che il dispositivo scelto in alto nell'app Connect IQ Store sia l'orologio che porti: con più di un Garmin, un quadrante può finire sull'altro.
+
+## L'orologio è pieno
+
+Un orologio contiene un numero limitato di quadranti, app e widget. Quando è pieno, uno nuovo non può arrivarci. Nell'app Connect IQ Store apri i quadranti installati del tuo orologio ed elimina quelli che non porti più, poi sincronizza. Un quadrante acquistato si può reinstallare in qualsiasi momento, senza pagare due volte.
+
+## Il quadrante non cambia
+
+Il quadrante che selezioni sull'orologio è quello che indossa. Se torna indietro, o l'elenco non si muove, riavvia l'orologio. Su un orologio touch, controlla che lo schermo touch non sia bloccato.
+
+## Impostazioni che non vengono applicate
+
+Le impostazioni di un quadrante vengono salvate sul telefono e passano all'orologio alla sincronizzazione successiva. Salva nell'app Connect IQ Store, tieni l'orologio vicino e sincronizza. Se ancora non si vedono, passa a un altro quadrante e torna indietro, così il quadrante rilegge le sue impostazioni.
+
+## Il quadrante è bloccato, o mostra un simbolo IQ
+
+Un quadrante che si è fermato, o le lettere IQ con un punto esclamativo al posto del quadrante, significa che il quadrante ha incontrato un errore. Prima riavvia l'orologio. Se succede di nuovo, cerca nello store un aggiornamento del quadrante e, se non c'è, scrivi al suo sviluppatore tramite il contatto nella sua pagina dello store, come spiega la [[help#contact|pagina di aiuto]]: correggiamo ciò che ci viene segnalato.
+
+## Un dato mostra --
+
+È il quadrante che è onesto, non rotto: non ha ancora nulla di vero da mostrare. Il meteo compare quando l'orologio ha una previsione dal telefono; alba e tramonto quando sa dove sei. La [[help|pagina di aiuto]] spiega ogni caso, e [[garmin-watch-face-icons-explained|cosa significa ogni icona]] il resto del quadrante.
+
+## Una prova dice «Prova terminata»
+
+Un'edizione di prova gratuita fa funzionare il quadrante completo per due giorni, poi si blocca e mostra un codice QR. Per tenere il quadrante, acquistalo nello store o prendi qui un [[unlock|codice di sblocco]].
+""",
+    },
+    {
+        "slug": "garmin-sunrise-sunset-watch-face",
+        "date": "2026-12-11",
+        "title": "Quadranti Garmin con l'orario di alba e tramonto · Glean",
+        "h1": "Quadranti Garmin con alba e tramonto",
+        "description": "Quadranti che mostrano alba e tramonto: come orario in qualsiasi spazio, un anello di luce di "
+                       "24 ore, un arco di luce, un cielo che segue il sole e l'ora d'oro per i fotografi.",
+        "text": """
+Il tuo Garmin sa quando sorge e tramonta il sole dove sei, e un quadrante può mostrarlo: come orario della prossima alba o del prossimo tramonto, come la luce dell'intera giornata disegnata attorno al quadrante, o come un cielo del colore dell'ora. Non serve il GPS: il quadrante usa la località del meteo dell'orologio, o quella della tua ultima attività.
+
+## La luce di tutta la giornata
+
+[[dygn]] disegna la tua giornata come un anello di 24 ore con il mezzogiorno in alto, la luce di oggi accesa di toni caldi dall'alba al tramonto e il sole fermo sull'ora attuale, con l'alba e il tramonto di oggi in basso, o la luce che resta. [[blackline]] traccia lungo il bordo inferiore un arco di luce che si riempie dall'alba al tramonto, sotto un nastro della direzione in tempo reale.
+
+[[cards:dygn,blackline]]
+
+## Un cielo che segue il sole
+
+Su questi paesaggi è il cielo stesso a dirti dov'è il sole: alba, giorno, crepuscolo e notte, calcolati dalla tua posizione, mai solo dall'orologio.
+
+- [[fjell]]: una montagna che si riempie di neve man mano che ti muovi.
+- [[hav]]: un'insenatura la cui marea è la tua Body Battery, con la luna sull'acqua dopo il tramonto.
+- [[eng]], [[blom]] e [[lov]]: un campo di lavanda, un ramo di ciliegio e un ramo d'acero.
+
+[[cards:fjell,hav,eng]]
+
+## La prossima alba o il prossimo tramonto in qualsiasi spazio
+
+Su ogni quadrante Glean con dati, qualsiasi spazio può mostrare la prossima alba o il prossimo tramonto: al mattino il tramonto che verrà, dopo il buio la prossima alba, segnati da un sole sull'orizzonte. Sceglilo nelle impostazioni del quadrante: [[customize-garmin-watch-face|come cambiare ciò che mostra il quadrante]] spiega come. [[siffra]] passa anche le sue cifre a rossi notturni dopo il tramonto, per riposare gli occhi al buio.
+
+## Ora d'oro e ora blu
+
+Per i fotografi, [[ljus]] è un widget dedicato alla luce stessa: un conto alla rovescia per l'ora d'oro e l'ora blu nel suo riepilogo, la luce di oggi attorno al quadrante e una bussola verso il tramonto.
+
+[[cards:ljus,siffra]]
+
+## Quando l'alba mostra --
+
+Un quadrante mostra -- finché non sa dove sei, invece di tirare a indovinare. Lascia che l'orologio riceva il meteo tramite Garmin Connect sul telefono, o registra un'attività all'aperto con il GPS, e gli orari compaiono. La [[help|pagina di aiuto]] lo spiega.
+""",
+    },
+    {
+        "slug": "garmin-watch-face-with-seconds",
+        "date": "2026-12-11",
+        "title": "Quadranti Garmin con i secondi e la lancetta dei secondi · Glean",
+        "h1": "Quadranti Garmin con i secondi",
+        "description": "Quadranti con i secondi in cifre o una lancetta dei secondi che scorre: perché su alcuni schermi "
+                       "si fermano quando abbassi il polso, e quanto costano in batteria.",
+        "text": """
+Molti quadranti Connect IQ mostrano solo ore e minuti. Ogni quadrante Glean a pagamento può mostrare i secondi, e ha un'impostazione per spegnerli. Se continuino a scorrere con il polso abbassato dipende dallo schermo del tuo orologio.
+
+## Una lancetta dei secondi
+
+Su questi quadranti analogici i secondi hanno una lancetta tutta loro:
+
+- [[visare]]: una sottile lancetta dei secondi con un contrappeso rotondo, a scatti o continua, su un quadrante di dodici grandi numeri.
+- [[frost]]: una lancetta dei secondi con un contrappeso a fiocco di neve, a scatti o continua, su un quadrante di ghiaccio.
+- [[matare]]: una lancetta dei secondi a scatti o continua attorno a una minuteria, sopra tre indicatori da strumento.
+- [[atelier]]: piccoli secondi che scorrono a ore sei, in un contatore tutto loro, come su un orologio elegante.
+- [[flyg]]: un indice arancione che percorre il bordo con i secondi, su un altimetro da pilota.
+
+[[cards:visare,frost,matare]]
+
+## I secondi in cifre
+
+I quadranti digitali mettono i secondi accanto o sotto l'ora: [[kol]] accanto a un'enorme ora bianca su carbonio intrecciato, [[knut]] accanto all'ora con il numero della settimana, e [[datum]] con i secondi in tempo reale accanto alla data. [[artefact]] fa pulsare ogni secondo i due punti al neon tra i suoi tubi nixie.
+
+[[cards:kol,knut,artefact]]
+
+## Perché i secondi si fermano con il polso abbassato
+
+- Su uno schermo memory-in-pixel, come quello di un fēnix 7, di un fēnix Solar, di un Forerunner 255 o di un Instinct, i secondi scorrono sempre: Garmin lascia che un quadrante ridisegni una piccola parte dello schermo ogni secondo, entro un budget di energia rigoroso.
+- Su uno schermo AMOLED, come quello di un Venu, di un vívoactive 5, di un Forerunner 165 o 970, di un fēnix 8 o di un epix, i secondi si vedono mentre lo schermo è acceso. Il display sempre attivo li lascia fuori, per risparmiare lo schermo e la batteria.
+
+## Quanto costano i secondi
+
+Pochissimo su uno schermo memory-in-pixel, perché il quadrante ridisegna solo la piccola area dei secondi. Se vuoi ogni ultima ora di batteria, spegnili nelle impostazioni del quadrante: [[garmin-watch-face-battery-life|i quadranti e la batteria del tuo Garmin]] elenca le altre impostazioni, che contano di più.
+
+[[customize-garmin-watch-face|Come cambiare ciò che mostra il quadrante]] spiega le impostazioni di un quadrante, e la pagina dei [[analog|quadranti analogici]] mostra tutti i quadranti con le lancette.
+""",
+    },
+    {
+        "slug": "garmin-running-watch-face",
+        "date": "2026-12-11",
+        "title": "I migliori quadranti Garmin per la corsa · Glean",
+        "h1": "Quadranti Garmin per chi corre",
+        "description": "Quadranti per la corsa: tempo di recupero, VO2 max, frequenza cardiaca, Body Battery e l'attività "
+                       "della settimana su un solo schermo, e cifre grandi da leggere in movimento.",
+        "text": """
+Durante una corsa l'orologio mostra le sue schermate dell'attività, non il quadrante. Il quadrante è ciò che guardi nel resto della giornata: se hai recuperato, come va la settimana, quanta energia ti resta per l'allenamento di stasera. Questi quadranti mettono tutto questo su un solo schermo.
+
+## I dati che contano per chi corre
+
+Su ogni quadrante Glean con dati, ogni spazio può mostrare uno tra fino a venti dati. Per chi corre, quelli utili sono:
+
+- Tempo di recupero: le ore che mancano prima di essere pronto per un allenamento duro.
+- VO2 max: la misura di Garmin della tua forma fisica, sugli orologi che la forniscono.
+- La frequenza cardiaca di adesso, e Body Battery e stress, per capire quanto sei pronto oggi.
+- Punteggio del sonno, per come è andata la notte scorsa.
+- Minuti di intensità della settimana, distanza e passi di oggi.
+
+Sugli orologi attuali uno spazio Distanza può mostrare anche la distanza di corsa di questa settimana, contati dal primo giorno della settimana impostato sull'orologio. [[customize-garmin-watch-face|Come cambiare ciò che mostra il quadrante]] spiega come, e [[garmin-watch-face-icons-explained|cosa significa ogni icona]] i disegni accanto ai dati.
+
+## Quadranti costruiti sui tuoi dati
+
+[[lage]] dà un verdetto a ogni dato attorno alla sua ora grande, avanti o indietro rispetto al tuo ritmo, sopra un grafico delle ultime ore. [[kurva]] traccia frequenza cardiaca, Body Battery, stress e pressione nelle ultime ore, ognuno con il suo massimo e minimo. [[vecka]] disegna la tua settimana in sette barre, ogni giorno rispetto al suo obiettivo, con i giorni ancora da venire della settimana scorsa in contorno, così c'è sempre qualcosa da battere.
+
+[[cards:lage,kurva,vecka]]
+
+## Leggibili in movimento
+
+Durante una corsetta di riscaldamento o il rientro a piedi, un quadrante che si legge con un'occhiata vale più di uno fitto. [[tavla]] scrive l'ora in cifre da cartello stradale con quattro dati in caratteri grandi; [[ruta]] mette ogni dato su una piastrella di colore deciso; [[ringar]] mette tre anelli obiettivo attorno a un'ora grande e calma.
+
+[[cards:tavla,ruta,ringar]]
+
+## Ogni passo conta da qualche parte
+
+[[one-more-step]] somma la distanza che l'orologio misura ogni giorno in un viaggio attorno all'equatore, 40.075 km, con lunghezze famose da superare lungo la strada: le tue corse e camminate contano tutte.
+
+Le guide per il [[garmin-forerunner-watch-faces|Forerunner]], il [[garmin-forerunner-165-watch-faces|Forerunner 165]] e il [[garmin-forerunner-970-watch-faces|Forerunner 970]] mostrano cosa si addice a ciascuno schermo.
+""",
+    },
+    {
+        "slug": "garmin-analog-watch-face",
+        "date": "2026-12-11",
+        "title": "I migliori quadranti analogici Garmin: lancette classiche e dati · Glean",
+        "h1": "Quadranti analogici per Garmin",
+        "description": "Quadranti Connect IQ analogici con vere lancette: un orologio elegante, un quadrante facile da "
+                       "leggere, un pannello strumenti, un altimetro da pilota, con i tuoi dati.",
+        "text": """
+Un quadrante analogico si legge con un'occhiata, dall'angolo delle lancette, prima ancora di aver letto una sola cifra. Questi quadranti sono disegnati come veri quadranti di orologio, ognuno con il suo carattere, e tengono i tuoi dati a portata di mano tutto attorno.
+
+## Classici ed eleganti
+
+[[atelier]] è un orologio elegante per uno smartwatch: un quadrante guilloché soleil, lancette dauphine lucidate, una finestrella giorno-data e tre contatori, con il tuo nome o le tue iniziali sotto le dodici. [[parla]] è un gioiello: un quadrante di madreperla, lancette in oro rosa e una pietra tagliata a ogni ora. [[frost]] è un quadrante invernale di ghiaccio con indici di cristallo e al centro un fiocco di neve che cresce con i tuoi passi.
+
+[[cards:atelier,parla,frost]]
+
+## Facili da leggere
+
+[[visare]] ha dodici grandi numeri e due lancette che non puoi confondere: una lancetta delle ore corta, larga e bianca, e una lunga lancetta dei minuti a colori. È fatto per essere letto senza occhiali.
+
+## Strumenti
+
+[[matare]] è un pannello strumenti: tre indicatori con scale e aghi, quattro dati agli angoli e lancette in contorno per leggerci attraverso. [[flyg]] è un altimetro da pilota, con larghe lancette bianche e la tua quota nelle sue finestrelle; ha un'edizione di prova gratuita. [[dack]] è una ruota da corsa vista di lato, il cui pneumatico si riempie con i tuoi passi.
+
+[[cards:matare,flyg,dack]]
+
+## Con una storia
+
+[[natt]] è un quadrante gotico con la luna nella sua vera fase in una finestrella a ore sei. [[skold]] è uno scudo vichingo rotondo le cui 24 rune si illuminano una a una man mano che i tuoi passi raggiungono l'obiettivo.
+
+[[cards:natt,skold,visare]]
+
+## I secondi, e il quadrante sempre attivo
+
+La maggior parte di questi quadranti ha una lancetta dei secondi, a scatti, continua o spenta: [[garmin-watch-face-with-seconds|quadranti con i secondi]] spiega quando scorre. Su un orologio AMOLED a riposo ognuno tiene un quadrante essenziale, con le lancette in contorno; [[atelier]] accende appena l'1% dello schermo.
+
+La pagina dei [[analog|quadranti analogici]] li mostra tutti insieme.
+""",
+    },
+    {
+        "slug": "minimalist-garmin-watch-face",
+        "date": "2026-12-11",
+        "title": "Quadranti Garmin semplici e minimalisti · Glean",
+        "h1": "Quadranti semplici e minimalisti per Garmin",
+        "description": "Quadranti Connect IQ essenziali: una griglia svizzera, cifre grandi, l'orizzonte di un pianeta, tre "
+                       "anelli calmi, e come semplificare qualsiasi quadrante.",
+        "text": """
+Un quadrante minimalista mostra prima di tutto l'ora e tiene tutto il resto in sordina. Questi sono disegnati così: un'idea forte ciascuno, tanto nero, e dati solo dove li chiedi.
+
+## L'ora, e poco altro
+
+[[stor]] mette le ore sopra i minuti in cifre alte quanto il tuo orologio consente. [[klar]] impila anche lui l'ora, grande quanto lo schermo consente, con un dato per lato. [[siffra]] fa le cifre grandi quanto lo schermo rotondo le contiene, con un indicatore su ogni lato; ha un'edizione di prova gratuita.
+
+[[cards:stor,klar,siffra]]
+
+## Un design che si nota
+
+[[gitter]] è lo Stile tipografico internazionale al polso: una griglia di sei colonne, ore molto nere sopra i minuti nel tuo colore d'accento, tre dati nelle celle della griglia. [[horisont]] ha un pianeta scuro che sorge sul quadrante, il suo orizzonte una sottile linea di luce che cresce con i tuoi passi, in bianco e nero o in una di quattro tinte. [[ringar]] mette tre calmi anelli obiettivo attorno a un'ora grande.
+
+[[cards:gitter,horisont,ringar]]
+
+## Quieto come la carta
+
+[[vila]], un quadrante gratuito, si legge come un e-reader: una grande ora in un carattere graziato da libro, sopra una clessidra incisa la cui sabbia scorre mentre cammini.
+
+[[cards:vila]]
+
+## Rendere più semplice qualsiasi quadrante
+
+Ogni quadrante Glean ti lascia spegnere i suoi dati, uno per uno, nelle impostazioni, e nascondere i secondi. Meno cose si leggono più in fretta e consumano un po' meno batteria: [[customize-garmin-watch-face|come cambiare ciò che mostra il quadrante]] spiega come. La pagina dei [[simple|quadranti semplici]] li mostra tutti insieme, e [[easy-to-read-garmin-watch-face|i quadranti facili da leggere]] quelli fatti per essere letti senza occhiali.
+""",
+    },
+    {
+        "slug": "garmin-christmas-tree-watch-face",
+        "date": "2026-12-11",
+        "title": "Quadranti con albero di Natale per Garmin, con conto alla rovescia · Glean",
+        "h1": "Quadranti con albero di Natale per Garmin",
+        "description": "Un albero di Natale sul tuo Garmin: un abete che si illumina con i passi, un albero gigante in una "
+                       "piazza innevata, una palla di neve da provare gratis, con conto alla rovescia.",
+        "text": """
+Un albero di Natale al polso per dicembre, con i giorni che mancano a Natale contati sotto. Ognuno di questi quadranti funziona sugli orologi Garmin rotondi, dal fēnix e dal Forerunner al Venu e al vívoactive, e fa il conto alla rovescia da solo.
+
+## Un albero che si accende con i tuoi passi
+
+[[gran]] è un abete decorato in una notte di neve. Le sue 24 luci si accendono una a una man mano che i passi si sommano, e la stella in cima si accende quando raggiungi l'obiettivo, con i giorni che mancano a Natale sotto l'albero.
+
+## Un albero gigante nella piazza
+
+[[julnatt]] mette cifre grandi e facili da leggere sopra una magica vigilia di Natale: un albero gigante illuminato in una piazza innevata, un conto alla rovescia per Natale, un dato a tua scelta e una barra dell'obiettivo.
+
+[[cards:gran,julnatt]]
+
+## Una palla di neve da provare gratis
+
+[[glob]] è una palla di neve al polso: una casetta innevata, il suo albero di Natale e la slitta di Babbo Natale sotto brillantini dorati, con un'ora grande, un conto alla rovescia per Natale e i tuoi dati. Ha un'edizione di prova gratuita: installala dallo store e il quadrante completo funziona per due giorni prima che tu decida. Per tenerlo, acquistalo nello store o prendi qui un [[unlock|codice di sblocco]].
+
+[[cards:glob]]
+
+## Come avere un quadrante con albero di Natale sul tuo Garmin
+
+1. Sul telefono, apri l'app Connect IQ Store, con il tuo orologio selezionato in alto.
+2. Cerca il quadrante per nome, oppure aprilo dalla sua pagina qui e scegli il pulsante dello store.
+3. Installalo, tieni l'orologio vicino al telefono durante la sincronizzazione, poi sceglilo sull'orologio dal suo elenco di quadranti.
+
+[[install-garmin-watch-face|Come installare un quadrante]] spiega ogni passaggio.
+
+## Altro per le feste
+
+La slitta di Babbo Natale davanti alla luna, Babbo Natale in persona, una famiglia di pupazzi di neve e un maglione natalizio: la pagina dei [[christmas|quadranti di Natale]] li mostra tutti.
 """,
     },
 ]

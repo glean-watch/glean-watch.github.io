@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="zh-tw">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>顯示日出日落時間的 Garmin 錶面 · Glean</title>
+<meta name="description" content="顯示日出和日落的錶面：任何位置都能顯示時間、24 小時日照圓環、日照弧線、隨太陽變化的天空，以及攝影師需要的黃金時刻。">
+<link rel="canonical" href="https://glean-watch.github.io/zh-tw/guides/garmin-sunrise-sunset-watch-face/">
+<link rel="icon" href="/favicon.ico">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Glean">
+<meta property="og:title" content="顯示日出日落時間的 Garmin 錶面 · Glean">
+<meta property="og:description" content="顯示日出和日落的錶面：任何位置都能顯示時間、24 小時日照圓環、日照弧線、隨太陽變化的天空，以及攝影師需要的黃金時刻。">
+<meta property="og:url" content="https://glean-watch.github.io/zh-tw/guides/garmin-sunrise-sunset-watch-face/">
+<meta property="og:image" content="https://glean-watch.github.io/img/dygn/01_hero.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","author":{"@id":"https://glean-watch.github.io/#org"},"dateModified":"2026-12-11","datePublished":"2026-12-11","description":"顯示日出和日落的錶面：任何位置都能顯示時間、24 小時日照圓環、日照弧線、隨太陽變化的天空，以及攝影師需要的黃金時刻。","headline":"顯示日出日落的 Garmin 錶面","image":"https://glean-watch.github.io/img/dygn/01_hero.jpg","inLanguage":"zh-tw","mainEntityOfPage":"https://glean-watch.github.io/zh-tw/guides/garmin-sunrise-sunset-watch-face/","publisher":{"@id":"https://glean-watch.github.io/#org"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":"https://glean-watch.github.io/zh-tw/guides/","name":"指南","position":1},{"@type":"ListItem","item":"https://glean-watch.github.io/zh-tw/guides/garmin-sunrise-sunset-watch-face/","name":"顯示日出日落的 Garmin 錶面","position":2}]}]}</script>
+<link rel="alternate" hreflang="en" href="https://glean-watch.github.io/guides/garmin-sunrise-sunset-watch-face/">
+<link rel="alternate" hreflang="pl" href="https://glean-watch.github.io/pl/guides/garmin-sunrise-sunset-watch-face/">
+<link rel="alternate" hreflang="de" href="https://glean-watch.github.io/de/guides/garmin-sunrise-sunset-watch-face/">
+<link rel="alternate" hreflang="fr" href="https://glean-watch.github.io/fr/guides/garmin-sunrise-sunset-watch-face/">
+<link rel="alternate" hreflang="es" href="https://glean-watch.github.io/es/guides/garmin-sunrise-sunset-watch-face/">
+<link rel="alternate" hreflang="it" href="https://glean-watch.github.io/it/guides/garmin-sunrise-sunset-watch-face/">
+<link rel="alternate" hreflang="nl" href="https://glean-watch.github.io/nl/guides/garmin-sunrise-sunset-watch-face/">
+<link rel="alternate" hreflang="pt" href="https://glean-watch.github.io/pt/guides/garmin-sunrise-sunset-watch-face/">
+<link rel="alternate" hreflang="sk" href="https://glean-watch.github.io/sk/guides/garmin-sunrise-sunset-watch-face/">
+<link rel="alternate" hreflang="cs" href="https://glean-watch.github.io/cs/guides/garmin-sunrise-sunset-watch-face/">
+<link rel="alternate" hreflang="sv" href="https://glean-watch.github.io/sv/guides/garmin-sunrise-sunset-watch-face/">
+<link rel="alternate" hreflang="zh-cn" href="https://glean-watch.github.io/zh-cn/guides/garmin-sunrise-sunset-watch-face/">
+<link rel="alternate" hreflang="zh-sg" href="https://glean-watch.github.io/zh-cn/guides/garmin-sunrise-sunset-watch-face/">
+<link rel="alternate" hreflang="zh-my" href="https://glean-watch.github.io/zh-cn/guides/garmin-sunrise-sunset-watch-face/">
+<link rel="alternate" hreflang="zh-tw" href="https://glean-watch.github.io/zh-tw/guides/garmin-sunrise-sunset-watch-face/">
+<link rel="alternate" hreflang="zh-hk" href="https://glean-watch.github.io/zh-tw/guides/garmin-sunrise-sunset-watch-face/">
+<link rel="alternate" hreflang="zh-mo" href="https://glean-watch.github.io/zh-tw/guides/garmin-sunrise-sunset-watch-face/">
+<link rel="alternate" hreflang="ms" href="https://glean-watch.github.io/ms/guides/garmin-sunrise-sunset-watch-face/">
+<link rel="alternate" hreflang="id" href="https://glean-watch.github.io/id/guides/garmin-sunrise-sunset-watch-face/">
+<link rel="alternate" hreflang="x-default" href="https://glean-watch.github.io/guides/garmin-sunrise-sunset-watch-face/">
+<link rel="preload" href="/assets/fonts/space-grotesk.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="/assets/site.css">
+<script src="/assets/menu.js" defer></script>
+</head>
+<body>
+<header class="top">
+  <a class="wordmark" href="/">GLEAN</a>
+  <nav aria-label="Main">
+    <a href="/zh-tw/guides/" aria-current="page">指南</a>
+    <a href="/help/">說明</a>
+    <a class="privacy" href="/privacy/">隱私</a>
+    <a class="kofi" href="https://ko-fi.com/glean" aria-label="在 Ko-fi 上請我喝杯咖啡" title="在 Ko-fi 上請我喝杯咖啡"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M11.351 2.715c-2.7 0-4.986.025-6.83.26C2.078 3.285 0 5.154 0 8.61c0 3.506.182 6.13 1.585 8.493 1.584 2.701 4.233 4.182 7.662 4.182h.83c4.209 0 6.494-2.234 7.637-4a9.5 9.5 0 0 0 1.091-2.338C21.792 14.688 24 12.22 24 9.208v-.415c0-3.247-2.13-5.507-5.792-5.87-1.558-.156-2.65-.208-6.857-.208m0 1.947c4.208 0 5.09.052 6.571.182 2.624.311 4.13 1.584 4.13 4v.39c0 2.156-1.792 3.844-3.87 3.844h-.935l-.156.649c-.208 1.013-.597 1.818-1.039 2.546-.909 1.428-2.545 3.064-5.922 3.064h-.805c-2.571 0-4.831-.883-6.078-3.195-1.09-2-1.298-4.155-1.298-7.506 0-2.181.857-3.402 3.012-3.714 1.533-.233 3.559-.26 6.39-.26m6.547 2.287c-.416 0-.65.234-.65.546v2.935c0 .311.234.545.65.545 1.324 0 2.051-.754 2.051-2s-.727-2.026-2.052-2.026"/><path class="heart" d="M7.507 7.131c-1.818 0-3.013 1.48-3.013 3.142 0 1.533.858 2.857 1.949 3.897.727.701 1.87 1.429 2.649 1.896a1.47 1.47 0 0 0 1.507 0c.78-.467 1.922-1.195 2.623-1.896 1.117-1.039 1.974-2.364 1.974-3.897 0-1.662-1.247-3.142-3.039-3.142-1.065 0-1.792.545-2.338 1.298-.493-.753-1.246-1.298-2.312-1.298"/></svg></a>
+    <a class="facebook" href="https://www.facebook.com/gleanwatchfaces" aria-label="Glean 的 Facebook" title="Glean 的 Facebook"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9.101 23.691v-7.98H6.627v-3.667h2.474v-1.58c0-4.085 1.848-5.978 5.858-5.978.401 0 .955.042 1.468.103a8.68 8.68 0 0 1 1.141.195v3.325a8.623 8.623 0 0 0-.653-.036 26.805 26.805 0 0 0-.733-.009c-.707 0-1.259.096-1.675.309a1.686 1.686 0 0 0-.679.622c-.258.42-.374.995-.374 1.752v1.297h3.919l-.386 2.103-.287 1.564h-3.246v8.245C19.396 23.238 24 18.179 24 12.044c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.628 3.874 10.35 9.101 11.647Z"/></svg></a>
+    <a class="instagram" href="https://www.instagram.com/gleanwatchfaces/" aria-label="Glean 的 Instagram" title="Glean 的 Instagram"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5" fill="none" stroke="currentColor" stroke-width="2.2"/><circle cx="12" cy="12" r="4.4" fill="none" stroke="currentColor" stroke-width="2.2"/><circle cx="17.4" cy="6.6" r="1.4"/></svg></a>
+  </nav>
+</header>
+<div class="bar">
+<nav class="tabs" aria-label="Sections">
+  <a href="/zh-tw/">錶面</a>
+  <a href="/zh-tw/apps/">應用程式</a>
+  <a href="/zh-tw/games/">遊戲</a>
+  <a href="/unlock/">解鎖碼</a>
+</nav>
+<details class="lang">
+  <summary aria-label="語言: 繁體中文"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><span>ZH-TW</span></summary>
+  <ul role="list">
+  <li><a href="/id/guides/garmin-sunrise-sunset-watch-face/" hreflang="id" lang="id">Bahasa Indonesia</a></li>
+  <li><a href="/ms/guides/garmin-sunrise-sunset-watch-face/" hreflang="ms" lang="ms">Bahasa Melayu</a></li>
+  <li><a href="/cs/guides/garmin-sunrise-sunset-watch-face/" hreflang="cs" lang="cs">Čeština</a></li>
+  <li><a href="/de/guides/garmin-sunrise-sunset-watch-face/" hreflang="de" lang="de">Deutsch</a></li>
+  <li><a href="/guides/garmin-sunrise-sunset-watch-face/" hreflang="en" lang="en">English</a></li>
+  <li><a href="/es/guides/garmin-sunrise-sunset-watch-face/" hreflang="es" lang="es">Español</a></li>
+  <li><a href="/fr/guides/garmin-sunrise-sunset-watch-face/" hreflang="fr" lang="fr">Français</a></li>
+  <li><a href="/it/guides/garmin-sunrise-sunset-watch-face/" hreflang="it" lang="it">Italiano</a></li>
+  <li><a href="/nl/guides/garmin-sunrise-sunset-watch-face/" hreflang="nl" lang="nl">Nederlands</a></li>
+  <li><a href="/pl/guides/garmin-sunrise-sunset-watch-face/" hreflang="pl" lang="pl">Polski</a></li>
+  <li><a href="/pt/guides/garmin-sunrise-sunset-watch-face/" hreflang="pt" lang="pt">Português</a></li>
+  <li><a href="/sk/guides/garmin-sunrise-sunset-watch-face/" hreflang="sk" lang="sk">Slovenčina</a></li>
+  <li><a href="/sv/guides/garmin-sunrise-sunset-watch-face/" hreflang="sv" lang="sv">Svenska</a></li>
+  <li><a href="/zh-cn/guides/garmin-sunrise-sunset-watch-face/" hreflang="zh-cn" lang="zh-cn">简体中文</a></li>
+  <li><a href="/zh-tw/guides/garmin-sunrise-sunset-watch-face/" hreflang="zh-tw" lang="zh-tw" aria-current="true">繁體中文</a></li>
+  </ul>
+</details>
+</div>
+<main id="main">
+<a class="back" href="/zh-tw/guides/"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 5l-7 7 7 7"/></svg>指南</a>
+<article class="prose article">
+<h1>顯示日出日落的 Garmin 錶面</h1>
+<p class="lead">顯示日出和日落的錶面：任何位置都能顯示時間、24 小時日照圓環、日照弧線、隨太陽變化的天空，以及攝影師需要的黃金時刻。</p>
+<p>你的 Garmin 知道你所在地的日出日落時間，錶面可以把它顯示出來：作為下一次日出或日落的時間，作為繞著錶面畫出的一整天的光線，或是作為隨時刻變色的天空。它不需要 GPS：錶面使用手錶天氣的地點，或你最近一次活動的地點。</p>
+<h2>一整天的光線</h2>
+<p><a href="/zh-tw/faces/dygn/">Dygn</a> 把你的一天畫成一個 24 小時圓環，正午在頂端，今天從日出到日落的白晝用暖色點亮，太陽停在現在的時刻上，底部顯示今天的日出和日落，或剩下的日照時間。<a href="/zh-tw/faces/blackline/">Blackline</a> 在下方外緣畫一條日照弧線，從日出到日落逐漸填滿，上方是一條即時航向帶。</p>
+<ul class="grid" role="list">
+<li class="card"><a href="/zh-tw/faces/dygn/"><img src="/img/dygn/01_hero.jpg" srcset="/img/dygn/01_hero-360.webp 360w, /img/dygn/01_hero.webp 720w" sizes="(max-width: 480px) calc(100vw - 32px), (max-width: 900px) calc(50vw - 28px), 344px" width="720" height="720" alt="Dygn – Garmin 手錶錶面" loading="lazy"><span class="cat">數字</span><span class="name">Dygn</span><span class="pitch">日光環資料錶面</span></a></li>
+<li class="card"><a href="/zh-tw/faces/blackline/"><img src="/img/blackline/01_hero.jpg" srcset="/img/blackline/01_hero-360.webp 360w, /img/blackline/01_hero.webp 720w" sizes="(max-width: 480px) calc(100vw - 32px), (max-width: 900px) calc(50vw - 28px), 344px" width="720" height="720" alt="Blackline – Garmin 手錶錶面" loading="lazy"><span class="cat">數字</span><span class="name">Blackline</span><span class="pitch">戰術指南針與 6 個資料欄</span></a></li>
+</ul>
+<h2>隨太陽變化的天空</h2>
+<p>在這些風景錶面上，天空本身就告訴你太陽在哪裡：黎明、白天、黃昏和夜晚，依你的位置算出，而不只是看時鐘。</p>
+<ul><li><a href="/zh-tw/faces/fjell/">Fjell</a>：一座隨你活動而積滿白雪的山。</li><li><a href="/zh-tw/faces/hav/">Hav</a>：一處海灣，潮水就是你的 Body Battery，天黑後月亮掛在水面上。</li><li><a href="/zh-tw/faces/eng/">Eng</a>、<a href="/zh-tw/faces/blom/">Blom</a> 和 <a href="/zh-tw/faces/lov/">Löv</a>：一片薰衣草田、一枝櫻花和一枝楓樹枝。</li></ul>
+<ul class="grid" role="list">
+<li class="card"><a href="/zh-tw/faces/fjell/"><img src="/img/fjell/01_hero.jpg" srcset="/img/fjell/01_hero-360.webp 360w, /img/fjell/01_hero.webp 720w" sizes="(max-width: 480px) calc(100vw - 32px), (max-width: 900px) calc(50vw - 28px), 344px" width="720" height="720" alt="Fjell – Garmin 手錶錶面" loading="lazy"><span class="cat">自然</span><span class="name">Fjell</span><span class="pitch">雪山風景，步數目標</span></a></li>
+<li class="card"><a href="/zh-tw/faces/hav/"><img src="/img/hav/01_hero.jpg" srcset="/img/hav/01_hero-360.webp 360w, /img/hav/01_hero.webp 720w" sizes="(max-width: 480px) calc(100vw - 32px), (max-width: 900px) calc(50vw - 28px), 344px" width="720" height="720" alt="Hav – Garmin 手錶錶面" loading="lazy"><span class="cat">海洋</span><span class="name">Hav</span><span class="pitch">海灘與潮汐風景</span></a></li>
+<li class="card"><a href="/zh-tw/faces/eng/"><img src="/img/eng/01_hero.jpg" srcset="/img/eng/01_hero-360.webp 360w, /img/eng/01_hero.webp 720w" sizes="(max-width: 480px) calc(100vw - 32px), (max-width: 900px) calc(50vw - 28px), 344px" width="720" height="720" alt="Eng – Garmin 手錶錶面" loading="lazy"><span class="cat">自然</span><span class="name">Eng</span><span class="pitch">薰衣草田自然風景</span></a></li>
+</ul>
+<h2>任何位置都能顯示下一次日出或日落</h2>
+<p>在每一款有讀數的 Glean 錶面上，任何位置都可以顯示下一次日出或日落：早上顯示即將到來的日落，天黑後顯示下一次日出，以地平線上的太陽標示。在錶面設定中選擇即可：<a href="/zh-tw/guides/customize-garmin-watch-face/">如何修改錶面顯示的內容</a>說明了具體做法。<a href="/zh-tw/faces/siffra/">Siffra</a> 還會在日落後把數字換成夜間紅色，在黑暗中保護你的眼睛。</p>
+<h2>黃金時刻和藍調時刻</h2>
+<p>對攝影師來說，<a href="/zh-tw/apps/ljus/">Ljus</a> 是一個專為光線而做的小工具：在概覽中倒數黃金時刻和藍調時刻，錶面一圈顯示今天的光線，還有一個指向日落方位的指南針。</p>
+<ul class="grid" role="list">
+<li class="card"><a href="/zh-tw/apps/ljus/"><img src="/img/ljus/01_hero.jpg" srcset="/img/ljus/01_hero-360.webp 360w, /img/ljus/01_hero.webp 720w" sizes="(max-width: 480px) calc(100vw - 32px), (max-width: 900px) calc(50vw - 28px), 344px" width="720" height="720" alt="Ljus – Garmin 手錶小工具" loading="lazy"><span class="cat">小工具 · 星空</span><span class="name">Ljus</span><span class="pitch">黃金時刻與藍調時刻</span></a></li>
+<li class="card"><a href="/zh-tw/faces/siffra/"><img src="/img/siffra/01_hero.jpg" srcset="/img/siffra/01_hero-360.webp 360w, /img/siffra/01_hero.webp 720w" sizes="(max-width: 480px) calc(100vw - 32px), (max-width: 900px) calc(50vw - 28px), 344px" width="720" height="720" alt="Siffra – Garmin 手錶錶面" loading="lazy"><span class="cat">實用</span><span class="name">Siffra</span><span class="pitch">超大數字，清晰易讀</span></a></li>
+</ul>
+<h2>日出顯示 -- 時</h2>
+<p>錶面在知道你在哪裡之前會顯示 --，而不是用猜的。讓手錶透過手機上的 Garmin Connect 接收天氣，或在戶外用 GPS 記錄一次活動，時間就會出現。<a href="/help/">說明頁面</a>有詳細說明。</p>
+</article>
+<section class="more-guides">
+<h2>更多指南</h2>
+<ul>
+<li><a href="/zh-tw/guides/install-garmin-watch-face/">如何在 Garmin 手錶上安裝錶面</a></li>
+<li><a href="/zh-tw/guides/customize-garmin-watch-face/">如何修改 Garmin 錶面顯示的內容</a></li>
+<li><a href="/zh-tw/guides/garmin-instinct-watch-faces/">Garmin Instinct 錶面</a></li>
+<li><a href="/zh-tw/guides/garmin-fenix-8-watch-faces/">Garmin fēnix 8 錶面</a></li>
+<li><a href="/zh-tw/guides/body-battery-watch-face/">顯示 Body Battery 的 Garmin 錶面</a></li>
+<li><a href="/zh-tw/guides/garmin-forerunner-watch-faces/">Garmin Forerunner 錶面</a></li>
+<li><a href="/zh-tw/guides/garmin-weather-watch-face/">顯示天氣的 Garmin 錶面</a></li>
+<li><a href="/zh-tw/guides/garmin-moon-phase-watch-face/">顯示月相的 Garmin 錶面</a></li>
+<li><a href="/zh-tw/guides/easy-to-read-garmin-watch-face/">清晰易讀的 Garmin 錶面</a></li>
+<li><a href="/zh-tw/guides/garmin-watch-face-battery-life/">錶面與 Garmin 手錶的續航</a></li>
+<li><a href="/zh-tw/guides/garmin-watch-face-icons-explained/">Garmin 錶面圖示與符號說明</a></li>
+<li><a href="/zh-tw/guides/garmin-fenix-9-watch-faces/">Garmin fēnix 9 錶面</a></li>
+<li><a href="/zh-tw/guides/garmin-venu-watch-faces/">Garmin Venu 錶面</a></li>
+<li><a href="/zh-tw/guides/garmin-vivoactive-watch-faces/">Garmin vívoactive 錶面</a></li>
+<li><a href="/zh-tw/guides/garmin-forerunner-165-watch-faces/">Garmin Forerunner 165 錶面</a></li>
+<li><a href="/zh-tw/guides/garmin-forerunner-970-watch-faces/">Garmin Forerunner 970 錶面</a></li>
+<li><a href="/zh-tw/guides/garmin-fenix-7-epix-watch-faces/">Garmin fēnix 7 與 epix 錶面</a></li>
+<li><a href="/zh-tw/guides/garmin-watch-face-not-showing/">Garmin 錶面無法安裝、不顯示或換不了時</a></li>
+<li><a href="/zh-tw/guides/garmin-watch-face-with-seconds/">有秒數的 Garmin 錶面</a></li>
+<li><a href="/zh-tw/guides/garmin-running-watch-face/">跑者適用的 Garmin 錶面</a></li>
+<li><a href="/zh-tw/guides/garmin-analog-watch-face/">Garmin 指針錶面</a></li>
+<li><a href="/zh-tw/guides/minimalist-garmin-watch-face/">簡約極簡風 Garmin 錶面</a></li>
+<li><a href="/zh-tw/guides/garmin-christmas-tree-watch-face/">Garmin 聖誕樹錶面</a></li>
+</ul>
+</section>
+</main>
+<footer class="foot">
+  <p>© Glean · <a href="https://ko-fi.com/glean">請我喝杯咖啡</a> · <a href="https://www.facebook.com/gleanwatchfaces">Facebook</a> · <a href="https://www.instagram.com/gleanwatchfaces/">Instagram</a></p>
+  <p class="fine">Garmin 和 Connect IQ 是 Garmin Ltd. 的商標。</p>
+  <p class="fine"><a href="/unlock/">Unlock a trial</a> · <a href="/terms/">Terms</a> · <a href="/refunds/">Refunds</a> · <a href="/privacy/">Privacy</a></p>
+  <nav class="langs" aria-label="語言"><a href="/id/guides/garmin-sunrise-sunset-watch-face/" hreflang="id" lang="id">Bahasa Indonesia</a> · <a href="/ms/guides/garmin-sunrise-sunset-watch-face/" hreflang="ms" lang="ms">Bahasa Melayu</a> · <a href="/cs/guides/garmin-sunrise-sunset-watch-face/" hreflang="cs" lang="cs">Čeština</a> · <a href="/de/guides/garmin-sunrise-sunset-watch-face/" hreflang="de" lang="de">Deutsch</a> · <a href="/guides/garmin-sunrise-sunset-watch-face/" hreflang="en" lang="en">English</a> · <a href="/es/guides/garmin-sunrise-sunset-watch-face/" hreflang="es" lang="es">Español</a> · <a href="/fr/guides/garmin-sunrise-sunset-watch-face/" hreflang="fr" lang="fr">Français</a> · <a href="/it/guides/garmin-sunrise-sunset-watch-face/" hreflang="it" lang="it">Italiano</a> · <a href="/nl/guides/garmin-sunrise-sunset-watch-face/" hreflang="nl" lang="nl">Nederlands</a> · <a href="/pl/guides/garmin-sunrise-sunset-watch-face/" hreflang="pl" lang="pl">Polski</a> · <a href="/pt/guides/garmin-sunrise-sunset-watch-face/" hreflang="pt" lang="pt">Português</a> · <a href="/sk/guides/garmin-sunrise-sunset-watch-face/" hreflang="sk" lang="sk">Slovenčina</a> · <a href="/sv/guides/garmin-sunrise-sunset-watch-face/" hreflang="sv" lang="sv">Svenska</a> · <a href="/zh-cn/guides/garmin-sunrise-sunset-watch-face/" hreflang="zh-cn" lang="zh-cn">简体中文</a> · <a href="/zh-tw/guides/garmin-sunrise-sunset-watch-face/" hreflang="zh-tw" lang="zh-tw" aria-current="page">繁體中文</a></nav>
+</footer>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "5a213bfdc7184e7f98b355798dd74883"}'></script>
+</body>
+</html>

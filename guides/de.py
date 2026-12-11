@@ -40,6 +40,10 @@ Wählen Sie in derselben Liste der installierten Zifferblätter in der App das Z
 ## Wenn etwas -- zeigt
 
 Ein Zifferblatt zeigt --, wo es noch nichts Wahres zu zeigen hat: das Wetter, bis die Uhr über Garmin Connect auf dem Smartphone eine Vorhersage erhalten hat, Sonnenauf- und -untergang, bis die Uhr weiß, wo Sie sind. Die [[help|Hilfeseite]] (auf Englisch) erklärt jeden Fall.
+
+## Wenn sich ein Zifferblatt nicht installieren lässt
+
+Ein Zifferblatt, das in der Warteschlange hängen bleibt oder nie in der Liste auf der Uhr erscheint, hat die Uhr noch nicht erreicht: [[garmin-watch-face-not-showing|Wenn ein Zifferblatt sich nicht installiert oder nicht erscheint]] geht die Lösungen durch.
 """,
     },
     {
@@ -200,7 +204,8 @@ Auf jedem Glean-Zifferblatt mit Werten kann jeder Platz Body Battery zeigen: Wä
     {
         "slug": "garmin-forerunner-watch-faces",
         "date": "2026-12-07",
-        "title": "Zifferblätter für die Garmin Forerunner 265, 965, 570 und 970 · Glean",
+        "title": "Zifferblätter für Garmin Forerunner 255, 265, 955 und alle Modelle · Glean",
+        "updated": "2026-12-11",
         "h1": "Zifferblätter für die Garmin Forerunner",
         "description": "Connect IQ-Zifferblätter für jede Forerunner: was zum AMOLED der 165, 265, 570, 965 und 970 "
                        "passt, was zur 255 und 955 in praller Sonne und welche auf der älteren 245 und 945 laufen.",
@@ -396,6 +401,610 @@ Glean-Zifferblätter lesen, was die Uhr schon hat: das Wetter höchstens einmal 
 - Pulse Ox den ganzen Tag, in den Gesundheitseinstellungen der Uhr, kostet mehr als jedes Zifferblatt: Stellen Sie es auf „Im Schlaf“ oder schalten Sie es ab.
 
 [[customize-garmin-watch-face|Ändern, was Ihr Zifferblatt zeigt]] erklärt die Einstellungen eines Zifferblatts.
+""",
+    },
+    {
+        "slug": "garmin-watch-face-icons-explained",
+        "date": "2026-12-11",
+        "title": "Symbole auf dem Garmin-Zifferblatt und ihre Bedeutung · Glean",
+        "h1": "Symbole und Icons auf dem Garmin-Zifferblatt erklärt",
+        "description": "Was die kleinen Bilder auf einem Garmin-Zifferblatt bedeuten: Herz, Fußabdrücke, Flamme, Blitz, "
+                       "Treppe, Telefon, Glocke und Mond, und warum ein Wert -- zeigt.",
+        "text": """
+Ein Zifferblatt hat Platz für eine Zahl, nicht für das Wort, das sagt, was sie ist. Darum kennzeichnen Zifferblätter jeden Wert mit einem kleinen Bild: ein Herz für die Herzfrequenz, Fußabdrücke für die Schritte. Die meisten Zifferblätter, Garmins eigene eingeschlossen, nutzen für dieselben Dinge Bilder derselben Art, auch wenn jedes sie auf seine Weise zeichnet. Hier steht, was sie bedeuten, so wie unsere Zifferblätter sie zeichnen.
+
+## Die Werte
+
+- Ein Herz: Ihre aktuelle Herzfrequenz, in Schlägen pro Minute.
+- Fußabdrücke: die Schritte heute.
+- Eine Flamme: die heute verbrannten Kalorien.
+- Eine gewundene Strecke: die Distanz heute, in Kilometern oder Meilen, je nach Einstellung der Uhr.
+- Eine Treppe: die heute gestiegenen Etagen.
+- Eine Stoppuhr: die Intensitätsminuten dieser Woche, die Minuten mäßiger oder intensiver Aktivität, die Garmin auf ein Wochenziel anrechnet.
+- Ein Blitz: Body Battery, Garmins Schätzung Ihrer Energiereserve, von 0 bis 100.
+- Ein Kopf mit Zahnrad: Stress, von 0 bis 100; unter 25 ist Ruhe.
+- Berge: die Höhe, in Metern oder Fuß.
+- Ein Messinstrument: der Luftdruck.
+- Eine Lunge: die Atmung, Ihre Atemzüge pro Minute.
+- Ein Tropfen mit O2: Pulse Ox, der Sauerstoff in Ihrem Blut.
+- Eine Sanduhr: die Erholungszeit, die Stunden, bis Sie wieder bereit für hartes Training sind.
+- Ein Herz mit Streifen darüber: VO2max, Garmins Maß für Ihre Fitness.
+- Eine Mondsichel: der Schlafwert, die letzte Nacht von 100.
+
+## Das Wetter und die Sonne
+
+- Eine Sonne, Wolken, Regen, Schnee, ein Gewitter oder Nebel: das Wetter jetzt, mit der Temperatur daneben.
+- Ein Thermometer: das vorhergesagte Tageshoch und -tief, geschrieben als 19°/9°.
+- Eine Sonne am Horizont: der nächste Sonnenaufgang, mit ihren Strahlen, oder der nächste Sonnenuntergang, eine halbe Sonne, die unter die Linie sinkt.
+
+## Die Symbole oben
+
+Manche Symbole sind keine Werte, sondern der Zustand der Uhr, und ein gut gemachtes Zifferblatt zeigt sie nur, wenn sie etwas zu sagen haben:
+
+- Eine Batterie: die Ladung der Uhr, ihr Füllstand und oft ein Prozentwert.
+- Ein durchgestrichenes Bluetooth-Symbol oder ein Telefon: Ihr Smartphone ist nicht verbunden, also kommen weder Benachrichtigungen noch Wetter an.
+- Eine Glocke, oft mit einer Zahl: wartende Benachrichtigungen.
+- Ein Kreis mit Balken oder auf vielen Zifferblättern eine Mondsichel: „Nicht stören“ ist an.
+- Ein Wecker: ein Alarm ist gestellt.
+
+Auf unseren Zifferblättern bedeutet ein Mond immer den Schlafwert, und „Nicht stören“ ist immer der Kreis mit Balken, damit die beiden nie verwechselt werden.
+
+## Kurze Wörter statt Bilder
+
+Einige Zifferblätter beschriften ihre Werte mit kurzen Wörtern, wie ein Terminal oder ein Instrument: HR für Herzfrequenz, STP Schritte, CAL Kalorien, FLR Etagen, BOD Body Battery, STR Stress, ELV Höhe, PRS Luftdruck, TMP die Temperatur, SUN Sonnenauf- oder -untergang, REC Erholung, SLP Schlafwert. [[logg]] liest sich wie ein Terminal; [[blackline]] kennzeichnet jedes seiner sechs Felder mit seinem Symbol über einer Anzeige in Schablonenschrift.
+
+[[cards:datum,blackline,matare]]
+
+## Wenn ein Wert -- zeigt
+
+Zwei Striche bedeuten, dass das Zifferblatt noch nichts Wahres zu zeigen hat und nicht raten will: das Wetter, bis die Uhr eine Vorhersage von Ihrem Smartphone hat, Sonnenauf- und -untergang, bis sie weiß, wo Sie sind, VO2max, bis Sie oft genug draußen gelaufen oder gegangen sind, damit Garmin den Wert berechnen kann. Die [[help|Hilfeseite]] erklärt jeden Fall.
+
+## Wählen, was jeder Platz zeigt
+
+Auf jedem Glean-Zifferblatt mit Werten kann jeder Platz einen von bis zu zwanzig Werten zeigen oder leer bleiben, und sein Bild folgt Ihrer Wahl: [[customize-garmin-watch-face|Ändern, was Ihr Zifferblatt zeigt]] erklärt, wie. Das Handbuch Ihrer Uhr listet die Statussymbole von Garmins eigenen Zifferblättern.
+""",
+    },
+    {
+        "slug": "garmin-fenix-9-watch-faces",
+        "date": "2026-12-11",
+        "title": "Zifferblätter für die Garmin fēnix 9, fēnix 9 Pro und Pro Solar · Glean",
+        "h1": "Zifferblätter für die Garmin fēnix 9",
+        "description": "Connect IQ Zifferblätter für jede fēnix 9: das AMOLED in 43, 47 und 51 mm, die Pro mit ihrem "
+                       "51-mm-Display, das Memory-in-Pixel-Display der Pro Solar und wie Sie das Zifferblatt wechseln.",
+        "text": """
+Jedes Glean-Zifferblatt läuft auf jeder fēnix 9: der fēnix 9 in 43, 47 und 51 mm, der fēnix 9 Pro in 43, 47 und 51 mm und der fēnix 9 Pro Solar in 47 und 51 mm. Darunter sind vier verschiedene Displays, und jedes Zifferblatt ist für jedes davon gezeichnet, Schrift und Ziffern für diese Größe gemacht statt von einer anderen gestreckt.
+
+## Welches Display Ihre fēnix 9 hat
+
+- fēnix 9 und fēnix 9 Pro, 43 mm: AMOLED, 416 mal 416 Pixel.
+- fēnix 9 47 und 51 mm und fēnix 9 Pro 47 mm: AMOLED, 454 mal 454.
+- fēnix 9 Pro 51 mm: AMOLED, 466 mal 466, das größte Display aller Uhren, auf denen unsere Zifferblätter laufen.
+- fēnix 9 Pro Solar 47 und 51 mm: Memory-in-Pixel, 260 und 280 Pixel, immer an und am besten in praller Sonne.
+
+## Das Zifferblatt auf einer fēnix 9 wechseln
+
+1. Installieren Sie das Zifferblatt aus der App Connect IQ Store auf Ihrem Smartphone, oben mit Ihrer fēnix 9 ausgewählt: [[install-garmin-watch-face|Ein Zifferblatt installieren]] erklärt, wie.
+2. Halten Sie auf der Uhr, vom Zifferblatt aus, die Taste MENU gedrückt (die mittlere links) und wählen Sie Zifferblatt.
+3. Blättern Sie zum Zifferblatt und wählen Sie es aus. Seine Einstellungen finden Sie auf dem Smartphone, in der App Connect IQ Store.
+
+## Auf dem AMOLED
+
+Zifferblätter mit einem Bild kommen auf dem tiefen Schwarz des AMOLED am besten zur Geltung: das Polarlicht von [[norrsken]] über verschneiten Bergen, der fraktale Baum aus Glutlicht von [[gren]], die brechende Welle von [[dyning]]. Ruht die Uhr, lässt Always-on das Bild weg und hält nur ein sparsames Zifferblatt erleuchtet, was auf einer Uhr zählt, die Sie tagelang in den Bergen tragen: [[garmin-watch-face-battery-life|Was ein Zifferblatt an Akku kostet]] erklärt es.
+
+[[cards:norrsken,gren,dyning]]
+
+## Auf der Pro Solar
+
+Das Memory-in-Pixel-Display der Pro Solar zeigt 64 Farben und braucht Licht, statt es zu verbrauchen. Zifferblätter mit großen Ziffern und starkem Kontrast lesen sich darauf am besten: [[klar]], [[stor]] mit seinem Papier-Thema und [[kol]], ein taktisches Panel auf gewebtem Carbon. Hier ticken die Sekunden auch bei gesenktem Handgelenk weiter.
+
+[[cards:klar,stor,kol]]
+
+## Daten für lange Tage draußen
+
+Eine fēnix ist für Tage in den Bergen gemacht, und ein Daten-Zifferblatt stellt alles, was Sie prüfen, auf einen Bildschirm. [[karta]] legt Ihre Werte und eine Randanzeige über eine dunkle topografische Karte; [[lage]] gibt jedem Wert ein Urteil, vor oder hinter dem Plan; [[blackline]] lässt oben ein Live-Kursband laufen, einen Kompass auf dem Zifferblatt selbst; und [[flyg]] liest Ihre Höhe wie der Höhenmesser eines Piloten.
+
+[[cards:karta,lage,blackline]]
+
+## Was die fēnix 9 dazugibt
+
+- Touch: Halten Sie einen Wert auf einem kostenpflichtigen Glean-Zifferblatt gedrückt, und die Uhr öffnet ihren eigenen Glance dafür; halten Sie das Datum für den Kalender.
+- VO2max und Schlafwert als Werte, neben Herzfrequenz, Body Battery, Stress und den übrigen: [[garmin-watch-face-icons-explained|was jedes Symbol bedeutet]].
+- Den Speicher für ein generiertes Bild hinter dem Zifferblatt.
+
+Sie kommen von einer fēnix 8? [[garmin-fenix-8-watch-faces|Zifferblätter für die fēnix 8]] zeigt, was zu ihr passt; ein gekauftes Zifferblatt läuft auch auf Ihrer neuen Uhr, ohne dass Sie zweimal bezahlen.
+""",
+    },
+    {
+        "slug": "garmin-venu-watch-faces",
+        "date": "2026-12-11",
+        "title": "Zifferblätter für die Garmin Venu 4, Venu 3 und Venu 2 · Glean",
+        "h1": "Zifferblätter für die Garmin Venu",
+        "description": "Connect IQ Zifferblätter für Venu 4, Venu 3, 3S, Venu 2, 2S und 2 Plus: wie Sie das Zifferblatt "
+                       "wechseln, welche zum AMOLED passen und was das Always-on-Display kostet.",
+        "text": """
+Die Venu ist Garmins Smartwatch für jeden Tag, mit einem hellen AMOLED-Display, das ein Zifferblatt von seiner besten Seite zeigt. Jedes Glean-Zifferblatt läuft auf der Venu 4 in 41 und 45 mm, der Venu 3 und 3S und der Venu 2, 2S und 2 Plus, jeweils für die eigene Displaygröße gezeichnet.
+
+## Das Zifferblatt auf einer Venu wechseln
+
+1. Installieren Sie das Zifferblatt aus der App Connect IQ Store auf Ihrem Smartphone, oben mit Ihrer Venu ausgewählt: [[install-garmin-watch-face|Ein Zifferblatt installieren]] erklärt, wie.
+2. Halten Sie auf der Uhr das Zifferblatt gedrückt, oder öffnen Sie die Einstellungen der Uhr und wählen Sie Zifferblatt.
+3. Wischen Sie zum Zifferblatt und wählen Sie es aus. Seine Einstellungen finden Sie auf dem Smartphone, in der App Connect IQ Store.
+
+## Zifferblätter für das AMOLED
+
+Das Display einer Venu zeigt tiefes Schwarz und die volle Farbpalette. [[norrsken]] setzt große Ziffern über das Polarlicht; [[blom]] einen Kirschzweig, dessen Blüten Ihre Body Battery sind, unter einem Himmel, der der Sonne folgt; [[glimt]] einen sanften Gruß in einem Verlauf aus Blau, Violett und Rosé.
+
+[[cards:norrsken,blom,glimt]]
+
+## Elegante Zifferblätter für die kleinere Venu
+
+Auf der Venu 4 mit 41 mm, der Venu 3S und der Venu 2S wirkt ein Zifferblatt mit feinen Details wie Schmuck. [[parla]] hat ein Perlmutt-Zifferblatt mit roségoldenen Zeigern und geschliffenen Steinen an den Stunden; [[krans]] einen Kranz aus Rosen, der für jedes Zwölftel Ihres Schrittziels eine Blüte öffnet; [[stjarna]] Ihr Sternbild in echten Sternen, mit dem Mond in seiner echten Phase.
+
+[[cards:parla,krans,stjarna]]
+
+## Always-on auf einer Venu
+
+Mit dem Always-on-Display hält eine Venu einen Teil ihres Displays erleuchtet, während Sie nicht hinsehen, und ihr Akku leert sich spürbar schneller. Jedes Glean-Zifferblatt zeichnet dafür sein eigenes sparsames Always-on-Zifferblatt, das weniger als ein Zehntel der Pixel leuchten lässt, und lässt sein Bild weg. Schalten Sie Always-on aus, und das Zifferblatt wacht auf, wenn Sie das Handgelenk heben. [[garmin-watch-face-battery-life|Zifferblätter und der Akku Ihrer Garmin]] erklärt es.
+
+## Gedrückt halten
+
+Halten Sie auf einer Venu 3 oder 4 einen Wert auf einem kostenpflichtigen Glean-Zifferblatt gedrückt, und die Uhr öffnet ihren eigenen Glance dafür, mit allen Details; halten Sie das Datum gedrückt, um den Kalender zu öffnen. Die Venu 3 und 4 geben einem Zifferblatt außerdem Ihren Schlafwert und VO2max.
+
+## Welche Venu-Modelle
+
+Auf der ersten Venu laufen nur die kostenlosen Zifferblätter und die kostenlosen Testversionen, da Garmin für sie keine kostenpflichtigen Zifferblätter verkauft. Die Venu Sq und die Venu X1 haben rechteckige Displays, und unsere Zifferblätter sind für runde gezeichnet.
+
+Wenn etwas nicht so erscheint, wie es soll, hilft [[garmin-watch-face-not-showing|Wenn ein Zifferblatt sich nicht installiert oder nicht erscheint]] weiter.
+""",
+    },
+    {
+        "slug": "garmin-vivoactive-watch-faces",
+        "date": "2026-12-11",
+        "title": "Zifferblätter für die Garmin vívoactive 6 und vívoactive 5 · Glean",
+        "h1": "Zifferblätter für die Garmin vívoactive",
+        "description": "Connect IQ Zifferblätter für vívoactive 6 und vívoactive 5: wie Sie das Zifferblatt wechseln, "
+                       "welche zum hellen AMOLED passen und welche auf der vívoactive 4 laufen.",
+        "text": """
+Die vívoactive 5 und 6 teilen sich ein Display: ein helles, rundes AMOLED mit 390 mal 390 Pixeln, mit Touch und zwei Tasten. Jedes Glean-Zifferblatt läuft auf beiden, gezeichnet für dieses Display.
+
+## Das Zifferblatt auf einer vívoactive 5 oder 6 wechseln
+
+1. Installieren Sie das Zifferblatt aus der App Connect IQ Store auf Ihrem Smartphone, oben mit Ihrer vívoactive ausgewählt: [[install-garmin-watch-face|Ein Zifferblatt installieren]] erklärt, wie.
+2. Halten Sie auf der Uhr das Zifferblatt gedrückt, oder öffnen Sie die Einstellungen der Uhr und wählen Sie Zifferblatt.
+3. Wischen Sie zum Zifferblatt und wählen Sie es aus. Seine Einstellungen finden Sie auf dem Smartphone, in der App Connect IQ Store.
+
+Lässt sich das Zifferblatt nicht wechseln oder steht das neue nicht in der Liste, ist die Installation meist noch nicht auf der Uhr angekommen: [[garmin-watch-face-not-showing|Wenn ein Zifferblatt sich nicht installiert oder nicht erscheint]] hat die Lösungen.
+
+## Zifferblätter für das helle Display
+
+Das AMOLED der vívoactive lässt Farben leuchten. [[lov]] ist ein Ahornzweig, dessen Herbstblätter Ihre Body Battery sind und fallen, während der Tag Ihre Energie verbraucht; [[raket]] lässt beim Gehen eine Rakete um das Zifferblatt zum Mond fliegen; [[kompis]] hält ein kleines Haustier, dessen Laune Ihrer Body Battery folgt.
+
+[[cards:lov,raket,kompis]]
+
+## Für jeden Tag und jedes Training
+
+Eine vívoactive trägt man zu allem, und diese Zifferblätter zeigen Ihnen den Tag auf einen Blick: [[ringar]] legt drei Zielringe um eine große, ruhige Uhrzeit; [[ruta]] setzt Ihre Werte auf kräftige Farbkacheln, lesbar auf Armlänge; [[vecka]] zeichnet Ihre Woche als sieben Balken gegen Ihr Ziel.
+
+[[cards:ringar,ruta,vecka]]
+
+## Gedrückt halten
+
+Halten Sie einen Wert auf einem kostenpflichtigen Glean-Zifferblatt gedrückt, und die Uhr öffnet ihren eigenen Glance dafür, mit allen Details; halten Sie das Datum für den Kalender.
+
+## Akku
+
+Auf einer vívoactive mit AMOLED entscheidet das Always-on-Display über Ihren Akku, mehr als jedes Zifferblatt. Jedes Glean-Zifferblatt zeichnet sein eigenes sparsames Always-on-Zifferblatt; ist Always-on aus, wacht das Zifferblatt auf, wenn Sie das Handgelenk heben. [[garmin-watch-face-battery-life|Zifferblätter und der Akku Ihrer Garmin]] erklärt es.
+
+## Die vívoactive 4, 4S und 3 Music
+
+Garmin verkauft für diese Uhren keine kostenpflichtigen Zifferblätter, daher stehen unsere kostenpflichtigen dort nicht im Store. Die kostenlosen schon, [[vila]], [[fjaril]] und [[lykt]], und ebenso die kostenlosen Testversionen von [[siffra]], [[kol]], [[gitter]] und [[flyg]]: Sind die zwei Tage einer Testversion um, behält ein [[unlock|Freischaltcode]] von dieser Website sie auf Ihrer Uhr.
+""",
+    },
+    {
+        "slug": "garmin-forerunner-165-watch-faces",
+        "date": "2026-12-11",
+        "title": "Zifferblätter für die Garmin Forerunner 165, 170 und 70 · Glean",
+        "h1": "Zifferblätter für die Garmin Forerunner 165",
+        "description": "Connect IQ Zifferblätter für die Forerunner 165 und 165 Music und die 170 und 70 mit demselben "
+                       "Display: wie Sie das Zifferblatt wechseln und welche zu einer Laufuhr mit AMOLED passen.",
+        "text": """
+Die Forerunner 165 brachte ein AMOLED-Display in Garmins günstigste Laufuhr: 390 mal 390 Pixel, hell und scharf. Die Forerunner 170 und 70 haben dasselbe Display, und jedes Glean-Zifferblatt läuft auf allen dreien, Music-Ausgaben eingeschlossen, gezeichnet für diese Größe.
+
+## Das Zifferblatt auf einer Forerunner 165 wechseln
+
+1. Installieren Sie das Zifferblatt aus der App Connect IQ Store auf Ihrem Smartphone, oben mit Ihrer Forerunner ausgewählt: [[install-garmin-watch-face|Ein Zifferblatt installieren]] erklärt, wie.
+2. Halten Sie auf der Uhr, vom Zifferblatt aus, die Taste UP gedrückt (sie trägt auch die Aufschrift MENU) und wählen Sie Zifferblatt.
+3. Blättern Sie zum Zifferblatt und wählen Sie es aus. Seine Einstellungen finden Sie auf dem Smartphone, in der App Connect IQ Store.
+
+## Groß und klar zwischen den Läufen
+
+Auf einer Uhr dieser Größe ist ein Zifferblatt, das sich mitten im Lauf auf einen Blick lesen lässt, viel wert. [[tavla]] setzt die Uhrzeit in Ziffern wie auf Verkehrsschildern, mit vier Werten in großer Schrift darunter; [[siffra]] macht die Ziffern so groß, wie das runde Display sie fasst, und hat eine kostenlose Testversion; [[klar]] stapelt die Stunden über den Minuten.
+
+[[cards:tavla,siffra,klar]]
+
+## Trainingsdaten auf dem Zifferblatt
+
+Stellen Sie einen Platz auf die Erholungszeit, und Sie sehen, wann Sie wieder bereit für hartes Training sind; Herzfrequenz, Body Battery und Stress zeigen, wie der Tag läuft. [[lage]] gibt jedem Wert ein Urteil, vor oder hinter dem Plan; [[kurva]] zeichnet die letzten Stunden von Herzfrequenz, Body Battery und Stress; [[vecka]] zeichnet Ihre Woche als sieben Balken gegen Ihr Ziel. [[garmin-running-watch-face|Zifferblätter für Läufer]] zeigt mehr.
+
+[[cards:lage,kurva,vecka]]
+
+## Ein Bild auf dem AMOLED
+
+Auch Farbe bringt das Display der 165 zur Geltung: das Polarlicht von [[norrsken]], der fraktale Baum aus Glutlicht von [[gren]], der Neon-Sonnenuntergang über dem Meer von [[kust]].
+
+[[cards:norrsken,gren,kust]]
+
+## Touch und Akku
+
+Die Forerunner 165 hat einen Touchscreen: Halten Sie einen Wert auf einem kostenpflichtigen Glean-Zifferblatt gedrückt, und die Uhr öffnet ihren eigenen Glance dafür, und halten Sie das Datum für den Kalender. Mit dem Always-on-Display leert sich der Akku schneller; jedes Glean-Zifferblatt zeichnet sein eigenes sparsames Always-on-Zifferblatt, und [[garmin-watch-face-battery-life|Zifferblätter und der Akku Ihrer Garmin]] erklärt die Wahl.
+
+Der [[garmin-forerunner-watch-faces|Forerunner-Ratgeber]] behandelt jede andere Forerunner, und der [[garmin-forerunner-970-watch-faces|Ratgeber zur Forerunner 970]] das Spitzenmodell.
+""",
+    },
+    {
+        "slug": "garmin-forerunner-970-watch-faces",
+        "date": "2026-12-11",
+        "title": "Zifferblätter für die Garmin Forerunner 970, 965 und 570 · Glean",
+        "h1": "Zifferblätter für die Garmin Forerunner 970",
+        "description": "Connect IQ Zifferblätter für die Forerunner 970 und die 965 und 570 in 47 mm mit demselben "
+                       "Display: Zifferblatt wechseln, Daten-Zifferblätter fürs Training und Bilder fürs AMOLED.",
+        "text": """
+Die Forerunner 970 ist Garmins Spitzenmodell unter den Laufuhren, mit einem AMOLED-Display von 454 mal 454 Pixeln; die Forerunner 965 und die 570 in 47 mm teilen es, und die 570 in 42 mm hat eines mit 390 Pixeln. Jedes Glean-Zifferblatt läuft auf allen, für jede Größe gezeichnet.
+
+## Das Zifferblatt auf einer Forerunner 970 wechseln
+
+1. Installieren Sie das Zifferblatt aus der App Connect IQ Store auf Ihrem Smartphone, oben mit Ihrer Forerunner ausgewählt: [[install-garmin-watch-face|Ein Zifferblatt installieren]] erklärt, wie.
+2. Halten Sie auf der Uhr, vom Zifferblatt aus, die Taste UP gedrückt (sie trägt auch die Aufschrift MENU) und wählen Sie Zifferblatt; oder halten Sie das Zifferblatt selbst gedrückt.
+3. Blättern Sie zum Zifferblatt und wählen Sie es aus. Seine Einstellungen finden Sie auf dem Smartphone, in der App Connect IQ Store.
+
+## Daten für einen Trainingsblock
+
+Eine Uhr für ernsthaftes Training verdient ein Zifferblatt, das zeigt, wo Sie stehen. [[lage]] gibt jedem Wert rund um seine große Uhrzeit ein Urteil: vor Ihrem Tempo oder dahinter, steigend oder fallend. [[knut]] hat sechs Werte, zwei Zielanzeigen und gestern, heute und morgen in einer geflochtenen Kordel. [[logg]] zeigt sieben Datenzeilen, jede mit einem Balken zu ihrem Ziel oder einer Sparkline der letzten zwei Stunden.
+
+[[cards:lage,knut,logg]]
+
+Jeder Platz kann Erholungszeit, VO2max oder Schlafwert zeigen, Werte, die die 970 einem Zifferblatt gibt und ältere Uhren nicht: [[garmin-watch-face-icons-explained|was jedes Symbol bedeutet]]. [[garmin-running-watch-face|Zifferblätter für Läufer]] zeigt mehr.
+
+## Ein Bild auf dem großen AMOLED
+
+Das Display der 970 ist groß und scharf genug für ein Zifferblatt mit Bild: das Polarlicht von [[norrsken]], die brechende Welle aus türkisem Licht von [[dyning]], der fraktale Farn von [[ormbunke]].
+
+[[cards:norrsken,dyning,ormbunke]]
+
+## Touch und Akku
+
+Halten Sie einen Wert auf einem kostenpflichtigen Glean-Zifferblatt gedrückt, und die Uhr öffnet ihren eigenen Glance dafür; halten Sie das Datum für den Kalender. Mit dem Always-on-Display leert sich der Akku schneller, darum zeichnet jedes Glean-Zifferblatt sein eigenes sparsames Always-on-Zifferblatt: [[garmin-watch-face-battery-life|Zifferblätter und der Akku Ihrer Garmin]] erklärt es.
+
+Der [[garmin-forerunner-watch-faces|Forerunner-Ratgeber]] behandelt jede andere Forerunner, und der [[garmin-forerunner-165-watch-faces|Ratgeber zur Forerunner 165]] das kleinere AMOLED.
+""",
+    },
+    {
+        "slug": "garmin-fenix-7-epix-watch-faces",
+        "date": "2026-12-11",
+        "title": "Zifferblätter für die Garmin fēnix 7 und epix (Gen 2, Pro) · Glean",
+        "h1": "Zifferblätter für die Garmin fēnix 7 und epix",
+        "description": "Connect IQ Zifferblätter für fēnix 7, 7S, 7X und Pro sowie epix Gen 2 und epix Pro: Zifferblatt "
+                       "wechseln, was zu Memory-in-Pixel und AMOLED passt, und die Daten darauf.",
+        "text": """
+Die fēnix 7 und die epix (Gen 2) sind dieselbe Uhr mit zwei Arten von Display: die fēnix 7 mit Memory-in-Pixel, immer an und am besten im Sonnenlicht, die epix mit AMOLED. Jedes Glean-Zifferblatt läuft auf allen, von der fēnix 7S bis zur epix Pro 51 mm, für jedes Display gezeichnet.
+
+## Welches Display Ihre Uhr hat
+
+- fēnix 7S und 7S Pro: Memory-in-Pixel, 240 Pixel.
+- fēnix 7 und 7 Pro: Memory-in-Pixel, 260 Pixel.
+- fēnix 7X und 7X Pro, dazu Enduro 2 und tactix 7: Memory-in-Pixel, 280 Pixel.
+- epix Pro 42 mm: AMOLED, 390 Pixel. epix (Gen 2) und epix Pro 47 mm: 416. epix Pro 51 mm: 454.
+
+## Das Zifferblatt wechseln
+
+1. Installieren Sie das Zifferblatt aus der App Connect IQ Store auf Ihrem Smartphone, oben mit Ihrer Uhr ausgewählt: [[install-garmin-watch-face|Ein Zifferblatt installieren]] erklärt, wie.
+2. Halten Sie auf der Uhr, vom Zifferblatt aus, die Taste MENU gedrückt (die mittlere links) und wählen Sie Zifferblatt.
+3. Blättern Sie zum Zifferblatt und wählen Sie es aus. Seine Einstellungen finden Sie auf dem Smartphone, in der App Connect IQ Store.
+
+## Auf einer fēnix 7
+
+Memory-in-Pixel zeigt 64 Farben und liest sich bei hellem Licht am besten, darum passen Zifferblätter mit großen Ziffern und starkem Kontrast, und die Sekunden ticken auch bei gesenktem Handgelenk weiter. [[klar]] zeichnet eine dunkle Uhrzeit auf hellem Grund; [[blackline]] ist ein taktisches Instrument mit einem Live-Kursband, einem Kompass quer über den oberen Rand des Zifferblatts; [[fjell]] ist ein Berg, der sich mit Schnee füllt, während Sie sich bewegen, unter einem Himmel, der der Sonne folgt.
+
+[[cards:klar,blackline,fjell]]
+
+## Auf einer epix
+
+Das AMOLED der epix lässt ein Bild leuchten: das Polarlicht von [[norrsken]], das gotische Zifferblatt von [[natt]] mit dem Mond in seiner echten Phase, der fraktale Baum aus Glutlicht von [[gren]]. Ruht die Uhr, hält Always-on ein sparsames Zifferblatt erleuchtet und lässt das Bild weg: [[garmin-watch-face-battery-life|Was ein Zifferblatt an Akku kostet]] erklärt es.
+
+[[cards:norrsken,natt,gren]]
+
+## Die Datenfelder
+
+Eine fēnix zeigt viel, und ein Daten-Zifferblatt ordnet es so, dass Sie es lesen können: [[datum]] setzt seine Werte um eine große, klare Uhrzeit; [[karta]] legt Ihre Werte und eine Randanzeige über eine dunkle topografische Karte; [[kol]] zeigt eine sehr große Uhrzeit, zwei Bogenanzeigen und fünf Werte auf gewebtem Carbon. Jeder Wert ist mit seinem Symbol gekennzeichnet: [[garmin-watch-face-icons-explained|was jedes Symbol bedeutet]].
+
+[[cards:datum,karta,kol]]
+
+## Touch auf fēnix 7 und epix
+
+Beide haben einen Touchscreen: Halten Sie einen Wert auf einem kostenpflichtigen Glean-Zifferblatt gedrückt, und die Uhr öffnet ihren eigenen Glance dafür; halten Sie das Datum für den Kalender. Wechseln Sie später zu einer fēnix 8 oder 9? Ein gekauftes Zifferblatt kommt mit: siehe [[garmin-fenix-8-watch-faces|die fēnix 8]] und [[garmin-fenix-9-watch-faces|die fēnix 9]].
+""",
+    },
+    {
+        "slug": "garmin-watch-face-not-showing",
+        "date": "2026-12-11",
+        "title": "Garmin-Zifferblatt wird nicht angezeigt oder installiert: Lösungen · Glean",
+        "h1": "Wenn sich ein Garmin-Zifferblatt nicht installieren, anzeigen oder wechseln lässt",
+        "description": "Was tun, wenn ein Connect IQ Zifferblatt in der Warteschlange hängt, sich nicht installiert, nicht "
+                       "in der Liste der Uhr steht, sich nicht wechseln lässt, -- oder ein IQ-Symbol zeigt.",
+        "text": """
+Die Installation eines Zifferblatts führt von der App Connect IQ Store über Garmin Connect und Bluetooth zur Uhr. Erscheint ein Zifferblatt nicht, ist einer dieser Schritte noch nicht passiert. Das sind die üblichen Ursachen, in der Reihenfolge, in der sich das Prüfen lohnt.
+
+## Hängt in der Warteschlange oder installiert sich nicht
+
+Ein Zifferblatt, das als in der Warteschlange angezeigt wird, wartet darauf, dass die Uhr synchronisiert. Es wird übertragen, sobald die Uhr das nächste Mal mit Garmin Connect auf Ihrem Smartphone synchronisiert.
+
+1. Halten Sie die Uhr in der Nähe des Smartphones, mit eingeschaltetem Bluetooth.
+2. Öffnen Sie Garmin Connect auf dem Smartphone und synchronisieren Sie die Uhr von Hand: Ziehen Sie auf dem Hauptbildschirm nach unten, oder nutzen Sie die Schaltfläche zum Synchronisieren auf der Seite Ihres Geräts.
+3. Lassen Sie Garmin Connect geöffnet, bis die Synchronisierung fertig ist; ein Zifferblatt braucht ein, zwei Minuten.
+4. Immer noch in der Warteschlange? Starten Sie Uhr und Smartphone neu und synchronisieren Sie erneut.
+
+Beide Apps sollten auf dem neuesten Stand sein, die Firmware der Uhr ebenso: Eine ältere App Connect IQ Store oder Firmware ist eine häufige Ursache.
+
+## Das Zifferblatt steht nicht in der Liste auf der Uhr
+
+Öffnen Sie vom Zifferblatt aus die Liste der Zifferblätter (MENU oder UP gedrückt halten und Zifferblatt wählen, oder auf einer Uhr mit Touchscreen das Zifferblatt selbst gedrückt halten). Steht das neue Zifferblatt nicht darin, hat die Installation die Uhr nicht erreicht: Synchronisieren Sie wie oben. Prüfen Sie auch, ob das oben in der App Connect IQ Store ausgewählte Gerät die Uhr ist, die Sie tragen: Mit mehr als einer Garmin kann ein Zifferblatt auf der anderen landen.
+
+## Die Uhr ist voll
+
+Eine Uhr fasst nur eine begrenzte Zahl von Zifferblättern, Apps und Widgets. Ist sie voll, kann kein neues hinzukommen. Öffnen Sie in der App Connect IQ Store die installierten Zifferblätter Ihrer Uhr, löschen Sie die, die Sie nicht mehr tragen, und synchronisieren Sie. Ein gekauftes Zifferblatt können Sie jederzeit wieder installieren, ohne zweimal zu bezahlen.
+
+## Das Zifferblatt lässt sich nicht wechseln
+
+Das Zifferblatt, das Sie auf der Uhr auswählen, ist das, das sie trägt. Springt es zurück oder bewegt sich die Liste nicht, starten Sie die Uhr neu. Prüfen Sie auf einer Uhr mit Touchscreen, ob der Touchscreen gesperrt ist.
+
+## Einstellungen, die nicht ankommen
+
+Die Einstellungen eines Zifferblatts werden auf dem Smartphone gespeichert und gehen bei der nächsten Synchronisierung an die Uhr. Speichern Sie in der App Connect IQ Store, halten Sie die Uhr in der Nähe und synchronisieren Sie. Erscheinen sie immer noch nicht, wechseln Sie zu einem anderen Zifferblatt und zurück; so liest das Zifferblatt seine Einstellungen neu.
+
+## Das Zifferblatt ist eingefroren oder zeigt ein IQ-Symbol
+
+Ein Zifferblatt, das stehen geblieben ist, oder die Buchstaben IQ mit einem Ausrufezeichen, wo das Zifferblatt sein sollte, bedeuten, dass das Zifferblatt auf einen Fehler gestoßen ist. Starten Sie zuerst die Uhr neu. Passiert es wieder, sehen Sie im Store nach einem Update des Zifferblatts, und gibt es keines, schreiben Sie seinem Entwickler über den Kontakt auf seiner Store-Seite, wie die [[help#contact|Hilfeseite]] erklärt: Wir beheben, was gemeldet wird.
+
+## Ein Wert zeigt --
+
+Das Zifferblatt ist dann ehrlich, nicht kaputt: Es hat noch nichts Wahres zu zeigen. Das Wetter erscheint, sobald die Uhr eine Vorhersage von Ihrem Smartphone hat; Sonnenauf- und -untergang, sobald sie weiß, wo Sie sind. Die [[help|Hilfeseite]] erklärt jeden Fall, und [[garmin-watch-face-icons-explained|was jedes Symbol bedeutet]] den Rest des Zifferblatts.
+
+## Eine Testversion zeigt „Testzeit abgelaufen“
+
+Eine kostenlose Testversion lässt das ganze Zifferblatt zwei Tage laufen, sperrt sich dann und zeigt einen QR-Code. Um das Zifferblatt zu behalten, kaufen Sie es im Store oder holen Sie sich hier einen [[unlock|Freischaltcode]].
+""",
+    },
+    {
+        "slug": "garmin-sunrise-sunset-watch-face",
+        "date": "2026-12-11",
+        "title": "Garmin-Zifferblätter mit Sonnenaufgang und Sonnenuntergang · Glean",
+        "h1": "Garmin-Zifferblätter mit Sonnenauf- und -untergang",
+        "description": "Zifferblätter mit Sonnenauf- und -untergang: als Uhrzeit in jedem Platz, als 24-Stunden-Ring des "
+                       "Tageslichts, als Bogen, als Himmel, der der Sonne folgt, und die goldene Stunde für Fotografen.",
+        "text": """
+Ihre Garmin weiß, wann die Sonne dort, wo Sie sind, auf- und untergeht, und ein Zifferblatt kann es zeigen: als Uhrzeit des nächsten Sonnenauf- oder -untergangs, als das Licht des ganzen Tages rund um das Zifferblatt, oder als Himmel in der Farbe der Stunde. GPS braucht es dafür nicht: Das Zifferblatt nutzt den Ort des Wetters Ihrer Uhr oder Ihrer letzten Aktivität.
+
+## Das Licht des ganzen Tages
+
+[[dygn]] zeichnet Ihren Tag als 24-Stunden-Ring mit Mittag oben, das heutige Tageslicht warm erleuchtet von Sonnenaufgang bis Sonnenuntergang und die Sonne an der Stelle der aktuellen Uhrzeit, unten der heutige Sonnenauf- und -untergang oder das verbleibende Tageslicht. [[blackline]] lässt am unteren Rand einen Tageslichtbogen laufen, der sich von Sonnenaufgang bis Sonnenuntergang füllt, unter einem Live-Kursband.
+
+[[cards:dygn,blackline]]
+
+## Ein Himmel, der der Sonne folgt
+
+Auf diesen Landschaften sagt Ihnen der Himmel selbst, wo die Sonne steht: Morgendämmerung, Tag, Abenddämmerung und Nacht, berechnet aus Ihrem Standort, nie nur aus der Uhrzeit.
+
+- [[fjell]]: ein Berg, der sich mit Schnee füllt, während Sie sich bewegen.
+- [[hav]]: eine Bucht, deren Flut Ihre Body Battery ist, mit dem Mond über dem Wasser nach Einbruch der Dunkelheit.
+- [[eng]], [[blom]] und [[lov]]: ein Lavendelfeld, ein Kirschzweig und ein Ahornzweig.
+
+[[cards:fjell,hav,eng]]
+
+## Der nächste Sonnenauf- oder -untergang in jedem Platz
+
+Auf jedem Glean-Zifferblatt mit Werten kann jeder Platz den nächsten Sonnenauf- oder -untergang zeigen: morgens den kommenden Sonnenuntergang, nach Einbruch der Dunkelheit den nächsten Sonnenaufgang, gekennzeichnet durch eine Sonne am Horizont. Wählen Sie ihn in den Einstellungen des Zifferblatts: [[customize-garmin-watch-face|Ändern, was Ihr Zifferblatt zeigt]] erklärt, wie. [[siffra]] färbt seine Ziffern nach Sonnenuntergang außerdem in ein nächtliches Rot, um Ihre Augen im Dunkeln zu schonen.
+
+## Goldene Stunde und blaue Stunde
+
+Für Fotografen ist [[ljus]] ein Widget für das Licht selbst: ein Countdown zur goldenen und zur blauen Stunde in seinem Glance, das heutige Licht rund um das Zifferblatt und ein Kompass zum Sonnenuntergang.
+
+[[cards:ljus,siffra]]
+
+## Wenn der Sonnenaufgang -- zeigt
+
+Ein Zifferblatt zeigt --, bis es weiß, wo Sie sind, statt zu raten. Lassen Sie die Uhr das Wetter über Garmin Connect auf Ihrem Smartphone empfangen, oder zeichnen Sie draußen eine Aktivität mit GPS auf, und die Zeiten erscheinen. Die [[help|Hilfeseite]] erklärt es.
+""",
+    },
+    {
+        "slug": "garmin-watch-face-with-seconds",
+        "date": "2026-12-11",
+        "title": "Garmin-Zifferblätter mit Sekunden und Sekundenzeiger · Glean",
+        "h1": "Garmin-Zifferblätter mit Sekunden",
+        "description": "Zifferblätter mit Sekunden in Ziffern oder einem gleitenden Sekundenzeiger: warum die Sekunden auf "
+                       "manchen Displays bei gesenktem Handgelenk stehen bleiben und was sie an Akku kosten.",
+        "text": """
+Viele Connect IQ Zifferblätter zeigen nur Stunden und Minuten. Jedes kostenpflichtige Glean-Zifferblatt kann die Sekunden zeigen und hat eine Einstellung, um sie abzuschalten. Ob sie bei gesenktem Handgelenk weiterlaufen, hängt vom Display Ihrer Uhr ab.
+
+## Ein Sekundenzeiger
+
+Auf diesen analogen Zifferblättern haben die Sekunden einen eigenen Zeiger:
+
+- [[visare]]: ein schlanker Sekundenzeiger mit rundem Gegengewicht, tickend oder gleitend, auf einem Zifferblatt mit zwölf großen Ziffern.
+- [[frost]]: ein Sekundenzeiger mit einer Schneeflocke als Gegengewicht, tickend oder gleitend, über einem Zifferblatt aus Eis.
+- [[matare]]: ein Sekundenzeiger, der tickend oder gleitend um eine Minuterie läuft, über drei Instrumentenanzeigen.
+- [[atelier]]: eine kleine Sekunde, die bei sechs in einem eigenen Hilfszifferblatt gleitet, wie bei einer eleganten Uhr.
+- [[flyg]]: eine orange Marke, die mit den Sekunden am Rand entlangwandert, auf einem Höhenmesser für Piloten.
+
+[[cards:visare,frost,matare]]
+
+## Sekunden in Ziffern
+
+Digitale Zifferblätter setzen die Sekunden neben oder unter die Uhrzeit: [[kol]] neben eine riesige weiße Uhrzeit auf gewebtem Carbon, [[knut]] neben die Uhrzeit mit der Kalenderwoche, und [[datum]] als Live-Sekunden beim Datum. [[artefact]] lässt den Neon-Doppelpunkt zwischen seinen Nixie-Röhren jede Sekunde pulsieren.
+
+[[cards:kol,knut,artefact]]
+
+## Warum die Sekunden bei gesenktem Handgelenk stehen bleiben
+
+- Auf einem Memory-in-Pixel-Display, etwa einer fēnix 7, einer fēnix Solar, einer Forerunner 255 oder einer Instinct, laufen die Sekunden immer: Garmin lässt ein Zifferblatt jede Sekunde einen kleinen Teil des Displays neu zeichnen, innerhalb eines strengen Energiebudgets.
+- Auf einem AMOLED-Display, etwa einer Venu, einer vívoactive 5, einer Forerunner 165 oder 970, einer fēnix 8 oder einer epix, sind die Sekunden zu sehen, solange das Display wach ist. Das Always-on-Display lässt sie weg, um Display und Akku zu schonen.
+
+## Was Sekunden kosten
+
+Auf einem Memory-in-Pixel-Display sehr wenig, da ein Zifferblatt nur das kleine Feld der Sekunden neu zeichnet. Wenn Sie jede letzte Stunde Akku herausholen wollen, schalten Sie sie in den Einstellungen des Zifferblatts ab: [[garmin-watch-face-battery-life|Zifferblätter und der Akku Ihrer Garmin]] nennt die anderen Einstellungen, die mehr ausmachen.
+
+[[customize-garmin-watch-face|Ändern, was Ihr Zifferblatt zeigt]] erklärt die Einstellungen eines Zifferblatts, und die Seite [[analog|Analoge Zifferblätter]] zeigt jedes Zifferblatt mit Zeigern.
+""",
+    },
+    {
+        "slug": "garmin-running-watch-face",
+        "date": "2026-12-11",
+        "title": "Die besten Garmin-Zifferblätter für Läufer · Glean",
+        "h1": "Garmin-Zifferblätter für Läufer",
+        "description": "Zifferblätter fürs Laufen: Erholungszeit, VO2max, Herzfrequenz, Body Battery und die Aktivität "
+                       "Ihrer Woche auf einem Bildschirm, und große Ziffern, die Sie auch unterwegs lesen.",
+        "text": """
+Während eines Laufs zeigt Ihre Uhr ihre Trainingsseiten, nicht das Zifferblatt. Das Zifferblatt sehen Sie den Rest des Tages: ob Sie sich erholt haben, wie Ihre Woche läuft, wie viel Energie Ihnen für die Einheit heute Abend bleibt. Diese Zifferblätter bringen das auf einen Bildschirm.
+
+## Die Werte, die für Läufer zählen
+
+Auf jedem Glean-Zifferblatt mit Werten kann jeder Platz einen von bis zu zwanzig Werten zeigen. Für Läufer sind diese nützlich:
+
+- Erholungszeit: die Stunden, bis Sie wieder bereit für hartes Training sind.
+- VO2max: Garmins Maß für Ihre Fitness, auf Uhren, die den Wert liefern.
+- Herzfrequenz jetzt, dazu Body Battery und Stress, für Ihre Form heute.
+- Schlafwert, für die letzte Nacht.
+- Intensitätsminuten dieser Woche, Distanz und Schritte heute.
+
+Auf aktuellen Uhren kann ein Platz für die Distanz auch die Laufdistanz dieser Woche zeigen, gezählt ab dem ersten Wochentag Ihrer Uhr. [[customize-garmin-watch-face|Ändern, was Ihr Zifferblatt zeigt]] erklärt, wie, und [[garmin-watch-face-icons-explained|was jedes Symbol bedeutet]] die Bilder daneben.
+
+## Zifferblätter, die auf Ihren Daten aufbauen
+
+[[lage]] gibt jedem Wert rund um seine große Uhrzeit ein Urteil, vor Ihrem Tempo oder dahinter, über einem Diagramm der letzten Stunden. [[kurva]] zeichnet Herzfrequenz, Body Battery, Stress und Luftdruck über die letzten Stunden, jeweils mit Höchst- und Tiefstwert. [[vecka]] zeichnet Ihre Woche als sieben Balken, jeden Tag gegen sein Ziel, mit den noch kommenden Tagen der Vorwoche als Kontur, damit es immer etwas zu schlagen gibt.
+
+[[cards:lage,kurva,vecka]]
+
+## Unterwegs lesbar
+
+Beim Einlaufen oder auf dem Heimweg ist ein Zifferblatt, das Sie auf einen Blick lesen, mehr wert als ein dicht gefülltes. [[tavla]] setzt die Uhrzeit in Ziffern wie auf Verkehrsschildern, mit vier Werten in großer Schrift; [[ruta]] setzt jeden Wert auf eine kräftige Farbkachel; [[ringar]] legt drei Zielringe um eine große, ruhige Uhrzeit.
+
+[[cards:tavla,ruta,ringar]]
+
+## Jeder Schritt zählt irgendwo
+
+[[one-more-step]] addiert die Distanz, die Ihre Uhr jeden Tag misst, zu einer Reise um den Äquator, 40.075 km, mit berühmten Strecken, die Sie unterwegs hinter sich lassen: Alle Ihre Läufe und Spaziergänge zählen dazu.
+
+Die Ratgeber für die [[garmin-forerunner-watch-faces|Forerunner]], die [[garmin-forerunner-165-watch-faces|Forerunner 165]] und die [[garmin-forerunner-970-watch-faces|Forerunner 970]] zeigen, was zu jedem Display passt.
+""",
+    },
+    {
+        "slug": "garmin-analog-watch-face",
+        "date": "2026-12-11",
+        "title": "Analoge Zifferblätter für Garmin: klassische Zeiger, smarte Daten · Glean",
+        "h1": "Analoge Zifferblätter für Garmin",
+        "description": "Analoge Connect IQ Zifferblätter mit echten Zeigern: eine elegante Uhr, ein gut lesbares Zifferblatt, "
+                       "ein Instrumentenbrett, ein Höhenmesser für Piloten und mehr, mit Ihren Werten drumherum.",
+        "text": """
+Ein analoges Zifferblatt liest sich auf einen Blick, am Winkel der Zeiger, bevor Sie eine einzige Ziffer gelesen haben. Diese Zifferblätter sind wie echte Uhrenzifferblätter gezeichnet, jedes mit eigenem Charakter, und halten Ihre Werte rundherum griffbereit.
+
+## Klassisch und elegant
+
+[[atelier]] ist eine elegante Armbanduhr für die Smartwatch: ein Guilloché-Zifferblatt mit Sonnenschliff, polierte Dauphine-Zeiger, ein Fenster für Tag und Datum und drei Hilfszifferblätter, mit Ihrem Namen oder Ihren Initialen unter der Zwölf. [[parla]] ist Schmuck: ein Perlmutt-Zifferblatt, roségoldene Zeiger und ein geschliffener Stein an jeder Stunde. [[frost]] ist ein winterliches Zifferblatt aus Eis mit Kristallindizes und einer Schneeflocke in der Mitte, die mit Ihren Schritten wächst.
+
+[[cards:atelier,parla,frost]]
+
+## Gut lesbar
+
+[[visare]] hat zwölf große Ziffern und zwei Zeiger, die Sie nicht verwechseln: einen kurzen, breiten weißen Stundenzeiger und einen langen Minutenzeiger in Farbe. Es ist gemacht, um ohne Brille gelesen zu werden.
+
+## Instrumente
+
+[[matare]] ist ein Instrumentenbrett: drei Anzeigen mit Skalen und Nadeln, vier Werte in den Ecken und Zeiger als Kontur, die sich über allem lesen lassen. [[flyg]] ist ein Höhenmesser für Piloten, mit breiten weißen Zeigern und Ihrer Höhe in seinen Fenstern; es hat eine kostenlose Testversion. [[dack]] ist ein Rennwagenrad von der Seite, dessen Reifen sich mit Ihren Schritten füllt.
+
+[[cards:matare,flyg,dack]]
+
+## Mit Geschichte
+
+[[natt]] ist ein gotisches Zifferblatt mit dem Mond in seiner echten Phase in einem Fenster bei sechs. [[skold]] ist ein runder Wikingerschild, dessen 24 Runen eine nach der anderen leuchten, während Ihre Schritte ihr Ziel füllen.
+
+[[cards:natt,skold,visare]]
+
+## Sekunden und das Always-on-Zifferblatt
+
+Die meisten dieser Zifferblätter haben einen Sekundenzeiger, tickend, gleitend oder ausgeschaltet: [[garmin-watch-face-with-seconds|Zifferblätter mit Sekunden]] erklärt, wann er läuft. Auf einer Uhr mit AMOLED behält jedes in Ruhe ein sparsames Zifferblatt, die Zeiger als Kontur; [[atelier]] lässt nur 1 % des Displays leuchten.
+
+Die Seite [[analog|Analoge Zifferblätter]] zeigt sie alle zusammen.
+""",
+    },
+    {
+        "slug": "minimalist-garmin-watch-face",
+        "date": "2026-12-11",
+        "title": "Schlichte, minimalistische Zifferblätter für Garmin · Glean",
+        "h1": "Schlichte, minimalistische Zifferblätter für Garmin",
+        "description": "Klare Connect IQ Zifferblätter ohne Überflüssiges: ein Schweizer Raster, große Ziffern, der "
+                       "Horizont eines Planeten, drei ruhige Ringe, und wie Sie jedes Zifferblatt schlichter machen.",
+        "text": """
+Ein minimalistisches Zifferblatt zeigt zuerst die Uhrzeit und hält alles andere ruhig. Diese sind so gezeichnet: je eine starke Idee, viel Schwarz und Werte nur dort, wo Sie sie haben wollen.
+
+## Die Uhrzeit und wenig sonst
+
+[[stor]] setzt die Stunden über die Minuten, in Ziffern so hoch, wie Ihre Uhr es erlaubt. [[klar]] stapelt die Uhrzeit ebenfalls, so groß, wie das Display es erlaubt, mit einem Wert auf jeder Seite. [[siffra]] macht die Ziffern so groß, wie das runde Display sie fasst, mit einer Anzeige an jeder Seite; es hat eine kostenlose Testversion.
+
+[[cards:stor,klar,siffra]]
+
+## Design, das auffällt
+
+[[gitter]] ist Internationaler Typografischer Stil am Handgelenk: ein Raster aus sechs Spalten, fette Stunden über den Minuten in Ihrer Akzentfarbe, drei Werte in den Zellen des Rasters. [[horisont]] lässt einen dunklen Planeten über dem Zifferblatt aufgehen, sein Horizont eine dünne Lichtlinie, die mit Ihren Schritten wächst, in Schwarz-Weiß oder einer von vier Tönungen. [[ringar]] legt drei ruhige Zielringe um eine große Uhrzeit.
+
+[[cards:gitter,horisont,ringar]]
+
+## Still wie Papier
+
+Ein kostenloses Zifferblatt liest sich wie ein E-Reader: [[vila]] setzt eine große Serifen-Uhrzeit über eine gravierte Sanduhr, deren Sand beim Gehen rinnt.
+
+[[cards:vila]]
+
+## Jedes Zifferblatt schlichter machen
+
+Bei jedem Glean-Zifferblatt können Sie die Werte in den Einstellungen einzeln abschalten und die Sekunden ausblenden. Weniger liest sich schneller und verbraucht etwas weniger Akku: [[customize-garmin-watch-face|Ändern, was Ihr Zifferblatt zeigt]] erklärt, wie. Die Seite [[simple|Schlichte Zifferblätter]] zeigt sie alle zusammen, und [[easy-to-read-garmin-watch-face|gut lesbare Zifferblätter]] die, die zum Lesen ohne Brille gemacht sind.
+""",
+    },
+    {
+        "slug": "garmin-christmas-tree-watch-face",
+        "date": "2026-12-11",
+        "title": "Weihnachtsbaum-Zifferblätter für Garmin, mit Countdown · Glean",
+        "h1": "Weihnachtsbaum-Zifferblätter für Garmin",
+        "description": "Ein Weihnachtsbaum auf Ihrer Garmin: eine Fichte, deren Lichter mit Ihren Schritten angehen, ein "
+                       "riesiger Baum auf einem verschneiten Platz, eine Schneekugel zum Gratis-Testen, alle mit Countdown.",
+        "text": """
+Ein Weihnachtsbaum am Handgelenk für den Dezember, darunter die Tage bis Weihnachten. Jedes dieser Zifferblätter läuft auf runden Garmin-Uhren von fēnix und Forerunner bis Venu und vívoactive und zählt von selbst herunter.
+
+## Ein Baum, der mit Ihren Schritten leuchtet
+
+[[gran]] ist eine geschmückte Fichte in einer verschneiten Nacht. Ihre 24 Lichter gehen eins nach dem anderen an, während sich Ihre Schritte summieren, und der Stern an der Spitze leuchtet, wenn Sie Ihr Ziel erreichen, mit den restlichen Tagen bis Weihnachten unter dem Baum.
+
+## Ein riesiger Baum auf dem Marktplatz
+
+[[julnatt]] setzt große, gut lesbare Ziffern über einen zauberhaften Heiligabend: ein riesiger, erleuchteter Baum auf einem verschneiten Marktplatz, ein Countdown bis Weihnachten, ein Wert Ihrer Wahl und ein Zielbalken.
+
+[[cards:gran,julnatt]]
+
+## Eine Schneekugel zum Gratis-Testen
+
+[[glob]] ist eine Schneekugel am Handgelenk: ein verschneites Häuschen, sein Weihnachtsbaum und der Schlitten des Weihnachtsmanns unter goldenem Glitzer, mit großer Uhrzeit, einem Countdown bis Weihnachten und Ihren Daten. Es hat eine kostenlose Testversion: Installieren Sie sie aus dem Store, und das ganze Zifferblatt läuft zwei Tage, bevor Sie sich entscheiden. Um es zu behalten, kaufen Sie es im Store oder holen Sie sich hier einen [[unlock|Freischaltcode]].
+
+[[cards:glob]]
+
+## So kommt ein Weihnachtsbaum-Zifferblatt auf Ihre Garmin
+
+1. Öffnen Sie auf dem Smartphone die App Connect IQ Store, oben mit Ihrer Uhr ausgewählt.
+2. Suchen Sie das Zifferblatt nach seinem Namen, oder öffnen Sie es von seiner Seite hier und wählen Sie die Store-Schaltfläche.
+3. Installieren Sie es, halten Sie die Uhr während der Synchronisierung in der Nähe des Smartphones, und wählen Sie es dann auf der Uhr aus der Liste der Zifferblätter.
+
+[[install-garmin-watch-face|Ein Zifferblatt installieren]] erklärt jeden Schritt.
+
+## Mehr zur Saison
+
+Der Schlitten des Weihnachtsmanns vor dem Mond, der Weihnachtsmann selbst, eine Schneemannfamilie und ein Weihnachtspullover: Die Seite [[christmas|Weihnachts-Zifferblätter]] zeigt sie alle.
 """,
     },
 ]
