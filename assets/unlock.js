@@ -145,11 +145,14 @@
     (function poll() {
       ask(p.slug, p.id).then(function (w) {
         if (w.code) { showCode(w.code); busy(false); return; }
-        if (++tries < 30) { setTimeout(poll, 2000); return; }
+        // Pix, UPI and MB WAY confirm a few minutes after the checkout
+        // closes; the code is made only once Paddle has the money.
+        if (++tries === 15) say("Waiting for your bank or wallet to confirm the payment. With some ways to pay this takes a few minutes; keep this page open.");
+        if (tries < 200) { setTimeout(poll, 3000); return; }
         say("Your payment went through, but the code is not ready yet. Type the watch ID again in a few minutes to see it.");
         busy(false);
       }, function () {
-        if (++tries < 30) { setTimeout(poll, 2000); return; }
+        if (++tries < 200) { setTimeout(poll, 3000); return; }
         say("Your payment went through, but this page could not reach the server. Type the watch ID again later to see your code.");
         busy(false);
       });

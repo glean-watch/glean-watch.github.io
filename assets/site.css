@@ -220,6 +220,16 @@ details.works .watches { margin-top: .25rem; }
 .unlock .pick .check { margin-top: .25rem; font-size: .8rem; }
 .unlock .code { margin-top: .5rem; padding-top: .75rem; border-top: 1px solid var(--rule); }
 .unlock .code p { margin: .25rem 0; }
+.unlock .trust { margin-top: .6rem; padding-top: .8rem; border-top: 1px solid var(--rule); font-size: .85rem; color: var(--muted); }
+.unlock .trust-head { display: flex; align-items: center; gap: .4rem; margin: 0 0 .5rem; color: var(--ink); font-weight: 600; font-size: .9rem; }
+.unlock .pay-ways { list-style: none; display: flex; flex-wrap: wrap; align-items: center; gap: .35rem; margin: 0 0 .65rem; padding: 0; }
+.unlock .pay-ways li { display: flex; align-items: center; gap: .4rem; line-height: 0; }
+.unlock .pay-ways svg { display: block; width: 44px; height: 28px; }
+.unlock .pay-ways li.soon { line-height: 1.2; }
+.unlock .pay-ways li.soon svg { opacity: .7; }
+.unlock .pay-ways li.soon span { font-size: .75rem; font-style: italic; color: var(--muted); }
+.unlock .pay-note { margin: -.2rem 0 .6rem; font-size: .78rem; }
+.unlock .trust-points { margin: 0; padding-left: 1.1rem; display: grid; gap: .2rem; }
 .the-code { font: 600 2rem/1.2 var(--display); letter-spacing: .12em; color: var(--ink); user-select: all; }
 
 /* The unlock page: how it works as numbered steps, each price its face's
