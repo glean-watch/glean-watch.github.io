@@ -58,7 +58,7 @@
   var given = normalize((/[?&]w=([0-9A-Za-z-]+)/.exec(location.search) || [])[1]);
   if (/^[0-9A-HJKMNP-TV-Z]{8}$/.test(given)) {
     watch.value = pretty(given);
-    if (chosen()) say("Your face and watch ID are filled in from the watch. Check the picture, then continue.");
+    if (chosen()) say(m("filled"));
   }
   face.addEventListener("change", function () {
     showPick();
@@ -76,6 +76,13 @@
   }
   function pretty(s) { return s.slice(0, 4) + "-" + s.slice(4); }
   function say(text) { status.textContent = text; }
+  // The page's messages are in its language, as the form's data-m-*
+  // attributes (build.py): {face} and {to} are faces' names.
+  function m(key, names) {
+    var s = form.getAttribute("data-m-" + key) || "";
+    for (var k in names || {}) s = s.split("{" + k + "}").join(names[k]);
+    return s;
+  }
   function busy(on) { go.disabled = on; }
 
   function showCode(c) {
@@ -119,7 +126,7 @@
       ((d.details && d.details.lineItems) || []).forEach(function (li) {
         var id = (li.price && li.price.id) || li.priceId;
         var shown = li.formattedTotals && li.formattedTotals.subtotal;
-        if (id && shown) local[id] = shown + " + tax";
+        if (id && shown) local[id] = (form.getAttribute("data-tax") || "{price}").split("{price}").join(shown);
       });
       for (var i = 0; i < face.options.length; i++) {
         var o = face.options[i], at = local[o.getAttribute("data-price")];
@@ -140,20 +147,20 @@
     var p = pending;
     pending = null;
     try { window.Paddle.Checkout.close(); } catch (e) { /* already closed */ }
-    say("Payment received. Fetching your code…");
+    say(m("received"));
     var tries = 0;
     (function poll() {
       ask(p.slug, p.id).then(function (w) {
         if (w.code) { showCode(w.code); busy(false); return; }
         // Pix, UPI and MB WAY confirm a few minutes after the checkout
         // closes; the code is made only once Paddle has the money.
-        if (++tries === 15) say("Waiting for your bank or wallet to confirm the payment. With some ways to pay this takes a few minutes; keep this page open.");
+        if (++tries === 15) say(m("waiting"));
         if (tries < 200) { setTimeout(poll, 3000); return; }
-        say("Your payment went through, but the code is not ready yet. Type the watch ID again in a few minutes to see it.");
+        say(m("late"));
         busy(false);
       }, function () {
         if (++tries < 200) { setTimeout(poll, 3000); return; }
-        say("Your payment went through, but this page could not reach the server. Type the watch ID again later to see your code.");
+        say(m("offline"));
         busy(false);
       });
     })();
@@ -162,12 +169,12 @@
   function checkout(slug, id) {
     var opt = chosen();
     if (!opt || opt.value !== slug) { // never a sale for a face not chosen
-      say("Choose your face first.");
+      say(m("choose"));
       busy(false);
       return;
     }
     if (!ready) {
-      say("The checkout could not load. Check that nothing blocks cdn.paddle.com, then reload the page.");
+      say(m("noload"));
       busy(false);
       return;
     }
@@ -186,20 +193,20 @@
     box.hidden = true;
     var opt = chosen();
     if (!opt) {
-      say("Choose your face first: the one whose trial is on your watch.");
+      say(m("choose"));
       face.focus();
       return;
     }
     var slug = opt.value;
     var id = normalize(watch.value);
     if (!ID.test(id)) {
-      say("A watch ID is eight letters and digits, like K7Q2-9MXA. Check it against the face's settings.");
+      say(m("badid"));
       watch.focus();
       return;
     }
     watch.value = pretty(id);
     busy(true);
-    say("Checking the watch ID…");
+    say(m("checking"));
     ask(slug, id).then(function (w) {
       if (w.code) {
         say("");
@@ -215,25 +222,22 @@
         var to = option(other[0]);
         if (to && to.getAttribute("data-price")) {
           choose(other[0]);
-          say("This watch ID comes from " + nameOf(to) + "'s trial, not " + nameOf(opt)
-            + "'s, so we chose " + nameOf(to) + " for you. Check the picture, then press the button again.");
+          say(m("switched", { to: nameOf(to), face: nameOf(opt) }));
         } else {
-          say("This watch ID comes from the trial of another face, not " + nameOf(opt)
-            + ". Check which face is on your watch.");
+          say(m("elsewhere", { face: nameOf(opt) }));
         }
         busy(false);
         return;
       }
       if (!w.seen && confirmed !== slug + "|" + id) {
         confirmed = slug + "|" + id;
-        say("This watch has not checked in with " + nameOf(opt) + "'s trial yet. Check that "
-          + nameOf(opt) + " is the face on your watch, compare the ID with the one under Watch ID in its settings, and let the watch sync with your phone. If both are right, press the button again to pay.");
+        say(m("unseen", { face: nameOf(opt) }));
         busy(false);
         return;
       }
       checkout(slug, id);
     }, function () {
-      say("The unlock server could not be reached. Try again in a minute.");
+      say(m("down"));
       busy(false);
     });
   });

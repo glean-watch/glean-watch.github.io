@@ -220,6 +220,7 @@
   <url><loc>https://glean-watch.github.io/pl/faces/data/</loc></url>
   <url><loc>https://glean-watch.github.io/pl/faces/instinct/</loc></url>
   <url><loc>https://glean-watch.github.io/pl/faces/halloween/</loc></url>
+  <url><loc>https://glean-watch.github.io/pl/unlock/</loc></url>
   <url><loc>https://glean-watch.github.io/pl/guides/</loc></url>
   <url><loc>https://glean-watch.github.io/pl/guides/install-garmin-watch-face/</loc></url>
   <url><loc>https://glean-watch.github.io/pl/guides/customize-garmin-watch-face/</loc></url>
@@ -342,6 +343,7 @@
   <url><loc>https://glean-watch.github.io/de/faces/data/</loc></url>
   <url><loc>https://glean-watch.github.io/de/faces/instinct/</loc></url>
   <url><loc>https://glean-watch.github.io/de/faces/halloween/</loc></url>
+  <url><loc>https://glean-watch.github.io/de/unlock/</loc></url>
   <url><loc>https://glean-watch.github.io/de/guides/</loc></url>
   <url><loc>https://glean-watch.github.io/de/guides/install-garmin-watch-face/</loc></url>
   <url><loc>https://glean-watch.github.io/de/guides/customize-garmin-watch-face/</loc></url>
@@ -464,6 +466,7 @@
   <url><loc>https://glean-watch.github.io/fr/faces/data/</loc></url>
   <url><loc>https://glean-watch.github.io/fr/faces/instinct/</loc></url>
   <url><loc>https://glean-watch.github.io/fr/faces/halloween/</loc></url>
+  <url><loc>https://glean-watch.github.io/fr/unlock/</loc></url>
   <url><loc>https://glean-watch.github.io/fr/guides/</loc></url>
   <url><loc>https://glean-watch.github.io/fr/guides/install-garmin-watch-face/</loc></url>
   <url><loc>https://glean-watch.github.io/fr/guides/customize-garmin-watch-face/</loc></url>
@@ -586,6 +589,7 @@
   <url><loc>https://glean-watch.github.io/es/faces/data/</loc></url>
   <url><loc>https://glean-watch.github.io/es/faces/instinct/</loc></url>
   <url><loc>https://glean-watch.github.io/es/faces/halloween/</loc></url>
+  <url><loc>https://glean-watch.github.io/es/unlock/</loc></url>
   <url><loc>https://glean-watch.github.io/es/guides/</loc></url>
   <url><loc>https://glean-watch.github.io/es/guides/install-garmin-watch-face/</loc></url>
   <url><loc>https://glean-watch.github.io/es/guides/customize-garmin-watch-face/</loc></url>
@@ -708,6 +712,7 @@
   <url><loc>https://glean-watch.github.io/it/faces/data/</loc></url>
   <url><loc>https://glean-watch.github.io/it/faces/instinct/</loc></url>
   <url><loc>https://glean-watch.github.io/it/faces/halloween/</loc></url>
+  <url><loc>https://glean-watch.github.io/it/unlock/</loc></url>
   <url><loc>https://glean-watch.github.io/it/guides/</loc></url>
   <url><loc>https://glean-watch.github.io/it/guides/install-garmin-watch-face/</loc></url>
   <url><loc>https://glean-watch.github.io/it/guides/customize-garmin-watch-face/</loc></url>
@@ -830,6 +835,7 @@
   <url><loc>https://glean-watch.github.io/nl/faces/data/</loc></url>
   <url><loc>https://glean-watch.github.io/nl/faces/instinct/</loc></url>
   <url><loc>https://glean-watch.github.io/nl/faces/halloween/</loc></url>
+  <url><loc>https://glean-watch.github.io/nl/unlock/</loc></url>
   <url><loc>https://glean-watch.github.io/nl/guides/</loc></url>
   <url><loc>https://glean-watch.github.io/nl/guides/install-garmin-watch-face/</loc></url>
   <url><loc>https://glean-watch.github.io/nl/guides/customize-garmin-watch-face/</loc></url>
@@ -952,6 +958,7 @@
   <url><loc>https://glean-watch.github.io/pt/faces/data/</loc></url>
   <url><loc>https://glean-watch.github.io/pt/faces/instinct/</loc></url>
   <url><loc>https://glean-watch.github.io/pt/faces/halloween/</loc></url>
+  <url><loc>https://glean-watch.github.io/pt/unlock/</loc></url>
   <url><loc>https://glean-watch.github.io/pt/guides/</loc></url>
   <url><loc>https://glean-watch.github.io/pt/guides/install-garmin-watch-face/</loc></url>
   <url><loc>https://glean-watch.github.io/pt/guides/customize-garmin-watch-face/</loc></url>
@@ -1074,6 +1081,7 @@
   <url><loc>https://glean-watch.github.io/sk/faces/data/</loc></url>
   <url><loc>https://glean-watch.github.io/sk/faces/instinct/</loc></url>
   <url><loc>https://glean-watch.github.io/sk/faces/halloween/</loc></url>
+  <url><loc>https://glean-watch.github.io/sk/unlock/</loc></url>
   <url><loc>https://glean-watch.github.io/sk/guides/</loc></url>
   <url><loc>https://glean-watch.github.io/sk/guides/install-garmin-watch-face/</loc></url>
   <url><loc>https://glean-watch.github.io/sk/guides/customize-garmin-watch-face/</loc></url>
@@ -1196,6 +1204,7 @@
   <url><loc>https://glean-watch.github.io/cs/faces/data/</loc></url>
   <url><loc>https://glean-watch.github.io/cs/faces/instinct/</loc></url>
   <url><loc>https://glean-watch.github.io/cs/faces/halloween/</loc></url>
+  <url><loc>https://glean-watch.github.io/cs/unlock/</loc></url>
   <url><loc>https://glean-watch.github.io/cs/guides/</loc></url>
   <url><loc>https://glean-watch.github.io/cs/guides/install-garmin-watch-face/</loc></url>
   <url><loc>https://glean-watch.github.io/cs/guides/customize-garmin-watch-face/</loc></url>
@@ -1319,6 +1328,7 @@
   <url><loc>https://glean-watch.github.io/sv/faces/data/</loc></url>
   <url><loc>https://glean-watch.github.io/sv/faces/instinct/</loc></url>
   <url><loc>https://glean-watch.github.io/sv/faces/halloween/</loc></url>
+  <url><loc>https://glean-watch.github.io/sv/unlock/</loc></url>
   <url><loc>https://glean-watch.github.io/sv/guides/</loc></url>
   <url><loc>https://glean-watch.github.io/sv/guides/install-garmin-watch-face/</loc></url>
   <url><loc>https://glean-watch.github.io/sv/guides/customize-garmin-watch-face/</loc></url>
@@ -1442,6 +1452,7 @@
   <url><loc>https://glean-watch.github.io/zh-cn/faces/data/</loc></url>
   <url><loc>https://glean-watch.github.io/zh-cn/faces/instinct/</loc></url>
   <url><loc>https://glean-watch.github.io/zh-cn/faces/halloween/</loc></url>
+  <url><loc>https://glean-watch.github.io/zh-cn/unlock/</loc></url>
   <url><loc>https://glean-watch.github.io/zh-cn/guides/</loc></url>
   <url><loc>https://glean-watch.github.io/zh-cn/guides/install-garmin-watch-face/</loc></url>
   <url><loc>https://glean-watch.github.io/zh-cn/guides/customize-garmin-watch-face/</loc></url>
@@ -1565,6 +1576,7 @@
   <url><loc>https://glean-watch.github.io/zh-tw/faces/data/</loc></url>
   <url><loc>https://glean-watch.github.io/zh-tw/faces/instinct/</loc></url>
   <url><loc>https://glean-watch.github.io/zh-tw/faces/halloween/</loc></url>
+  <url><loc>https://glean-watch.github.io/zh-tw/unlock/</loc></url>
   <url><loc>https://glean-watch.github.io/zh-tw/guides/</loc></url>
   <url><loc>https://glean-watch.github.io/zh-tw/guides/install-garmin-watch-face/</loc></url>
   <url><loc>https://glean-watch.github.io/zh-tw/guides/customize-garmin-watch-face/</loc></url>
@@ -1688,6 +1700,7 @@
   <url><loc>https://glean-watch.github.io/ms/faces/data/</loc></url>
   <url><loc>https://glean-watch.github.io/ms/faces/instinct/</loc></url>
   <url><loc>https://glean-watch.github.io/ms/faces/halloween/</loc></url>
+  <url><loc>https://glean-watch.github.io/ms/unlock/</loc></url>
   <url><loc>https://glean-watch.github.io/ms/guides/</loc></url>
   <url><loc>https://glean-watch.github.io/ms/guides/install-garmin-watch-face/</loc></url>
   <url><loc>https://glean-watch.github.io/ms/guides/customize-garmin-watch-face/</loc></url>
@@ -1811,6 +1824,7 @@
   <url><loc>https://glean-watch.github.io/id/faces/data/</loc></url>
   <url><loc>https://glean-watch.github.io/id/faces/instinct/</loc></url>
   <url><loc>https://glean-watch.github.io/id/faces/halloween/</loc></url>
+  <url><loc>https://glean-watch.github.io/id/unlock/</loc></url>
   <url><loc>https://glean-watch.github.io/id/guides/</loc></url>
   <url><loc>https://glean-watch.github.io/id/guides/install-garmin-watch-face/</loc></url>
   <url><loc>https://glean-watch.github.io/id/guides/customize-garmin-watch-face/</loc></url>

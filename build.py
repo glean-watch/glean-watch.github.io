@@ -58,7 +58,7 @@ GALLERY_JS = '<script src="/assets/gallery.js" defer></script>'
 MENU_JS = '<script src="/assets/menu.js" defer></script>'
 # The unlock page's scripts: Paddle's checkout, then the page's own.
 PADDLE_JS = "https://cdn.paddle.com/paddle/v2/paddle.js"
-UNLOCK_JS = ('<script src="%s" defer></script>\n<script src="/assets/unlock.js" defer></script>'
+UNLOCK_JS = ('<script src="%s" defer></script>\n<script src="/assets/unlock.js?v=2" defer></script>'
              % PADDLE_JS)
 ENVS = ("live", "sandbox")
 SECTIONS = ("faces", "apps", "games")
@@ -221,8 +221,9 @@ def page(site, current, title, description, path, og_image, main, scripts="", le
     # The unlock page's tab, beside the sections, once the site sells codes.
     unlock_tab = ""
     if data is not None and "unlock" in data:
-        unlock_tab = chr(10) + '  <a href="/unlock/"%s>%s</a>' % (
-            ' aria-current="page"' if current == "unlock" else "", esc(i18n.t(lang, "unlock_tab")))
+        unlock_tab = chr(10) + '  <a href="%s"%s>%s</a>' % (
+            unlock_href(data, lang), ' aria-current="page"' if current == "unlock" else "",
+            esc(i18n.t(lang, "unlock_tab")))
     menu = language_menu(lang, alternates, data)
     if menu:  # its script, which closes it on a click elsewhere, with it
         scripts = MENU_JS + ("\n" + scripts if scripts else "")
@@ -276,14 +277,31 @@ def legal_line(data):
             ' · <a href="/refunds/">Refunds</a> · <a href="/privacy/">Privacy</a></p>')
 
 
-def usd(amount):
+def usd(amount, lang="en"):
     """A price before tax: Paddle adds the buyer's VAT or sales tax at checkout."""
-    return "US$%s + tax" % amount
+    return i18n.UNLOCK[lang]["tax"].format(price="US$%s" % amount)
 
 
-def unlock_page(site, data):
-    """The checkout, or, while no trial edition is on the store yet, the page
-    saying the first are coming (the terms and refunds stay up beside it)."""
+def unlock_langs(data):
+    """The languages the unlock page is in: every language with a home page
+    while trial editions sell, English alone while none is on the store yet."""
+    u = data.get("unlock")
+    if u is None:
+        return ()
+    if not u["faces"]:
+        return ("en",)
+    return tuple(c for c in homes(data) if c in i18n.UNLOCK)
+
+
+def unlock_href(data, lang):
+    """The unlock page in `lang`, or in English where it has none."""
+    return "/%sunlock/" % (pre(lang) if lang in unlock_langs(data) else "")
+
+
+def unlock_page(site, data, lang="en"):
+    """The checkout in `lang`, or, while no trial edition is on the store
+    yet, the English page saying the first are coming (the terms and refunds
+    stay up beside it, in English)."""
     u = data["unlock"]
     if not u["faces"]:
         main = template(site, "unlock_soon").substitute(days=int(u["days"]))
@@ -293,26 +311,38 @@ def unlock_page(site, data):
     # No face is chosen for the buyer: the menu once started on its first,
     # and a Siffra buyer paid for Glob. Each face carries its picture and
     # subtitle for the preview beside the menu (assets/unlock.js).
+    w = i18n.UNLOCK[lang]
+    here = unlock_href(data, lang)
     listed = {f["slug"]: f for f in data["faces"]}
-    options = '<option value="" selected disabled>Choose your face</option>\n' + "\n".join(
+    tr = data["tr"].get(lang, {})
+    sub = lambda slug: (tr.get(slug) or {}).get("subtitle") or listed[slug].get("subtitle") or ""
+    options = '<option value="" selected disabled>%s</option>\n' % esc(w["choose"]) + "\n".join(
         '<option value="%s" data-price="%s" data-img="/%s" data-sub="%s">%s · %s</option>'
         % (esc(f["slug"]), esc(f["price"]), esc(small(listed[f["slug"]]["icon"])),
-           esc(listed[f["slug"]].get("subtitle") or ""), esc(f["name"]), esc(usd(f["usd"])))
+           esc(sub(f["slug"])), esc(f["name"]), esc(usd(f["usd"], lang)))
         for f in u["faces"])
     # Each price is its face's tile: its icon, name and price, a link that
     # chooses that face in the form. The page shows US$ until Paddle gives
     # the visitor's own currency (assets/unlock.js, by data-price).
     prices = "\n".join(
-        '<li><a href="/unlock/?face=%s#unlock">%s<span class="pn">%s</span><span class="pp" data-price="%s">%s</span></a></li>'
-        % (esc(f["slug"]), img(listed[f["slug"]]["icon"], "", True), esc(f["name"]), esc(f["price"]),
-           esc(usd(f["usd"])))
+        '<li><a href="%s?face=%s#unlock">%s<span class="pn">%s</span><span class="pp" data-price="%s">%s</span></a></li>'
+        % (here, esc(f["slug"]), img(listed[f["slug"]]["icon"], "", True), esc(f["name"]),
+           esc(f["price"]), esc(usd(f["usd"], lang)))
         for f in u["faces"])
+    # The page's words; a _html one holds a link and is written as it is.
+    n = i18n.days(lang, u["days"])
+    words = {"u_" + k: (v if k.endswith("_html") else esc(v.format(days=n) if "{days}" in v else v))
+             for k, v in w.items() if not k.startswith("m_")}
+    # assets/unlock.js's messages, in the language, as the form's data-m-*.
+    messages = "".join(' data-m-%s="%s"' % (k[2:], esc(v)) for k, v in w.items() if k.startswith("m_"))
+    messages += ' data-tax="%s"' % esc(w["tax"])
     main = template(site, "unlock").substitute(
         env=esc(u["env"]), token=esc(u["token"]), server=esc(u["server"]),
-        options=options, prices=prices, days=int(u["days"]))
-    return page(site, "unlock", "Unlock a trial · Glean",
-                "Buy the code that unlocks a Glean face's free trial edition on your watch, for good.",
-                "unlock/", data["faces"][0]["hero"]["file"], main, UNLOCK_JS, legal_line(data),
+        options=options, prices=prices, messages=messages, **words)
+    langs = unlock_langs(data)
+    return page(site, "unlock", w["title"], w["desc"], here.lstrip("/"),
+                data["faces"][0]["hero"]["file"], main, UNLOCK_JS, legal_line(data), lang=lang,
+                alternates={c: pre(c) + "unlock/" for c in langs}, tabs=tab_hrefs(data, lang),
                 data=data)
 
 
@@ -878,8 +908,8 @@ def unlock_button(data, section, item, lang="en"):
     sold = [f["slug"] for f in (data.get("unlock") or {}).get("faces") or []]
     if section != "faces" or item["slug"] not in sold:
         return ""
-    return ('\n    <a class="store alt" href="/unlock/?face=%s">%s</a>'
-            % (esc(item["slug"]), esc(i18n.t(lang, "unlock"))))
+    return ('\n    <a class="store alt" href="%s?face=%s">%s</a>'
+            % (unlock_href(data, lang), esc(item["slug"]), esc(i18n.t(lang, "unlock"))))
 
 
 BULLET = "•"
@@ -1029,14 +1059,23 @@ def privacy_page(site, data):
 # The 404 page's script while the site sells codes: a trial's locked dial
 # shows a QR code for /U/<FACE>/<WATCH ID>, which no page answers, and
 # assets/u.js sends it on to the unlock page with both filled in.
-U_JS = '<script src="/assets/u.js"></script>'
+# ?v= moves whenever the script changes: a copy cached before would not
+# read the page it now meets (the unlock page's translated messages).
+U_JS = '<script src="/assets/u.js?v=2"></script>'
+
+
+def unlock_meta(data):
+    """The languages of the unlock page, for assets/u.js to send a trial's
+    QR code to the one the phone reads."""
+    return '\n<meta name="glean-unlock-langs" content="%s">' % " ".join(unlock_langs(data))
 
 
 def not_found(site, data):
     return page(site, None, "Not found · Glean", "This page does not exist.", "404.html",
                 data["faces"][0]["hero"]["file"], template(site, "404").substitute(),
                 U_JS if "unlock" in data else "", legal_line(data),
-                '<meta name="robots" content="noindex">', data=data)
+                '<meta name="robots" content="noindex">' + (unlock_meta(data) if "unlock" in data else ""),
+                data=data)
 
 
 def short_page(site, data):
@@ -1045,9 +1084,9 @@ def short_page(site, data):
     main = ('<section class="intro">\n  <p><a href="/unlock/">Unlock a trial</a></p>\n'
             '</section>\n')
     return page(site, None, "Unlock a trial · Glean", "Glean's unlock page.", "u/",
-                data["faces"][0]["hero"]["file"], main, "", legal_line(data),
+                data["faces"][0]["hero"]["file"], main, U_JS, legal_line(data),
                 '<meta http-equiv="refresh" content="0; url=/unlock/">\n'
-                '<meta name="robots" content="noindex">', data=data)
+                '<meta name="robots" content="noindex">' + unlock_meta(data), data=data)
 
 
 def sitemap(paths, images=None):
@@ -1230,6 +1269,9 @@ def build(site=HERE):
                 p = cat_path(lang, slug)
                 _write(site / p / "index.html", theme_page(site, data, slug, members, lang))
                 paths.append(p)
+        if lang != "en" and lang in unlock_langs(data):
+            _write(site / pre(lang) / "unlock" / "index.html", unlock_page(site, data, lang))
+            paths.append(pre(lang) + "unlock/")
         if guides_of(data, lang):
             _write(site / pre(lang) / "guides" / "index.html", guides_index(site, data, lang))
             paths.append(pre(lang) + "guides/")

@@ -706,6 +706,54 @@ class UnlockTest(unittest.TestCase):
             if path.endswith("faces/%s/index.html" % sold) and path != "faces/%s/index.html" % sold:
                 self.assertIn(link, text, path)
 
+    def test_the_page_in_every_language(self):
+        """With a translation the unlock page is in that language too: its
+        words, the script's messages, its prices' tax, the face's button and
+        the header's tab all in it, and the QR code's script told of it."""
+        site, data = make_site()
+        self.addCleanup(shutil.rmtree, site, ignore_errors=True)
+        lykt = [{"slug": "lykt", "name": "Lykt", "price": "pri_01abc", "usd": "2.00"}]
+        (site / "data" / "faces.json").write_text(json.dumps(self.unlock(data, days=2, faces=lykt)),
+                                                  encoding="utf-8")
+        with_german(site)
+        paths = build.build(site)
+        self.assertIn("de/unlock/", paths)
+        got = pages(site)
+        de = got["de/unlock/index.html"]
+        self.assertIn('<html lang="de"', de)
+        self.assertIn("Testversion freischalten", de)
+        self.assertIn("2 Tage", de)
+        self.assertIn("US$2.00 zzgl. Steuer", de)
+        self.assertIn('data-m-choose="Wählen Sie zuerst Ihr Zifferblatt', de)
+        self.assertIn('data-tax="{price} zzgl. Steuer"', de)
+        self.assertIn('href="/de/unlock/?face=lykt#unlock"', de)
+        self.assertIn('hreflang="de" href="https://glean-watch.github.io/de/unlock/"', got["unlock/index.html"])
+        self.assertNotIn("Choose your face", de)
+        self.assertIn('href="/de/unlock/?face=lykt"', got["de/faces/lykt/index.html"])
+        self.assertIn('data-sub="Kürbislaterne"', de)
+        self.assertIn('<a href="/de/unlock/"', got["de/index.html"])
+        self.assertIn('name="glean-unlock-langs" content="de en"', got["404.html"])
+
+    def test_every_language_has_every_word(self):
+        """Each language of the unlock page has every key English has, with
+        the same {fields}; every message the script asks for is one of them;
+        a trial's days agree with their number where the language wants it."""
+        import string
+        fields = lambda s: {f for _, f, _, _ in string.Formatter().parse(s) if f}
+        en = build.i18n.UNLOCK["en"]
+        for lang in build.i18n.CODES:
+            w = build.i18n.UNLOCK[lang]
+            self.assertEqual(set(w), set(en), lang)
+            for k, v in w.items():
+                self.assertEqual(fields(v), fields(en[k]), (lang, k))
+        js = (Path(build.__file__).parent / "assets" / "unlock.js").read_text(encoding="utf-8")
+        for key in re.findall(r'\bm\("([a-z]+)"', js):
+            self.assertIn("m_" + key, en, key)
+        self.assertNotRegex(js, r'say\("[A-Z]', "an English message left in the script")
+        self.assertEqual([build.i18n.days("cs", n) for n in (1, 2, 5)], ["1 den", "2 dny", "5 dní"])
+        self.assertEqual([build.i18n.days("pl", n) for n in (1, 2, 5)], ["1 dzień", "2 dni", "5 dni"])
+        self.assertEqual(build.i18n.days("en", 1), "1 day")
+
     def test_values_are_escaped(self):
         site, data = make_site()
         self.addCleanup(shutil.rmtree, site, ignore_errors=True)
