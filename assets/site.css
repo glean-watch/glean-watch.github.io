@@ -225,6 +225,7 @@ details.works .watches { margin-top: .25rem; }
 .unlock .pay-ways { list-style: none; display: flex; flex-wrap: wrap; align-items: center; gap: .35rem; margin: 0 0 .65rem; padding: 0; }
 .unlock .pay-ways li { display: flex; align-items: center; gap: .4rem; line-height: 0; }
 .unlock .pay-ways svg { display: block; width: 44px; height: 28px; }
+.unlock .pay-ways li.word { height: 28px; padding: 0 .45rem; border: 1px solid rgba(0, 0, 0, .12); border-radius: 4px; background: #fff; color: #1f1c18; font-size: .7rem; font-weight: 600; line-height: 1; }
 .unlock .pay-ways li.soon { line-height: 1.2; }
 .unlock .pay-ways li.soon svg { opacity: .7; }
 .unlock .pay-ways li.soon span { font-size: .75rem; font-style: italic; color: var(--muted); }
