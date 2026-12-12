@@ -204,6 +204,7 @@ details.works .watches { margin-top: .25rem; }
 .unlock label { margin-top: .5rem; color: var(--ink); font-weight: 600; }
 .unlock select, .unlock input { width: 100%; font: inherit; color: var(--ink); background: var(--paper); border: 1px solid var(--rule); border-radius: 8px; padding: .6rem .7rem; }
 .unlock input { font-family: var(--display); letter-spacing: .1em; text-transform: uppercase; }
+.unlock input::placeholder { color: var(--muted); opacity: .8; letter-spacing: .04em; text-transform: none; }
 .unlock select:focus-visible, .unlock input:focus-visible, .unlock button:focus-visible { outline: 3px solid var(--ink); outline-offset: 2px; }
 .unlock .hint { margin: .15rem 0 .5rem; font-size: .85rem; color: var(--muted); }
 .unlock button { justify-self: start; border: 0; cursor: pointer; background: var(--ink); color: var(--paper); font: 600 .95rem/1.2 var(--text); padding: .8rem 1.3rem; border-radius: 999px; }
