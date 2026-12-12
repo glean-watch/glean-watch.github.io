@@ -1,4 +1,28 @@
 {
+  "vakt": {
+    "name": "Vakt",
+    "subtitle": "Taktický velký čas, vojenská data",
+    "full": [
+      "Taktický ciferník s obrovským časem v šablonovém písmu a údaji, které sledujete celý den, v osmi vojenských barevných schématech.",
+      "CIFERNÍK",
+      "• Obrovský šablonový čas: bílé hodiny, minuty ve vašem barevném schématu",
+      "• Sekundy pod minutami",
+      "• Dvě stupnice po okraji: na začátek Body Battery a kroky",
+      "• Nahoře dva údaje, pod nimi datum v jazyce hodinek a baterie",
+      "• Tři orámované údaje pod časem",
+      "• Každý údaj z 21 zdrojů, od počasí po běžeckou vzdálenost tohoto týdne",
+      "• Každá stupnice ukazuje tep nebo libovolný zdroj s cílem",
+      "PODLE VÁS",
+      "• 8 barevných schémat: Ranger, Kojot, Noc, Arktida, Plamen, Signál, Duch, Kobalt",
+      "• Minuty barevně nebo bíle",
+      "• 12 nebo 24 hodin, °C nebo °F, sekundy zapnuté nebo vypnuté",
+      "NA HODINKÁCH",
+      "• Podržte údaj nebo stupnici a otevře se celý v hodinkách",
+      "• Podržte datum a otevře se kalendář",
+      "• Na AMOLED režim Vždy zapnuto ukazuje čas tenkým šablonovým písmem a datum",
+      "• Na displejích MIP běží sekundy i se spuštěnou rukou"
+    ]
+  },
   "halsduk": {
     "name": "Halsduk",
     "subtitle": "Fanouškovská šála ve vašich barvách",

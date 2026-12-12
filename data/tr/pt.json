@@ -1,4 +1,28 @@
 {
+  "vakt": {
+    "name": "Vakt",
+    "subtitle": "Hora grande tática, dados militares",
+    "full": [
+      "Mostrador tático com uma hora enorme em letra estêncil e os dados que você consulta o dia todo, em oito esquemas de cores militares.",
+      "O MOSTRADOR",
+      "• Uma hora estêncil enorme: as horas em branco, os minutos no seu esquema",
+      "• Os segundos sob os minutos",
+      "• Duas escalas na borda: Body Battery e passos para começar",
+      "• Dois dados no topo, depois a data no idioma do relógio e a bateria",
+      "• Três dados emoldurados abaixo da hora",
+      "• Cada dado entre 21 fontes, do tempo à distância de corrida da semana",
+      "• Cada escala mostra a frequência cardíaca ou qualquer fonte com meta",
+      "DO SEU JEITO",
+      "• 8 esquemas: Ranger, Coiote, Noite, Ártico, Chama, Sinal, Fantasma, Cobalto",
+      "• Os minutos em cor ou em branco",
+      "• 12 ou 24 horas, °C ou °F, segundos ligados ou não",
+      "NO SEU RELÓGIO",
+      "• Mantenha pressionado um dado ou uma escala para abri-lo por completo",
+      "• Mantenha pressionada a data para abrir o calendário",
+      "• No AMOLED, a tela sempre ativa mostra a hora num estêncil fino e a data",
+      "• Nas telas MIP os segundos continuam com o pulso abaixado"
+    ]
+  },
   "halsduk": {
     "name": "Halsduk",
     "subtitle": "Cachecol de torcedor nas suas cores",

@@ -1,4 +1,28 @@
 {
+  "vakt": {
+    "name": "Vakt",
+    "subtitle": "Hora grande táctica, datos militares",
+    "full": [
+      "Esfera táctica con una hora enorme en letra de plantilla y los datos que consultas todo el día, en ocho combinaciones de colores militares.",
+      "LA ESFERA",
+      "• Una hora de plantilla enorme: las horas en blanco, los minutos en tu combinación",
+      "• Los segundos bajo los minutos",
+      "• Dos escalas en el borde: Body Battery y pasos para empezar",
+      "• Dos datos arriba, luego la fecha en el idioma de tu reloj y la batería",
+      "• Tres datos enmarcados bajo la hora",
+      "• Cada dato entre 21 fuentes, del tiempo a la distancia de carrera de la semana",
+      "• Cada escala muestra la frecuencia cardiaca o cualquier fuente con objetivo",
+      "A TU MANERA",
+      "• 8 combinaciones: Ranger, Coyote, Noche, Ártico, Llama, Señal, Fantasma, Cobalto",
+      "• Los minutos en color o en blanco",
+      "• 12 o 24 horas, °C o °F, segundos sí o no",
+      "EN TU RELOJ",
+      "• Mantén pulsado un dato o una escala para abrirlo completo en el reloj",
+      "• Mantén pulsada la fecha para abrir el calendario",
+      "• En AMOLED, la pantalla siempre activa muestra la hora en plantilla fina y la fecha",
+      "• En pantallas MIP los segundos siguen con la muñeca bajada"
+    ]
+  },
   "halsduk": {
     "name": "Halsduk",
     "subtitle": "Bufanda de fútbol con tus colores",

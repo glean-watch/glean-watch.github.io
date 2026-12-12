@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url><loc>https://glean-watch.github.io/</loc></url>
+  <url><loc>https://glean-watch.github.io/faces/vakt/</loc><image:image><image:loc>https://glean-watch.github.io/img/vakt/01_hero.jpg</image:loc></image:image><image:image><image:loc>https://glean-watch.github.io/img/vakt/02_features.jpg</image:loc></image:image><image:image><image:loc>https://glean-watch.github.io/img/vakt/03_themes.jpg</image:loc></image:image><image:image><image:loc>https://glean-watch.github.io/img/vakt/04_devices.jpg</image:loc></image:image><image:image><image:loc>https://glean-watch.github.io/img/vakt/05_detail.jpg</image:loc></image:image></url>
   <url><loc>https://glean-watch.github.io/faces/halsduk/</loc><image:image><image:loc>https://glean-watch.github.io/img/halsduk/01_hero.jpg</image:loc></image:image><image:image><image:loc>https://glean-watch.github.io/img/halsduk/02_features.jpg</image:loc></image:image><image:image><image:loc>https://glean-watch.github.io/img/halsduk/03_themes.jpg</image:loc></image:image><image:image><image:loc>https://glean-watch.github.io/img/halsduk/04_devices.jpg</image:loc></image:image><image:image><image:loc>https://glean-watch.github.io/img/halsduk/05_detail.jpg</image:loc></image:image></url>
   <url><loc>https://glean-watch.github.io/faces/randig/</loc><image:image><image:loc>https://glean-watch.github.io/img/randig/01_hero.jpg</image:loc></image:image><image:image><image:loc>https://glean-watch.github.io/img/randig/02_features.jpg</image:loc></image:image><image:image><image:loc>https://glean-watch.github.io/img/randig/03_themes.jpg</image:loc></image:image><image:image><image:loc>https://glean-watch.github.io/img/randig/04_devices.jpg</image:loc></image:image><image:image><image:loc>https://glean-watch.github.io/img/randig/05_detail.jpg</image:loc></image:image></url>
   <url><loc>https://glean-watch.github.io/faces/plan/</loc><image:image><image:loc>https://glean-watch.github.io/img/plan/01_hero.jpg</image:loc></image:image><image:image><image:loc>https://glean-watch.github.io/img/plan/02_features.jpg</image:loc></image:image><image:image><image:loc>https://glean-watch.github.io/img/plan/03_themes.jpg</image:loc></image:image><image:image><image:loc>https://glean-watch.github.io/img/plan/04_devices.jpg</image:loc></image:image><image:image><image:loc>https://glean-watch.github.io/img/plan/05_detail.jpg</image:loc></image:image></url>
@@ -123,6 +124,7 @@
   <url><loc>https://glean-watch.github.io/guides/minimalist-garmin-watch-face/</loc></url>
   <url><loc>https://glean-watch.github.io/guides/garmin-christmas-tree-watch-face/</loc></url>
   <url><loc>https://glean-watch.github.io/pl/</loc></url>
+  <url><loc>https://glean-watch.github.io/pl/faces/vakt/</loc></url>
   <url><loc>https://glean-watch.github.io/pl/faces/halsduk/</loc></url>
   <url><loc>https://glean-watch.github.io/pl/faces/randig/</loc></url>
   <url><loc>https://glean-watch.github.io/pl/faces/plan/</loc></url>
@@ -244,6 +246,7 @@
   <url><loc>https://glean-watch.github.io/pl/guides/minimalist-garmin-watch-face/</loc></url>
   <url><loc>https://glean-watch.github.io/pl/guides/garmin-christmas-tree-watch-face/</loc></url>
   <url><loc>https://glean-watch.github.io/de/</loc></url>
+  <url><loc>https://glean-watch.github.io/de/faces/vakt/</loc></url>
   <url><loc>https://glean-watch.github.io/de/faces/halsduk/</loc></url>
   <url><loc>https://glean-watch.github.io/de/faces/randig/</loc></url>
   <url><loc>https://glean-watch.github.io/de/faces/plan/</loc></url>
@@ -365,6 +368,7 @@
   <url><loc>https://glean-watch.github.io/de/guides/minimalist-garmin-watch-face/</loc></url>
   <url><loc>https://glean-watch.github.io/de/guides/garmin-christmas-tree-watch-face/</loc></url>
   <url><loc>https://glean-watch.github.io/fr/</loc></url>
+  <url><loc>https://glean-watch.github.io/fr/faces/vakt/</loc></url>
   <url><loc>https://glean-watch.github.io/fr/faces/halsduk/</loc></url>
   <url><loc>https://glean-watch.github.io/fr/faces/randig/</loc></url>
   <url><loc>https://glean-watch.github.io/fr/faces/plan/</loc></url>
@@ -486,6 +490,7 @@
   <url><loc>https://glean-watch.github.io/fr/guides/minimalist-garmin-watch-face/</loc></url>
   <url><loc>https://glean-watch.github.io/fr/guides/garmin-christmas-tree-watch-face/</loc></url>
   <url><loc>https://glean-watch.github.io/es/</loc></url>
+  <url><loc>https://glean-watch.github.io/es/faces/vakt/</loc></url>
   <url><loc>https://glean-watch.github.io/es/faces/halsduk/</loc></url>
   <url><loc>https://glean-watch.github.io/es/faces/randig/</loc></url>
   <url><loc>https://glean-watch.github.io/es/faces/plan/</loc></url>
@@ -607,6 +612,7 @@
   <url><loc>https://glean-watch.github.io/es/guides/minimalist-garmin-watch-face/</loc></url>
   <url><loc>https://glean-watch.github.io/es/guides/garmin-christmas-tree-watch-face/</loc></url>
   <url><loc>https://glean-watch.github.io/it/</loc></url>
+  <url><loc>https://glean-watch.github.io/it/faces/vakt/</loc></url>
   <url><loc>https://glean-watch.github.io/it/faces/halsduk/</loc></url>
   <url><loc>https://glean-watch.github.io/it/faces/randig/</loc></url>
   <url><loc>https://glean-watch.github.io/it/faces/plan/</loc></url>
@@ -728,6 +734,7 @@
   <url><loc>https://glean-watch.github.io/it/guides/minimalist-garmin-watch-face/</loc></url>
   <url><loc>https://glean-watch.github.io/it/guides/garmin-christmas-tree-watch-face/</loc></url>
   <url><loc>https://glean-watch.github.io/nl/</loc></url>
+  <url><loc>https://glean-watch.github.io/nl/faces/vakt/</loc></url>
   <url><loc>https://glean-watch.github.io/nl/faces/halsduk/</loc></url>
   <url><loc>https://glean-watch.github.io/nl/faces/randig/</loc></url>
   <url><loc>https://glean-watch.github.io/nl/faces/plan/</loc></url>
@@ -849,6 +856,7 @@
   <url><loc>https://glean-watch.github.io/nl/guides/minimalist-garmin-watch-face/</loc></url>
   <url><loc>https://glean-watch.github.io/nl/guides/garmin-christmas-tree-watch-face/</loc></url>
   <url><loc>https://glean-watch.github.io/pt/</loc></url>
+  <url><loc>https://glean-watch.github.io/pt/faces/vakt/</loc></url>
   <url><loc>https://glean-watch.github.io/pt/faces/halsduk/</loc></url>
   <url><loc>https://glean-watch.github.io/pt/faces/randig/</loc></url>
   <url><loc>https://glean-watch.github.io/pt/faces/plan/</loc></url>
@@ -970,6 +978,7 @@
   <url><loc>https://glean-watch.github.io/pt/guides/minimalist-garmin-watch-face/</loc></url>
   <url><loc>https://glean-watch.github.io/pt/guides/garmin-christmas-tree-watch-face/</loc></url>
   <url><loc>https://glean-watch.github.io/sk/</loc></url>
+  <url><loc>https://glean-watch.github.io/sk/faces/vakt/</loc></url>
   <url><loc>https://glean-watch.github.io/sk/faces/halsduk/</loc></url>
   <url><loc>https://glean-watch.github.io/sk/faces/randig/</loc></url>
   <url><loc>https://glean-watch.github.io/sk/faces/plan/</loc></url>
@@ -1091,6 +1100,7 @@
   <url><loc>https://glean-watch.github.io/sk/guides/minimalist-garmin-watch-face/</loc></url>
   <url><loc>https://glean-watch.github.io/sk/guides/garmin-christmas-tree-watch-face/</loc></url>
   <url><loc>https://glean-watch.github.io/cs/</loc></url>
+  <url><loc>https://glean-watch.github.io/cs/faces/vakt/</loc></url>
   <url><loc>https://glean-watch.github.io/cs/faces/halsduk/</loc></url>
   <url><loc>https://glean-watch.github.io/cs/faces/randig/</loc></url>
   <url><loc>https://glean-watch.github.io/cs/faces/plan/</loc></url>
@@ -1212,6 +1222,7 @@
   <url><loc>https://glean-watch.github.io/cs/guides/minimalist-garmin-watch-face/</loc></url>
   <url><loc>https://glean-watch.github.io/cs/guides/garmin-christmas-tree-watch-face/</loc></url>
   <url><loc>https://glean-watch.github.io/sv/</loc></url>
+  <url><loc>https://glean-watch.github.io/sv/faces/vakt/</loc></url>
   <url><loc>https://glean-watch.github.io/sv/faces/halsduk/</loc></url>
   <url><loc>https://glean-watch.github.io/sv/faces/randig/</loc></url>
   <url><loc>https://glean-watch.github.io/sv/faces/plan/</loc></url>
@@ -1334,6 +1345,7 @@
   <url><loc>https://glean-watch.github.io/sv/guides/minimalist-garmin-watch-face/</loc></url>
   <url><loc>https://glean-watch.github.io/sv/guides/garmin-christmas-tree-watch-face/</loc></url>
   <url><loc>https://glean-watch.github.io/zh-cn/</loc></url>
+  <url><loc>https://glean-watch.github.io/zh-cn/faces/vakt/</loc></url>
   <url><loc>https://glean-watch.github.io/zh-cn/faces/halsduk/</loc></url>
   <url><loc>https://glean-watch.github.io/zh-cn/faces/randig/</loc></url>
   <url><loc>https://glean-watch.github.io/zh-cn/faces/plan/</loc></url>
@@ -1456,6 +1468,7 @@
   <url><loc>https://glean-watch.github.io/zh-cn/guides/minimalist-garmin-watch-face/</loc></url>
   <url><loc>https://glean-watch.github.io/zh-cn/guides/garmin-christmas-tree-watch-face/</loc></url>
   <url><loc>https://glean-watch.github.io/zh-tw/</loc></url>
+  <url><loc>https://glean-watch.github.io/zh-tw/faces/vakt/</loc></url>
   <url><loc>https://glean-watch.github.io/zh-tw/faces/halsduk/</loc></url>
   <url><loc>https://glean-watch.github.io/zh-tw/faces/randig/</loc></url>
   <url><loc>https://glean-watch.github.io/zh-tw/faces/plan/</loc></url>
@@ -1578,6 +1591,7 @@
   <url><loc>https://glean-watch.github.io/zh-tw/guides/minimalist-garmin-watch-face/</loc></url>
   <url><loc>https://glean-watch.github.io/zh-tw/guides/garmin-christmas-tree-watch-face/</loc></url>
   <url><loc>https://glean-watch.github.io/ms/</loc></url>
+  <url><loc>https://glean-watch.github.io/ms/faces/vakt/</loc></url>
   <url><loc>https://glean-watch.github.io/ms/faces/halsduk/</loc></url>
   <url><loc>https://glean-watch.github.io/ms/faces/randig/</loc></url>
   <url><loc>https://glean-watch.github.io/ms/faces/plan/</loc></url>
@@ -1700,6 +1714,7 @@
   <url><loc>https://glean-watch.github.io/ms/guides/minimalist-garmin-watch-face/</loc></url>
   <url><loc>https://glean-watch.github.io/ms/guides/garmin-christmas-tree-watch-face/</loc></url>
   <url><loc>https://glean-watch.github.io/id/</loc></url>
+  <url><loc>https://glean-watch.github.io/id/faces/vakt/</loc></url>
   <url><loc>https://glean-watch.github.io/id/faces/halsduk/</loc></url>
   <url><loc>https://glean-watch.github.io/id/faces/randig/</loc></url>
   <url><loc>https://glean-watch.github.io/id/faces/plan/</loc></url>

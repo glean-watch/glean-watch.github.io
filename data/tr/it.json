@@ -1,4 +1,28 @@
 {
+  "vakt": {
+    "name": "Vakt",
+    "subtitle": "Ora grande tattica, dati militari",
+    "full": [
+      "Quadrante tattico con un'ora enorme in caratteri stencil e i dati che controlli tutto il giorno, in otto combinazioni di colori militari.",
+      "IL QUADRANTE",
+      "• Un'ora stencil enorme: le ore in bianco, i minuti nella tua combinazione",
+      "• I secondi sotto i minuti",
+      "• Due scale lungo il bordo: per iniziare Body Battery e passi",
+      "• Due valori in alto, poi la data nella lingua del tuo orologio e la batteria",
+      "• Tre valori incorniciati sotto l'ora",
+      "• Ogni valore tra 21 fonti, dal meteo alla distanza di corsa della settimana",
+      "• Ogni scala mostra la frequenza cardiaca o qualsiasi fonte con un obiettivo",
+      "A MODO TUO",
+      "• 8 combinazioni: Ranger, Coyote, Notte, Artico, Fiamma, Segnale, Fantasma, Cobalto",
+      "• I minuti a colori o in bianco",
+      "• 12 o 24 ore, °C o °F, secondi sì o no",
+      "SUL TUO OROLOGIO",
+      "• Tieni premuto un valore o una scala per aprirlo per intero sull'orologio",
+      "• Tieni premuta la data per aprire il calendario",
+      "• Su AMOLED, lo schermo sempre attivo mostra l'ora in uno stencil sottile e la data",
+      "• Sugli schermi MIP i secondi continuano anche con il polso abbassato"
+    ]
+  },
   "halsduk": {
     "name": "Halsduk",
     "subtitle": "Sciarpa da tifoso nei tuoi colori",

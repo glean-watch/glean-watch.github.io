@@ -1,4 +1,28 @@
 {
+  "vakt": {
+    "name": "Vakt",
+    "subtitle": "Grande heure tactique, données militaires",
+    "full": [
+      "Cadran tactique avec une heure immense en caractères pochoir et les données que vous consultez toute la journée, en huit coloris militaires.",
+      "LE CADRAN",
+      "• Une heure pochoir immense : les heures en blanc, les minutes dans votre coloris",
+      "• Les secondes sous les minutes",
+      "• Deux échelles sur le pourtour : Body Battery et pas pour commencer",
+      "• Deux valeurs en haut, puis la date dans la langue de votre montre et la batterie",
+      "• Trois valeurs encadrées sous l'heure",
+      "• Chaque valeur parmi 21 sources, de la météo à la distance de course de la semaine",
+      "• Chaque échelle affiche la fréquence cardiaque ou toute source avec un objectif",
+      "À VOTRE GOÛT",
+      "• 8 coloris : Ranger, Coyote, Nuit, Arctique, Brasier, Signal, Fantôme, Cobalt",
+      "• Les minutes en couleur ou en blanc",
+      "• 12 ou 24 heures, °C ou °F, secondes affichées ou non",
+      "SUR VOTRE MONTRE",
+      "• Maintenez une valeur ou une échelle pour l'ouvrir en entier sur la montre",
+      "• Maintenez la date pour ouvrir le calendrier",
+      "• Sur AMOLED, l'écran toujours actif montre l'heure en pochoir fin et la date",
+      "• Sur les écrans MIP, les secondes continuent poignet baissé"
+    ]
+  },
   "halsduk": {
     "name": "Halsduk",
     "subtitle": "Écharpe de supporter à tes couleurs",

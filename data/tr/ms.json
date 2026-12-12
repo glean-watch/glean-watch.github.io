@@ -1,4 +1,28 @@
 {
+  "vakt": {
+    "name": "Vakt",
+    "subtitle": "Masa Besar Taktikal, Data Ketenteraan",
+    "full": [
+      "Muka jam taktikal dengan masa yang sangat besar dalam huruf stensil dan data yang anda semak sepanjang hari, dalam lapan gabungan warna tentera.",
+      "MUKA JAM",
+      "• Masa stensil yang sangat besar: jam putih, minit dalam gabungan warna anda",
+      "• Saat di bawah minit",
+      "• Dua skala di sekeliling tepi: Body Battery dan langkah sebagai permulaan",
+      "• Dua bacaan di atas, kemudian tarikh dalam bahasa jam anda dan bateri",
+      "• Tiga bacaan berbingkai di bawah masa",
+      "• Setiap bacaan daripada 21 sumber, dari cuaca hingga jarak larian minggu ini",
+      "• Setiap skala menunjukkan kadar denyutan jantung atau mana-mana sumber dengan matlamat",
+      "IKUT CITA RASA ANDA",
+      "• 8 gabungan warna: Ranger, Coyote, Night, Arctic, Blaze, Signal, Ghost, Cobalt",
+      "• Minit berwarna atau putih",
+      "• 12 atau 24 jam, °C atau °F, saat hidup atau mati",
+      "PADA JAM ANDA",
+      "• Tekan lama bacaan atau skala untuk membukanya sepenuhnya pada jam",
+      "• Tekan lama tarikh untuk membuka kalendar",
+      "• Pada AMOLED, mod sentiasa hidup menunjukkan masa dalam stensil nipis dan tarikh",
+      "• Pada skrin MIP, saat terus berjalan walaupun pergelangan tangan diturunkan"
+    ]
+  },
   "halsduk": {
     "name": "Halsduk",
     "subtitle": "Skarf Penyokong dalam Warna Anda",

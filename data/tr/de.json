@@ -1,4 +1,28 @@
 {
+  "vakt": {
+    "name": "Vakt",
+    "subtitle": "Taktische große Uhrzeit, Militärdaten",
+    "full": [
+      "Taktisches Zifferblatt mit einer riesigen Uhrzeit in Schablonenschrift und den Daten, auf die du den ganzen Tag schaust, in acht militärischen Farbschemas.",
+      "DAS ZIFFERBLATT",
+      "• Eine riesige Schablonen-Uhrzeit: weiße Stunden, die Minuten in deinem Farbschema",
+      "• Die Sekunden unter den Minuten",
+      "• Zwei Skalen am Rand: zu Beginn Body Battery und Schritte",
+      "• Oben zwei Werte, darunter das Datum in der Sprache deiner Uhr und der Akku",
+      "• Drei eingerahmte Werte unter der Uhrzeit",
+      "• Jeder Wert aus 21 Quellen, vom Wetter bis zur Laufdistanz dieser Woche",
+      "• Jede Skala zeigt den Puls oder eine beliebige Quelle mit Ziel",
+      "GANZ NACH DIR",
+      "• 8 Farbschemas: Ranger, Kojote, Nacht, Arktis, Glut, Signal, Geist, Kobalt",
+      "• Die Minuten in Farbe oder in Weiß",
+      "• 12 oder 24 Stunden, °C oder °F, Sekunden an oder aus",
+      "AUF DEINER UHR",
+      "• Halte einen Wert oder eine Skala gedrückt, um sie auf der Uhr ganz zu öffnen",
+      "• Halte das Datum gedrückt, um den Kalender zu öffnen",
+      "• Auf AMOLED zeigt Always-on die Uhrzeit in einem feinen Schablonenschnitt und das Datum",
+      "• Auf MIP-Displays laufen die Sekunden auch mit gesenktem Handgelenk weiter"
+    ]
+  },
   "halsduk": {
     "name": "Halsduk",
     "subtitle": "Fanschal in deinen Farben",

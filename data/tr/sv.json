@@ -1,4 +1,28 @@
 {
+  "vakt": {
+    "name": "Vakt",
+    "subtitle": "Taktisk stor tid, militärdata",
+    "full": [
+      "Taktisk urtavla med en enorm tid i schablonstil och de data du kollar hela dagen, i åtta militära färgställningar.",
+      "URTAVLAN",
+      "• En enorm schablontid: vita timmar, minuterna i din färgställning",
+      "• Sekunderna under minuterna",
+      "• Två skalor runt kanten: Body Battery och steg till att börja med",
+      "• Två värden upptill, sedan datumet på klockans språk och batteriet",
+      "• Tre inramade värden under tiden",
+      "• Varje värde från 21 källor, från vädret till veckans löpdistans",
+      "• Varje skala visar puls eller valfri källa med ett mål",
+      "SOM DU VILL",
+      "• 8 färgställningar: Ranger, Coyote, Natt, Arktis, Glöd, Signal, Spöke, Kobolt",
+      "• Minuterna i färg eller i vitt",
+      "• 12 eller 24 timmar, °C eller °F, sekunder på eller av",
+      "PÅ KLOCKAN",
+      "• Håll inne ett värde eller en skala för att öppna det i sin helhet på klockan",
+      "• Håll inne datumet för att öppna kalendern",
+      "• På AMOLED visar alltid på tiden i en tunn schablonstil och datumet",
+      "• På MIP-skärmar fortsätter sekunderna med handleden nere"
+    ]
+  },
   "halsduk": {
     "name": "Halsduk",
     "subtitle": "Supporterhalsduk i dina färger",

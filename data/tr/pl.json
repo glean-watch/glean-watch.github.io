@@ -1,4 +1,28 @@
 {
+  "vakt": {
+    "name": "Vakt",
+    "subtitle": "Taktyczna duża godzina, dane wojskowe",
+    "full": [
+      "Taktyczna tarcza z ogromną godziną w szablonowym kroju i danymi, które sprawdzasz cały dzień, w ośmiu wojskowych kolorystykach.",
+      "TARCZA",
+      "• Ogromna szablonowa godzina: białe godziny, minuty w Twojej kolorystyce",
+      "• Sekundy pod minutami",
+      "• Dwie skale wokół krawędzi: na początek Body Battery i kroki",
+      "• U góry dwa odczyty, pod nimi data w języku Twojego zegarka i bateria",
+      "• Pod godziną trzy odczyty w ramkach",
+      "• Każdy odczyt z 21 źródeł, od pogody po tygodniowy dystans biegowy",
+      "• Każda skala pokazuje tętno albo dowolne źródło z celem",
+      "PO SWOJEMU",
+      "• 8 kolorystyk: Zwiadowca, Kojot, Noc, Arktyka, Płomień, Sygnał, Duch, Kobalt",
+      "• Minuty w kolorze albo na biało",
+      "• 12 lub 24 godziny, °C lub °F, sekundy włączone lub wyłączone",
+      "NA ZEGARKU",
+      "• Przytrzymaj odczyt lub skalę, by otworzyć je w całości w zegarku",
+      "• Przytrzymaj datę, by otworzyć kalendarz",
+      "• Na AMOLED tryb Zawsze włączony pokazuje godzinę cienkim szablonowym krojem i datę",
+      "• Na ekranach MIP sekundy biegną także przy opuszczonym nadgarstku"
+    ]
+  },
   "halsduk": {
     "name": "Halsduk",
     "subtitle": "Szalik kibica w Twoich barwach",
