@@ -1,6 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url><loc>https://glean-watch.github.io/</loc></url>
+  <url><loc>https://glean-watch.github.io/faces/lofte/</loc><image:image><image:loc>https://glean-watch.github.io/img/lofte/01_hero.jpg</image:loc></image:image><image:image><image:loc>https://glean-watch.github.io/img/lofte/02_features.jpg</image:loc></image:image><image:image><image:loc>https://glean-watch.github.io/img/lofte/03_themes.jpg</image:loc></image:image><image:image><image:loc>https://glean-watch.github.io/img/lofte/04_devices.jpg</image:loc></image:image><image:image><image:loc>https://glean-watch.github.io/img/lofte/05_detail.jpg</image:loc></image:image></url>
+  <url><loc>https://glean-watch.github.io/faces/bloss/</loc><image:image><image:loc>https://glean-watch.github.io/img/bloss/01_hero.jpg</image:loc></image:image><image:image><image:loc>https://glean-watch.github.io/img/bloss/02_features.jpg</image:loc></image:image><image:image><image:loc>https://glean-watch.github.io/img/bloss/03_themes.jpg</image:loc></image:image><image:image><image:loc>https://glean-watch.github.io/img/bloss/04_devices.jpg</image:loc></image:image><image:image><image:loc>https://glean-watch.github.io/img/bloss/05_detail.jpg</image:loc></image:image></url>
+  <url><loc>https://glean-watch.github.io/faces/tolv/</loc><image:image><image:loc>https://glean-watch.github.io/img/tolv/01_hero.jpg</image:loc></image:image><image:image><image:loc>https://glean-watch.github.io/img/tolv/02_features.jpg</image:loc></image:image><image:image><image:loc>https://glean-watch.github.io/img/tolv/03_themes.jpg</image:loc></image:image><image:image><image:loc>https://glean-watch.github.io/img/tolv/04_devices.jpg</image:loc></image:image><image:image><image:loc>https://glean-watch.github.io/img/tolv/05_detail.jpg</image:loc></image:image></url>
+  <url><loc>https://glean-watch.github.io/faces/bubbel/</loc><image:image><image:loc>https://glean-watch.github.io/img/bubbel/01_hero.jpg</image:loc></image:image><image:image><image:loc>https://glean-watch.github.io/img/bubbel/02_features.jpg</image:loc></image:image><image:image><image:loc>https://glean-watch.github.io/img/bubbel/03_themes.jpg</image:loc></image:image><image:image><image:loc>https://glean-watch.github.io/img/bubbel/04_devices.jpg</image:loc></image:image><image:image><image:loc>https://glean-watch.github.io/img/bubbel/05_detail.jpg</image:loc></image:image></url>
+  <url><loc>https://glean-watch.github.io/faces/salva/</loc><image:image><image:loc>https://glean-watch.github.io/img/salva/01_hero.jpg</image:loc></image:image><image:image><image:loc>https://glean-watch.github.io/img/salva/02_features.jpg</image:loc></image:image><image:image><image:loc>https://glean-watch.github.io/img/salva/03_themes.jpg</image:loc></image:image><image:image><image:loc>https://glean-watch.github.io/img/salva/04_devices.jpg</image:loc></image:image><image:image><image:loc>https://glean-watch.github.io/img/salva/05_detail.jpg</image:loc></image:image></url>
   <url><loc>https://glean-watch.github.io/faces/vakt/</loc><image:image><image:loc>https://glean-watch.github.io/img/vakt/01_hero.jpg</image:loc></image:image><image:image><image:loc>https://glean-watch.github.io/img/vakt/02_features.jpg</image:loc></image:image><image:image><image:loc>https://glean-watch.github.io/img/vakt/03_themes.jpg</image:loc></image:image><image:image><image:loc>https://glean-watch.github.io/img/vakt/04_devices.jpg</image:loc></image:image><image:image><image:loc>https://glean-watch.github.io/img/vakt/05_detail.jpg</image:loc></image:image></url>
   <url><loc>https://glean-watch.github.io/faces/halsduk/</loc><image:image><image:loc>https://glean-watch.github.io/img/halsduk/01_hero.jpg</image:loc></image:image><image:image><image:loc>https://glean-watch.github.io/img/halsduk/02_features.jpg</image:loc></image:image><image:image><image:loc>https://glean-watch.github.io/img/halsduk/03_themes.jpg</image:loc></image:image><image:image><image:loc>https://glean-watch.github.io/img/halsduk/04_devices.jpg</image:loc></image:image><image:image><image:loc>https://glean-watch.github.io/img/halsduk/05_detail.jpg</image:loc></image:image></url>
   <url><loc>https://glean-watch.github.io/faces/randig/</loc><image:image><image:loc>https://glean-watch.github.io/img/randig/01_hero.jpg</image:loc></image:image><image:image><image:loc>https://glean-watch.github.io/img/randig/02_features.jpg</image:loc></image:image><image:image><image:loc>https://glean-watch.github.io/img/randig/03_themes.jpg</image:loc></image:image><image:image><image:loc>https://glean-watch.github.io/img/randig/04_devices.jpg</image:loc></image:image><image:image><image:loc>https://glean-watch.github.io/img/randig/05_detail.jpg</image:loc></image:image></url>
@@ -90,9 +95,9 @@
   <url><loc>https://glean-watch.github.io/faces/simple/</loc></url>
   <url><loc>https://glean-watch.github.io/faces/geek/</loc></url>
   <url><loc>https://glean-watch.github.io/faces/stylish/</loc></url>
+  <url><loc>https://glean-watch.github.io/faces/utility/</loc></url>
   <url><loc>https://glean-watch.github.io/faces/fantasy/</loc></url>
   <url><loc>https://glean-watch.github.io/faces/retro/</loc></url>
-  <url><loc>https://glean-watch.github.io/faces/utility/</loc></url>
   <url><loc>https://glean-watch.github.io/faces/christmas/</loc></url>
   <url><loc>https://glean-watch.github.io/faces/big-numbers/</loc></url>
   <url><loc>https://glean-watch.github.io/faces/data/</loc></url>
@@ -124,6 +129,11 @@
   <url><loc>https://glean-watch.github.io/guides/minimalist-garmin-watch-face/</loc></url>
   <url><loc>https://glean-watch.github.io/guides/garmin-christmas-tree-watch-face/</loc></url>
   <url><loc>https://glean-watch.github.io/pl/</loc></url>
+  <url><loc>https://glean-watch.github.io/pl/faces/lofte/</loc></url>
+  <url><loc>https://glean-watch.github.io/pl/faces/bloss/</loc></url>
+  <url><loc>https://glean-watch.github.io/pl/faces/tolv/</loc></url>
+  <url><loc>https://glean-watch.github.io/pl/faces/bubbel/</loc></url>
+  <url><loc>https://glean-watch.github.io/pl/faces/salva/</loc></url>
   <url><loc>https://glean-watch.github.io/pl/faces/vakt/</loc></url>
   <url><loc>https://glean-watch.github.io/pl/faces/halsduk/</loc></url>
   <url><loc>https://glean-watch.github.io/pl/faces/randig/</loc></url>
@@ -212,9 +222,9 @@
   <url><loc>https://glean-watch.github.io/pl/faces/simple/</loc></url>
   <url><loc>https://glean-watch.github.io/pl/faces/geek/</loc></url>
   <url><loc>https://glean-watch.github.io/pl/faces/stylish/</loc></url>
+  <url><loc>https://glean-watch.github.io/pl/faces/utility/</loc></url>
   <url><loc>https://glean-watch.github.io/pl/faces/fantasy/</loc></url>
   <url><loc>https://glean-watch.github.io/pl/faces/retro/</loc></url>
-  <url><loc>https://glean-watch.github.io/pl/faces/utility/</loc></url>
   <url><loc>https://glean-watch.github.io/pl/faces/christmas/</loc></url>
   <url><loc>https://glean-watch.github.io/pl/faces/big-numbers/</loc></url>
   <url><loc>https://glean-watch.github.io/pl/faces/data/</loc></url>
@@ -247,6 +257,11 @@
   <url><loc>https://glean-watch.github.io/pl/guides/minimalist-garmin-watch-face/</loc></url>
   <url><loc>https://glean-watch.github.io/pl/guides/garmin-christmas-tree-watch-face/</loc></url>
   <url><loc>https://glean-watch.github.io/de/</loc></url>
+  <url><loc>https://glean-watch.github.io/de/faces/lofte/</loc></url>
+  <url><loc>https://glean-watch.github.io/de/faces/bloss/</loc></url>
+  <url><loc>https://glean-watch.github.io/de/faces/tolv/</loc></url>
+  <url><loc>https://glean-watch.github.io/de/faces/bubbel/</loc></url>
+  <url><loc>https://glean-watch.github.io/de/faces/salva/</loc></url>
   <url><loc>https://glean-watch.github.io/de/faces/vakt/</loc></url>
   <url><loc>https://glean-watch.github.io/de/faces/halsduk/</loc></url>
   <url><loc>https://glean-watch.github.io/de/faces/randig/</loc></url>
@@ -335,9 +350,9 @@
   <url><loc>https://glean-watch.github.io/de/faces/simple/</loc></url>
   <url><loc>https://glean-watch.github.io/de/faces/geek/</loc></url>
   <url><loc>https://glean-watch.github.io/de/faces/stylish/</loc></url>
+  <url><loc>https://glean-watch.github.io/de/faces/utility/</loc></url>
   <url><loc>https://glean-watch.github.io/de/faces/fantasy/</loc></url>
   <url><loc>https://glean-watch.github.io/de/faces/retro/</loc></url>
-  <url><loc>https://glean-watch.github.io/de/faces/utility/</loc></url>
   <url><loc>https://glean-watch.github.io/de/faces/christmas/</loc></url>
   <url><loc>https://glean-watch.github.io/de/faces/big-numbers/</loc></url>
   <url><loc>https://glean-watch.github.io/de/faces/data/</loc></url>
@@ -370,6 +385,11 @@
   <url><loc>https://glean-watch.github.io/de/guides/minimalist-garmin-watch-face/</loc></url>
   <url><loc>https://glean-watch.github.io/de/guides/garmin-christmas-tree-watch-face/</loc></url>
   <url><loc>https://glean-watch.github.io/fr/</loc></url>
+  <url><loc>https://glean-watch.github.io/fr/faces/lofte/</loc></url>
+  <url><loc>https://glean-watch.github.io/fr/faces/bloss/</loc></url>
+  <url><loc>https://glean-watch.github.io/fr/faces/tolv/</loc></url>
+  <url><loc>https://glean-watch.github.io/fr/faces/bubbel/</loc></url>
+  <url><loc>https://glean-watch.github.io/fr/faces/salva/</loc></url>
   <url><loc>https://glean-watch.github.io/fr/faces/vakt/</loc></url>
   <url><loc>https://glean-watch.github.io/fr/faces/halsduk/</loc></url>
   <url><loc>https://glean-watch.github.io/fr/faces/randig/</loc></url>
@@ -458,9 +478,9 @@
   <url><loc>https://glean-watch.github.io/fr/faces/simple/</loc></url>
   <url><loc>https://glean-watch.github.io/fr/faces/geek/</loc></url>
   <url><loc>https://glean-watch.github.io/fr/faces/stylish/</loc></url>
+  <url><loc>https://glean-watch.github.io/fr/faces/utility/</loc></url>
   <url><loc>https://glean-watch.github.io/fr/faces/fantasy/</loc></url>
   <url><loc>https://glean-watch.github.io/fr/faces/retro/</loc></url>
-  <url><loc>https://glean-watch.github.io/fr/faces/utility/</loc></url>
   <url><loc>https://glean-watch.github.io/fr/faces/christmas/</loc></url>
   <url><loc>https://glean-watch.github.io/fr/faces/big-numbers/</loc></url>
   <url><loc>https://glean-watch.github.io/fr/faces/data/</loc></url>
@@ -493,6 +513,11 @@
   <url><loc>https://glean-watch.github.io/fr/guides/minimalist-garmin-watch-face/</loc></url>
   <url><loc>https://glean-watch.github.io/fr/guides/garmin-christmas-tree-watch-face/</loc></url>
   <url><loc>https://glean-watch.github.io/es/</loc></url>
+  <url><loc>https://glean-watch.github.io/es/faces/lofte/</loc></url>
+  <url><loc>https://glean-watch.github.io/es/faces/bloss/</loc></url>
+  <url><loc>https://glean-watch.github.io/es/faces/tolv/</loc></url>
+  <url><loc>https://glean-watch.github.io/es/faces/bubbel/</loc></url>
+  <url><loc>https://glean-watch.github.io/es/faces/salva/</loc></url>
   <url><loc>https://glean-watch.github.io/es/faces/vakt/</loc></url>
   <url><loc>https://glean-watch.github.io/es/faces/halsduk/</loc></url>
   <url><loc>https://glean-watch.github.io/es/faces/randig/</loc></url>
@@ -581,9 +606,9 @@
   <url><loc>https://glean-watch.github.io/es/faces/simple/</loc></url>
   <url><loc>https://glean-watch.github.io/es/faces/geek/</loc></url>
   <url><loc>https://glean-watch.github.io/es/faces/stylish/</loc></url>
+  <url><loc>https://glean-watch.github.io/es/faces/utility/</loc></url>
   <url><loc>https://glean-watch.github.io/es/faces/fantasy/</loc></url>
   <url><loc>https://glean-watch.github.io/es/faces/retro/</loc></url>
-  <url><loc>https://glean-watch.github.io/es/faces/utility/</loc></url>
   <url><loc>https://glean-watch.github.io/es/faces/christmas/</loc></url>
   <url><loc>https://glean-watch.github.io/es/faces/big-numbers/</loc></url>
   <url><loc>https://glean-watch.github.io/es/faces/data/</loc></url>
@@ -616,6 +641,11 @@
   <url><loc>https://glean-watch.github.io/es/guides/minimalist-garmin-watch-face/</loc></url>
   <url><loc>https://glean-watch.github.io/es/guides/garmin-christmas-tree-watch-face/</loc></url>
   <url><loc>https://glean-watch.github.io/it/</loc></url>
+  <url><loc>https://glean-watch.github.io/it/faces/lofte/</loc></url>
+  <url><loc>https://glean-watch.github.io/it/faces/bloss/</loc></url>
+  <url><loc>https://glean-watch.github.io/it/faces/tolv/</loc></url>
+  <url><loc>https://glean-watch.github.io/it/faces/bubbel/</loc></url>
+  <url><loc>https://glean-watch.github.io/it/faces/salva/</loc></url>
   <url><loc>https://glean-watch.github.io/it/faces/vakt/</loc></url>
   <url><loc>https://glean-watch.github.io/it/faces/halsduk/</loc></url>
   <url><loc>https://glean-watch.github.io/it/faces/randig/</loc></url>
@@ -704,9 +734,9 @@
   <url><loc>https://glean-watch.github.io/it/faces/simple/</loc></url>
   <url><loc>https://glean-watch.github.io/it/faces/geek/</loc></url>
   <url><loc>https://glean-watch.github.io/it/faces/stylish/</loc></url>
+  <url><loc>https://glean-watch.github.io/it/faces/utility/</loc></url>
   <url><loc>https://glean-watch.github.io/it/faces/fantasy/</loc></url>
   <url><loc>https://glean-watch.github.io/it/faces/retro/</loc></url>
-  <url><loc>https://glean-watch.github.io/it/faces/utility/</loc></url>
   <url><loc>https://glean-watch.github.io/it/faces/christmas/</loc></url>
   <url><loc>https://glean-watch.github.io/it/faces/big-numbers/</loc></url>
   <url><loc>https://glean-watch.github.io/it/faces/data/</loc></url>
@@ -739,6 +769,11 @@
   <url><loc>https://glean-watch.github.io/it/guides/minimalist-garmin-watch-face/</loc></url>
   <url><loc>https://glean-watch.github.io/it/guides/garmin-christmas-tree-watch-face/</loc></url>
   <url><loc>https://glean-watch.github.io/nl/</loc></url>
+  <url><loc>https://glean-watch.github.io/nl/faces/lofte/</loc></url>
+  <url><loc>https://glean-watch.github.io/nl/faces/bloss/</loc></url>
+  <url><loc>https://glean-watch.github.io/nl/faces/tolv/</loc></url>
+  <url><loc>https://glean-watch.github.io/nl/faces/bubbel/</loc></url>
+  <url><loc>https://glean-watch.github.io/nl/faces/salva/</loc></url>
   <url><loc>https://glean-watch.github.io/nl/faces/vakt/</loc></url>
   <url><loc>https://glean-watch.github.io/nl/faces/halsduk/</loc></url>
   <url><loc>https://glean-watch.github.io/nl/faces/randig/</loc></url>
@@ -827,9 +862,9 @@
   <url><loc>https://glean-watch.github.io/nl/faces/simple/</loc></url>
   <url><loc>https://glean-watch.github.io/nl/faces/geek/</loc></url>
   <url><loc>https://glean-watch.github.io/nl/faces/stylish/</loc></url>
+  <url><loc>https://glean-watch.github.io/nl/faces/utility/</loc></url>
   <url><loc>https://glean-watch.github.io/nl/faces/fantasy/</loc></url>
   <url><loc>https://glean-watch.github.io/nl/faces/retro/</loc></url>
-  <url><loc>https://glean-watch.github.io/nl/faces/utility/</loc></url>
   <url><loc>https://glean-watch.github.io/nl/faces/christmas/</loc></url>
   <url><loc>https://glean-watch.github.io/nl/faces/big-numbers/</loc></url>
   <url><loc>https://glean-watch.github.io/nl/faces/data/</loc></url>
@@ -862,6 +897,11 @@
   <url><loc>https://glean-watch.github.io/nl/guides/minimalist-garmin-watch-face/</loc></url>
   <url><loc>https://glean-watch.github.io/nl/guides/garmin-christmas-tree-watch-face/</loc></url>
   <url><loc>https://glean-watch.github.io/pt/</loc></url>
+  <url><loc>https://glean-watch.github.io/pt/faces/lofte/</loc></url>
+  <url><loc>https://glean-watch.github.io/pt/faces/bloss/</loc></url>
+  <url><loc>https://glean-watch.github.io/pt/faces/tolv/</loc></url>
+  <url><loc>https://glean-watch.github.io/pt/faces/bubbel/</loc></url>
+  <url><loc>https://glean-watch.github.io/pt/faces/salva/</loc></url>
   <url><loc>https://glean-watch.github.io/pt/faces/vakt/</loc></url>
   <url><loc>https://glean-watch.github.io/pt/faces/halsduk/</loc></url>
   <url><loc>https://glean-watch.github.io/pt/faces/randig/</loc></url>
@@ -950,9 +990,9 @@
   <url><loc>https://glean-watch.github.io/pt/faces/simple/</loc></url>
   <url><loc>https://glean-watch.github.io/pt/faces/geek/</loc></url>
   <url><loc>https://glean-watch.github.io/pt/faces/stylish/</loc></url>
+  <url><loc>https://glean-watch.github.io/pt/faces/utility/</loc></url>
   <url><loc>https://glean-watch.github.io/pt/faces/fantasy/</loc></url>
   <url><loc>https://glean-watch.github.io/pt/faces/retro/</loc></url>
-  <url><loc>https://glean-watch.github.io/pt/faces/utility/</loc></url>
   <url><loc>https://glean-watch.github.io/pt/faces/christmas/</loc></url>
   <url><loc>https://glean-watch.github.io/pt/faces/big-numbers/</loc></url>
   <url><loc>https://glean-watch.github.io/pt/faces/data/</loc></url>
@@ -985,6 +1025,11 @@
   <url><loc>https://glean-watch.github.io/pt/guides/minimalist-garmin-watch-face/</loc></url>
   <url><loc>https://glean-watch.github.io/pt/guides/garmin-christmas-tree-watch-face/</loc></url>
   <url><loc>https://glean-watch.github.io/sk/</loc></url>
+  <url><loc>https://glean-watch.github.io/sk/faces/lofte/</loc></url>
+  <url><loc>https://glean-watch.github.io/sk/faces/bloss/</loc></url>
+  <url><loc>https://glean-watch.github.io/sk/faces/tolv/</loc></url>
+  <url><loc>https://glean-watch.github.io/sk/faces/bubbel/</loc></url>
+  <url><loc>https://glean-watch.github.io/sk/faces/salva/</loc></url>
   <url><loc>https://glean-watch.github.io/sk/faces/vakt/</loc></url>
   <url><loc>https://glean-watch.github.io/sk/faces/halsduk/</loc></url>
   <url><loc>https://glean-watch.github.io/sk/faces/randig/</loc></url>
@@ -1073,9 +1118,9 @@
   <url><loc>https://glean-watch.github.io/sk/faces/simple/</loc></url>
   <url><loc>https://glean-watch.github.io/sk/faces/geek/</loc></url>
   <url><loc>https://glean-watch.github.io/sk/faces/stylish/</loc></url>
+  <url><loc>https://glean-watch.github.io/sk/faces/utility/</loc></url>
   <url><loc>https://glean-watch.github.io/sk/faces/fantasy/</loc></url>
   <url><loc>https://glean-watch.github.io/sk/faces/retro/</loc></url>
-  <url><loc>https://glean-watch.github.io/sk/faces/utility/</loc></url>
   <url><loc>https://glean-watch.github.io/sk/faces/christmas/</loc></url>
   <url><loc>https://glean-watch.github.io/sk/faces/big-numbers/</loc></url>
   <url><loc>https://glean-watch.github.io/sk/faces/data/</loc></url>
@@ -1108,6 +1153,11 @@
   <url><loc>https://glean-watch.github.io/sk/guides/minimalist-garmin-watch-face/</loc></url>
   <url><loc>https://glean-watch.github.io/sk/guides/garmin-christmas-tree-watch-face/</loc></url>
   <url><loc>https://glean-watch.github.io/cs/</loc></url>
+  <url><loc>https://glean-watch.github.io/cs/faces/lofte/</loc></url>
+  <url><loc>https://glean-watch.github.io/cs/faces/bloss/</loc></url>
+  <url><loc>https://glean-watch.github.io/cs/faces/tolv/</loc></url>
+  <url><loc>https://glean-watch.github.io/cs/faces/bubbel/</loc></url>
+  <url><loc>https://glean-watch.github.io/cs/faces/salva/</loc></url>
   <url><loc>https://glean-watch.github.io/cs/faces/vakt/</loc></url>
   <url><loc>https://glean-watch.github.io/cs/faces/halsduk/</loc></url>
   <url><loc>https://glean-watch.github.io/cs/faces/randig/</loc></url>
@@ -1196,9 +1246,9 @@
   <url><loc>https://glean-watch.github.io/cs/faces/simple/</loc></url>
   <url><loc>https://glean-watch.github.io/cs/faces/geek/</loc></url>
   <url><loc>https://glean-watch.github.io/cs/faces/stylish/</loc></url>
+  <url><loc>https://glean-watch.github.io/cs/faces/utility/</loc></url>
   <url><loc>https://glean-watch.github.io/cs/faces/fantasy/</loc></url>
   <url><loc>https://glean-watch.github.io/cs/faces/retro/</loc></url>
-  <url><loc>https://glean-watch.github.io/cs/faces/utility/</loc></url>
   <url><loc>https://glean-watch.github.io/cs/faces/christmas/</loc></url>
   <url><loc>https://glean-watch.github.io/cs/faces/big-numbers/</loc></url>
   <url><loc>https://glean-watch.github.io/cs/faces/data/</loc></url>
@@ -1231,6 +1281,11 @@
   <url><loc>https://glean-watch.github.io/cs/guides/minimalist-garmin-watch-face/</loc></url>
   <url><loc>https://glean-watch.github.io/cs/guides/garmin-christmas-tree-watch-face/</loc></url>
   <url><loc>https://glean-watch.github.io/sv/</loc></url>
+  <url><loc>https://glean-watch.github.io/sv/faces/lofte/</loc></url>
+  <url><loc>https://glean-watch.github.io/sv/faces/bloss/</loc></url>
+  <url><loc>https://glean-watch.github.io/sv/faces/tolv/</loc></url>
+  <url><loc>https://glean-watch.github.io/sv/faces/bubbel/</loc></url>
+  <url><loc>https://glean-watch.github.io/sv/faces/salva/</loc></url>
   <url><loc>https://glean-watch.github.io/sv/faces/vakt/</loc></url>
   <url><loc>https://glean-watch.github.io/sv/faces/halsduk/</loc></url>
   <url><loc>https://glean-watch.github.io/sv/faces/randig/</loc></url>
@@ -1320,9 +1375,9 @@
   <url><loc>https://glean-watch.github.io/sv/faces/simple/</loc></url>
   <url><loc>https://glean-watch.github.io/sv/faces/geek/</loc></url>
   <url><loc>https://glean-watch.github.io/sv/faces/stylish/</loc></url>
+  <url><loc>https://glean-watch.github.io/sv/faces/utility/</loc></url>
   <url><loc>https://glean-watch.github.io/sv/faces/fantasy/</loc></url>
   <url><loc>https://glean-watch.github.io/sv/faces/retro/</loc></url>
-  <url><loc>https://glean-watch.github.io/sv/faces/utility/</loc></url>
   <url><loc>https://glean-watch.github.io/sv/faces/christmas/</loc></url>
   <url><loc>https://glean-watch.github.io/sv/faces/big-numbers/</loc></url>
   <url><loc>https://glean-watch.github.io/sv/faces/data/</loc></url>
@@ -1355,6 +1410,11 @@
   <url><loc>https://glean-watch.github.io/sv/guides/minimalist-garmin-watch-face/</loc></url>
   <url><loc>https://glean-watch.github.io/sv/guides/garmin-christmas-tree-watch-face/</loc></url>
   <url><loc>https://glean-watch.github.io/zh-cn/</loc></url>
+  <url><loc>https://glean-watch.github.io/zh-cn/faces/lofte/</loc></url>
+  <url><loc>https://glean-watch.github.io/zh-cn/faces/bloss/</loc></url>
+  <url><loc>https://glean-watch.github.io/zh-cn/faces/tolv/</loc></url>
+  <url><loc>https://glean-watch.github.io/zh-cn/faces/bubbel/</loc></url>
+  <url><loc>https://glean-watch.github.io/zh-cn/faces/salva/</loc></url>
   <url><loc>https://glean-watch.github.io/zh-cn/faces/vakt/</loc></url>
   <url><loc>https://glean-watch.github.io/zh-cn/faces/halsduk/</loc></url>
   <url><loc>https://glean-watch.github.io/zh-cn/faces/randig/</loc></url>
@@ -1444,9 +1504,9 @@
   <url><loc>https://glean-watch.github.io/zh-cn/faces/simple/</loc></url>
   <url><loc>https://glean-watch.github.io/zh-cn/faces/geek/</loc></url>
   <url><loc>https://glean-watch.github.io/zh-cn/faces/stylish/</loc></url>
+  <url><loc>https://glean-watch.github.io/zh-cn/faces/utility/</loc></url>
   <url><loc>https://glean-watch.github.io/zh-cn/faces/fantasy/</loc></url>
   <url><loc>https://glean-watch.github.io/zh-cn/faces/retro/</loc></url>
-  <url><loc>https://glean-watch.github.io/zh-cn/faces/utility/</loc></url>
   <url><loc>https://glean-watch.github.io/zh-cn/faces/christmas/</loc></url>
   <url><loc>https://glean-watch.github.io/zh-cn/faces/big-numbers/</loc></url>
   <url><loc>https://glean-watch.github.io/zh-cn/faces/data/</loc></url>
@@ -1479,6 +1539,11 @@
   <url><loc>https://glean-watch.github.io/zh-cn/guides/minimalist-garmin-watch-face/</loc></url>
   <url><loc>https://glean-watch.github.io/zh-cn/guides/garmin-christmas-tree-watch-face/</loc></url>
   <url><loc>https://glean-watch.github.io/zh-tw/</loc></url>
+  <url><loc>https://glean-watch.github.io/zh-tw/faces/lofte/</loc></url>
+  <url><loc>https://glean-watch.github.io/zh-tw/faces/bloss/</loc></url>
+  <url><loc>https://glean-watch.github.io/zh-tw/faces/tolv/</loc></url>
+  <url><loc>https://glean-watch.github.io/zh-tw/faces/bubbel/</loc></url>
+  <url><loc>https://glean-watch.github.io/zh-tw/faces/salva/</loc></url>
   <url><loc>https://glean-watch.github.io/zh-tw/faces/vakt/</loc></url>
   <url><loc>https://glean-watch.github.io/zh-tw/faces/halsduk/</loc></url>
   <url><loc>https://glean-watch.github.io/zh-tw/faces/randig/</loc></url>
@@ -1568,9 +1633,9 @@
   <url><loc>https://glean-watch.github.io/zh-tw/faces/simple/</loc></url>
   <url><loc>https://glean-watch.github.io/zh-tw/faces/geek/</loc></url>
   <url><loc>https://glean-watch.github.io/zh-tw/faces/stylish/</loc></url>
+  <url><loc>https://glean-watch.github.io/zh-tw/faces/utility/</loc></url>
   <url><loc>https://glean-watch.github.io/zh-tw/faces/fantasy/</loc></url>
   <url><loc>https://glean-watch.github.io/zh-tw/faces/retro/</loc></url>
-  <url><loc>https://glean-watch.github.io/zh-tw/faces/utility/</loc></url>
   <url><loc>https://glean-watch.github.io/zh-tw/faces/christmas/</loc></url>
   <url><loc>https://glean-watch.github.io/zh-tw/faces/big-numbers/</loc></url>
   <url><loc>https://glean-watch.github.io/zh-tw/faces/data/</loc></url>
@@ -1603,6 +1668,11 @@
   <url><loc>https://glean-watch.github.io/zh-tw/guides/minimalist-garmin-watch-face/</loc></url>
   <url><loc>https://glean-watch.github.io/zh-tw/guides/garmin-christmas-tree-watch-face/</loc></url>
   <url><loc>https://glean-watch.github.io/ms/</loc></url>
+  <url><loc>https://glean-watch.github.io/ms/faces/lofte/</loc></url>
+  <url><loc>https://glean-watch.github.io/ms/faces/bloss/</loc></url>
+  <url><loc>https://glean-watch.github.io/ms/faces/tolv/</loc></url>
+  <url><loc>https://glean-watch.github.io/ms/faces/bubbel/</loc></url>
+  <url><loc>https://glean-watch.github.io/ms/faces/salva/</loc></url>
   <url><loc>https://glean-watch.github.io/ms/faces/vakt/</loc></url>
   <url><loc>https://glean-watch.github.io/ms/faces/halsduk/</loc></url>
   <url><loc>https://glean-watch.github.io/ms/faces/randig/</loc></url>
@@ -1692,9 +1762,9 @@
   <url><loc>https://glean-watch.github.io/ms/faces/simple/</loc></url>
   <url><loc>https://glean-watch.github.io/ms/faces/geek/</loc></url>
   <url><loc>https://glean-watch.github.io/ms/faces/stylish/</loc></url>
+  <url><loc>https://glean-watch.github.io/ms/faces/utility/</loc></url>
   <url><loc>https://glean-watch.github.io/ms/faces/fantasy/</loc></url>
   <url><loc>https://glean-watch.github.io/ms/faces/retro/</loc></url>
-  <url><loc>https://glean-watch.github.io/ms/faces/utility/</loc></url>
   <url><loc>https://glean-watch.github.io/ms/faces/christmas/</loc></url>
   <url><loc>https://glean-watch.github.io/ms/faces/big-numbers/</loc></url>
   <url><loc>https://glean-watch.github.io/ms/faces/data/</loc></url>
@@ -1727,6 +1797,11 @@
   <url><loc>https://glean-watch.github.io/ms/guides/minimalist-garmin-watch-face/</loc></url>
   <url><loc>https://glean-watch.github.io/ms/guides/garmin-christmas-tree-watch-face/</loc></url>
   <url><loc>https://glean-watch.github.io/id/</loc></url>
+  <url><loc>https://glean-watch.github.io/id/faces/lofte/</loc></url>
+  <url><loc>https://glean-watch.github.io/id/faces/bloss/</loc></url>
+  <url><loc>https://glean-watch.github.io/id/faces/tolv/</loc></url>
+  <url><loc>https://glean-watch.github.io/id/faces/bubbel/</loc></url>
+  <url><loc>https://glean-watch.github.io/id/faces/salva/</loc></url>
   <url><loc>https://glean-watch.github.io/id/faces/vakt/</loc></url>
   <url><loc>https://glean-watch.github.io/id/faces/halsduk/</loc></url>
   <url><loc>https://glean-watch.github.io/id/faces/randig/</loc></url>
@@ -1816,9 +1891,9 @@
   <url><loc>https://glean-watch.github.io/id/faces/simple/</loc></url>
   <url><loc>https://glean-watch.github.io/id/faces/geek/</loc></url>
   <url><loc>https://glean-watch.github.io/id/faces/stylish/</loc></url>
+  <url><loc>https://glean-watch.github.io/id/faces/utility/</loc></url>
   <url><loc>https://glean-watch.github.io/id/faces/fantasy/</loc></url>
   <url><loc>https://glean-watch.github.io/id/faces/retro/</loc></url>
-  <url><loc>https://glean-watch.github.io/id/faces/utility/</loc></url>
   <url><loc>https://glean-watch.github.io/id/faces/christmas/</loc></url>
   <url><loc>https://glean-watch.github.io/id/faces/big-numbers/</loc></url>
   <url><loc>https://glean-watch.github.io/id/faces/data/</loc></url>

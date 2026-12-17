@@ -1,6 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url><loc>https://glean-watch.github.io/id/</loc></url>
+  <url><loc>https://glean-watch.github.io/id/faces/lofte/</loc></url>
+  <url><loc>https://glean-watch.github.io/id/faces/bloss/</loc></url>
+  <url><loc>https://glean-watch.github.io/id/faces/tolv/</loc></url>
+  <url><loc>https://glean-watch.github.io/id/faces/bubbel/</loc></url>
+  <url><loc>https://glean-watch.github.io/id/faces/salva/</loc></url>
   <url><loc>https://glean-watch.github.io/id/faces/vakt/</loc></url>
   <url><loc>https://glean-watch.github.io/id/faces/halsduk/</loc></url>
   <url><loc>https://glean-watch.github.io/id/faces/randig/</loc></url>
@@ -90,9 +95,9 @@
   <url><loc>https://glean-watch.github.io/id/faces/simple/</loc></url>
   <url><loc>https://glean-watch.github.io/id/faces/geek/</loc></url>
   <url><loc>https://glean-watch.github.io/id/faces/stylish/</loc></url>
+  <url><loc>https://glean-watch.github.io/id/faces/utility/</loc></url>
   <url><loc>https://glean-watch.github.io/id/faces/fantasy/</loc></url>
   <url><loc>https://glean-watch.github.io/id/faces/retro/</loc></url>
-  <url><loc>https://glean-watch.github.io/id/faces/utility/</loc></url>
   <url><loc>https://glean-watch.github.io/id/faces/christmas/</loc></url>
   <url><loc>https://glean-watch.github.io/id/faces/big-numbers/</loc></url>
   <url><loc>https://glean-watch.github.io/id/faces/data/</loc></url>
