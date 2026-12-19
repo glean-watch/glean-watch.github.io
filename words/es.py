@@ -4,6 +4,10 @@ en.py."""
 
 PAGES = {
     "christmas": """
+## Cómo poner un árbol de Navidad en tu Garmin
+
+Instala [[gran]] desde la app Connect IQ Store del móvil y elígela en el reloj: un abeto cuyas 24 luces enciendes con tus pasos, con una estrella al llegar a tu objetivo. [[garmin-christmas-tree-watch-face|Cómo poner un árbol de Navidad en tu Garmin]] lo explica paso a paso, y después de Navidad toman el relevo [[garmin-new-year-countdown-watch-face|las esferas con cuenta atrás de Año Nuevo]].
+
 ## La cuenta atrás hasta Navidad
 
 La mayoría de estas esferas cuentan los días que faltan para Navidad. [[gran]] los muestra bajo el árbol, junto a los regalos; [[tomte]], [[snemand]], [[julnatt]] y [[glob]] dan a la cuenta atrás un dato propio: un paquetito y los días que quedan. Gran, Tomte y Snemand también pueden contar hasta Nochebuena o Nochevieja, y en Tomte, Snemand, Julnatt y Glob otro dato puede ocupar el lugar de la cuenta atrás cuando pasan las fiestas.
@@ -77,6 +81,10 @@ Ninguna es una esfera en color encogida a la fuerza: cada una está redibujada p
 ## Pruébala primero
 
 Cada una tiene una edición de prueba gratuita en la Connect IQ Store: la esfera completa durante dos días, en tu propio reloj, antes de comprar.
+
+## Cómo descargar una esfera en un Instinct 3
+
+Abre la app Connect IQ Store en el móvil con tu Instinct seleccionado arriba, busca Kol, Gitter o Flyg y elige Instalar: cada una tiene una edición de prueba gratuita junto a la de pago. En el reloj, mantén pulsado el botón Menu, elige Esfera de reloj y selecciónala. [[garmin-instinct-watch-faces|Esferas para el Garmin Instinct]] indica en qué Instinct funciona cada una.
 """,
 
     "halloween": """

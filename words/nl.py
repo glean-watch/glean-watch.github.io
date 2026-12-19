@@ -4,6 +4,10 @@ en.py."""
 
 PAGES = {
     "christmas": """
+## Zo zet je een kerstboom op je Garmin
+
+Installeer [[gran]] vanuit de app Connect IQ Store op je telefoon en kies hem dan op het horloge: een spar waarvan je de 24 lichtjes aanzet met je stappen, met een ster bij je doel. [[garmin-christmas-tree-watch-face|Zo zet je een kerstboom op je Garmin]] loopt het stap voor stap door, en na Kerst nemen [[garmin-new-year-countdown-watch-face|de wijzerplaten die aftellen naar Nieuwjaar]] het over.
+
 ## Aftellen naar Kerstmis
 
 De meeste van deze wijzerplaten tellen de dagen tot Kerstmis af. [[gran]] toont ze onder de boom, naast de cadeaus; [[tomte]], [[snemand]], [[julnatt]] en [[glob]] geven het aftellen een eigen waarde: een pakje en het aantal dagen dat nog rest. Gran, Tomte en Snemand kunnen ook aftellen naar kerstavond of oudejaarsavond, en op Tomte, Snemand, Julnatt en Glob kan na de feestdagen een andere waarde de plaats van het aftellen innemen.
@@ -77,6 +81,10 @@ Geen van drieën is een verkleinde kleurenwijzerplaat: elk is opnieuw getekend v
 ## Probeer eerst
 
 Elk heeft een gratis proefversie in de Connect IQ Store: de hele wijzerplaat twee dagen lang, op je eigen horloge, voordat je koopt.
+
+## Zo download je een wijzerplaat op een Instinct 3
+
+Open op je telefoon de app Connect IQ Store met je Instinct bovenaan geselecteerd, zoek naar Kol, Gitter of Flyg en kies Installeren: elk heeft naast de betaalde versie een gratis proefversie. Houd op het horloge de Menu-knop ingedrukt, kies Wijzerplaat en selecteer hem. [[garmin-instinct-watch-faces|Wijzerplaten voor de Garmin Instinct]] vertelt op welke Instincts elk werkt.
 """,
 
     "halloween": """

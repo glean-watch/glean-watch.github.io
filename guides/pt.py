@@ -972,40 +972,134 @@ Todo mostrador Glean deixa você desligar os dados, um a um, nas configurações
     {
         "slug": "garmin-christmas-tree-watch-face",
         "date": "2026-12-11",
-        "title": "Mostradores Garmin com árvore de Natal e contagem regressiva · Glean",
-        "h1": "Mostradores Garmin com árvore de Natal",
-        "description": "Uma árvore de Natal no seu Garmin: um pinheiro cujas luzes se acendem com os seus passos, uma "
-                       "árvore gigante numa praça com neve, um globo de neve para testar grátis, com contagem regressiva.",
+        "updated": "2026-12-19",
+        "title": "Árvore de Natal no Garmin: como colocar uma árvore de Natal no seu relógio · Glean",
+        "h1": "Como colocar uma árvore de Natal no seu relógio Garmin",
+        "description": "Uma árvore de Natal no seu Garmin em dois minutos: um mostrador cuja árvore você enfeita enquanto "
+                       "caminha, luz por luz, com uma estrela na sua meta e a contagem regressiva para o Natal.",
         "text": """
-Uma árvore de Natal no pulso em dezembro, com os dias até o Natal contados embaixo dela. Cada um destes mostradores funciona em relógios Garmin redondos, do fēnix e do Forerunner ao Venu e ao vívoactive, e faz a contagem regressiva sozinho.
+Uma árvore de Natal no seu Garmin é um mostrador: você o instala pelo celular, e o relógio o usa até você escolher outro. Este faz mais do que ficar parado: é você quem enfeita a árvore, a cada passo.
 
-## Uma árvore que acende com os seus passos
+## Passo a passo
 
-[[gran]] é um pinheiro enfeitado numa noite de neve. As suas 24 luzes acendem uma a uma conforme os seus passos se somam, e a estrela no topo acende quando você atinge a sua meta, com os dias que faltam para o Natal embaixo da árvore.
+1. No celular, abra o app Connect IQ Store e confira se o seu relógio está selecionado no topo.
+2. Procure Gran, ou abra [[gran]] aqui e escolha o botão da loja.
+3. Escolha Instalar. Gran é pago uma vez, pela Garmin; mantenha o relógio perto do celular enquanto ele sincroniza.
+4. No relógio, mantenha pressionado o botão Menu, escolha Mostrador e selecione Gran. Num Venu ou vívoactive com tela sensível ao toque, mantenha o dedo sobre o próprio mostrador.
 
-## Uma árvore gigante na praça da cidade
+[[cards:gran]]
 
-[[julnatt]] põe algarismos grandes e fáceis de ler sobre uma véspera de Natal mágica: uma árvore gigante iluminada numa praça com neve, uma contagem regressiva para o Natal, um dado à sua escolha e uma barra de meta.
+## Enfeite a árvore enquanto se move
 
-[[cards:gran,julnatt]]
+[[gran]] é um pinheiro numa noite de neve com 24 luzes nos galhos. De manhã elas estão apagadas e acendem uma a uma conforme os seus passos se somam; a estrela no topo acende quando você atinge a meta do dia. Caminhe mais e a árvore fica toda enfeitada; descanse e ela espera por você. Nas configurações, as luzes podem seguir o seu Body Battery, os minutos de intensidade ou os andares em vez dos passos.
 
-## Um globo de neve para testar grátis
+## Os dias até o Natal embaixo da árvore
 
-[[glob]] é um globo de neve no seu pulso: uma casinha com neve, a sua árvore de Natal e o trenó do Papai Noel sob um brilho dourado, com uma hora grande, uma contagem regressiva para o Natal e os seus dados. Tem uma edição de teste gratuita: instale pela loja e o mostrador completo funciona por dois dias antes de você decidir. Para ficar com ele, compre na loja ou pegue aqui um [[unlock|código de desbloqueio]].
+Gran conta os dias até o dia de Natal embaixo da árvore, ao lado dos presentes. Ele também pode contar até a véspera de Natal ou o Réveillon, ou deixar a contagem desligada, e os seus quatro dados mostram frequência cardíaca, o tempo, Body Battery e mais.
 
-[[cards:glob]]
+## Do seu jeito
 
-## Como colocar um mostrador com árvore de Natal no seu Garmin
+- Cinco temas: Midnight, Snowfall, Nordic, Gold e Candy
+- Luzes coloridas, branco quente, dourado ou azul
+- Neve caindo leve, forte ou nenhuma, e neve nos galhos ou não
+- 12 ou 24 horas, segundos e data ligados ou desligados
 
-1. No celular, abra o app Connect IQ Store, com o seu relógio selecionado no topo.
-2. Procure o mostrador pelo nome, ou abra-o pela página dele aqui e escolha o botão da loja.
-3. Instale, mantenha o relógio perto do celular enquanto ele sincroniza e depois escolha o mostrador no relógio, na lista de mostradores.
+## Uma árvore gigante, ou uma árvore num globo de neve
 
-[[install-garmin-watch-face|Como instalar um mostrador]] explica cada passo.
+[[julnatt]] coloca números grandes e fáceis de ler sobre uma árvore gigante iluminada numa praça coberta de neve. [[glob]] guarda uma casinha, a sua árvore de Natal e o trenó do Papai Noel num globo de neve, e tem uma edição de teste gratuita: instale e o mostrador inteiro funciona por dois dias antes de você decidir. Para ficar com ele, compre-o na loja ou pegue aqui um [[unlock|código de desbloqueio]].
+
+[[cards:julnatt,glob]]
+
+## Quando a árvore não aparece
+
+Um mostrador que fica na fila, ou nunca aparece no relógio, ainda não chegou até ele: [[garmin-watch-face-not-showing|um mostrador que não instala ou não aparece]] mostra as soluções, e [[install-garmin-watch-face|como instalar um mostrador]] cada passo.
 
 ## Mais para a temporada
 
-O trenó do Papai Noel cruzando a lua, o próprio Papai Noel, uma família de bonecos de neve e um suéter de Natal: a página de [[christmas|mostradores de Natal]] mostra todos.
+O trenó do Papai Noel cruzando a lua, o próprio Papai Noel, uma família de bonecos de neve e um suéter de Natal que se tricota enquanto você caminha: a página de [[christmas|mostradores de Natal]] mostra todos.
+""",
+    },
+    {
+        "slug": "garmin-new-year-countdown-watch-face",
+        "date": "2026-12-19",
+        "title": "Mostradores Garmin com contagem regressiva para o Ano Novo: fogos, champanhe, meia-noite · Glean",
+        "h1": "Mostradores Garmin com contagem regressiva para o Ano Novo",
+        "description": "Conte até o Ano Novo no seu Garmin: fogos que acendem com os seus passos, uma torre de champanhe, "
+                       "um relógio com algarismos romanos para a meia-noite e um mostrador para a sua resolução.",
+        "text": """
+No Réveillon o seu relógio faz a contagem: os dias até o Ano Novo durante todo o mês de dezembro e, na maioria destes mostradores, as horas e os minutos no último dia e os segundos finais até a meia-noite. Eles funcionam nos relógios Garmin redondos, do fēnix e do Forerunner ao Venu e ao vívoactive.
+
+## Fogos que são os seus dados
+
+[[salva]] solta três fogos sobre uma cidade à noite, e cada um é um medidor: os seus raios acendem um a um conforme os seus passos, o Body Battery ou a frequência cardíaca sobem, e na meta ele se abre com um segundo anel de faíscas. A contagem fica nos telhados, sob uma hora grande e forte.
+
+[[nyar]] coloca números grandes e fáceis de ler sob os fogos do Réveillon sobre uma cidade antiga com neve, com os dias até o Ano Novo, um dado à sua escolha e uma barra de meta.
+
+[[cards:salva,nyar]]
+
+## Champanhe à meia-noite
+
+[[bubbel]] é art déco em dourado sobre preto: uma torre de taças de champanhe que se enche taça por taça com os seus passos, quatro dados, uma hora elegante e a contagem para o Ano Novo ao lado de uma garrafa de espumante.
+
+## Uma torre de relógio às doze
+
+[[tolv]] é um mostrador analógico clássico para a meia-noite: algarismos romanos com o XII em dourado, ponteiros dourados, um submostrador com a contagem para o Ano Novo e confete caindo sobre o mostrador das dez para a meia-noite até a uma da manhã.
+
+[[cards:bubbel,tolv]]
+
+## Uma estrelinha que queima com o seu dia
+
+[[bloss]] curva uma estrelinha pela borda, que vai queimando conforme o dia passa, sob uma hora em neon brilhante, com três etiquetas para a contagem, a sua frequência cardíaca e os seus passos.
+
+## Cumpra a sua resolução
+
+[[lofte]] mostra o ano inteiro como um relógio: doze calendários mensais em que cada dia em que você atinge a meta acende, com a sua sequência e os dias cumpridos no centro. Escolha passos, andares ou minutos de intensidade como resolução. Até a meia-noite ele conta até o Ano Novo; em 1º de janeiro começa um ano novo.
+
+[[cards:bloss,lofte]]
+
+## Depois da meia-noite
+
+No dia de Ano Novo, Salva, Bubbel, Tolv e Bloss mostram os algarismos do novo ano. Se preferir ver outra coisa, o lugar da contagem aceita qualquer outro dado deles o ano todo. Dos [[christmas|mostradores de Natal]], [[gran]], [[tomte]] e [[snemand]] também podem contar até o Réveillon.
+
+## Como instalar um
+
+Abra o app Connect IQ Store no celular com o seu relógio selecionado, procure o mostrador pelo nome ou abra-o pela página dele aqui, e escolha Instalar. [[install-garmin-watch-face|Como instalar um mostrador]] explica cada passo.
+""",
+    },
+    {
+        "slug": "chinese-new-year-garmin-watch-face",
+        "date": "2026-12-19",
+        "title": "Mostrador de Ano Novo Chinês para Garmin: contagem para o Ano Novo Lunar 2027 · Glean",
+        "h1": "Um mostrador de Ano Novo Chinês para Garmin",
+        "description": "Conte no seu Garmin até o Ano Novo Lunar em 6 de fevereiro de 2027, o Ano da Cabra, sob lanternas "
+                       "vermelhas, com números grandes, os seus dados e uma barra de meta.",
+        "text": """
+O Ano Novo Lunar de 2027 cai no sábado, 6 de fevereiro, o primeiro dia do Ano da Cabra. [[varfest]] faz a contagem no seu Garmin, sob lanternas vermelhas penduradas sobre uma rua antiga à noite.
+
+[[cards:varfest]]
+
+## A contagem
+
+Uma pequena lanterna e os dias que faltam ficam ao lado da hora. Durante a festa, do dia de Ano Novo até o Festival das Lanternas, no décimo quinto dia, a lanterna aparece sozinha; depois o mostrador conta até o do ano seguinte, com as datas até 2038 já incluídas, pronto para cada Festival da Primavera que vier.
+
+## Uma hora fácil de ler
+
+A hora ocupa uma linha, tão larga quanto a tela redonda permite: as horas em branco, os minutos na cor do seu tema, cada algarismo contornado para ficar nítido sobre as lanternas. A data aparece no idioma do seu relógio, com os segundos ao lado da hora e a bateria no topo.
+
+## Os seus dados
+
+- Dois dados: a contagem, frequência cardíaca, o tempo, passos, Body Battery, pontuação do sono e mais, entre vinte fontes
+- Uma barra de meta para passos, andares, minutos de intensidade, Body Battery, bateria ou estresse
+- Quatro temas, Gold, Red, Jade e Blossom, ou a imagem desligada para um mostrador preto e simples
+- 12 ou 24 horas, °C ou °F
+
+## Como instalar
+
+Abra o app Connect IQ Store no celular com o seu relógio selecionado, procure Varfest ou abra-o pela página dele aqui, e escolha Instalar. [[install-garmin-watch-face|Como instalar um mostrador]] explica cada passo.
+
+## Mais mostradores de festa
+
+Os [[christmas|mostradores de Natal]] contam até o Natal, e [[garmin-new-year-countdown-watch-face|os mostradores com contagem para o Ano Novo]] até a meia-noite de 31 de dezembro.
 """,
     },
 ]

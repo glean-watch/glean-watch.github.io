@@ -3,6 +3,10 @@ each under its page's grid; the keys and the syntax are as in en.py."""
 
 PAGES = {
     "christmas": """
+## So kommt ein Weihnachtsbaum auf Ihre Garmin
+
+Installieren Sie [[gran]] aus der App Connect IQ Store auf dem Smartphone und wählen Sie es dann auf der Uhr: eine Fichte, deren 24 Lichter Sie mit Ihren Schritten anschalten, mit einem Stern am Ziel. [[garmin-christmas-tree-watch-face|So kommt ein Weihnachtsbaum auf Ihre Garmin]] erklärt es Schritt für Schritt, und nach Weihnachten übernehmen [[garmin-new-year-countdown-watch-face|die Zifferblätter mit Countdown bis Neujahr]].
+
 ## Countdown bis Weihnachten
 
 Die meisten dieser Zifferblätter zählen die Tage bis Weihnachten. [[gran]] zeigt sie unter dem Baum, neben den Geschenken; [[tomte]], [[snemand]], [[julnatt]] und [[glob]] geben dem Countdown einen eigenen Wert: ein kleines Paket und die verbleibenden Tage. Gran, Tomte und Snemand zählen auf Wunsch auch bis Heiligabend oder Silvester, und bei Tomte, Snemand, Julnatt und Glob kann nach den Feiertagen ein anderer Wert den Platz des Countdowns übernehmen.
@@ -76,6 +80,10 @@ Keines davon ist ein verkleinertes Farbzifferblatt: Jedes ist für den schwarz-w
 ## Erst testen
 
 Jedes hat eine kostenlose Testversion im Connect IQ Store: das ganze Zifferblatt zwei Tage lang, auf Ihrer eigenen Uhr, bevor Sie kaufen.
+
+## So laden Sie ein Zifferblatt auf eine Instinct 3
+
+Öffnen Sie auf dem Smartphone die App Connect IQ Store, oben mit Ihrer Instinct ausgewählt, suchen Sie nach Kol, Gitter oder Flyg und wählen Sie Installieren: Jedes hat neben der Kaufversion eine kostenlose Testversion. Halten Sie auf der Uhr die Menütaste gedrückt, wählen Sie Zifferblatt und dann das neue. [[garmin-instinct-watch-faces|Zifferblätter für die Garmin Instinct]] sagt, auf welchen Instincts jedes läuft.
 """,
 
     "halloween": """

@@ -971,40 +971,134 @@ Op elke Glean-wijzerplaat kun je de waarden in de instellingen een voor een uitz
     {
         "slug": "garmin-christmas-tree-watch-face",
         "date": "2026-12-11",
-        "title": "Kerstboom-wijzerplaten voor Garmin, met aftelling · Glean",
-        "h1": "Kerstboom-wijzerplaten voor Garmin",
-        "description": "Een kerstboom op je Garmin: een spar waarvan de lichtjes aangaan met je stappen, een reuzenboom op een "
-                       "besneeuwd plein, een sneeuwbol die je gratis probeert, en alle drie tellen af naar Kerst.",
+        "updated": "2026-12-19",
+        "title": "Garmin kerstboom: zo zet je een kerstboom op je Garmin-horloge · Glean",
+        "h1": "Zo zet je een kerstboom op je Garmin-horloge",
+        "description": "Een kerstboom op je Garmin in twee minuten: een wijzerplaat waarvan je de boom versiert "
+                       "terwijl je loopt, lichtje voor lichtje, met een ster bij je doel en een aftelling naar Kerst.",
         "text": """
-Een kerstboom om je pols in december, met de dagen tot Kerst eronder geteld. Elk van deze wijzerplaten werkt op ronde Garmin-horloges, van fēnix en Forerunner tot Venu en vívoactive, en telt vanzelf af.
+Een kerstboom op je Garmin is een wijzerplaat: je installeert hem vanaf je telefoon en het horloge draagt hem tot je een andere kiest. Deze doet meer dan er alleen staan: je versiert hem zelf, met elke stap die je zet.
 
-## Een boom die oplicht met je stappen
+## Stap voor stap
 
-[[gran]] is een versierde spar op een besneeuwde nacht. Zijn 24 lichtjes gaan een voor een aan terwijl je stappen oplopen, en de ster in de top licht op als je je doel haalt, met de dagen tot Kerst onder de boom.
+1. Open op je telefoon de app Connect IQ Store en controleer dat je horloge bovenaan geselecteerd is.
+2. Zoek naar Gran, of open [[gran]] hier en kies de knop naar de store.
+3. Kies Installeren. Gran betaal je één keer, via Garmin; houd het horloge bij de telefoon terwijl hij synchroniseert.
+4. Houd op het horloge de Menu-knop ingedrukt, kies Wijzerplaat en selecteer Gran. Op een Venu of vívoactive met touchscreen houd je in plaats daarvan de wijzerplaat zelf ingedrukt.
 
-## Een reuzenboom op het stadsplein
+[[cards:gran]]
 
-[[julnatt]] zet grote, goed leesbare cijfers boven een betoverende kerstavond: een reusachtige verlichte boom op een besneeuwd stadsplein, een aftelling naar Kerst, een waarde naar keuze en een doelbalk.
+## Versier de boom terwijl je beweegt
 
-[[cards:gran,julnatt]]
+[[gran]] is een spar op een besneeuwde nacht met 24 lichtjes in zijn takken. 's Ochtends zijn ze donker en ze gaan een voor een aan terwijl je stappen oplopen; de ster in de top licht op als je je dagdoel haalt. Loop meer en de boom is helemaal versierd; rust uit en hij wacht op je. In de instellingen kunnen de lichtjes ook je Body Battery, intensiteitsminuten of trappen volgen in plaats van je stappen.
 
-## Een sneeuwbol om gratis te proberen
+## De dagen tot Kerst onder de boom
 
-[[glob]] is een sneeuwbol om je pols: een besneeuwd huisje, zijn kerstboom en de arrenslee van de Kerstman onder gouden glitter, met een grote tijd, een aftelling naar Kerst en je data. Hij heeft een gratis proefversie: installeer die uit de store en de hele wijzerplaat draait twee dagen voordat je beslist. Wil je hem houden, koop hem dan in de store of haal hier een [[unlock|ontgrendelcode]].
+Gran telt onder de boom, naast de cadeaus, de dagen tot eerste kerstdag. Hij kan ook aftellen naar kerstavond of oudejaarsavond, of het aftellen uit laten, en zijn vier waarden tonen hartslag, het weer, Body Battery en meer.
 
-[[cards:glob]]
+## Maak hem van jou
 
-## Zo zet je een kerstboom-wijzerplaat op je Garmin
+- Vijf thema's: Midnight, Snowfall, Nordic, Gold en Candy
+- Lichtjes in veel kleuren, warm wit, goud of blauw
+- Vallende sneeuw licht, zwaar of geen, en sneeuw op de takken of niet
+- 12 of 24 uur, de seconden en de datum aan of uit
 
-1. Open op je telefoon de app Connect IQ Store, met je horloge bovenaan geselecteerd.
-2. Zoek de wijzerplaat op naam, of open hem vanaf zijn pagina hier en kies de knop naar de store.
-3. Installeer hem, houd het horloge bij de telefoon terwijl hij synchroniseert, en kies hem dan op het horloge uit de lijst met wijzerplaten.
+## Een reuzenboom, of een boom in een sneeuwbol
 
-[[install-garmin-watch-face|Een wijzerplaat installeren]] loopt elke stap door.
+[[julnatt]] zet grote, goed leesbare cijfers boven een reusachtige verlichte boom op een besneeuwd stadsplein. [[glob]] houdt een huisje, zijn kerstboom en de arrenslee van de Kerstman in een sneeuwbol, en heeft een gratis proefversie: installeer die en de hele wijzerplaat draait twee dagen voordat je beslist. Wil je hem houden, koop hem dan in de store of haal hier een [[unlock|ontgrendelcode]].
+
+[[cards:julnatt,glob]]
+
+## Als de boom niet verschijnt
+
+Een wijzerplaat die in de wachtrij blijft of nooit op het horloge verschijnt, is er nog niet aangekomen: [[garmin-watch-face-not-showing|een wijzerplaat die niet installeert of verschijnt]] loopt de oplossingen door, en [[install-garmin-watch-face|een wijzerplaat installeren]] elke stap.
 
 ## Meer voor de feestdagen
 
-De arrenslee van de Kerstman voor de maan, de Kerstman zelf, een sneeuwpopfamilie en een kersttrui: de pagina [[christmas|kerstwijzerplaten]] toont ze allemaal.
+De arrenslee van de Kerstman voor de maan, de Kerstman zelf, een sneeuwpopfamilie en een kersttrui die zichzelf breit terwijl je loopt: de pagina [[christmas|kerstwijzerplaten]] toont ze allemaal.
+""",
+    },
+    {
+        "slug": "garmin-new-year-countdown-watch-face",
+        "date": "2026-12-19",
+        "title": "Wijzerplaten voor Garmin die aftellen naar Nieuwjaar: vuurwerk, champagne, middernacht · Glean",
+        "h1": "Wijzerplaten voor Garmin die aftellen naar Nieuwjaar",
+        "description": "Tel op je Garmin af naar Nieuwjaar: vuurwerk dat oplicht met je stappen, een champagnetoren, "
+                       "een klok met Romeinse cijfers voor middernacht en een wijzerplaat voor je goede voornemen.",
+        "text": """
+Op oudejaarsavond telt je horloge voor je af: de hele decembermaand de dagen tot Nieuwjaar, en op de meeste van deze wijzerplaten op de laatste dag de uren en minuten en dan de laatste seconden tot middernacht. Ze werken op ronde Garmin-horloges, van fēnix en Forerunner tot Venu en vívoactive.
+
+## Vuurwerk dat je data is
+
+[[salva]] zet drie vuurpijlen boven een stad bij nacht, en elk is een meter: de stralen lichten een voor een op terwijl je stappen, Body Battery of hartslag stijgen, en bij je doel bloeit hij open met een tweede ring vonken. De aftelling staat op de daken, onder een grote, krachtige tijd.
+
+[[nyar]] zet grote, goed leesbare cijfers onder oudejaarsvuurwerk boven een besneeuwd oud stadje, met de dagen tot Nieuwjaar, een waarde naar keuze en een doelbalk.
+
+[[cards:salva,nyar]]
+
+## Champagne om middernacht
+
+[[bubbel]] is art deco in goud op zwart: een toren van champagneglazen die glas voor glas volloopt met je stappen, vier waarden, een elegante tijd en de aftelling naar Nieuwjaar naast een fles bubbels.
+
+## Een klokkentoren om twaalf uur
+
+[[tolv]] is een klassieke analoge wijzerplaat voor middernacht: Romeinse cijfers met een gouden XII, gouden wijzers, een subwijzerplaat die aftelt naar Nieuwjaar, en confetti over de wijzerplaat van tien voor twaalf tot één uur 's nachts.
+
+[[cards:bubbel,tolv]]
+
+## Een sterretje dat brandt met je dag
+
+[[bloss]] buigt een sterretje langs de rand dat opbrandt naarmate je dag verstrijkt, onder een gloeiende neontijd, met drie chips voor de aftelling, je hartslag en je stappen.
+
+## Houd je goede voornemen vol
+
+[[lofte]] legt het hele jaar uit als een klok: twaalf maandkalenders waarin elke dag dat je je doel haalt oplicht, met je reeks en de gehaalde dagen in het midden. Kies stappen, trappen of intensiteitsminuten als je voornemen. Tot middernacht telt hij af naar Nieuwjaar; op 1 januari begint een nieuw jaar.
+
+[[cards:bloss,lofte]]
+
+## Na middernacht
+
+Op nieuwjaarsdag tonen Salva, Bubbel, Tolv en Bloss de cijfers van het nieuwe jaar. Wil je liever iets anders zien, dan neemt de plek van de aftelling het hele jaar door een van hun andere waarden. Van de [[christmas|kerstwijzerplaten]] kunnen [[gran]], [[tomte]] en [[snemand]] ook aftellen naar oudejaarsavond.
+
+## Zo installeer je er een
+
+Open op je telefoon de app Connect IQ Store met je horloge geselecteerd, zoek de wijzerplaat op naam of open hem vanaf zijn pagina hier, en kies Installeren. [[install-garmin-watch-face|Een wijzerplaat installeren]] loopt elke stap door.
+""",
+    },
+    {
+        "slug": "chinese-new-year-garmin-watch-face",
+        "date": "2026-12-19",
+        "title": "Chinees Nieuwjaar-wijzerplaat voor Garmin: aftellen naar Maannieuwjaar 2027 · Glean",
+        "h1": "Een wijzerplaat voor Chinees Nieuwjaar op je Garmin",
+        "description": "Tel op je Garmin af naar Maannieuwjaar op 6 februari 2027, het Jaar van de Geit, onder rode "
+                       "lantaarns, met grote cijfers, je data en een doelbalk.",
+        "text": """
+Maannieuwjaar 2027 valt op zaterdag 6 februari, de eerste dag van het Jaar van de Geit. [[varfest]] telt er op je Garmin naar af, onder rode lantaarns boven een oude straat bij nacht.
+
+[[cards:varfest]]
+
+## De aftelling
+
+Een lantaarntje en de resterende dagen staan naast de tijd. Tijdens het feest, van nieuwjaarsdag tot het Lantaarnfeest op de vijftiende dag, staat de lantaarn alleen; daarna telt de wijzerplaat af naar het volgende jaar, met de data tot 2038 ingebouwd, dus hij is klaar voor elk Lentefeest hierna.
+
+## Een tijd die je kunt lezen
+
+De tijd staat op één regel, zo breed als het ronde scherm toelaat: de uren in wit, de minuten in de kleur van je thema, elk cijfer omlijnd zodat het scherp blijft op de lantaarns. De datum staat in de taal van je horloge, met de seconden naast de tijd en de batterij bovenaan.
+
+## Je data
+
+- Twee waarden: de aftelling, hartslag, het weer, stappen, Body Battery, slaapscore en meer, uit twintig bronnen
+- Een doelbalk voor stappen, trappen, intensiteitsminuten, Body Battery, batterij of stress
+- Vier thema's, Gold, Red, Jade en Blossom, of de afbeelding uit voor een effen zwarte wijzerplaat
+- 12 of 24 uur, °C of °F
+
+## Zo installeer je hem
+
+Open op je telefoon de app Connect IQ Store met je horloge geselecteerd, zoek naar Varfest of open hem vanaf zijn pagina hier, en kies Installeren. [[install-garmin-watch-face|Een wijzerplaat installeren]] loopt elke stap door.
+
+## Meer feestelijke wijzerplaten
+
+De [[christmas|kerstwijzerplaten]] tellen af naar Kerst, en [[garmin-new-year-countdown-watch-face|de wijzerplaten die aftellen naar Nieuwjaar]] naar middernacht op 31 december.
 """,
     },
 ]

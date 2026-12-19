@@ -971,40 +971,134 @@ Każda tarcza Glean pozwala w ustawieniach wyłączyć odczyty, jeden po drugim,
     {
         "slug": "garmin-christmas-tree-watch-face",
         "date": "2026-12-11",
-        "title": "Tarcze z choinką do zegarka Garmin, z odliczaniem do Świąt · Glean",
-        "h1": "Tarcze z choinką do zegarka Garmin",
-        "description": "Choinka na Twoim Garminie: świerk, którego lampki zapalają się z krokami, wielka choinka na "
-                       "zaśnieżonym rynku i śnieżna kula do wypróbowania za darmo, z odliczaniem do Świąt.",
+        "updated": "2026-12-19",
+        "title": "Choinka na zegarku Garmin: jak ją dodać krok po kroku · Glean",
+        "h1": "Jak dodać choinkę do zegarka Garmin",
+        "description": "Choinka na Twoim Garminie w dwie minuty: tarcza, której choinkę ubierasz, chodząc, lampka po "
+                       "lampce, z gwiazdą przy celu i odliczaniem do Świąt.",
         "text": """
-Choinka na nadgarstku na cały grudzień, a pod nią liczba dni do Bożego Narodzenia. Każda z tych tarcz działa na okrągłych zegarkach Garmin, od fēnixa i Forerunnera po Venu i vívoactive, i sama odlicza dni.
+Choinka na Garminie to tarcza zegarka: instalujesz ją z telefonu, a zegarek nosi ją, dopóki nie wybierzesz innej. Ta robi coś więcej, niż tylko stoi: to Ty ją ubierasz, każdym krokiem.
 
-## Choinka, która świeci z Twoimi krokami
+## Krok po kroku
 
-[[gran]] to ubrany świerk w śnieżną noc. Jego 24 lampki zapalają się jedna po drugiej, gdy przybywa kroków, a gwiazda na czubku zapala się, gdy osiągniesz cel, z liczbą dni do Świąt pod choinką.
+1. W telefonie otwórz aplikację Connect IQ Store i sprawdź, czy u góry jest wybrany Twój zegarek.
+2. Wyszukaj Gran albo otwórz tutaj [[gran]] i wybierz przycisk sklepu.
+3. Wybierz Zainstaluj. Za Gran płacisz raz, przez Garmina; trzymaj zegarek blisko telefonu podczas synchronizacji.
+4. Na zegarku przytrzymaj przycisk Menu, wybierz Tarcza zegarka i zaznacz Gran. Na dotykowym Venu lub vívoactive przytrzymaj zamiast tego palec na samej tarczy.
 
-## Wielka choinka na rynku
+[[cards:gran]]
 
-[[julnatt]] stawia duże, czytelne cyfry nad magiczną Wigilią: wielka rozświetlona choinka na zaśnieżonym rynku, odliczanie do Świąt, wybrany przez Ciebie odczyt i pasek celu.
+## Ubierz choinkę, gdy się ruszasz
 
-[[cards:gran,julnatt]]
+[[gran]] to świerk w śnieżną noc z 24 lampkami na gałęziach. Rano są ciemne i zapalają się jedna po drugiej, gdy przybywa kroków, a gwiazda na czubku zapala się, gdy osiągniesz dzienny cel. Chodź więcej, a choinka będzie w pełni ubrana; odpocznij, a poczeka na Ciebie. W ustawieniach lampki mogą zamiast kroków śledzić Body Battery, minuty intensywnej aktywności albo piętra.
 
-## Śnieżna kula do wypróbowania za darmo
+## Dni do Świąt pod choinką
 
-[[glob]] to śnieżna kula na nadgarstku: zaśnieżona chatka, jej choinka i sanie Mikołaja pod złotym brokatem, z dużą godziną, odliczaniem do Świąt i Twoimi danymi. Ma darmową wersję próbną: zainstaluj ją ze sklepu, a cała tarcza działa przez dwa dni, zanim zdecydujesz. Aby ją zachować, kup ją w sklepie albo zdobądź [[unlock|kod odblokowujący]] tutaj.
+Gran liczy pod choinką, obok prezentów, dni do Bożego Narodzenia. Może też odliczać do Wigilii albo Sylwestra lub zostawić odliczanie wyłączone, a jego cztery odczyty pokazują tętno, pogodę, Body Battery i więcej.
 
-[[cards:glob]]
+## Po swojemu
 
-## Jak dodać tarczę z choinką do zegarka Garmin
+- Pięć motywów: Midnight, Snowfall, Nordic, Gold i Candy
+- Lampki kolorowe, ciepłe białe, złote lub niebieskie
+- Padający śnieg lekki, gęsty albo żaden, i śnieg na gałęziach albo nie
+- 12 lub 24 godziny, sekundy i data włączone lub nie
 
-1. W telefonie otwórz aplikację Connect IQ Store, z Twoim zegarkiem wybranym u góry.
-2. Wyszukaj tarczę po nazwie albo otwórz ją z jej strony tutaj i wybierz przycisk sklepu.
-3. Zainstaluj ją, trzymaj zegarek blisko telefonu podczas synchronizacji, a potem wybierz ją na zegarku z listy tarcz.
+## Ogromna choinka albo choinka w śnieżnej kuli
 
-[[install-garmin-watch-face|Jak zainstalować tarczę]] omawia każdy krok.
+[[julnatt]] stawia duże, czytelne cyfry nad ogromną rozświetloną choinką na zaśnieżonym rynku. [[glob]] zamyka w śnieżnej kuli domek, jego choinkę i sanie Mikołaja i ma darmową wersję próbną: zainstaluj ją, a cała tarcza działa przez dwa dni, zanim zdecydujesz. Żeby ją zatrzymać, kup ją w sklepie albo zdobądź tutaj [[unlock|kod odblokowujący]].
+
+[[cards:julnatt,glob]]
+
+## Gdy choinka się nie pojawia
+
+Tarcza, która zostaje w kolejce albo nigdy nie pojawia się na zegarku, jeszcze do niego nie dotarła: [[garmin-watch-face-not-showing|tarcza, która się nie instaluje lub nie pojawia]] omawia rozwiązania, a [[install-garmin-watch-face|jak zainstalować tarczę]] każdy krok.
 
 ## Więcej na sezon
 
-Sanie Mikołaja na tle księżyca, sam Mikołaj, rodzina bałwanów i świąteczny sweter: strona [[christmas|świątecznych tarcz]] pokazuje je wszystkie.
+Sanie Mikołaja na tle księżyca, sam Mikołaj, rodzina bałwanów i świąteczny sweter, który sam się dzierga, gdy chodzisz: strona [[christmas|świątecznych tarcz]] pokazuje je wszystkie.
+""",
+    },
+    {
+        "slug": "garmin-new-year-countdown-watch-face",
+        "date": "2026-12-19",
+        "title": "Tarcze Garmin z odliczaniem do Nowego Roku: fajerwerki, szampan, północ · Glean",
+        "h1": "Tarcze Garmin z odliczaniem do Nowego Roku",
+        "description": "Odliczaj do Nowego Roku na Garminie: fajerwerki, które zapalają się z Twoimi krokami, wieża z "
+                       "szampanem, zegar z rzymskimi cyframi na północ i tarcza dla Twojego postanowienia.",
+        "text": """
+W Sylwestra zegarek odlicza za Ciebie: przez cały grudzień dni do Nowego Roku, a na większości tych tarcz ostatniego dnia godziny i minuty, a potem ostatnie sekundy do północy. Działają na okrągłych zegarkach Garmin, od fēnixa i Forerunnera po Venu i vívoactive.
+
+## Fajerwerki z Twoich danych
+
+[[salva]] odpala trzy fajerwerki nad nocnym miastem, a każdy jest wskaźnikiem: jego promienie zapalają się jeden po drugim, gdy rosną kroki, Body Battery lub tętno, a przy celu rozkwita drugim pierścieniem iskier. Odliczanie stoi na dachach, pod dużą, wyrazistą godziną.
+
+[[nyar]] stawia duże, czytelne cyfry pod sylwestrowymi fajerwerkami nad zaśnieżoną starówką, z dniami do Nowego Roku, odczytem do wyboru i paskiem celu.
+
+[[cards:salva,nyar]]
+
+## Szampan o północy
+
+[[bubbel]] to art déco w złocie na czerni: wieża z kieliszków szampana, która napełnia się kieliszek po kieliszku z Twoimi krokami, cztery odczyty, elegancka godzina i odliczanie do Nowego Roku obok butelki musującego wina.
+
+## Wieża zegarowa o dwunastej
+
+[[tolv]] to klasyczna analogowa tarcza na północ: rzymskie cyfry ze złotym XII, złote wskazówki, mała tarcza odliczająca do Nowego Roku i konfetti spadające na tarczę od za dziesięć dwunasta do pierwszej w nocy.
+
+[[cards:bubbel,tolv]]
+
+## Zimne ognie, które płoną z Twoim dniem
+
+[[bloss]] wygina wzdłuż krawędzi zimne ognie, które wypalają się z upływem dnia, pod świecącą neonową godziną, z trzema polami na odliczanie, tętno i kroki.
+
+## Dotrzymaj postanowienia
+
+[[lofte]] rozkłada cały rok jak zegar: dwanaście miesięcznych kalendarzy, w których świeci każdy dzień, gdy osiągniesz cel, z Twoją serią i zaliczonymi dniami pośrodku. Wybierz kroki, piętra albo minuty intensywnej aktywności jako postanowienie. Do północy odlicza do Nowego Roku; 1 stycznia zaczyna się nowy rok.
+
+[[cards:bloss,lofte]]
+
+## Po północy
+
+W Nowy Rok Salva, Bubbel, Tolv i Bloss pokazują cyfry nowego roku. Jeśli wolisz widzieć coś innego, miejsce odliczania przez cały rok przyjmie dowolny inny ich odczyt. Ze [[christmas|świątecznych tarcz]] również [[gran]], [[tomte]] i [[snemand]] mogą odliczać do Sylwestra.
+
+## Jak zainstalować tarczę
+
+Otwórz w telefonie aplikację Connect IQ Store z wybranym zegarkiem, wyszukaj tarczę po nazwie albo otwórz ją z jej strony tutaj i wybierz Zainstaluj. [[install-garmin-watch-face|Jak zainstalować tarczę]] omawia każdy krok.
+""",
+    },
+    {
+        "slug": "chinese-new-year-garmin-watch-face",
+        "date": "2026-12-19",
+        "title": "Tarcza na Chiński Nowy Rok do zegarka Garmin: odliczanie do Księżycowego Nowego Roku 2027 · Glean",
+        "h1": "Tarcza na Chiński Nowy Rok do zegarka Garmin",
+        "description": "Odliczaj na Garminie do Księżycowego Nowego Roku 6 lutego 2027, Roku Kozy, pod czerwonymi "
+                       "lampionami, z dużymi cyframi, Twoimi danymi i paskiem celu.",
+        "text": """
+Księżycowy Nowy Rok 2027 przypada w sobotę 6 lutego, pierwszego dnia Roku Kozy. [[varfest]] odlicza do niego na Twoim Garminie, pod czerwonymi lampionami rozwieszonymi nad starą uliczką nocą.
+
+[[cards:varfest]]
+
+## Odliczanie
+
+Mały lampion i liczba pozostałych dni stoją obok godziny. W czasie święta, od Nowego Roku do Święta Lampionów piętnastego dnia, lampion świeci sam; potem tarcza odlicza do kolejnego roku, z datami wbudowanymi do 2038, więc jest gotowa na każde Święto Wiosny.
+
+## Godzina, którą da się przeczytać
+
+Godzina stoi w jednej linii, tak szerokiej, jak pozwala okrągły ekran: godziny na biało, minuty w kolorze motywu, każda cyfra obrysowana, by była ostra na tle lampionów. Data jest w języku zegarka, sekundy obok godziny, a bateria u góry.
+
+## Twoje dane
+
+- Dwa odczyty: odliczanie, tętno, pogoda, kroki, Body Battery, ocena snu i więcej, z dwudziestu źródeł
+- Pasek celu dla kroków, pięter, minut intensywnej aktywności, Body Battery, baterii lub stresu
+- Cztery motywy, Gold, Red, Jade i Blossom, albo obraz wyłączony dla prostej czarnej tarczy
+- 12 lub 24 godziny, °C lub °F
+
+## Jak ją zainstalować
+
+Otwórz w telefonie aplikację Connect IQ Store z wybranym zegarkiem, wyszukaj Varfest albo otwórz ją z jej strony tutaj i wybierz Zainstaluj. [[install-garmin-watch-face|Jak zainstalować tarczę]] omawia każdy krok.
+
+## Więcej świątecznych tarcz
+
+[[christmas|Świąteczne tarcze]] odliczają do Bożego Narodzenia, a [[garmin-new-year-countdown-watch-face|tarcze z odliczaniem do Nowego Roku]] do północy 31 grudnia.
 """,
     },
 ]

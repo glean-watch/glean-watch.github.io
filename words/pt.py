@@ -4,6 +4,10 @@ en.py."""
 
 PAGES = {
     "christmas": """
+## Como colocar uma árvore de Natal no seu Garmin
+
+Instale [[gran]] pelo app Connect IQ Store no celular e escolha-o no relógio: um pinheiro cujas 24 luzes você acende com os seus passos, com uma estrela na sua meta. [[garmin-christmas-tree-watch-face|Como colocar uma árvore de Natal no seu Garmin]] explica passo a passo, e depois do Natal [[garmin-new-year-countdown-watch-face|os mostradores com contagem para o Ano Novo]] assumem.
+
 ## A contagem regressiva para o Natal
 
 A maioria destes mostradores conta os dias até o Natal. [[gran]] os mostra debaixo da árvore, ao lado dos presentes; [[tomte]], [[snemand]], [[julnatt]] e [[glob]] dão à contagem um dado próprio: um pacotinho e os dias que faltam. Gran, Tomte e Snemand também contam até a véspera de Natal ou a véspera de Ano-Novo, e em Tomte, Snemand, Julnatt e Glob outro dado pode ocupar o lugar da contagem depois das festas.
@@ -77,6 +81,10 @@ Nenhum é um mostrador colorido encolhido à força: cada um é redesenhado para
 ## Experimente primeiro
 
 Cada um tem uma edição de teste gratuita na Connect IQ Store: o mostrador completo por dois dias, no seu próprio relógio, antes de comprar.
+
+## Como baixar um mostrador num Instinct 3
+
+Abra o app Connect IQ Store no celular com o seu Instinct selecionado no topo, procure Kol, Gitter ou Flyg e escolha Instalar: cada um tem uma edição de teste gratuita ao lado da paga. No relógio, mantenha pressionado o botão Menu, escolha Mostrador e selecione-o. [[garmin-instinct-watch-faces|Mostradores para o Garmin Instinct]] diz em quais Instinct cada um funciona.
 """,
 
     "halloween": """

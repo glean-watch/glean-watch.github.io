@@ -971,40 +971,134 @@ Ogni quadrante Glean ti lascia spegnere i suoi dati, uno per uno, nelle impostaz
     {
         "slug": "garmin-christmas-tree-watch-face",
         "date": "2026-12-11",
-        "title": "Quadranti con albero di Natale per Garmin, con conto alla rovescia · Glean",
-        "h1": "Quadranti con albero di Natale per Garmin",
-        "description": "Un albero di Natale sul tuo Garmin: un abete che si illumina con i passi, un albero gigante in una "
-                       "piazza innevata, una palla di neve da provare gratis, con conto alla rovescia.",
+        "updated": "2026-12-19",
+        "title": "Albero di Natale su Garmin: come mettere un albero di Natale sul tuo orologio · Glean",
+        "h1": "Come mettere un albero di Natale sul tuo orologio Garmin",
+        "description": "Un albero di Natale sul tuo Garmin in due minuti: un quadrante il cui albero decori camminando, "
+                       "luce dopo luce, con una stella al tuo obiettivo e il conto alla rovescia fino a Natale.",
         "text": """
-Un albero di Natale al polso per dicembre, con i giorni che mancano a Natale contati sotto. Ognuno di questi quadranti funziona sugli orologi Garmin rotondi, dal fēnix e dal Forerunner al Venu e al vívoactive, e fa il conto alla rovescia da solo.
+Un albero di Natale sul tuo Garmin è un quadrante: lo installi dal telefono e l'orologio lo indossa finché non ne scegli un altro. Questo fa di più che restare lì: l'albero lo addobbi tu, a ogni passo.
 
-## Un albero che si accende con i tuoi passi
+## Passo dopo passo
 
-[[gran]] è un abete decorato in una notte di neve. Le sue 24 luci si accendono una a una man mano che i passi si sommano, e la stella in cima si accende quando raggiungi l'obiettivo, con i giorni che mancano a Natale sotto l'albero.
+1. Sul telefono, apri l'app Connect IQ Store e controlla che il tuo orologio sia selezionato in alto.
+2. Cerca Gran, oppure apri [[gran]] qui e scegli il pulsante dello store.
+3. Scegli Installa. Gran si paga una volta, tramite Garmin; tieni l'orologio vicino al telefono mentre si sincronizza.
+4. Sull'orologio, tieni premuto il pulsante Menu, scegli Quadrante e seleziona Gran. Su un Venu o un vívoactive touch, tieni invece premuto il quadrante stesso.
 
-## Un albero gigante nella piazza
+[[cards:gran]]
 
-[[julnatt]] mette cifre grandi e facili da leggere sopra una magica vigilia di Natale: un albero gigante illuminato in una piazza innevata, un conto alla rovescia per Natale, un dato a tua scelta e una barra dell'obiettivo.
+## Addobba l'albero mentre ti muovi
 
-[[cards:gran,julnatt]]
+[[gran]] è un abete in una notte di neve con 24 luci tra i rami. Al mattino sono spente e si accendono una alla volta man mano che i passi aumentano; la stella in cima si accende quando raggiungi l'obiettivo del giorno. Cammina di più e l'albero è tutto addobbato; riposati e ti aspetta. Nelle impostazioni le luci possono seguire la Body Battery, i minuti di intensità o i piani invece dei passi.
 
-## Una palla di neve da provare gratis
+## I giorni a Natale sotto l'albero
 
-[[glob]] è una palla di neve al polso: una casetta innevata, il suo albero di Natale e la slitta di Babbo Natale sotto brillantini dorati, con un'ora grande, un conto alla rovescia per Natale e i tuoi dati. Ha un'edizione di prova gratuita: installala dallo store e il quadrante completo funziona per due giorni prima che tu decida. Per tenerlo, acquistalo nello store o prendi qui un [[unlock|codice di sblocco]].
+Gran conta sotto l'albero, accanto ai regali, i giorni fino al giorno di Natale. Può contare anche fino alla Vigilia o a San Silvestro, o lasciare spento il conto alla rovescia, e i suoi quattro dati mostrano frequenza cardiaca, meteo, Body Battery e altro.
 
-[[cards:glob]]
+## Come piace a te
 
-## Come avere un quadrante con albero di Natale sul tuo Garmin
+- Cinque temi: Midnight, Snowfall, Nordic, Gold e Candy
+- Luci multicolori, bianco caldo, oro o blu
+- Neve che cade leggera, fitta o per niente, e neve sui rami o no
+- 12 o 24 ore, secondi e data attivi o no
 
-1. Sul telefono, apri l'app Connect IQ Store, con il tuo orologio selezionato in alto.
-2. Cerca il quadrante per nome, oppure aprilo dalla sua pagina qui e scegli il pulsante dello store.
-3. Installalo, tieni l'orologio vicino al telefono durante la sincronizzazione, poi sceglilo sull'orologio dal suo elenco di quadranti.
+## Un albero gigante, o un albero in una palla di neve
 
-[[install-garmin-watch-face|Come installare un quadrante]] spiega ogni passaggio.
+[[julnatt]] mette numeri grandi e leggibili sopra un albero gigante illuminato in una piazza innevata. [[glob]] racchiude una casetta, il suo albero di Natale e la slitta di Babbo Natale in una palla di neve, e ha un'edizione di prova gratuita: installala e il quadrante intero funziona per due giorni prima che tu decida. Per tenerlo, compralo nello store o prendi qui un [[unlock|codice di sblocco]].
+
+[[cards:julnatt,glob]]
+
+## Quando l'albero non compare
+
+Un quadrante che resta in coda, o che non compare mai sull'orologio, non ci è ancora arrivato: [[garmin-watch-face-not-showing|un quadrante che non si installa o non compare]] passa in rassegna le soluzioni, e [[install-garmin-watch-face|come installare un quadrante]] ogni passaggio.
 
 ## Altro per le feste
 
-La slitta di Babbo Natale davanti alla luna, Babbo Natale in persona, una famiglia di pupazzi di neve e un maglione natalizio: la pagina dei [[christmas|quadranti di Natale]] li mostra tutti.
+La slitta di Babbo Natale davanti alla luna, Babbo Natale in persona, una famiglia di pupazzi di neve e un maglione natalizio che si lavora da solo mentre cammini: la pagina dei [[christmas|quadranti di Natale]] li mostra tutti.
+""",
+    },
+    {
+        "slug": "garmin-new-year-countdown-watch-face",
+        "date": "2026-12-19",
+        "title": "Quadranti Garmin con conto alla rovescia di Capodanno: fuochi d'artificio, champagne, mezzanotte · Glean",
+        "h1": "Quadranti Garmin con conto alla rovescia di Capodanno",
+        "description": "Conta fino a Capodanno sul tuo Garmin: fuochi d'artificio che si accendono con i tuoi passi, una "
+                       "torre di champagne, un orologio a numeri romani per la mezzanotte e un quadrante per il tuo buon proposito.",
+        "text": """
+A San Silvestro il tuo orologio conta per te: i giorni a Capodanno per tutto dicembre e, sulla maggior parte di questi quadranti, le ore e i minuti l'ultimo giorno e poi gli ultimi secondi fino a mezzanotte. Funzionano sugli orologi Garmin rotondi, dal fēnix e dal Forerunner al Venu e al vívoactive.
+
+## Fuochi d'artificio che sono i tuoi dati
+
+[[salva]] spara tre fuochi d'artificio sopra una città di notte, e ognuno è un indicatore: i suoi raggi si accendono uno alla volta mentre salgono i passi, la Body Battery o la frequenza cardiaca, e all'obiettivo sboccia con un secondo anello di scintille. Il conto alla rovescia sta sui tetti, sotto un'ora grande e decisa.
+
+[[nyar]] mette numeri grandi e leggibili sotto i fuochi di San Silvestro sopra un borgo antico innevato, con i giorni a Capodanno, un dato a scelta e una barra dell'obiettivo.
+
+[[cards:salva,nyar]]
+
+## Champagne a mezzanotte
+
+[[bubbel]] è art déco in oro su nero: una torre di coppe di champagne che si riempie coppa dopo coppa con i tuoi passi, quattro dati, un'ora elegante e il conto alla rovescia di Capodanno accanto a una bottiglia di bollicine.
+
+## Una torre dell'orologio a mezzanotte
+
+[[tolv]] è un quadrante analogico classico per la mezzanotte: numeri romani con il XII in oro, lancette dorate, un quadrantino con il conto alla rovescia di Capodanno e coriandoli che cadono sul quadrante da mezzanotte meno dieci all'una di notte.
+
+[[cards:bubbel,tolv]]
+
+## Una stellina che brucia con la tua giornata
+
+[[bloss]] piega una stellina scintillante lungo il bordo, che si consuma man mano che passa la giornata, sotto un'ora al neon luminosa, con tre spazi per il conto alla rovescia, la frequenza cardiaca e i passi.
+
+## Mantieni il tuo proposito
+
+[[lofte]] dispone l'anno intero come un orologio: dodici calendari mensili in cui si accende ogni giorno in cui raggiungi l'obiettivo, con la tua serie e i giorni riusciti al centro. Scegli passi, piani o minuti di intensità come proposito. Fino a mezzanotte conta fino a Capodanno; il 1° gennaio inizia un anno nuovo.
+
+[[cards:bloss,lofte]]
+
+## Dopo mezzanotte
+
+A Capodanno Salva, Bubbel, Tolv e Bloss mostrano le cifre del nuovo anno. Se preferisci vedere altro, il posto del conto alla rovescia accoglie tutto l'anno uno qualsiasi dei loro dati. Tra i [[christmas|quadranti di Natale]], anche [[gran]], [[tomte]] e [[snemand]] possono contare fino a San Silvestro.
+
+## Come installarne uno
+
+Apri l'app Connect IQ Store sul telefono con il tuo orologio selezionato, cerca il quadrante per nome o aprilo dalla sua pagina qui, e scegli Installa. [[install-garmin-watch-face|Come installare un quadrante]] spiega ogni passaggio.
+""",
+    },
+    {
+        "slug": "chinese-new-year-garmin-watch-face",
+        "date": "2026-12-19",
+        "title": "Quadrante Capodanno cinese per Garmin: conto alla rovescia al Capodanno lunare 2027 · Glean",
+        "h1": "Un quadrante per il Capodanno cinese su Garmin",
+        "description": "Conta sul tuo Garmin fino al Capodanno lunare del 6 febbraio 2027, l'anno della Capra, sotto "
+                       "lanterne rosse, con numeri grandi, i tuoi dati e una barra dell'obiettivo.",
+        "text": """
+Il Capodanno lunare 2027 cade sabato 6 febbraio, primo giorno dell'anno della Capra. [[varfest]] lo conta sul tuo Garmin, sotto lanterne rosse appese sopra una vecchia strada di notte.
+
+[[cards:varfest]]
+
+## Il conto alla rovescia
+
+Una piccola lanterna e i giorni rimasti stanno accanto all'ora. Durante la festa, dal giorno di Capodanno alla Festa delle Lanterne, il quindicesimo giorno, la lanterna compare da sola; poi il quadrante conta fino a quello dell'anno dopo, con le date incluse fino al 2038, pronto per ogni Festa di Primavera a venire.
+
+## Un'ora che si legge
+
+L'ora sta su una riga, larga quanto lo schermo rotondo consente: le ore in bianco, i minuti nel colore del tuo tema, ogni cifra contornata perché resti nitida sulle lanterne. La data è nella lingua del tuo orologio, con i secondi accanto all'ora e la batteria in alto.
+
+## I tuoi dati
+
+- Due dati: il conto alla rovescia, la frequenza cardiaca, il meteo, i passi, la Body Battery, il punteggio del sonno e altro, tra venti fonti
+- Una barra dell'obiettivo per passi, piani, minuti di intensità, Body Battery, batteria o stress
+- Quattro temi, Gold, Red, Jade e Blossom, oppure l'immagine spenta per un quadrante nero e semplice
+- 12 o 24 ore, °C o °F
+
+## Come installarlo
+
+Apri l'app Connect IQ Store sul telefono con il tuo orologio selezionato, cerca Varfest o aprilo dalla sua pagina qui, e scegli Installa. [[install-garmin-watch-face|Come installare un quadrante]] spiega ogni passaggio.
+
+## Altri quadranti di festa
+
+I [[christmas|quadranti di Natale]] contano fino a Natale, e [[garmin-new-year-countdown-watch-face|i quadranti con conto alla rovescia di Capodanno]] fino alla mezzanotte del 31 dicembre.
 """,
     },
 ]

@@ -3,19 +3,19 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Garmin 圣诞树表盘，带圣诞倒计时 · Glean</title>
-<meta name="description" content="把圣诞树戴在 Garmin 上：一棵随步数点亮彩灯的云杉、雪中广场上的巨型圣诞树、一个可免费试用的雪花水晶球，全都在倒数圣诞节。">
+<title>Garmin 圣诞树：如何在 Garmin 手表上放一棵圣诞树 · Glean</title>
+<meta name="description" content="两分钟让你的 Garmin 戴上圣诞树：一款表盘，树上的灯随你走路一盏盏点亮，达成目标时星星亮起，还倒数到圣诞节。">
 <link rel="canonical" href="https://glean-watch.github.io/zh-cn/guides/garmin-christmas-tree-watch-face/">
 <link rel="icon" href="/favicon.ico">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Glean">
-<meta property="og:title" content="Garmin 圣诞树表盘，带圣诞倒计时 · Glean">
-<meta property="og:description" content="把圣诞树戴在 Garmin 上：一棵随步数点亮彩灯的云杉、雪中广场上的巨型圣诞树、一个可免费试用的雪花水晶球，全都在倒数圣诞节。">
+<meta property="og:title" content="Garmin 圣诞树：如何在 Garmin 手表上放一棵圣诞树 · Glean">
+<meta property="og:description" content="两分钟让你的 Garmin 戴上圣诞树：一款表盘，树上的灯随你走路一盏盏点亮，达成目标时星星亮起，还倒数到圣诞节。">
 <meta property="og:url" content="https://glean-watch.github.io/zh-cn/guides/garmin-christmas-tree-watch-face/">
 <meta property="og:image" content="https://glean-watch.github.io/img/gran/01_hero.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","author":{"@id":"https://glean-watch.github.io/#org"},"dateModified":"2026-12-11","datePublished":"2026-12-11","description":"把圣诞树戴在 Garmin 上：一棵随步数点亮彩灯的云杉、雪中广场上的巨型圣诞树、一个可免费试用的雪花水晶球，全都在倒数圣诞节。","headline":"Garmin 圣诞树表盘","image":"https://glean-watch.github.io/img/gran/01_hero.jpg","inLanguage":"zh-cn","mainEntityOfPage":"https://glean-watch.github.io/zh-cn/guides/garmin-christmas-tree-watch-face/","publisher":{"@id":"https://glean-watch.github.io/#org"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":"https://glean-watch.github.io/zh-cn/guides/","name":"指南","position":1},{"@type":"ListItem","item":"https://glean-watch.github.io/zh-cn/guides/garmin-christmas-tree-watch-face/","name":"Garmin 圣诞树表盘","position":2}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","author":{"@id":"https://glean-watch.github.io/#org"},"dateModified":"2026-12-19","datePublished":"2026-12-11","description":"两分钟让你的 Garmin 戴上圣诞树：一款表盘，树上的灯随你走路一盏盏点亮，达成目标时星星亮起，还倒数到圣诞节。","headline":"如何在 Garmin 手表上放一棵圣诞树","image":"https://glean-watch.github.io/img/gran/01_hero.jpg","inLanguage":"zh-cn","mainEntityOfPage":"https://glean-watch.github.io/zh-cn/guides/garmin-christmas-tree-watch-face/","publisher":{"@id":"https://glean-watch.github.io/#org"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":"https://glean-watch.github.io/zh-cn/guides/","name":"指南","position":1},{"@type":"ListItem","item":"https://glean-watch.github.io/zh-cn/guides/garmin-christmas-tree-watch-face/","name":"如何在 Garmin 手表上放一棵圣诞树","position":2}]}]}</script>
 <link rel="alternate" hreflang="en" href="https://glean-watch.github.io/guides/garmin-christmas-tree-watch-face/">
 <link rel="alternate" hreflang="pl" href="https://glean-watch.github.io/pl/guides/garmin-christmas-tree-watch-face/">
 <link rel="alternate" hreflang="de" href="https://glean-watch.github.io/de/guides/garmin-christmas-tree-watch-face/">
@@ -83,27 +83,30 @@
 <main id="main">
 <a class="back" href="/zh-cn/guides/"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 5l-7 7 7 7"/></svg>指南</a>
 <article class="prose article">
-<h1>Garmin 圣诞树表盘</h1>
-<p class="lead">把圣诞树戴在 Garmin 上：一棵随步数点亮彩灯的云杉、雪中广场上的巨型圣诞树、一个可免费试用的雪花水晶球，全都在倒数圣诞节。</p>
-<p>十二月，把一棵圣诞树戴在手腕上，下面数着离圣诞节还有几天。这些表盘都能在从 fēnix、Forerunner 到 Venu 和 vívoactive 的圆形 Garmin 手表上运行，并自动倒计时。</p>
-<h2>随步数点亮的圣诞树</h2>
-<p><a href="/zh-cn/faces/gran/">Gran</a> 是雪夜里一棵装饰好的云杉。随着步数增加，它的 24 盏灯一盏接一盏亮起，达成目标时树顶的星星也会亮起，树下显示离圣诞节还有几天。</p>
-<h2>城市广场上的巨型圣诞树</h2>
-<p><a href="/zh-cn/faces/julnatt/">Julnatt</a> 把大而易读的数字放在一个梦幻的平安夜之上：雪中的城市广场上有一棵点亮的巨型圣诞树，还有圣诞倒计时、一项你自选的读数和一条目标进度条。</p>
+<h1>如何在 Garmin 手表上放一棵圣诞树</h1>
+<p class="lead">两分钟让你的 Garmin 戴上圣诞树：一款表盘，树上的灯随你走路一盏盏点亮，达成目标时星星亮起，还倒数到圣诞节。</p>
+<p>Garmin 上的圣诞树是一款表盘：从手机安装，手表会一直戴着它，直到你换成别的。这一款不只是摆在那里：树由你自己来装饰，靠的是你走的每一步。</p>
+<h2>一步一步来</h2>
+<ol><li>在手机上打开 Connect IQ Store 应用，确认顶部选中的是你的手表。</li><li>搜索 Gran，或在本站打开 <a href="/zh-cn/faces/gran/">Gran</a> 并点击商店按钮。</li><li>点击安装。Gran 通过 Garmin 一次性付费；同步时让手表靠近手机。</li><li>在手表上长按 Menu 键，选择表盘，然后选中 Gran。触屏的 Venu 或 vívoactive 也可以直接长按表盘。</li></ol>
 <ul class="grid" role="list">
 <li class="card"><a href="/zh-cn/faces/gran/"><img src="/img/gran/01_hero.jpg" srcset="/img/gran/01_hero-360.webp 360w, /img/gran/01_hero.webp 720w" sizes="(max-width: 480px) calc(100vw - 32px), (max-width: 900px) calc(50vw - 28px), 344px" width="720" height="720" alt="Gran – Garmin 手表表盘" loading="lazy"><span class="cat">趣味</span><span class="name">Gran</span><span class="pitch">圣诞树倒计时</span></a></li>
-<li class="card"><a href="/zh-cn/faces/julnatt/"><img src="/img/julnatt/01_hero.jpg" srcset="/img/julnatt/01_hero-360.webp 360w, /img/julnatt/01_hero.webp 720w" sizes="(max-width: 480px) calc(100vw - 32px), (max-width: 900px) calc(50vw - 28px), 344px" width="720" height="720" alt="Julnatt – Garmin 手表表盘" loading="lazy"><span class="cat">趣味</span><span class="name">Julnatt</span><span class="pitch">圣诞树倒计时，大号数字</span></a></li>
 </ul>
-<h2>可免费试用的雪花水晶球</h2>
-<p><a href="/zh-cn/faces/glob/">Glob</a> 是戴在手腕上的雪花水晶球：一座雪中小屋、它的圣诞树和圣诞老人的雪橇，笼罩在金色的闪粉下，配大号时间、圣诞倒计时和你的数据。它有免费试用版：从商店安装，完整表盘可使用两天，再决定是否购买。想要保留，可以在商店购买，或在本站获取<a href="/unlock/">解锁码</a>。</p>
+<h2>边走边装饰圣诞树</h2>
+<p><a href="/zh-cn/faces/gran/">Gran</a> 是雪夜里的一棵云杉，枝头有 24 盏灯。早上它们是暗的，随着步数增加一盏接一盏亮起；达成当天目标时，树顶的星星也会亮起。多走一点，整棵树就装饰好了；休息时，它会等你。在设置里，灯也可以跟随 Body Battery、强度分钟或楼层，而不是步数。</p>
+<h2>树下的圣诞倒计时</h2>
+<p>Gran 在树下、礼物旁边显示离圣诞节还有几天。它也可以倒数到平安夜或跨年夜，或关闭倒计时；四个数据位可以显示心率、天气、Body Battery 等。</p>
+<h2>随你设置</h2>
+<ul><li>五个主题：Midnight、Snowfall、Nordic、Gold 和 Candy</li><li>彩色灯、暖白、金色或蓝色</li><li>飘雪小、大或不下，枝头积雪开或关</li><li>12 或 24 小时制，秒数和日期可开可关</li></ul>
+<h2>一棵巨大的树，或雪花球里的树</h2>
+<p><a href="/zh-cn/faces/julnatt/">Julnatt</a> 在雪中广场上一棵巨大的亮灯圣诞树上方显示大而易读的数字。<a href="/zh-cn/faces/glob/">Glob</a> 把一座小屋、它的圣诞树和圣诞老人的雪橇装进雪花球，并有免费试用版：安装后整款表盘可完整使用两天，再决定是否购买。想保留它，可在商店购买，或在本站获取<a href="/unlock/">解锁码</a>。</p>
 <ul class="grid" role="list">
+<li class="card"><a href="/zh-cn/faces/julnatt/"><img src="/img/julnatt/01_hero.jpg" srcset="/img/julnatt/01_hero-360.webp 360w, /img/julnatt/01_hero.webp 720w" sizes="(max-width: 480px) calc(100vw - 32px), (max-width: 900px) calc(50vw - 28px), 344px" width="720" height="720" alt="Julnatt – Garmin 手表表盘" loading="lazy"><span class="cat">趣味</span><span class="name">Julnatt</span><span class="pitch">圣诞树倒计时，大号数字</span></a></li>
 <li class="card"><a href="/zh-cn/faces/glob/"><img src="/img/glob/01_hero.jpg" srcset="/img/glob/01_hero-360.webp 360w, /img/glob/01_hero.webp 720w" sizes="(max-width: 480px) calc(100vw - 32px), (max-width: 900px) calc(50vw - 28px), 344px" width="720" height="720" alt="Glob – Garmin 手表表盘" loading="lazy"><span class="cat">趣味</span><span class="name">Glob</span><span class="pitch">雪球圣诞倒计时，圣诞节</span></a></li>
 </ul>
-<h2>如何在 Garmin 上使用圣诞树表盘</h2>
-<ol><li>在手机上打开 Connect IQ Store 应用，并在顶部选中你的手表。</li><li>按名称搜索表盘，或从本站的表盘页面进入并点击商店按钮。</li><li>安装后，同步时让手表靠近手机，然后在手表的表盘列表中选择它。</li></ol>
-<p><a href="/zh-cn/guides/install-garmin-watch-face/">如何安装表盘</a>讲解了每一个步骤。</p>
+<h2>圣诞树没有出现时</h2>
+<p>一直在排队、或从未出现在手表上的表盘，说明它还没有传到手表：<a href="/zh-cn/guides/garmin-watch-face-not-showing/">表盘无法安装或不显示</a>列出了解决办法，<a href="/zh-cn/guides/install-garmin-watch-face/">如何安装表盘</a>讲解了每一步。</p>
 <h2>更多节日表盘</h2>
-<p>飞越月亮的圣诞老人雪橇、圣诞老人本人、雪人一家和一件圣诞毛衣：<a href="/zh-cn/faces/christmas/">圣诞表盘</a>页面把它们全部展示出来。</p>
+<p>飞越月亮的圣诞老人雪橇、圣诞老人本人、雪人一家，还有一件随你走路自己织起来的圣诞毛衣：<a href="/zh-cn/faces/christmas/">圣诞表盘</a>页面把它们全部展示出来。</p>
 </article>
 <section class="more-guides">
 <h2>更多指南</h2>
@@ -131,6 +134,8 @@
 <li><a href="/zh-cn/guides/garmin-running-watch-face/">适合跑者的 Garmin 表盘</a></li>
 <li><a href="/zh-cn/guides/garmin-analog-watch-face/">Garmin 指针表盘</a></li>
 <li><a href="/zh-cn/guides/minimalist-garmin-watch-face/">简约极简的 Garmin 表盘</a></li>
+<li><a href="/zh-cn/guides/garmin-new-year-countdown-watch-face/">Garmin 新年倒计时表盘</a></li>
+<li><a href="/zh-cn/guides/chinese-new-year-garmin-watch-face/">Garmin 春节表盘</a></li>
 </ul>
 </section>
 </main>

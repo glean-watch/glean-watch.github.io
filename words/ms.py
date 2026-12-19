@@ -3,6 +3,10 @@ each under its page's grid; the keys and the syntax are as in en.py."""
 
 PAGES = {
     "christmas": """
+## Cara meletakkan pokok Krismas pada Garmin anda
+
+Pasang [[gran]] daripada aplikasi Connect IQ Store pada telefon, kemudian pilihnya pada jam tangan: pokok cemara yang 24 lampunya anda nyalakan dengan langkah anda, dengan bintang pada matlamat anda. [[garmin-christmas-tree-watch-face|Cara meletakkan pokok Krismas pada Garmin anda]] menerangkannya langkah demi langkah, dan selepas Krismas [[garmin-new-year-countdown-watch-face|muka jam kiraan detik Tahun Baharu]] mengambil alih.
+
 ## Mengira detik ke Krismas
 
 Kebanyakan muka jam ini mengira hari ke Krismas. [[gran]] menunjukkannya di bawah pokok, di sebelah bungkusan hadiah; [[tomte]], [[snemand]], [[julnatt]] dan [[glob]] memberi kiraan detik itu bacaannya sendiri, bungkusan kecil dan hari yang tinggal. Gran, Tomte dan Snemand juga boleh mengira ke Malam Krismas atau Malam Tahun Baharu, dan pada Tomte, Snemand, Julnatt dan Glob tempat kiraan detik boleh mengambil bacaan lain selepas cuti perayaan.
@@ -76,6 +80,10 @@ Tiada satu pun yang merupakan dail berwarna yang dikecilkan: setiap satu dilukis
 ## Cuba dahulu
 
 Setiap satu mempunyai edisi percubaan percuma di Connect IQ Store: seluruh muka jam selama dua hari, pada jam tangan anda sendiri, sebelum anda membeli.
+
+## Cara memuat turun muka jam ke Instinct 3
+
+Buka aplikasi Connect IQ Store pada telefon dengan Instinct anda dipilih di bahagian atas, cari Kol, Gitter atau Flyg dan pilih Pasang: setiap satu ada edisi percubaan percuma di sebelah edisi berbayar. Pada jam tangan, tekan dan tahan butang Menu, pilih Muka Jam dan pilihnya. [[garmin-instinct-watch-faces|Muka jam untuk Garmin Instinct]] memberitahu Instinct mana setiap satu berfungsi.
 """,
 
     "halloween": """

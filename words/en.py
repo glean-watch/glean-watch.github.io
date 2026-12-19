@@ -4,6 +4,10 @@ filter); the syntax is in build.py beside LINK."""
 
 PAGES = {
     "christmas": """
+## How to get a Christmas tree on your Garmin
+
+Install [[gran]] from the Connect IQ Store app on your phone, then choose it on the watch: a spruce whose 24 lights you switch on with your steps, with a star at your goal. [[garmin-christmas-tree-watch-face|How to get a Christmas tree on your Garmin]] goes through it step by step, and after Christmas [[garmin-new-year-countdown-watch-face|the New Year countdown faces]] take over.
+
 ## Counting down to Christmas
 
 Most of these faces count the days to Christmas. [[gran]] shows them under the tree, beside the parcels; [[tomte]], [[snemand]], [[julnatt]] and [[glob]] give the countdown a reading of its own, a little parcel and the days left. Gran, Tomte and Snemand can count to Christmas Eve or New Year's Eve instead, and on Tomte, Snemand, Julnatt and Glob the countdown's place can take another reading once the holidays are over.
@@ -77,6 +81,10 @@ None of them is a colour dial shrunk to fit: each is drawn again for the black-a
 ## Try one first
 
 Each has a free trial edition on the Connect IQ Store: the whole face for two days, on your own watch, before you buy.
+
+## How to download a face to an Instinct 3
+
+Open the Connect IQ Store app on your phone with your Instinct selected at the top, search for Kol, Gitter or Flyg and choose Install: each has a free trial edition beside the paid one. On the watch, hold the Menu button, choose Watch Face and select it. [[garmin-instinct-watch-faces|Watch faces for the Garmin Instinct]] tells which Instincts each one runs on.
 """,
 
     "halloween": """

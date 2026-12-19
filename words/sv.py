@@ -3,6 +3,10 @@ page's grid; the keys and the syntax are as in en.py."""
 
 PAGES = {
     "christmas": """
+## Så får du en julgran på din Garmin
+
+Installera [[gran]] från appen Connect IQ Store i telefonen och välj den sedan på klockan: en gran vars 24 ljus du tänder med dina steg, med en stjärna vid ditt mål. [[garmin-christmas-tree-watch-face|Så får du en julgran på din Garmin]] går igenom det steg för steg, och efter jul tar [[garmin-new-year-countdown-watch-face|urtavlorna med nedräkning till nyår]] över.
+
 ## Nedräkning till jul
 
 De flesta av de här urtavlorna räknar dagarna till jul. [[gran]] visar dem under granen, bredvid paketen; [[tomte]], [[snemand]], [[julnatt]] och [[glob]] ger nedräkningen ett eget värde: ett litet paket och dagarna som är kvar. Gran, Tomte och Snemand kan också räkna ner till julafton eller nyårsafton, och på Tomte, Snemand, Julnatt och Glob kan ett annat värde ta nedräkningens plats när helgerna är över.
@@ -76,6 +80,10 @@ Ingen av dem är en färgurtavla som krympts till: var och en är ritad på nytt
 ## Prova först
 
 Var och en har en gratis provversion i Connect IQ Store: hela urtavlan i två dagar, på din egen klocka, innan du köper.
+
+## Så laddar du ner en urtavla till en Instinct 3
+
+Öppna appen Connect IQ Store i telefonen med din Instinct vald högst upp, sök efter Kol, Gitter eller Flyg och välj Installera: var och en har en gratis provversion bredvid den betalda. Håll in Menu-knappen på klockan, välj Urtavla och välj den. [[garmin-instinct-watch-faces|Urtavlor för Garmin Instinct]] berättar vilka Instinct var och en fungerar på.
 """,
 
     "halloween": """

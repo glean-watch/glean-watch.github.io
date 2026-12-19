@@ -971,40 +971,134 @@ Varje Glean-urtavla låter dig stänga av sina värden, ett i taget, i sina inst
     {
         "slug": "garmin-christmas-tree-watch-face",
         "date": "2026-12-11",
-        "title": "Julgransurtavlor för Garmin, med nedräkning · Glean",
-        "h1": "Julgransurtavlor för Garmin",
-        "description": "En julgran på din Garmin: en gran vars ljus fylls med dina steg, en jättegran på ett snöigt "
-                       "torg, en snöglob du kan prova gratis, alla med nedräkning till jul.",
+        "updated": "2026-12-19",
+        "title": "Julgran på Garmin: så får du en julgran på din Garmin-klocka · Glean",
+        "h1": "Så får du en julgran på din Garmin-klocka",
+        "description": "En julgran på din Garmin på två minuter: en urtavla vars gran du klär medan du går, ljus för ljus, "
+                       "med en stjärna vid ditt mål och nedräkning till jul.",
         "text": """
-En julgran på handleden i december, med dagarna till jul räknade under den. Var och en av de här urtavlorna går på runda Garmin-klockor från fēnix och Forerunner till Venu och vívoactive, och räknar ner av sig själv.
+En julgran på din Garmin är en urtavla: du installerar den från telefonen, och klockan bär den tills du väljer en annan. Den här gör mer än att bara stå där: granen klär du själv, med varje steg du tar.
 
-## En gran som tänds med dina steg
+## Steg för steg
 
-[[gran]] är en klädd gran en snöig natt. Dess 24 ljus fylls ett efter ett när dina steg blir fler, och stjärnan i toppen tänds när du når ditt mål, med dagarna kvar till jul under granen.
+1. Öppna appen Connect IQ Store i telefonen och kontrollera att din klocka är vald högst upp.
+2. Sök efter Gran, eller öppna [[gran]] här och välj knappen till butiken.
+3. Välj Installera. Gran betalar du en gång, via Garmin; håll klockan nära telefonen medan den synkar.
+4. Håll in Menu-knappen på klockan, välj Urtavla och välj Gran. På en Venu eller vívoactive med pekskärm håller du i stället fingret på själva urtavlan.
 
-## En jättegran på torget
+[[cards:gran]]
 
-[[julnatt]] ställer stora, lättlästa siffror över en magisk julafton: en jättelik upplyst gran på ett snöigt torg, en nedräkning till jul, ett värde du väljer själv och en målstapel.
+## Klä granen medan du rör dig
 
-[[cards:gran,julnatt]]
+[[gran]] är en gran en snöig natt med 24 ljus i grenarna. På morgonen är de släckta och tänds ett i taget när stegen blir fler; stjärnan i toppen tänds när du når ditt dagsmål. Gå mer och granen är helt klädd; vila och den väntar på dig. I inställningarna kan ljusen följa Body Battery, intensitetsminuter eller våningar i stället för steg.
 
-## En snöglob att prova gratis
+## Dagarna till jul under granen
 
-[[glob]] är en snöglob på handleden: en snöig stuga, dess julgran och tomtens släde under gyllene glitter, med en stor tid, en nedräkning till jul och dina data. Den har en gratis provversion: installera den från butiken så går hela urtavlan i två dagar innan du bestämmer dig. För att behålla den köper du den i butiken eller skaffar en [[unlock|upplåsningskod]] här.
+Gran räknar under granen, bredvid paketen, dagarna till juldagen. Den kan också räkna till julafton eller nyårsafton, eller låta nedräkningen vara av, och dess fyra värden visar puls, vädret, Body Battery och mer.
 
-[[cards:glob]]
+## Gör den till din
 
-## Så får du en julgransurtavla på din Garmin
+- Fem teman: Midnight, Snowfall, Nordic, Gold och Candy
+- Ljus i många färger, varmvitt, guld eller blått
+- Fallande snö lätt, tät eller ingen, och snö på grenarna eller inte
+- 12 eller 24 timmar, sekunder och datum på eller av
 
-1. Öppna appen Connect IQ Store i telefonen, med din klocka vald högst upp.
-2. Sök efter urtavlan på namn, eller öppna den från dess sida här och välj knappen till butiken.
-3. Installera den, håll klockan nära telefonen medan den synkar, och välj den sedan på klockan i listan över urtavlor.
+## En jättegran, eller en gran i en snöglob
 
-[[install-garmin-watch-face|Så installerar du en urtavla]] går igenom varje steg.
+[[julnatt]] sätter stora, lättlästa siffror över en jättelik upplyst gran på ett snöigt torg. [[glob]] rymmer en stuga, dess julgran och tomtens släde i en snöglob, och har en gratis provversion: installera den så går hela urtavlan i två dagar innan du bestämmer dig. Vill du behålla den köper du den i butiken eller hämtar en [[unlock|upplåsningskod]] här.
+
+[[cards:julnatt,glob]]
+
+## När granen inte syns
+
+En urtavla som blir kvar i kö, eller aldrig dyker upp på klockan, har inte nått fram än: [[garmin-watch-face-not-showing|en urtavla som inte installeras eller syns]] går igenom lösningarna, och [[install-garmin-watch-face|så installerar du en urtavla]] varje steg.
 
 ## Mer för säsongen
 
-Tomtens släde över månen, tomten själv, en snögubbsfamilj och en jultröja: sidan med [[christmas|julurtavlor]] visar dem alla.
+Tomtens släde över månen, tomten själv, en snögubbsfamilj och en jultröja som stickar sig själv medan du går: sidan med [[christmas|julurtavlor]] visar dem alla.
+""",
+    },
+    {
+        "slug": "garmin-new-year-countdown-watch-face",
+        "date": "2026-12-19",
+        "title": "Urtavlor för Garmin med nedräkning till nyår: fyrverkerier, champagne, midnatt · Glean",
+        "h1": "Urtavlor för Garmin med nedräkning till nyår",
+        "description": "Räkna ner till nyår på din Garmin: fyrverkerier som tänds med dina steg, ett champagnetorn, en "
+                       "klocka med romerska siffror för midnatt och en urtavla för ditt nyårslöfte.",
+        "text": """
+På nyårsafton räknar klockan åt dig: dagarna till nyår hela december och, på de flesta av de här urtavlorna, timmarna och minuterna sista dagen och sedan de sista sekunderna till midnatt. De fungerar på runda Garmin-klockor, från fēnix och Forerunner till Venu och vívoactive.
+
+## Fyrverkerier som är dina data
+
+[[salva]] skjuter upp tre fyrverkerier över en stad om natten, och varje är en mätare: strålarna tänds en i taget när steg, Body Battery eller puls stiger, och vid målet slår den ut i en andra ring av gnistor. Nedräkningen står på taken, under en stor, kraftig tid.
+
+[[nyar]] sätter stora, lättlästa siffror under nyårsfyrverkerier över en snöig gammal stad, med dagarna till nyår, ett valfritt värde och en målstapel.
+
+[[cards:salva,nyar]]
+
+## Champagne vid midnatt
+
+[[bubbel]] är art déco i guld på svart: ett torn av champagneglas som fylls glas för glas med dina steg, fyra värden, en elegant tid och nedräkningen till nyår bredvid en flaska bubbel.
+
+## Ett klocktorn klockan tolv
+
+[[tolv]] är en klassisk analog urtavla för midnatt: romerska siffror med XII i guld, gyllene visare, en liten urtavla som räknar ner till nyår, och konfetti som faller över urtavlan från tio i tolv till ett på natten.
+
+[[cards:bubbel,tolv]]
+
+## Ett tomtebloss som brinner med din dag
+
+[[bloss]] böjer ett tomtebloss längs kanten som brinner ner medan dagen går, under en glödande neontid, med tre brickor för nedräkningen, din puls och dina steg.
+
+## Håll ditt nyårslöfte
+
+[[lofte]] lägger ut hela året som en klocka: tolv månadskalendrar där varje dag du når ditt mål lyser upp, med din svit och klarade dagar i mitten. Välj steg, våningar eller intensitetsminuter som löfte. Fram till midnatt räknar den ner till nyår; den 1 januari börjar ett nytt år.
+
+[[cards:bloss,lofte]]
+
+## Efter midnatt
+
+På nyårsdagen visar Salva, Bubbel, Tolv och Bloss det nya årets siffror. Vill du hellre se något annat tar nedräkningens plats vilket av deras andra värden som helst, året runt. Bland [[christmas|julurtavlorna]] kan även [[gran]], [[tomte]] och [[snemand]] räkna ner till nyårsafton.
+
+## Så installerar du en
+
+Öppna appen Connect IQ Store i telefonen med din klocka vald, sök efter urtavlan med namn eller öppna den från dess sida här, och välj Installera. [[install-garmin-watch-face|Så installerar du en urtavla]] går igenom varje steg.
+""",
+    },
+    {
+        "slug": "chinese-new-year-garmin-watch-face",
+        "date": "2026-12-19",
+        "title": "Urtavla för kinesiskt nyår till Garmin: nedräkning till månnyåret 2027 · Glean",
+        "h1": "En urtavla för kinesiskt nyår till Garmin",
+        "description": "Räkna ner på din Garmin till månnyåret den 6 februari 2027, Getens år, under röda lyktor, med "
+                       "stora siffror, dina data och en målstapel.",
+        "text": """
+Månnyåret 2027 infaller lördagen den 6 februari, första dagen i Getens år. [[varfest]] räknar ner till det på din Garmin, under röda lyktor uppträdda över en gammal gata om natten.
+
+[[cards:varfest]]
+
+## Nedräkningen
+
+En liten lykta och dagarna som är kvar står bredvid tiden. Under högtiden, från nyårsdagen till lyktfesten på den femtonde dagen, lyser lyktan ensam; sedan räknar urtavlan ner till nästa års, med datumen inbyggda fram till 2038, så den är redo för varje vårfest efter den här.
+
+## En tid som går att läsa
+
+Tiden står på en rad, så bred som den runda skärmen tillåter: timmarna i vitt, minuterna i ditt temas färg, varje siffra konturerad så att den håller sig skarp mot lyktorna. Datumet står på klockans språk, med sekunderna bredvid tiden och batteriet överst.
+
+## Dina data
+
+- Två värden: nedräkningen, puls, vädret, steg, Body Battery, sömnpoäng och mer, från tjugo källor
+- En målstapel för steg, våningar, intensitetsminuter, Body Battery, batteri eller stress
+- Fyra teman, Gold, Red, Jade och Blossom, eller bilden av för en enkel svart urtavla
+- 12 eller 24 timmar, °C eller °F
+
+## Så installerar du den
+
+Öppna appen Connect IQ Store i telefonen med din klocka vald, sök efter Varfest eller öppna den från dess sida här, och välj Installera. [[install-garmin-watch-face|Så installerar du en urtavla]] går igenom varje steg.
+
+## Fler festliga urtavlor
+
+[[christmas|Julurtavlorna]] räknar ner till jul, och [[garmin-new-year-countdown-watch-face|urtavlorna med nedräkning till nyår]] till midnatt den 31 december.
 """,
     },
 ]

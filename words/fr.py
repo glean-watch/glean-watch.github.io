@@ -3,6 +3,10 @@ puts each under its page's grid; the keys and the syntax are as in en.py."""
 
 PAGES = {
     "christmas": """
+## Comment mettre un sapin de Noël sur votre Garmin
+
+Installez [[gran]] depuis l'appli Connect IQ Store sur votre téléphone, puis choisissez-le sur la montre : un épicéa dont vous allumez les 24 lumières avec vos pas, avec une étoile à votre objectif. [[garmin-christmas-tree-watch-face|Comment mettre un sapin de Noël sur votre Garmin]] le détaille étape par étape, et après Noël [[garmin-new-year-countdown-watch-face|les cadrans avec compte à rebours du Nouvel An]] prennent le relais.
+
 ## Le compte à rebours jusqu'à Noël
 
 La plupart de ces cadrans comptent les jours jusqu'à Noël. [[gran]] les affiche sous le sapin, près des cadeaux ; [[tomte]], [[snemand]], [[julnatt]] et [[glob]] donnent au compte à rebours sa propre donnée : un petit paquet et les jours restants. Gran, Tomte et Snemand peuvent aussi compter jusqu'au réveillon de Noël ou jusqu'au Nouvel An, et sur Tomte, Snemand, Julnatt et Glob, une autre donnée peut prendre la place du compte à rebours une fois les fêtes passées.
@@ -76,6 +80,10 @@ Aucun n'est un cadran couleur réduit tant bien que mal : chacun est redessiné 
 ## Essayez d'abord
 
 Chacun a une édition d'essai gratuite sur le Connect IQ Store : le cadran complet pendant deux jours, sur votre propre montre, avant d'acheter.
+
+## Comment télécharger un cadran sur une Instinct 3
+
+Ouvrez l'appli Connect IQ Store sur votre téléphone, votre Instinct sélectionnée en haut, cherchez Kol, Gitter ou Flyg et choisissez Installer : chacun a une édition d'essai gratuite à côté de l'édition payante. Sur la montre, maintenez le bouton Menu, choisissez Cadran de montre et sélectionnez-le. [[garmin-instinct-watch-faces|Cadrans pour la Garmin Instinct]] indique sur quelles Instinct chacun fonctionne.
 """,
 
     "halloween": """

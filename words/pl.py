@@ -3,6 +3,10 @@ its page's grid; the keys and the syntax are as in en.py."""
 
 PAGES = {
     "christmas": """
+## Jak dodać choinkę do zegarka Garmin
+
+Zainstaluj [[gran]] z aplikacji Connect IQ Store w telefonie, a potem wybierz ją na zegarku: świerk, którego 24 lampki zapalasz krokami, z gwiazdą przy celu. [[garmin-christmas-tree-watch-face|Jak dodać choinkę do zegarka Garmin]] omawia to krok po kroku, a po Świętach zastąpią ją [[garmin-new-year-countdown-watch-face|tarcze z odliczaniem do Nowego Roku]].
+
 ## Odliczanie do świąt
 
 Większość tych tarcz odlicza dni do Bożego Narodzenia. [[gran]] pokazuje je pod choinką, obok prezentów; [[tomte]], [[snemand]], [[julnatt]] i [[glob]] mają na odliczanie osobny odczyt: mała paczka i liczba dni. Gran, Tomte i Snemand mogą odliczać też do Wigilii albo do Sylwestra, a na Tomte, Snemand, Julnatt i Glob miejsce odliczania po świętach może zająć inny odczyt.
@@ -76,6 +80,10 @@ Garmin Instinct 3 Solar i Instinct E mają własny ekran: czarno-biały, z mały
 ## Najpierw wypróbuj
 
 Każda ma darmową wersję próbną w sklepie Connect IQ: cała tarcza przez dwa dni, na Twoim zegarku, zanim kupisz.
+
+## Jak pobrać tarczę na Instinct 3
+
+Otwórz w telefonie aplikację Connect IQ Store z Instinctem wybranym u góry, wyszukaj Kol, Gitter lub Flyg i wybierz Zainstaluj: każda ma obok płatnej darmową wersję próbną. Na zegarku przytrzymaj przycisk Menu, wybierz Tarcza zegarka i zaznacz ją. [[garmin-instinct-watch-faces|Tarcze do zegarków Garmin Instinct]] mówią, na których Instinctach działa każda z nich.
 """,
 
     "halloween": """

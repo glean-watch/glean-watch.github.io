@@ -3,6 +3,10 @@ each under its page's grid; the keys and the syntax are as in en.py."""
 
 PAGES = {
     "christmas": """
+## Cara memasang pohon Natal di Garmin Anda
+
+Instal [[gran]] dari aplikasi Connect IQ Store di ponsel, lalu pilih di jam tangan: pohon cemara yang 24 lampunya Anda nyalakan dengan langkah Anda, dengan bintang saat target tercapai. [[garmin-christmas-tree-watch-face|Cara memasang pohon Natal di Garmin Anda]] membahasnya langkah demi langkah, dan setelah Natal [[garmin-new-year-countdown-watch-face|tampilan jam hitung mundur Tahun Baru]] mengambil alih.
+
 ## Hitung mundur menuju Natal
 
 Sebagian besar tampilan jam ini menghitung hari menuju Natal. [[gran]] menampilkannya di bawah pohon, di samping kado; [[tomte]], [[snemand]], [[julnatt]], dan [[glob]] memberi hitung mundur itu datanya sendiri, kado kecil dan hari yang tersisa. Gran, Tomte, dan Snemand juga bisa menghitung ke Malam Natal atau Malam Tahun Baru, dan di Tomte, Snemand, Julnatt, dan Glob posisi hitung mundur bisa diisi data lain setelah liburan usai.
@@ -76,6 +80,10 @@ Tidak satu pun yang merupakan dial berwarna yang diperkecil: masing-masing digam
 ## Coba dulu
 
 Masing-masing punya edisi uji coba gratis di Connect IQ Store: seluruh tampilan jam selama dua hari, di jam tangan Anda sendiri, sebelum Anda membeli.
+
+## Cara mengunduh tampilan jam ke Instinct 3
+
+Buka aplikasi Connect IQ Store di ponsel dengan Instinct Anda terpilih di bagian atas, cari Kol, Gitter, atau Flyg, lalu pilih Instal: masing-masing punya edisi uji coba gratis di samping edisi berbayar. Di jam tangan, tekan dan tahan tombol Menu, pilih Tampilan Jam, lalu pilih tampilan itu. [[garmin-instinct-watch-faces|Tampilan jam untuk Garmin Instinct]] menjelaskan di Instinct mana masing-masing berjalan.
 """,
 
     "halloween": """

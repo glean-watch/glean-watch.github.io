@@ -971,40 +971,134 @@ Cada esfera de Glean te deja desactivar sus datos, uno a uno, en sus ajustes, y 
     {
         "slug": "garmin-christmas-tree-watch-face",
         "date": "2026-12-11",
-        "title": "Esferas Garmin con árbol de Navidad y cuenta atrás · Glean",
-        "h1": "Esferas Garmin con árbol de Navidad",
-        "description": "Un árbol de Navidad en tu Garmin: un abeto cuyas luces se llenan con tus pasos, un árbol gigante "
-                       "en una plaza nevada, una bola de nieve que puedes probar gratis, con cuenta atrás.",
+        "updated": "2026-12-19",
+        "title": "Árbol de Navidad en Garmin: cómo poner un árbol de Navidad en tu reloj · Glean",
+        "h1": "Cómo poner un árbol de Navidad en tu reloj Garmin",
+        "description": "Un árbol de Navidad en tu Garmin en dos minutos: una esfera cuyo árbol decoras mientras caminas, "
+                       "luz a luz, con una estrella al llegar a tu objetivo y la cuenta atrás hasta Navidad.",
         "text": """
-Un árbol de Navidad en la muñeca para diciembre, con los días que faltan para Navidad contados debajo. Cada una de estas esferas funciona en relojes Garmin redondos, del fēnix y el Forerunner al Venu y el vívoactive, y lleva la cuenta atrás por sí sola.
+Un árbol de Navidad en tu Garmin es una esfera: la instalas desde el móvil y el reloj la lleva hasta que eliges otra. Esta hace algo más que estar ahí: el árbol lo decoras tú, con cada paso que das.
 
-## Un árbol que se ilumina con tus pasos
+## Paso a paso
 
-[[gran]] es un abeto decorado en una noche nevada. Sus 24 luces se llenan una a una a medida que suman tus pasos, y la estrella de arriba se enciende cuando alcanzas tu objetivo, con los días que faltan para Navidad bajo el árbol.
+1. En el móvil, abre la app Connect IQ Store y comprueba que tu reloj está seleccionado arriba.
+2. Busca Gran, o abre [[gran]] aquí y elige el botón de la tienda.
+3. Elige Instalar. Gran se paga una vez, a través de Garmin; mantén el reloj cerca del móvil mientras se sincroniza.
+4. En el reloj, mantén pulsado el botón Menu, elige Esfera de reloj y selecciona Gran. En un Venu o vívoactive táctil, mantén pulsada la propia esfera.
 
-## Un árbol gigante en la plaza del pueblo
+[[cards:gran]]
 
-[[julnatt]] pone cifras grandes y fáciles de leer sobre una Nochebuena mágica: un árbol gigante iluminado en una plaza nevada, una cuenta atrás para Navidad, un dato a tu elección y una barra de objetivo.
+## Decora el árbol mientras te mueves
 
-[[cards:gran,julnatt]]
+[[gran]] es un abeto en una noche de nieve con 24 luces en sus ramas. Por la mañana están apagadas y se encienden una a una a medida que suman tus pasos; la estrella de la punta se enciende cuando alcanzas tu objetivo del día. Camina más y el árbol queda decorado del todo; descansa y te espera. En sus ajustes, las luces pueden seguir tu Body Battery, tus minutos de intensidad o tus pisos en lugar de tus pasos.
 
-## Una bola de nieve para probar gratis
+## Los días hasta Navidad bajo el árbol
 
-[[glob]] es una bola de nieve en tu muñeca: una casita nevada, su árbol de Navidad y el trineo de Papá Noel bajo una purpurina dorada, con una hora grande, una cuenta atrás para Navidad y tus datos. Tiene una edición de prueba gratuita: instálala desde la tienda y la esfera completa funciona dos días antes de que decidas. Para quedártela, cómprala en la tienda o consigue aquí un [[unlock|código de desbloqueo]].
+Gran cuenta bajo el árbol, junto a los regalos, los días hasta el día de Navidad. También puede contar hasta Nochebuena o Nochevieja, o dejar la cuenta atrás apagada, y sus cuatro datos muestran la frecuencia cardiaca, el tiempo, la Body Battery y más.
 
-[[cards:glob]]
+## A tu gusto
 
-## Cómo poner una esfera con árbol de Navidad en tu Garmin
+- Cinco temas: Midnight, Snowfall, Nordic, Gold y Candy
+- Luces de colores, blanco cálido, oro o azul
+- Nieve que cae suave, intensa o nada, y nieve en las ramas o no
+- 12 o 24 horas, segundos y fecha activados o no
 
-1. En el móvil, abre la app Connect IQ Store, con tu reloj seleccionado arriba.
-2. Busca la esfera por su nombre, o ábrela desde su página aquí y elige el botón de la tienda.
-3. Instálala, mantén el reloj cerca del móvil mientras sincroniza y luego elígela en el reloj en su lista de esferas.
+## Un árbol gigante, o un árbol en una bola de nieve
 
-[[install-garmin-watch-face|Cómo instalar una esfera]] explica cada paso.
+[[julnatt]] pone números grandes y fáciles de leer sobre un árbol gigante iluminado en una plaza nevada. [[glob]] guarda una casita, su árbol de Navidad y el trineo de Papá Noel en una bola de nieve, y tiene una edición de prueba gratuita: instálala y la esfera entera funciona dos días antes de que decidas. Para quedártela, cómprala en la tienda o consigue aquí un [[unlock|código de desbloqueo]].
+
+[[cards:julnatt,glob]]
+
+## Cuando el árbol no aparece
+
+Una esfera que se queda en cola, o que nunca aparece en el reloj, aún no ha llegado a él: [[garmin-watch-face-not-showing|una esfera que no se instala o no aparece]] repasa las soluciones, y [[install-garmin-watch-face|cómo instalar una esfera]] cada paso.
 
 ## Más para estas fiestas
 
-El trineo de Papá Noel cruzando la luna, el propio Papá Noel, una familia de muñecos de nieve y un jersey navideño: la página de [[christmas|esferas de Navidad]] las muestra todas.
+El trineo de Papá Noel cruzando la luna, el propio Papá Noel, una familia de muñecos de nieve y un jersey navideño que se teje solo mientras caminas: la página de [[christmas|esferas de Navidad]] las muestra todas.
+""",
+    },
+    {
+        "slug": "garmin-new-year-countdown-watch-face",
+        "date": "2026-12-19",
+        "title": "Esferas Garmin con cuenta atrás de Año Nuevo: fuegos artificiales, champán, medianoche · Glean",
+        "h1": "Esferas Garmin con cuenta atrás de Año Nuevo",
+        "description": "Cuenta hasta Año Nuevo en tu Garmin: fuegos artificiales que se encienden con tus pasos, una torre "
+                       "de champán, un reloj con números romanos para la medianoche y una esfera para tu propósito.",
+        "text": """
+En Nochevieja tu reloj cuenta por ti: los días hasta Año Nuevo durante todo diciembre y, en la mayoría de estas esferas, las horas y los minutos el último día y luego los últimos segundos hasta la medianoche. Funcionan en relojes Garmin redondos, del fēnix y el Forerunner al Venu y el vívoactive.
+
+## Fuegos artificiales que son tus datos
+
+[[salva]] lanza tres fuegos artificiales sobre una ciudad de noche, y cada uno es un indicador: sus rayos se encienden uno a uno a medida que suben tus pasos, tu Body Battery o tu frecuencia cardiaca, y al llegar al objetivo florece con un segundo anillo de chispas. La cuenta atrás está en los tejados, bajo una hora grande y rotunda.
+
+[[nyar]] pone números grandes y fáciles de leer bajo los fuegos de Nochevieja sobre un casco antiguo nevado, con los días hasta Año Nuevo, un dato a tu elección y una barra de objetivo.
+
+[[cards:salva,nyar]]
+
+## Champán a medianoche
+
+[[bubbel]] es art déco en oro sobre negro: una torre de copas de champán que se llena copa a copa con tus pasos, cuatro datos, una hora elegante y la cuenta atrás de Año Nuevo junto a una botella de cava.
+
+## Una torre del reloj a las doce
+
+[[tolv]] es una esfera analógica clásica para la medianoche: números romanos con el XII en oro, agujas doradas, una subesfera con la cuenta atrás de Año Nuevo y confeti cayendo sobre la esfera de las doce menos diez a la una de la madrugada.
+
+[[cards:bubbel,tolv]]
+
+## Una bengala que arde con tu día
+
+[[bloss]] curva una bengala a lo largo del borde que se consume según avanza el día, bajo una hora de neón brillante, con tres fichas para la cuenta atrás, tu frecuencia cardiaca y tus pasos.
+
+## Cumple tu propósito
+
+[[lofte]] despliega el año entero como un reloj: doce calendarios mensuales en los que se ilumina cada día que alcanzas tu objetivo, con tu racha y los días cumplidos en el centro. Elige pasos, pisos o minutos de intensidad como propósito. Hasta la medianoche cuenta hasta Año Nuevo; el 1 de enero empieza un año nuevo.
+
+[[cards:bloss,lofte]]
+
+## Después de medianoche
+
+El día de Año Nuevo, Salva, Bubbel, Tolv y Bloss muestran las cifras del año nuevo. Si prefieres ver otra cosa, el lugar de la cuenta atrás acepta cualquier otro de sus datos todo el año. De las [[christmas|esferas de Navidad]], [[gran]], [[tomte]] y [[snemand]] también pueden contar hasta Nochevieja.
+
+## Cómo instalar una
+
+Abre la app Connect IQ Store en el móvil con tu reloj seleccionado, busca la esfera por su nombre o ábrela desde su página aquí, y elige Instalar. [[install-garmin-watch-face|Cómo instalar una esfera]] explica cada paso.
+""",
+    },
+    {
+        "slug": "chinese-new-year-garmin-watch-face",
+        "date": "2026-12-19",
+        "title": "Esfera de Año Nuevo chino para Garmin: cuenta atrás del Año Nuevo lunar 2027 · Glean",
+        "h1": "Una esfera de Año Nuevo chino para Garmin",
+        "description": "Cuenta en tu Garmin hasta el Año Nuevo lunar del 6 de febrero de 2027, el año de la Cabra, bajo "
+                       "farolillos rojos, con números grandes, tus datos y una barra de objetivo.",
+        "text": """
+El Año Nuevo lunar de 2027 cae el sábado 6 de febrero, primer día del año de la Cabra. [[varfest]] cuenta hasta él en tu Garmin, bajo farolillos rojos colgados sobre una calle antigua de noche.
+
+[[cards:varfest]]
+
+## La cuenta atrás
+
+Un farolillo y los días que faltan están junto a la hora. Durante la fiesta, del día de Año Nuevo a la Fiesta de los Faroles, el decimoquinto día, el farolillo aparece solo; después la esfera cuenta hasta el del año siguiente, con las fechas incluidas hasta 2038, así que está lista para cada Fiesta de la Primavera.
+
+## Una hora que se lee
+
+La hora ocupa una línea, tan ancha como permite la pantalla redonda: las horas en blanco, los minutos en el color de tu tema, cada cifra perfilada para que se vea nítida sobre los farolillos. La fecha aparece en el idioma de tu reloj, con los segundos junto a la hora y la batería arriba.
+
+## Tus datos
+
+- Dos datos: la cuenta atrás, la frecuencia cardiaca, el tiempo, los pasos, la Body Battery, la puntuación de sueño y más, entre veinte fuentes
+- Una barra de objetivo para pasos, pisos, minutos de intensidad, Body Battery, batería o estrés
+- Cuatro temas, Gold, Red, Jade y Blossom, o la imagen apagada para una esfera negra y sobria
+- 12 o 24 horas, °C o °F
+
+## Cómo instalarla
+
+Abre la app Connect IQ Store en el móvil con tu reloj seleccionado, busca Varfest o ábrela desde su página aquí, y elige Instalar. [[install-garmin-watch-face|Cómo instalar una esfera]] explica cada paso.
+
+## Más esferas de fiesta
+
+Las [[christmas|esferas de Navidad]] cuentan hasta Navidad, y [[garmin-new-year-countdown-watch-face|las esferas con cuenta atrás de Año Nuevo]] hasta la medianoche del 31 de diciembre.
 """,
     },
 ]

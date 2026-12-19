@@ -971,40 +971,134 @@ Setiap tampilan jam Glean memungkinkan Anda mematikan datanya, satu per satu, di
     {
         "slug": "garmin-christmas-tree-watch-face",
         "date": "2026-12-11",
-        "title": "Tampilan Jam Pohon Natal untuk Garmin, dengan Hitung Mundur · Glean",
-        "h1": "Tampilan jam pohon Natal untuk Garmin",
-        "description": "Pohon Natal di Garmin Anda: pohon cemara yang lampunya menyala seiring langkah Anda, pohon raksasa di "
-                       "alun-alun bersalju, bola salju yang bisa dicoba gratis, semuanya menghitung mundur ke Natal.",
+        "updated": "2026-12-19",
+        "title": "Pohon Natal Garmin: Cara Memasang Pohon Natal di Jam Garmin Anda · Glean",
+        "h1": "Cara memasang pohon Natal di jam tangan Garmin Anda",
+        "description": "Pohon Natal di Garmin Anda dalam dua menit: tampilan jam yang pohonnya Anda hias sambil berjalan, "
+                       "lampu demi lampu, dengan bintang saat target tercapai dan hitung mundur ke Natal.",
         "text": """
-Pohon Natal di pergelangan tangan Anda untuk bulan Desember, dengan hari menuju Natal dihitung di bawahnya. Setiap tampilan jam ini berjalan di jam tangan Garmin bundar dari fēnix dan Forerunner sampai Venu dan vívoactive, dan menghitung mundur dengan sendirinya.
+Pohon Natal di Garmin Anda adalah tampilan jam: Anda memasangnya dari ponsel, dan jam tangan memakainya sampai Anda memilih yang lain. Yang ini tidak sekadar berdiri di sana: Anda sendiri yang menghias pohonnya, dengan setiap langkah.
 
-## Pohon yang menyala seiring langkah Anda
+## Langkah demi langkah
 
-[[gran]] adalah pohon cemara berhias di malam bersalju. 24 lampunya menyala satu per satu seiring langkah Anda bertambah, dan bintang di puncaknya menyala saat Anda mencapai target, dengan sisa hari menuju Natal di bawah pohon.
+1. Di ponsel, buka aplikasi Connect IQ Store dan pastikan jam tangan Anda terpilih di bagian atas.
+2. Cari Gran, atau buka [[gran]] di sini dan pilih tombol toko.
+3. Pilih Instal. Gran dibayar sekali, melalui Garmin; dekatkan jam tangan ke ponsel selama sinkronisasi.
+4. Di jam tangan, tekan dan tahan tombol Menu, pilih Tampilan Jam, lalu pilih Gran. Di Venu atau vívoactive layar sentuh, tekan dan tahan tampilan jamnya langsung.
 
-## Pohon raksasa di alun-alun kota
+[[cards:gran]]
 
-[[julnatt]] menaruh angka besar yang mudah dibaca di atas malam Natal yang ajaib: pohon raksasa yang menyala di alun-alun kota bersalju, hitung mundur ke Natal, satu data pilihan Anda, dan bilah target.
+## Hias pohonnya sambil bergerak
 
-[[cards:gran,julnatt]]
+[[gran]] adalah pohon cemara di malam bersalju dengan 24 lampu di dahannya. Pagi hari lampunya padam dan menyala satu per satu seiring langkah Anda bertambah; bintang di puncak menyala saat Anda mencapai target harian. Berjalan lebih banyak dan pohonnya terhias penuh; beristirahat dan pohon itu menunggu Anda. Di pengaturannya, lampu bisa mengikuti Body Battery, menit intensitas, atau lantai, bukan langkah.
 
-## Bola salju untuk dicoba gratis
+## Hari menuju Natal di bawah pohon
 
-[[glob]] adalah bola salju di pergelangan tangan Anda: pondok bersalju, pohon Natalnya, dan kereta luncur Sinterklas di bawah kilau keemasan, dengan waktu yang besar, hitung mundur ke Natal, dan data Anda. Ia punya edisi uji coba gratis: pasang dari toko dan seluruh tampilan jam berjalan selama dua hari sebelum Anda memutuskan. Untuk menyimpannya, beli di toko atau dapatkan [[unlock|kode buka kunci]] di sini.
+Gran menghitung hari menuju Hari Natal di bawah pohon, di samping kado. Ia juga bisa menghitung ke Malam Natal atau Malam Tahun Baru, atau mematikan hitung mundur, dan empat datanya menampilkan detak jantung, cuaca, Body Battery, dan lainnya.
 
-[[cards:glob]]
+## Sesuai selera Anda
 
-## Cara mendapatkan tampilan jam pohon Natal di Garmin Anda
+- Lima tema: Midnight, Snowfall, Nordic, Gold, dan Candy
+- Lampu warna-warni, putih hangat, emas, atau biru
+- Salju turun ringan, lebat, atau tidak sama sekali, dan salju di dahan atau tidak
+- 12 atau 24 jam, detik dan tanggal aktif atau tidak
 
-1. Di ponsel Anda, buka aplikasi Connect IQ Store, dengan jam tangan Anda dipilih di bagian atas.
-2. Cari tampilan jam berdasarkan namanya, atau buka dari halamannya di sini lalu pilih tombol toko.
-3. Pasang, dekatkan jam tangan ke ponsel selama sinkronisasi, lalu pilih di jam tangan dari daftar tampilan jamnya.
+## Pohon raksasa, atau pohon dalam bola salju
 
-[[install-garmin-watch-face|Cara memasang tampilan jam]] menjelaskan setiap langkahnya.
+[[julnatt]] menaruh angka besar yang mudah dibaca di atas pohon raksasa yang menyala di alun-alun bersalju. [[glob]] menyimpan pondok, pohon Natalnya, dan kereta luncur Sinterklas dalam bola salju, dan punya edisi uji coba gratis: instal dan seluruh tampilan jam berjalan selama dua hari sebelum Anda memutuskan. Untuk menyimpannya, beli di toko atau dapatkan [[unlock|kode buka kunci]] di sini.
 
-## Lebih banyak untuk musim ini
+[[cards:julnatt,glob]]
 
-Kereta luncur Sinterklas melintasi bulan, Sinterklas sendiri, keluarga manusia salju, dan sweter Natal: halaman [[christmas|tampilan jam Natal]] menampilkan semuanya.
+## Saat pohonnya tidak muncul
+
+Tampilan jam yang tetap dalam antrean, atau tidak pernah muncul di jam tangan, belum sampai ke sana: [[garmin-watch-face-not-showing|tampilan jam yang tidak terpasang atau tidak muncul]] membahas solusinya, dan [[install-garmin-watch-face|cara memasang tampilan jam]] setiap langkahnya.
+
+## Lebih banyak untuk musim liburan
+
+Kereta luncur Sinterklas melintasi bulan, Sinterklas sendiri, keluarga manusia salju, dan sweter Natal yang merajut dirinya sendiri saat Anda berjalan: halaman [[christmas|tampilan jam Natal]] menampilkan semuanya.
+""",
+    },
+    {
+        "slug": "garmin-new-year-countdown-watch-face",
+        "date": "2026-12-19",
+        "title": "Tampilan Jam Garmin Hitung Mundur Tahun Baru: Kembang Api, Sampanye, Tengah Malam · Glean",
+        "h1": "Tampilan jam Garmin dengan hitung mundur Tahun Baru",
+        "description": "Hitung mundur ke Tahun Baru di Garmin Anda: kembang api yang menyala dengan langkah Anda, menara "
+                       "sampanye, jam angka Romawi untuk tengah malam, dan tampilan jam untuk resolusi Anda.",
+        "text": """
+Di Malam Tahun Baru, jam tangan Anda yang menghitung: hari menuju Tahun Baru sepanjang Desember dan, di sebagian besar tampilan jam ini, jam dan menit di hari terakhir, lalu detik-detik terakhir menuju tengah malam. Semuanya berjalan di jam tangan Garmin bulat, dari fēnix dan Forerunner hingga Venu dan vívoactive.
+
+## Kembang api yang menjadi data Anda
+
+[[salva]] meluncurkan tiga kembang api di atas kota pada malam hari, dan masing-masing adalah pengukur: sinarnya menyala satu per satu seiring langkah, Body Battery, atau detak jantung Anda naik, dan saat target tercapai ia mekar dengan cincin percikan kedua. Hitung mundurnya ada di atap, di bawah waktu yang besar dan tegas.
+
+[[nyar]] menaruh angka besar yang mudah dibaca di bawah kembang api Malam Tahun Baru di atas kota tua bersalju, dengan hari menuju Tahun Baru, data pilihan Anda, dan bilah target.
+
+[[cards:salva,nyar]]
+
+## Sampanye di tengah malam
+
+[[bubbel]] adalah art deco emas di atas hitam: menara gelas sampanye yang terisi gelas demi gelas dengan langkah Anda, empat data, waktu yang elegan, dan hitung mundur Tahun Baru di samping sebotol minuman bersoda.
+
+## Menara jam pukul dua belas
+
+[[tolv]] adalah tampilan jam analog klasik untuk tengah malam: angka Romawi dengan XII berwarna emas, jarum emas, sub-dial yang menghitung mundur ke Tahun Baru, dan konfeti yang jatuh melintasi tampilan jam dari pukul dua belas kurang sepuluh hingga pukul satu dini hari.
+
+[[cards:bubbel,tolv]]
+
+## Kembang api tangan yang menyala bersama hari Anda
+
+[[bloss]] melengkungkan kembang api tangan di sepanjang tepi yang terbakar habis seiring hari berlalu, di bawah waktu neon yang berpendar, dengan tiga chip untuk hitung mundur, detak jantung, dan langkah Anda.
+
+## Pegang resolusi Anda
+
+[[lofte]] membentangkan seluruh tahun sebagai jam: dua belas kalender bulanan di mana setiap hari Anda mencapai target akan menyala, dengan rentetan Anda dan hari yang tercapai di tengah. Pilih langkah, lantai, atau menit intensitas sebagai resolusi. Sampai tengah malam ia menghitung mundur ke Tahun Baru; pada 1 Januari tahun baru dimulai.
+
+[[cards:bloss,lofte]]
+
+## Setelah tengah malam
+
+Pada Hari Tahun Baru, Salva, Bubbel, Tolv, dan Bloss menampilkan angka tahun yang baru. Jika Anda lebih suka melihat hal lain, tempat hitung mundur bisa diisi data mereka yang lain sepanjang tahun. Dari [[christmas|tampilan jam Natal]], [[gran]], [[tomte]], dan [[snemand]] juga bisa menghitung ke Malam Tahun Baru.
+
+## Cara memasangnya
+
+Buka aplikasi Connect IQ Store di ponsel dengan jam tangan Anda terpilih, cari tampilan jam berdasarkan nama atau buka dari halamannya di sini, lalu pilih Instal. [[install-garmin-watch-face|Cara memasang tampilan jam]] membahas setiap langkah.
+""",
+    },
+    {
+        "slug": "chinese-new-year-garmin-watch-face",
+        "date": "2026-12-19",
+        "title": "Tampilan Jam Imlek untuk Garmin: Hitung Mundur Tahun Baru Imlek 2027 · Glean",
+        "h1": "Tampilan jam Imlek untuk Garmin",
+        "description": "Hitung mundur di Garmin Anda ke Tahun Baru Imlek pada 6 Februari 2027, Tahun Kambing, di bawah lampion "
+                       "merah, dengan angka besar, data Anda, dan bilah target.",
+        "text": """
+Tahun Baru Imlek 2027 jatuh pada hari Sabtu 6 Februari, hari pertama Tahun Kambing. [[varfest]] menghitung mundur ke sana di Garmin Anda, di bawah lampion merah yang tergantung di atas jalan tua pada malam hari.
+
+[[cards:varfest]]
+
+## Hitung mundur
+
+Lampion kecil dan sisa hari ada di samping waktu. Selama perayaan, dari Hari Tahun Baru hingga Cap Go Meh pada hari kelima belas, lampion tampil sendiri; setelah itu tampilan jam menghitung ke tahun berikutnya, dengan tanggal yang tertanam hingga 2038, jadi siap untuk setiap Festival Musim Semi berikutnya.
+
+## Waktu yang mudah dibaca
+
+Waktu berada di satu baris, selebar yang dimungkinkan layar bulat: jam berwarna putih, menit dalam warna tema Anda, setiap angka diberi garis tepi agar tetap tajam di atas lampion. Tanggal dalam bahasa jam tangan Anda, dengan detik di samping waktu dan baterai di bagian atas.
+
+## Data Anda
+
+- Dua data: hitung mundur, detak jantung, cuaca, langkah, Body Battery, skor tidur, dan lainnya, dari dua puluh sumber
+- Bilah target untuk langkah, lantai, menit intensitas, Body Battery, baterai, atau stres
+- Empat tema, Gold, Red, Jade, dan Blossom, atau gambar dimatikan untuk tampilan jam hitam yang polos
+- 12 atau 24 jam, °C atau °F
+
+## Cara memasangnya
+
+Buka aplikasi Connect IQ Store di ponsel dengan jam tangan Anda terpilih, cari Varfest atau buka dari halamannya di sini, lalu pilih Instal. [[install-garmin-watch-face|Cara memasang tampilan jam]] membahas setiap langkah.
+
+## Tampilan jam perayaan lainnya
+
+[[christmas|Tampilan jam Natal]] menghitung mundur ke Natal, dan [[garmin-new-year-countdown-watch-face|tampilan jam hitung mundur Tahun Baru]] ke tengah malam 31 Desember.
 """,
     },
 ]

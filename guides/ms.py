@@ -971,40 +971,134 @@ Setiap muka jam Glean membolehkan anda mematikan bacaannya, satu demi satu, dala
     {
         "slug": "garmin-christmas-tree-watch-face",
         "date": "2026-12-11",
-        "title": "Muka Jam Pokok Krismas untuk Garmin, dengan Kiraan Detik · Glean",
-        "h1": "Muka jam pokok Krismas untuk Garmin",
-        "description": "Pokok Krismas pada Garmin anda: pokok cemara yang lampunya menyala dengan langkah anda, pokok "
-                       "gergasi di dataran bersalji, glob salji yang boleh dicuba percuma, semuanya mengira detik ke Krismas.",
+        "updated": "2026-12-19",
+        "title": "Pokok Krismas Garmin: Cara Meletakkan Pokok Krismas pada Jam Garmin Anda · Glean",
+        "h1": "Cara meletakkan pokok Krismas pada jam tangan Garmin anda",
+        "description": "Pokok Krismas pada Garmin anda dalam dua minit: muka jam yang pokoknya anda hias sambil berjalan, "
+                       "lampu demi lampu, dengan bintang pada matlamat anda dan kiraan detik ke Krismas.",
         "text": """
-Pokok Krismas di pergelangan tangan anda untuk bulan Disember, dengan hari menjelang Krismas dikira di bawahnya. Setiap muka jam ini berjalan pada jam tangan Garmin bulat daripada fēnix dan Forerunner hingga Venu dan vívoactive, dan mengira detik dengan sendirinya.
+Pokok Krismas pada Garmin anda ialah muka jam: anda memasangnya dari telefon, dan jam tangan memakainya sehingga anda memilih yang lain. Yang ini bukan sekadar berdiri di situ: anda sendiri yang menghias pokoknya, dengan setiap langkah.
 
-## Pokok yang menyala dengan langkah anda
+## Langkah demi langkah
 
-[[gran]] ialah pokok cemara berhias pada malam bersalji. 24 lampunya menyala satu demi satu apabila langkah anda bertambah, dan bintang di puncak menyala apabila anda mencapai matlamat, dengan hari yang tinggal menjelang Krismas di bawah pokok.
+1. Pada telefon anda, buka aplikasi Connect IQ Store dan pastikan jam tangan anda dipilih di bahagian atas.
+2. Cari Gran, atau buka [[gran]] di sini dan pilih butang kedai.
+3. Pilih Pasang. Gran dibayar sekali, melalui Garmin; simpan jam tangan dekat dengan telefon semasa ia menyegerak.
+4. Pada jam tangan, tekan dan tahan butang Menu, pilih Muka Jam dan pilih Gran. Pada Venu atau vívoactive skrin sentuh, tekan dan tahan muka jam itu sendiri.
 
-## Pokok gergasi di dataran bandar
+[[cards:gran]]
 
-[[julnatt]] meletakkan angka besar yang mudah dibaca di atas Malam Krismas yang ajaib: pokok gergasi bercahaya di dataran bandar bersalji, kiraan detik ke Krismas, satu bacaan pilihan anda dan bar matlamat.
+## Hias pokok sambil anda bergerak
 
-[[cards:gran,julnatt]]
+[[gran]] ialah pokok cemara pada malam bersalji dengan 24 lampu pada dahannya. Pada waktu pagi lampu itu gelap dan menyala satu demi satu apabila langkah anda bertambah; bintang di puncak menyala apabila anda mencapai matlamat harian. Berjalan lebih banyak dan pokok itu terhias sepenuhnya; berehat dan ia menunggu anda. Dalam tetapannya, lampu boleh mengikut Body Battery, minit intensiti atau tingkat dan bukannya langkah.
 
-## Glob salji untuk dicuba percuma
+## Hari menjelang Krismas di bawah pokok
 
-[[glob]] ialah glob salji di pergelangan tangan anda: pondok bersalji, pokok Krismasnya dan kereta luncur Santa di bawah kilauan keemasan, dengan masa yang besar, kiraan detik ke Krismas dan data anda. Ia mempunyai edisi percubaan percuma: pasangnya dari kedai dan seluruh muka jam berjalan selama dua hari sebelum anda membuat keputusan. Untuk menyimpannya, belinya di kedai atau dapatkan [[unlock|kod buka kunci]] di sini.
+Gran mengira hari menjelang Hari Krismas di bawah pokok, di sebelah hadiah. Ia juga boleh mengira ke Malam Krismas atau Malam Tahun Baharu, atau mematikan kiraan detik, dan empat bacaannya menunjukkan kadar denyutan jantung, cuaca, Body Battery dan banyak lagi.
 
-[[cards:glob]]
+## Ikut citarasa anda
 
-## Cara mendapatkan muka jam pokok Krismas pada Garmin anda
+- Lima tema: Midnight, Snowfall, Nordic, Gold dan Candy
+- Lampu berwarna-warni, putih hangat, emas atau biru
+- Salji turun ringan, lebat atau tiada, dan salji pada dahan atau tidak
+- 12 atau 24 jam, saat dan tarikh hidup atau mati
 
-1. Pada telefon anda, buka aplikasi Connect IQ Store, dengan jam tangan anda dipilih di bahagian atas.
-2. Cari muka jam mengikut nama, atau bukanya dari halamannya di sini dan pilih butang kedai.
-3. Pasangnya, simpan jam tangan dekat dengan telefon semasa ia menyegerak, kemudian pilihnya pada jam tangan daripada senarai muka jamnya.
+## Pokok gergasi, atau pokok dalam glob salji
 
-[[install-garmin-watch-face|Cara memasang muka jam]] menerangkan setiap langkah.
+[[julnatt]] meletakkan angka besar yang mudah dibaca di atas pokok gergasi bercahaya di dataran bandar bersalji. [[glob]] menyimpan sebuah pondok, pokok Krismasnya dan kereta luncur Santa dalam glob salji, dan ada edisi percubaan percuma: pasangnya dan seluruh muka jam berjalan selama dua hari sebelum anda membuat keputusan. Untuk menyimpannya, belinya di kedai atau dapatkan [[unlock|kod buka kunci]] di sini.
+
+[[cards:julnatt,glob]]
+
+## Apabila pokok tidak muncul
+
+Muka jam yang kekal dalam baris gilir, atau tidak pernah muncul pada jam tangan, belum sampai kepadanya: [[garmin-watch-face-not-showing|muka jam yang tidak dapat dipasang atau tidak muncul]] menerangkan penyelesaiannya, dan [[install-garmin-watch-face|cara memasang muka jam]] setiap langkah.
 
 ## Lebih banyak untuk musim perayaan
 
-Kereta luncur Santa merentasi bulan, Santa sendiri, keluarga orang salji dan baju sejuk Krismas: halaman [[christmas|muka jam Krismas]] menunjukkan semuanya.
+Kereta luncur Santa merentasi bulan, Santa sendiri, keluarga orang salji dan baju sejuk Krismas yang mengait dirinya sendiri sambil anda berjalan: halaman [[christmas|muka jam Krismas]] menunjukkan semuanya.
+""",
+    },
+    {
+        "slug": "garmin-new-year-countdown-watch-face",
+        "date": "2026-12-19",
+        "title": "Muka Jam Garmin Kiraan Detik Tahun Baharu: Bunga Api, Champagne, Tengah Malam · Glean",
+        "h1": "Muka jam Garmin dengan kiraan detik Tahun Baharu",
+        "description": "Kira detik ke Tahun Baharu pada Garmin anda: bunga api yang menyala dengan langkah anda, menara "
+                       "champagne, jam angka Roman untuk tengah malam dan muka jam untuk azam anda.",
+        "text": """
+Pada Malam Tahun Baharu, jam tangan anda mengira untuk anda: hari menjelang Tahun Baharu sepanjang Disember dan, pada kebanyakan muka jam ini, jam dan minit pada hari terakhir, kemudian saat-saat terakhir ke tengah malam. Semuanya berfungsi pada jam tangan Garmin bulat, daripada fēnix dan Forerunner hingga Venu dan vívoactive.
+
+## Bunga api yang menjadi data anda
+
+[[salva]] melancarkan tiga bunga api di atas bandar pada waktu malam, dan setiap satu ialah tolok: sinarnya menyala satu demi satu apabila langkah, Body Battery atau kadar denyutan jantung anda meningkat, dan pada matlamat ia mekar dengan cincin percikan kedua. Kiraan detik berada di atas bumbung, di bawah masa yang besar dan tegas.
+
+[[nyar]] meletakkan angka besar yang mudah dibaca di bawah bunga api Malam Tahun Baharu di atas bandar lama bersalji, dengan hari menjelang Tahun Baharu, bacaan pilihan anda dan bar matlamat.
+
+[[cards:salva,nyar]]
+
+## Champagne pada tengah malam
+
+[[bubbel]] ialah art deco emas di atas hitam: menara gelas champagne yang terisi gelas demi gelas dengan langkah anda, empat bacaan, masa yang anggun dan kiraan detik Tahun Baharu di sebelah sebotol minuman berbuih.
+
+## Menara jam pada pukul dua belas
+
+[[tolv]] ialah muka jam analog klasik untuk tengah malam: angka Roman dengan XII berwarna emas, jarum emas, sub-dail yang mengira detik ke Tahun Baharu, dan konfeti yang jatuh merentasi muka jam dari sepuluh minit sebelum tengah malam hingga pukul satu pagi.
+
+[[cards:bubbel,tolv]]
+
+## Bunga api tangan yang terbakar bersama hari anda
+
+[[bloss]] melengkungkan bunga api tangan di sepanjang bingkai yang terbakar habis seiring berlalunya hari, di bawah masa neon yang bercahaya, dengan tiga cip untuk kiraan detik, kadar denyutan jantung dan langkah anda.
+
+## Tunaikan azam anda
+
+[[lofte]] membentangkan seluruh tahun sebagai jam: dua belas kalendar bulanan di mana setiap hari anda mencapai matlamat akan menyala, dengan rentetan anda dan hari yang dicapai di tengah. Pilih langkah, tingkat atau minit intensiti sebagai azam anda. Sehingga tengah malam ia mengira detik ke Tahun Baharu; pada 1 Januari tahun baharu bermula.
+
+[[cards:bloss,lofte]]
+
+## Selepas tengah malam
+
+Pada Hari Tahun Baharu, Salva, Bubbel, Tolv dan Bloss menunjukkan angka tahun baharu. Jika anda lebih suka melihat perkara lain, tempat kiraan detik boleh mengambil mana-mana bacaan lain mereka sepanjang tahun. Daripada [[christmas|muka jam Krismas]], [[gran]], [[tomte]] dan [[snemand]] juga boleh mengira ke Malam Tahun Baharu.
+
+## Cara memasangnya
+
+Buka aplikasi Connect IQ Store pada telefon dengan jam tangan anda dipilih, cari muka jam mengikut nama atau bukanya dari halamannya di sini, dan pilih Pasang. [[install-garmin-watch-face|Cara memasang muka jam]] menerangkan setiap langkah.
+""",
+    },
+    {
+        "slug": "chinese-new-year-garmin-watch-face",
+        "date": "2026-12-19",
+        "title": "Muka Jam Tahun Baru Cina untuk Garmin: Kiraan Detik Tahun Baru Cina 2027 · Glean",
+        "h1": "Muka jam Tahun Baru Cina untuk Garmin",
+        "description": "Kira detik pada Garmin anda ke Tahun Baru Cina pada 6 Februari 2027, Tahun Kambing, di bawah tanglung "
+                       "merah, dengan angka besar, data anda dan bar matlamat.",
+        "text": """
+Tahun Baru Cina 2027 jatuh pada hari Sabtu 6 Februari, hari pertama Tahun Kambing. [[varfest]] mengira detik ke arahnya pada Garmin anda, di bawah tanglung merah yang tergantung di atas jalan lama pada waktu malam.
+
+[[cards:varfest]]
+
+## Kiraan detik
+
+Tanglung kecil dan baki hari berada di sebelah masa. Sepanjang perayaan, dari Hari Tahun Baru hingga Chap Goh Mei pada hari kelima belas, tanglung itu dipaparkan bersendirian; kemudian muka jam mengira ke tahun berikutnya, dengan tarikh terbina hingga 2038, jadi ia sedia untuk setiap Perayaan Musim Bunga selepas ini.
+
+## Masa yang mudah dibaca
+
+Masa berada pada satu baris, selebar yang dibenarkan oleh skrin bulat: jam berwarna putih, minit dalam warna tema anda, setiap angka bergaris luar supaya kekal tajam di atas tanglung. Tarikh dalam bahasa jam tangan anda, dengan saat di sebelah masa dan bateri di bahagian atas.
+
+## Data anda
+
+- Dua bacaan: kiraan detik, kadar denyutan jantung, cuaca, langkah, Body Battery, skor tidur dan banyak lagi, daripada dua puluh sumber
+- Bar matlamat untuk langkah, tingkat, minit intensiti, Body Battery, bateri atau tekanan
+- Empat tema, Gold, Red, Jade dan Blossom, atau gambar dimatikan untuk muka jam hitam yang ringkas
+- 12 atau 24 jam, °C atau °F
+
+## Cara memasangnya
+
+Buka aplikasi Connect IQ Store pada telefon dengan jam tangan anda dipilih, cari Varfest atau bukanya dari halamannya di sini, dan pilih Pasang. [[install-garmin-watch-face|Cara memasang muka jam]] menerangkan setiap langkah.
+
+## Lebih banyak muka jam perayaan
+
+[[christmas|Muka jam Krismas]] mengira detik ke Krismas, dan [[garmin-new-year-countdown-watch-face|muka jam kiraan detik Tahun Baharu]] ke tengah malam 31 Disember.
 """,
     },
 ]

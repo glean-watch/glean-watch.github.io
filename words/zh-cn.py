@@ -3,6 +3,10 @@ page's grid; the keys and the syntax are as in en.py."""
 
 PAGES = {
     "christmas": """
+## 如何在 Garmin 上放一棵圣诞树
+
+在手机的 Connect IQ Store 应用中安装 [[gran]]，然后在手表上选中它：一棵云杉，24 盏灯随你的步数点亮，达成目标时星星亮起。[[garmin-christmas-tree-watch-face|如何在 Garmin 手表上放一棵圣诞树]]一步步讲解，圣诞过后由[[garmin-new-year-countdown-watch-face|新年倒计时表盘]]接棒。
+
 ## 圣诞倒计时
 
 其中大多数表盘会倒数距离圣诞节的天数。[[gran]] 把天数显示在圣诞树下、礼物旁边；[[tomte]]、[[snemand]]、[[julnatt]] 和 [[glob]] 则把倒计时作为单独的读数：一个小礼包加上剩余天数。Gran、Tomte 和 Snemand 也可以改为倒数到平安夜或新年前夜；节日过后，Tomte、Snemand、Julnatt 和 Glob 的倒计时位置可以换成其他读数。
@@ -76,6 +80,10 @@ Garmin Instinct 3 Solar 和 Instinct E 有一块与众不同的屏幕：黑白�
 ## 先试用
 
 每一款在 Connect IQ 商店都有免费试用版：在你自己的手表上完整使用两天，再决定是否购买。
+
+## 如何把表盘下载到 Instinct 3
+
+在手机上打开 Connect IQ Store 应用，在顶部选中你的 Instinct，搜索 Kol、Gitter 或 Flyg 并点击安装：每款除付费版外都有免费试用版。在手表上长按 Menu 键，选择表盘，再选中它。[[garmin-instinct-watch-faces|Garmin Instinct 表盘]]列出了每款适用于哪些 Instinct。
 """,
 
     "halloween": """

@@ -971,40 +971,134 @@ Bei jedem Glean-Zifferblatt können Sie die Werte in den Einstellungen einzeln a
     {
         "slug": "garmin-christmas-tree-watch-face",
         "date": "2026-12-11",
-        "title": "Weihnachtsbaum-Zifferblätter für Garmin, mit Countdown · Glean",
-        "h1": "Weihnachtsbaum-Zifferblätter für Garmin",
-        "description": "Ein Weihnachtsbaum auf Ihrer Garmin: eine Fichte, deren Lichter mit Ihren Schritten angehen, ein "
-                       "riesiger Baum auf einem verschneiten Platz, eine Schneekugel zum Gratis-Testen, alle mit Countdown.",
+        "updated": "2026-12-19",
+        "title": "Garmin Weihnachtsbaum: So kommt ein Weihnachtsbaum auf Ihre Garmin-Uhr · Glean",
+        "h1": "So kommt ein Weihnachtsbaum auf Ihre Garmin-Uhr",
+        "description": "Ein Weihnachtsbaum auf Ihrer Garmin in zwei Minuten: ein Zifferblatt, dessen Baum Sie beim Gehen "
+                       "schmücken, Licht für Licht, mit einem Stern am Ziel und einem Countdown bis Weihnachten.",
         "text": """
-Ein Weihnachtsbaum am Handgelenk für den Dezember, darunter die Tage bis Weihnachten. Jedes dieser Zifferblätter läuft auf runden Garmin-Uhren von fēnix und Forerunner bis Venu und vívoactive und zählt von selbst herunter.
+Ein Weihnachtsbaum auf Ihrer Garmin ist ein Zifferblatt: Sie installieren es vom Smartphone aus, und die Uhr trägt es, bis Sie ein anderes wählen. Dieses hier tut mehr, als nur dazustehen: Sie schmücken den Baum selbst, mit jedem Schritt.
 
-## Ein Baum, der mit Ihren Schritten leuchtet
+## Schritt für Schritt
 
-[[gran]] ist eine geschmückte Fichte in einer verschneiten Nacht. Ihre 24 Lichter gehen eins nach dem anderen an, während sich Ihre Schritte summieren, und der Stern an der Spitze leuchtet, wenn Sie Ihr Ziel erreichen, mit den restlichen Tagen bis Weihnachten unter dem Baum.
+1. Öffnen Sie auf dem Smartphone die App Connect IQ Store und prüfen Sie, dass oben Ihre Uhr ausgewählt ist.
+2. Suchen Sie nach Gran, oder öffnen Sie [[gran]] hier und wählen Sie die Store-Schaltfläche.
+3. Wählen Sie Installieren. Gran bezahlen Sie einmal, über Garmin; halten Sie die Uhr während der Synchronisierung in der Nähe des Smartphones.
+4. Halten Sie auf der Uhr die Menütaste gedrückt, wählen Sie Zifferblatt und dann Gran. Auf einer Venu oder vívoactive mit Touchscreen halten Sie stattdessen das Zifferblatt selbst gedrückt.
 
-## Ein riesiger Baum auf dem Marktplatz
+[[cards:gran]]
 
-[[julnatt]] setzt große, gut lesbare Ziffern über einen zauberhaften Heiligabend: ein riesiger, erleuchteter Baum auf einem verschneiten Marktplatz, ein Countdown bis Weihnachten, ein Wert Ihrer Wahl und ein Zielbalken.
+## Den Baum schmücken, während Sie sich bewegen
 
-[[cards:gran,julnatt]]
+[[gran]] ist eine Fichte in einer verschneiten Nacht mit 24 Lichtern in den Zweigen. Morgens sind sie dunkel und gehen eins nach dem anderen an, während sich Ihre Schritte summieren; der Stern an der Spitze leuchtet, wenn Sie Ihr Tagesziel erreichen. Gehen Sie mehr, ist der Baum ganz geschmückt; ruhen Sie sich aus, wartet er auf Sie. In den Einstellungen können die Lichter statt der Schritte auch Body Battery, Intensitätsminuten oder Etagen folgen.
 
-## Eine Schneekugel zum Gratis-Testen
+## Die Tage bis Weihnachten unter dem Baum
 
-[[glob]] ist eine Schneekugel am Handgelenk: ein verschneites Häuschen, sein Weihnachtsbaum und der Schlitten des Weihnachtsmanns unter goldenem Glitzer, mit großer Uhrzeit, einem Countdown bis Weihnachten und Ihren Daten. Es hat eine kostenlose Testversion: Installieren Sie sie aus dem Store, und das ganze Zifferblatt läuft zwei Tage, bevor Sie sich entscheiden. Um es zu behalten, kaufen Sie es im Store oder holen Sie sich hier einen [[unlock|Freischaltcode]].
+Gran zählt unter dem Baum, neben den Geschenken, die Tage bis zum ersten Weihnachtstag. Es kann auch bis Heiligabend oder Silvester zählen oder den Countdown weglassen, und seine vier Werte zeigen Herzfrequenz, das Wetter, Body Battery und mehr.
 
-[[cards:glob]]
+## Ganz nach Ihrem Geschmack
 
-## So kommt ein Weihnachtsbaum-Zifferblatt auf Ihre Garmin
+- Fünf Themen: Midnight, Snowfall, Nordic, Gold und Candy
+- Lichter in vielen Farben, Warmweiß, Gold oder Blau
+- Fallender Schnee leicht, dicht oder keiner, Schnee auf den Zweigen oder nicht
+- 12 oder 24 Stunden, Sekunden und Datum ein oder aus
 
-1. Öffnen Sie auf dem Smartphone die App Connect IQ Store, oben mit Ihrer Uhr ausgewählt.
-2. Suchen Sie das Zifferblatt nach seinem Namen, oder öffnen Sie es von seiner Seite hier und wählen Sie die Store-Schaltfläche.
-3. Installieren Sie es, halten Sie die Uhr während der Synchronisierung in der Nähe des Smartphones, und wählen Sie es dann auf der Uhr aus der Liste der Zifferblätter.
+## Ein riesiger Baum, oder ein Baum in einer Schneekugel
 
-[[install-garmin-watch-face|Ein Zifferblatt installieren]] erklärt jeden Schritt.
+[[julnatt]] setzt große, gut lesbare Ziffern über einen riesigen beleuchteten Baum auf einem verschneiten Stadtplatz. [[glob]] trägt ein Häuschen, seinen Weihnachtsbaum und den Schlitten des Weihnachtsmanns in einer Schneekugel und hat eine kostenlose Testversion: Installieren Sie sie, und das ganze Zifferblatt läuft zwei Tage, bevor Sie sich entscheiden. Um es zu behalten, kaufen Sie es im Store oder holen sich hier einen [[unlock|Freischaltcode]].
+
+[[cards:julnatt,glob]]
+
+## Wenn der Baum nicht erscheint
+
+Ein Zifferblatt, das in der Warteschlange bleibt oder nie auf der Uhr erscheint, ist dort noch nicht angekommen: [[garmin-watch-face-not-showing|Ein Zifferblatt, das sich nicht installiert oder nicht erscheint]] geht die Lösungen durch, und [[install-garmin-watch-face|Ein Zifferblatt installieren]] jeden Schritt.
 
 ## Mehr zur Saison
 
-Der Schlitten des Weihnachtsmanns vor dem Mond, der Weihnachtsmann selbst, eine Schneemannfamilie und ein Weihnachtspullover: Die Seite [[christmas|Weihnachts-Zifferblätter]] zeigt sie alle.
+Der Schlitten des Weihnachtsmanns vor dem Mond, der Weihnachtsmann selbst, eine Schneemannfamilie und ein Weihnachtspullover, der sich beim Gehen selbst strickt: Die Seite [[christmas|Weihnachts-Zifferblätter]] zeigt sie alle.
+""",
+    },
+    {
+        "slug": "garmin-new-year-countdown-watch-face",
+        "date": "2026-12-19",
+        "title": "Silvester-Countdown-Zifferblätter für Garmin: Feuerwerk, Champagner, Mitternacht · Glean",
+        "h1": "Zifferblätter für Garmin mit Countdown bis Neujahr",
+        "description": "Zählen Sie auf Ihrer Garmin bis Neujahr: Feuerwerk, das mit Ihren Schritten leuchtet, ein "
+                       "Champagnerturm, eine Uhr mit römischen Ziffern für Mitternacht und ein Zifferblatt für Ihren Vorsatz.",
+        "text": """
+An Silvester zählt Ihre Uhr für Sie: den ganzen Dezember die Tage bis Neujahr, und auf den meisten dieser Zifferblätter am letzten Tag die Stunden und Minuten und dann die letzten Sekunden bis Mitternacht. Sie laufen auf runden Garmin-Uhren, von fēnix und Forerunner bis Venu und vívoactive.
+
+## Feuerwerk aus Ihren Daten
+
+[[salva]] setzt drei Feuerwerke über eine nächtliche Stadt, und jedes ist eine Anzeige: Seine Strahlen leuchten eins nach dem anderen auf, während Schritte, Body Battery oder Herzfrequenz steigen, und am Ziel erblüht es mit einem zweiten Funkenring. Der Countdown steht auf den Dächern, unter einer großen, kräftigen Zeit.
+
+[[nyar]] setzt große, gut lesbare Ziffern unter ein Silvesterfeuerwerk über einer verschneiten Altstadt, mit den Tagen bis Neujahr, einem Wert Ihrer Wahl und einem Zielbalken.
+
+[[cards:salva,nyar]]
+
+## Champagner um Mitternacht
+
+[[bubbel]] ist Art déco in Gold auf Schwarz: ein Turm aus Champagnergläsern, der sich mit Ihren Schritten Glas für Glas füllt, vier Werte, eine elegante Zeit und der Countdown bis Neujahr neben einer Flasche Sekt.
+
+## Ein Uhrturm um zwölf
+
+[[tolv]] ist ein klassisches analoges Zifferblatt für Mitternacht: römische Ziffern mit einer goldenen XII, goldene Zeiger, ein Hilfszifferblatt mit dem Countdown bis Neujahr und Konfetti, das von zehn vor zwölf bis ein Uhr nachts über das Zifferblatt fällt.
+
+[[cards:bubbel,tolv]]
+
+## Eine Wunderkerze, die mit Ihrem Tag abbrennt
+
+[[bloss]] biegt eine Wunderkerze um den Rand, die im Lauf des Tages abbrennt, unter einer leuchtenden Neon-Zeit, mit drei Chips für den Countdown, Ihre Herzfrequenz und Ihre Schritte.
+
+## Halten Sie Ihren Vorsatz
+
+[[lofte]] legt das ganze Jahr als Uhr aus: zwölf Monatskalender, in denen jeder Tag aufleuchtet, an dem Sie Ihr Ziel erreichen, mit Ihrer Serie und den erreichten Tagen in der Mitte. Wählen Sie Schritte, Etagen oder Intensitätsminuten als Vorsatz. Bis Mitternacht zählt es bis Neujahr; am 1. Januar beginnt ein neues Jahr.
+
+[[cards:bloss,lofte]]
+
+## Nach Mitternacht
+
+Am Neujahrstag zeigen Salva, Bubbel, Tolv und Bloss die Ziffern des neuen Jahres. Möchten Sie lieber etwas anderes sehen, nimmt der Platz des Countdowns das ganze Jahr über einen ihrer anderen Werte. Von den [[christmas|Weihnachts-Zifferblättern]] können auch [[gran]], [[tomte]] und [[snemand]] bis Silvester zählen.
+
+## So installieren Sie eines
+
+Öffnen Sie auf dem Smartphone die App Connect IQ Store mit Ihrer Uhr ausgewählt, suchen Sie das Zifferblatt nach seinem Namen oder öffnen Sie es von seiner Seite hier, und wählen Sie Installieren. [[install-garmin-watch-face|Ein Zifferblatt installieren]] erklärt jeden Schritt.
+""",
+    },
+    {
+        "slug": "chinese-new-year-garmin-watch-face",
+        "date": "2026-12-19",
+        "title": "Zifferblatt zum chinesischen Neujahr für Garmin: Countdown zum Mondneujahr 2027 · Glean",
+        "h1": "Ein Zifferblatt zum chinesischen Neujahr für Garmin",
+        "description": "Zählen Sie auf Ihrer Garmin bis zum Mondneujahr am 6. Februar 2027, dem Jahr der Ziege, unter "
+                       "roten Laternen, mit großen Ziffern, Ihren Daten und einem Zielbalken.",
+        "text": """
+Das Mondneujahr 2027 fällt auf Samstag, den 6. Februar, den ersten Tag des Jahres der Ziege. [[varfest]] zählt auf Ihrer Garmin dorthin, unter roten Laternen über einer alten Gasse bei Nacht.
+
+[[cards:varfest]]
+
+## Der Countdown
+
+Eine kleine Laterne und die verbleibenden Tage stehen neben der Zeit. Während des Festes, vom Neujahrstag bis zum Laternenfest am fünfzehnten Tag, steht die Laterne allein; danach zählt das Zifferblatt bis zum nächsten Jahr, mit den Daten bis 2038 eingebaut, und ist so für jedes Frühlingsfest danach bereit.
+
+## Eine Zeit, die man lesen kann
+
+Die Zeit steht auf einer Zeile, so breit, wie es der runde Bildschirm erlaubt: die Stunden in Weiß, die Minuten in der Farbe Ihres Themas, jede Ziffer umrandet, damit sie auf den Laternen scharf bleibt. Das Datum steht in der Sprache Ihrer Uhr, die Sekunden neben der Zeit und die Batterie oben.
+
+## Ihre Daten
+
+- Zwei Werte: der Countdown, Herzfrequenz, das Wetter, Schritte, Body Battery, Schlafwert und mehr, aus zwanzig Quellen
+- Ein Zielbalken für Schritte, Etagen, Intensitätsminuten, Body Battery, Batterie oder Stress
+- Vier Themen, Gold, Red, Jade und Blossom, oder das Bild aus für ein schlichtes schwarzes Zifferblatt
+- 12 oder 24 Stunden, °C oder °F
+
+## So installieren Sie es
+
+Öffnen Sie auf dem Smartphone die App Connect IQ Store mit Ihrer Uhr ausgewählt, suchen Sie nach Varfest oder öffnen Sie es von seiner Seite hier, und wählen Sie Installieren. [[install-garmin-watch-face|Ein Zifferblatt installieren]] erklärt jeden Schritt.
+
+## Mehr festliche Zifferblätter
+
+Die [[christmas|Weihnachts-Zifferblätter]] zählen bis Weihnachten, und [[garmin-new-year-countdown-watch-face|die Zifferblätter mit Countdown bis Neujahr]] bis Mitternacht am 31. Dezember.
 """,
     },
 ]

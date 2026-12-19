@@ -1154,6 +1154,22 @@ Lead & words with [[lykt]].
             with self.assertRaises(SystemExit):
                 build.build(self.site)
 
+    def test_a_face_page_links_the_guides_that_name_it(self):
+        write_guides(self.site, "en", [a_guide("names", h1="Names it", text="Words with [[stjarna]]."),
+                                       a_guide("cards", h1="Shows it", text="[[cards:lykt,stjarna]]"),
+                                       a_guide("other", h1="Other", text="Words with [[lykt]].")])
+        build.build(self.site)
+        html = pages(self.site)["faces/stjarna/index.html"]
+        section = re.search(r'<section class="more-guides">(.*?)</section>', html, re.S).group(1)
+        # The guide that shows its card first, then the one that names it.
+        self.assertEqual(re.findall(r'<a href="/guides/([a-z]+)/">', section), ["cards", "names"])
+        self.assertLess(html.index('class="more-guides"'), html.index('class="more"'))
+
+    def test_a_face_no_guide_names_has_no_guides(self):
+        write_guides(self.site, "en", [a_guide(text="Words with [[lykt]].")])
+        build.build(self.site)
+        self.assertNotIn('class="more-guides"', pages(self.site)["faces/stjarna/index.html"])
+
     def test_a_guide_must_be_whole_and_english_first(self):
         bad = ([a_guide(h1=None) | {"h1": "x", "extra": 1}], [a_guide(slug="Bad slug")],
                [a_guide(), a_guide()], [a_guide(date="7 Dec")])

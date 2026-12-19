@@ -971,40 +971,134 @@ Každý ciferník Glean vám v nastavení dovolí vypnout údaje jeden po druhé
     {
         "slug": "garmin-christmas-tree-watch-face",
         "date": "2026-12-11",
-        "title": "Ciferníky s vánočním stromkem pro Garmin, s odpočtem · Glean",
-        "h1": "Ciferníky s vánočním stromkem pro Garmin",
-        "description": "Vánoční stromek na Garminu: smrk, jehož světla se plní vašimi kroky, obří strom na "
-                       "zasněženém náměstí, sněžítko na zkoušku zdarma, vše s odpočtem do Vánoc.",
+        "updated": "2026-12-19",
+        "title": "Vánoční stromek na hodinkách Garmin: jak ho tam dostat · Glean",
+        "h1": "Jak dostat vánoční stromek do hodinek Garmin",
+        "description": "Vánoční stromek na vašem Garminu za dvě minuty: ciferník, jehož stromek zdobíte chůzí, světýlko "
+                       "po světýlku, s hvězdou u cíle a odpočtem do Vánoc.",
         "text": """
-Vánoční stromek na zápěstí na celý prosinec, s počtem dní do Vánoc pod ním. Každý z těchto ciferníků běží na kulatých hodinkách Garmin od fēnixu a Forerunneru po Venu a vívoactive a odpočítává sám.
+Vánoční stromek na Garminu je ciferník: nainstalujete ho z telefonu a hodinky ho nosí, dokud si nevyberete jiný. Tenhle dělá víc, než že jen stojí: stromek si ozdobíte sami, každým krokem.
 
-## Stromek, který se rozsvěcuje s vašimi kroky
+## Krok za krokem
 
-[[gran]] je ozdobený smrk v zasněžené noci. Jeho 24 světel se rozsvěcuje jedno po druhém, jak přibývají vaše kroky, a hvězda na špičce se rozsvítí, když dosáhnete cíle, s počtem dní do Vánoc pod stromkem.
+1. V telefonu otevřete aplikaci Connect IQ Store a zkontrolujte, že jsou nahoře vybrané vaše hodinky.
+2. Vyhledejte Gran, nebo tady otevřete [[gran]] a zvolte tlačítko obchodu.
+3. Zvolte Instalovat. Gran zaplatíte jednou, přes Garmin; během synchronizace držte hodinky u telefonu.
+4. Na hodinkách podržte tlačítko Menu, zvolte Ciferník a vyberte Gran. Na dotykovém Venu nebo vívoactive místo toho podržte prst na samotném ciferníku.
 
-## Obří strom na náměstí
+[[cards:gran]]
 
-[[julnatt]] dává velké, dobře čitelné číslice nad kouzelný Štědrý večer: obří rozsvícený strom na zasněženém náměstí, odpočet do Vánoc, údaj podle vašeho výběru a pruh cíle.
+## Ozdobte stromek, když se hýbete
 
-[[cards:gran,julnatt]]
+[[gran]] je smrk v zasněžené noci s 24 světýlky na větvích. Ráno jsou zhasnutá a rozsvěcují se jedno po druhém, jak přibývají kroky; hvězda na špičce se rozsvítí, když dosáhnete denního cíle. Choďte víc a stromek je celý ozdobený; odpočívejte a počká na vás. V nastavení mohou světýlka místo kroků sledovat Body Battery, minuty intenzivní aktivity nebo patra.
 
-## Sněžítko k vyzkoušení zdarma
+## Dny do Vánoc pod stromkem
 
-[[glob]] je sněžítko na zápěstí: zasněžená chaloupka, její vánoční stromek a saně Santa Clause pod zlatými třpytkami, s velkým časem, odpočtem do Vánoc a vašimi údaji. Má bezplatnou zkušební verzi: nainstalujte ji z obchodu a celý ciferník běží dva dny, než se rozhodnete. Chcete-li si ho ponechat, kupte ho v obchodě nebo si tady pořiďte [[unlock|odemykací kód]].
+Gran počítá pod stromkem, vedle dárků, dny do Božího hodu. Umí odpočítávat i do Štědrého dne nebo Silvestra, nebo nechat odpočet vypnutý, a jeho čtyři údaje ukazují tep, počasí, Body Battery a další.
 
-[[cards:glob]]
+## Podle vás
 
-## Jak dostat ciferník s vánočním stromkem do hodinek Garmin
+- Pět motivů: Midnight, Snowfall, Nordic, Gold a Candy
+- Světýlka barevná, teple bílá, zlatá nebo modrá
+- Padající sníh slabý, hustý nebo žádný, a sníh na větvích nebo ne
+- 12 nebo 24 hodin, sekundy a datum zapnuté nebo ne
 
-1. V telefonu otevřete aplikaci Connect IQ Store, s vašimi hodinkami vybranými nahoře.
-2. Vyhledejte ciferník podle názvu, nebo ho otevřete z jeho stránky tady a zvolte tlačítko obchodu.
-3. Nainstalujte ho, během synchronizace mějte hodinky u telefonu a pak ho na hodinkách vyberte ze seznamu ciferníků.
+## Obrovský stromek, nebo stromek ve sněžítku
 
-[[install-garmin-watch-face|Jak nainstalovat ciferník]] prochází každý krok.
+[[julnatt]] klade velké, dobře čitelné číslice nad obrovský rozsvícený stromek na zasněženém náměstí. [[glob]] uzavírá do sněžítka chaloupku, její vánoční stromek a Santovy saně a má bezplatnou zkušební verzi: nainstalujte ji a celý ciferník běží dva dny, než se rozhodnete. Chcete-li si ho nechat, kupte ho v obchodě nebo si tady vezměte [[unlock|kód k odemčení]].
+
+[[cards:julnatt,glob]]
+
+## Když se stromek neukáže
+
+Ciferník, který zůstane ve frontě nebo se na hodinkách nikdy neobjeví, k nim ještě nedorazil: [[garmin-watch-face-not-showing|ciferník, který se nenainstaluje nebo neukáže]] prochází řešení a [[install-garmin-watch-face|jak nainstalovat ciferník]] každý krok.
 
 ## Další na sváteční čas
 
-Saně Santa Clause přes měsíc, sám Santa Claus, rodina sněhuláků a vánoční svetr: stránka [[christmas|vánočních ciferníků]] je ukazuje všechny.
+Saně Santa Clause přes měsíc, sám Santa Claus, rodina sněhuláků a vánoční svetr, který se sám plete, když chodíte: stránka [[christmas|vánočních ciferníků]] je ukazuje všechny.
+""",
+    },
+    {
+        "slug": "garmin-new-year-countdown-watch-face",
+        "date": "2026-12-19",
+        "title": "Ciferníky Garmin s odpočtem do Nového roku: ohňostroj, šampaňské, půlnoc · Glean",
+        "h1": "Ciferníky Garmin s odpočtem do Nového roku",
+        "description": "Odpočítávejte na Garminu do Nového roku: ohňostroj, který se rozsvěcuje s vašimi kroky, věž ze "
+                       "šampaňského, hodiny s římskými číslicemi na půlnoc a ciferník pro vaše předsevzetí.",
+        "text": """
+Na Silvestra odpočítávají hodinky za vás: celý prosinec dny do Nového roku a na většině těchto ciferníků poslední den hodiny a minuty a pak poslední sekundy do půlnoci. Fungují na kulatých hodinkách Garmin, od fēnixu a Forerunneru po Venu a vívoactive.
+
+## Ohňostroj z vašich údajů
+
+[[salva]] odpálí tři ohňostroje nad nočním městem a každý je ukazatelem: jeho paprsky se rozsvěcují jeden po druhém, jak stoupají kroky, Body Battery nebo tep, a u cíle rozkvete druhým prstencem jisker. Odpočet stojí na střechách, pod velkým, výrazným časem.
+
+[[nyar]] klade velké, dobře čitelné číslice pod silvestrovský ohňostroj nad zasněženým starým městem, s dny do Nového roku, údajem podle výběru a lištou cíle.
+
+[[cards:salva,nyar]]
+
+## Šampaňské o půlnoci
+
+[[bubbel]] je art deco ve zlaté na černé: věž ze sklenek šampaňského, která se s vašimi kroky plní sklenka po sklence, čtyři údaje, elegantní čas a odpočet do Nového roku vedle láhve bublinek.
+
+## Hodinová věž ve dvanáct
+
+[[tolv]] je klasický analogový ciferník na půlnoc: římské číslice se zlatou XII, zlaté ručičky, malý ciferník odpočítávající do Nového roku a konfety padající přes ciferník od deseti minut před půlnocí do jedné v noci.
+
+[[cards:bubbel,tolv]]
+
+## Prskavka, která hoří s vaším dnem
+
+[[bloss]] ohýbá podél okraje prskavku, která dohořívá, jak plyne den, pod zářivým neonovým časem, se třemi poli pro odpočet, tep a kroky.
+
+## Dodržte předsevzetí
+
+[[lofte]] rozkládá celý rok jako hodiny: dvanáct měsíčních kalendářů, ve kterých se rozsvítí každý den, kdy dosáhnete cíle, s vaší sérií a splněnými dny uprostřed. Jako předsevzetí zvolte kroky, patra nebo minuty intenzivní aktivity. Do půlnoci odpočítává do Nového roku; 1. ledna začíná nový rok.
+
+[[cards:bloss,lofte]]
+
+## Po půlnoci
+
+Na Nový rok ukazují Salva, Bubbel, Tolv a Bloss číslice nového roku. Pokud raději chcete vidět něco jiného, místo odpočtu celý rok přijme kterýkoli z jejich dalších údajů. Z [[christmas|vánočních ciferníků]] umí do Silvestra odpočítávat i [[gran]], [[tomte]] a [[snemand]].
+
+## Jak ho nainstalovat
+
+V telefonu otevřete aplikaci Connect IQ Store s vybranými hodinkami, vyhledejte ciferník podle názvu nebo ho otevřete z jeho stránky tady a zvolte Instalovat. [[install-garmin-watch-face|Jak nainstalovat ciferník]] prochází každý krok.
+""",
+    },
+    {
+        "slug": "chinese-new-year-garmin-watch-face",
+        "date": "2026-12-19",
+        "title": "Ciferník na čínský Nový rok pro Garmin: odpočet do lunárního Nového roku 2027 · Glean",
+        "h1": "Ciferník na čínský Nový rok pro Garmin",
+        "description": "Odpočítávejte na Garminu do lunárního Nového roku 6. února 2027, roku Kozy, pod červenými "
+                       "lampiony, s velkými číslicemi, vašimi údaji a lištou cíle.",
+        "text": """
+Lunární Nový rok 2027 připadá na sobotu 6. února, první den roku Kozy. [[varfest]] k němu odpočítává na vašem Garminu, pod červenými lampiony nad starou uličkou v noci.
+
+[[cards:varfest]]
+
+## Odpočet
+
+Malý lampion a zbývající dny stojí vedle času. Během svátků, od Nového roku po Svátek lampionů patnáctý den, svítí lampion sám; pak ciferník odpočítává do dalšího roku, s daty zabudovanými až do roku 2038, takže je připravený na každý Svátek jara.
+
+## Čas, který se dá přečíst
+
+Čas stojí na jednom řádku, tak širokém, jak dovolí kulatý displej: hodiny bíle, minuty v barvě motivu, každá číslice obtažená, aby zůstala ostrá na lampionech. Datum je v jazyce hodinek, sekundy vedle času a baterie nahoře.
+
+## Vaše údaje
+
+- Dva údaje: odpočet, tep, počasí, kroky, Body Battery, skóre spánku a další, z dvaceti zdrojů
+- Lišta cíle pro kroky, patra, minuty intenzivní aktivity, Body Battery, baterii nebo stres
+- Čtyři motivy, Gold, Red, Jade a Blossom, nebo obrázek vypnutý pro prostý černý ciferník
+- 12 nebo 24 hodin, °C nebo °F
+
+## Jak ho nainstalovat
+
+V telefonu otevřete aplikaci Connect IQ Store s vybranými hodinkami, vyhledejte Varfest nebo ho otevřete z jeho stránky tady a zvolte Instalovat. [[install-garmin-watch-face|Jak nainstalovat ciferník]] prochází každý krok.
+
+## Další sváteční ciferníky
+
+[[christmas|Vánoční ciferníky]] odpočítávají do Vánoc a [[garmin-new-year-countdown-watch-face|ciferníky s odpočtem do Nového roku]] do půlnoci 31. prosince.
 """,
     },
 ]

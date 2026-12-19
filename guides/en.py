@@ -981,40 +981,134 @@ Every Glean face lets you switch its readings off, one by one, in its settings, 
     {
         "slug": "garmin-christmas-tree-watch-face",
         "date": "2026-12-11",
-        "title": "Christmas Tree Watch Faces for Garmin, With a Countdown · Glean",
-        "h1": "Christmas tree watch faces for Garmin",
-        "description": "A Christmas tree on your Garmin: a spruce whose lights fill with your steps, a giant tree "
-                       "in a snowy square, a snow globe you can try free, all counting down to Christmas.",
+        "updated": "2026-12-19",
+        "title": "How to Get a Christmas Tree on Your Garmin Watch · Glean",
+        "h1": "How to get a Christmas tree on your Garmin watch",
+        "description": "Put a Christmas tree on your Garmin in two minutes: a watch face whose tree you decorate "
+                       "as you walk, light by light, with a star at your goal and a countdown to Christmas.",
         "text": """
-A Christmas tree on your wrist for December, with the days to Christmas counted under it. Each of these faces runs on round Garmin watches from the fēnix and Forerunner to the Venu and vívoactive, and counts down on its own.
+A Christmas tree on your Garmin is a watch face: you install it from your phone, and the watch wears it until you choose another. The one below does more than stand there: you decorate it yourself, with every step you take.
 
-## A tree that lights with your steps
+## How to get it, step by step
 
-[[gran]] is a decorated spruce on a snowy night. Its 24 lights fill one by one as your steps add up, and the star on top lights when you reach your goal, with the days left to Christmas under the tree.
+1. On your phone, open the Connect IQ Store app and check that your watch is selected at the top.
+2. Search for Gran, or open [[gran]] here and choose the store button.
+3. Choose Install. Gran is paid once, through Garmin; keep the watch near the phone while it syncs.
+4. On the watch, hold the Menu button, choose Watch Face and select Gran. On a touch-screen Venu or vívoactive, touch and hold the face instead.
 
-## A giant tree in the town square
+[[cards:gran]]
 
-[[julnatt]] puts big, easy-to-read figures over a magical Christmas Eve: a giant lit tree in a snowy town square, a countdown to Christmas, a reading of your choice and a goal bar.
+## Decorate the tree as you move
 
-[[cards:gran,julnatt]]
+[[gran]] is a spruce on a snowy night with 24 lights on its branches. They are dark in the morning and light one by one as your steps add up, and the star on top lights when you reach your daily goal. Walk more and the tree is fully decorated; rest and it waits for you. In its settings the lights can follow your Body Battery, intensity minutes or floors instead of steps.
 
-## A snow globe to try free
+## The days to Christmas under the tree
 
-[[glob]] is a snow globe on your wrist: a snowy cottage, its Christmas tree and Santa's sledge under golden glitter, with a big time, a countdown to Christmas and your data. It has a free trial edition: install it from the store and the whole face runs for two days before you decide. To keep it, buy it in the store or get an [[unlock|unlock code]] here.
+Gran counts the days to Christmas Day under the tree, beside the parcels. It can count to Christmas Eve or New Year's Eve instead, or leave the countdown off, and its four readings take heart rate, the weather, Body Battery and more.
 
-[[cards:glob]]
+## Make it yours
 
-## How to get a Christmas tree face on your Garmin
+- Five themes: Midnight, Snowfall, Nordic, Gold and Candy
+- Lights in many colours, warm white, gold or blue
+- Falling snow light, heavy or none, and snow on the branches or not
+- 12 or 24 hours, the seconds and the date on or off
 
-1. On your phone, open the Connect IQ Store app, with your watch selected at the top.
-2. Search for the face by name, or open it from its page here and choose the store button.
-3. Install it, keep the watch near the phone while it syncs, then choose it on the watch from its list of faces.
+## A giant tree, or a tree in a snow globe
 
-[[install-garmin-watch-face|How to install a watch face]] goes through every step.
+[[julnatt]] puts big, easy-to-read figures over a giant lit tree in a snowy town square. [[glob]] holds a cottage, its Christmas tree and Santa's sledge in a snow globe, and has a free trial edition: install it and the whole face runs for two days before you decide. To keep it, buy it in the store or get an [[unlock|unlock code]] here.
+
+[[cards:julnatt,glob]]
+
+## When the tree does not show
+
+A face that stays queued, or never appears on the watch, has not reached it yet: [[garmin-watch-face-not-showing|a face that will not install or show]] goes through the fixes, and [[install-garmin-watch-face|how to install a watch face]] covers every step.
 
 ## More for the season
 
-Santa's sleigh across the moon, Santa himself, a snowman family and a Christmas sweater: the [[christmas|Christmas faces]] page shows them all.
+Santa's sleigh across the moon, Santa himself, a snowman family and a Christmas sweater that knits itself as you walk: the [[christmas|Christmas faces]] page shows them all.
+""",
+    },
+    {
+        "slug": "garmin-new-year-countdown-watch-face",
+        "date": "2026-12-19",
+        "title": "New Year Countdown Watch Faces for Garmin: Fireworks, Champagne, Midnight · Glean",
+        "h1": "New Year countdown watch faces for Garmin",
+        "description": "Count down to New Year on your Garmin: fireworks that light with your steps, a champagne "
+                       "tower, a Roman-numeral clock at midnight, and a face that keeps your resolution.",
+        "text": """
+On New Year's Eve your watch can do the counting: the days to New Year all December, then, on most of these faces, the hours and minutes on the last day and the final seconds to midnight. Each runs on round Garmin watches from the fēnix and Forerunner to the Venu and vívoactive.
+
+## Fireworks that are your data
+
+[[salva]] sets three fireworks over a town at night, and each one is a gauge: its rays light one by one as your steps, Body Battery or heart rate climb, and it blooms with a second ring of sparks at your goal. The countdown sits on the roofs, under a big, bold time.
+
+[[nyar]] puts big, easy-to-read numbers under New Year's Eve fireworks over a snowy old town, with the days to New Year, a reading of your choice and a goal bar.
+
+[[cards:salva,nyar]]
+
+## Champagne at midnight
+
+[[bubbel]] is art deco in gold on black: a tower of champagne glasses that fills glass by glass with your steps, four readings, an elegant time and the countdown to New Year beside a bottle of bubbly.
+
+## A clock tower at twelve
+
+[[tolv]] is a classic analog dial for midnight: Roman numerals with XII in gold, gold hands, a sub-dial counting down to New Year, and confetti falling across the dial from ten to midnight until one in the morning.
+
+[[cards:bubbel,tolv]]
+
+## A sparkler that burns with your day
+
+[[bloss]] bends a sparkler round the rim that burns down as your day goes by, under a glowing neon time, with three chips for the countdown, your heart rate and your steps.
+
+## Keep your resolution
+
+[[lofte]] lays the whole year out as a clock: twelve month calendars where every day you meet your goal lights up, with your streak and the days met in the middle. Pick steps, floors or intensity minutes as your resolution. Until midnight it counts down to New Year; on 1 January a fresh year begins.
+
+[[cards:bloss,lofte]]
+
+## After midnight
+
+On New Year's Day Salva, Bubbel, Tolv and Bloss show the new year's figures. Where you would rather see something else, the countdown's place takes any of their readings instead, all year round. From the [[christmas|Christmas faces]], [[gran]], [[tomte]] and [[snemand]] can count to New Year's Eve too.
+
+## How to install one
+
+Open the Connect IQ Store app on your phone with your watch selected, search for the face by name or open it from its page here, and choose Install. [[install-garmin-watch-face|How to install a watch face]] goes through every step.
+""",
+    },
+    {
+        "slug": "chinese-new-year-garmin-watch-face",
+        "date": "2026-12-19",
+        "title": "Chinese New Year Watch Face for Garmin: Lunar New Year 2027 Countdown · Glean",
+        "h1": "A Chinese New Year watch face for Garmin",
+        "description": "Count down to Lunar New Year on 6 February 2027, the Year of the Goat, under red lanterns "
+                       "on your Garmin, with big numbers, your data and a goal bar.",
+        "text": """
+Lunar New Year 2027 falls on Saturday 6 February, the first day of the Year of the Goat. [[varfest]] counts down to it on your Garmin, under red lanterns strung over an old street at night.
+
+[[cards:varfest]]
+
+## The countdown
+
+A little lantern and the days left sit beside the time. Through the festival, from New Year's Day to the Lantern Festival on its fifteenth day, the lantern shows alone; then the face counts to the next year's, with the dates built in up to 2038, so it is ready for every Spring Festival after this one.
+
+## A time you can read
+
+The time runs on one line, as wide as the round screen allows: the hours in white, the minutes in your theme's colour, every figure outlined so it stays sharp on the lanterns. The date is in your watch's language, with the seconds beside the time and the battery at the top.
+
+## Your data
+
+- Two readings: the countdown, heart rate, the weather, steps, Body Battery, sleep score and more, from twenty sources
+- A goal bar for steps, floors, intensity minutes, Body Battery, battery or stress
+- Four themes, Gold, Red, Jade and Blossom, or the picture off for a plain black dial
+- 12 or 24 hours, °C or °F
+
+## How to install it
+
+Open the Connect IQ Store app on your phone with your watch selected, search for Varfest or open it from its page here, and choose Install. [[install-garmin-watch-face|How to install a watch face]] goes through every step.
+
+## More festive faces
+
+The [[christmas|Christmas faces]] count down to Christmas, and [[garmin-new-year-countdown-watch-face|the New Year countdown faces]] to midnight on 31 December.
 """,
     },
 ]

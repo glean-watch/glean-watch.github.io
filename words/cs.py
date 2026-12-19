@@ -3,6 +3,10 @@ under its page's grid; the keys and the syntax are as in en.py."""
 
 PAGES = {
     "christmas": """
+## Jak dostat vánoční stromek do hodinek Garmin
+
+Nainstalujte [[gran]] z aplikace Connect IQ Store v telefonu a pak ho vyberte na hodinkách: smrk, jehož 24 světýlek rozsvěcujete kroky, s hvězdou u cíle. [[garmin-christmas-tree-watch-face|Jak dostat vánoční stromek do hodinek Garmin]] to prochází krok za krokem a po Vánocích převezmou štafetu [[garmin-new-year-countdown-watch-face|ciferníky s odpočtem do Nového roku]].
+
 ## Odpočítávání do Vánoc
 
 Většina těchto ciferníků odpočítává dny do Vánoc. [[gran]] je ukazuje pod stromečkem, vedle dárků; [[tomte]], [[snemand]], [[julnatt]] a [[glob]] mají na odpočítávání vlastní údaj: malý balíček a počet zbývajících dní. Gran, Tomte a Snemand umí odpočítávat i do Štědrého dne nebo do Silvestra a na Tomte, Snemand, Julnatt a Glob může po svátcích místo odpočítávání zaujmout jiný údaj.
@@ -76,6 +80,10 @@ Ani jeden není barevný ciferník zmenšený násilím: každý je nakreslený 
 ## Nejdřív vyzkoušejte
 
 Každý má bezplatnou zkušební verzi v obchodě Connect IQ Store: celý ciferník na dva dny, na vašich vlastních hodinkách, ještě před koupí.
+
+## Jak stáhnout ciferník do Instinct 3
+
+V telefonu otevřete aplikaci Connect IQ Store s Instinctem vybraným nahoře, vyhledejte Kol, Gitter nebo Flyg a zvolte Instalovat: každý má vedle placené verze bezplatnou zkušební verzi. Na hodinkách podržte tlačítko Menu, zvolte Ciferník a vyberte ho. [[garmin-instinct-watch-faces|Ciferníky pro Garmin Instinct]] říká, na kterých Instinctech každý funguje.
 """,
 
     "halloween": """

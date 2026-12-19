@@ -758,6 +758,32 @@ def guide_image(data, g, lang):
     return data["faces"][0]["hero"]["file"]
 
 
+GUIDES_PER_ITEM = 4  # the guides an item page links, those that show its card first
+
+
+def item_guides(data, slug, lang):
+    """The guides in `lang` that name the item `slug`, those that show its
+    card first: an item page links them, so a guide is reached from the
+    pages a search already finds, not only from the guides' own list."""
+    carded, named = [], []
+    for g in guides_of(data, lang):
+        if any(slug in m.split(",") for m in CARDS.findall(g["text"])):
+            carded.append(g)
+        elif any(target == slug for target, _ in LINK.findall(g["text"])):
+            named.append(g)
+    return (carded + named)[:GUIDES_PER_ITEM]
+
+
+def item_guides_html(data, slug, lang):
+    found = item_guides(data, slug, lang)
+    if not found:
+        return ""
+    return ('<section class="more-guides">\n<h2>%s</h2>\n<ul>\n%s\n</ul>\n</section>'
+            % (esc(i18n.t(lang, "guides")),
+               "\n".join('<li><a href="/%sguides/%s/">%s</a></li>' % (pre(lang), esc(g["slug"]), esc(g["h1"]))
+                         for g in found)))
+
+
 def guide_page(site, data, g, lang="en"):
     """A guide: a question people ask a search engine, answered, with the
     faces that answer it as cards between the words."""
@@ -1024,7 +1050,7 @@ def item_page(site, data, section, item, lang="en"):
         # page leaves them to its description, which names them in its words.
         settings=settings_html(item) if lang == "en" else "",
         works=works(section, item, data, lang),
-        more=more_html(data, section, item, lang))
+        more=navs(item_guides_html(data, item["slug"], lang), more_html(data, section, item, lang)))
     path = "%s%s/%s/" % (pre(lang), section, item["slug"])
     description = item["short"] if lang == "en" else cut(short)
     # "Gren – Fractal Tree, Ember Light · Garmin watch face · Glean": the

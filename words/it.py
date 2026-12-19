@@ -3,6 +3,10 @@ puts each under its page's grid; the keys and the syntax are as in en.py."""
 
 PAGES = {
     "christmas": """
+## Come mettere un albero di Natale sul tuo Garmin
+
+Installa [[gran]] dall'app Connect IQ Store sul telefono e sceglilo sull'orologio: un abete di cui accendi le 24 luci con i tuoi passi, con una stella al tuo obiettivo. [[garmin-christmas-tree-watch-face|Come mettere un albero di Natale sul tuo Garmin]] lo spiega passo dopo passo, e dopo Natale passano il testimone [[garmin-new-year-countdown-watch-face|i quadranti con conto alla rovescia di Capodanno]].
+
 ## Il conto alla rovescia per Natale
 
 La maggior parte di questi quadranti conta i giorni che mancano a Natale. [[gran]] li mostra sotto l'albero, accanto ai regali; [[tomte]], [[snemand]], [[julnatt]] e [[glob]] danno al conto alla rovescia un dato tutto suo: un pacchettino e i giorni che restano. Gran, Tomte e Snemand possono contare anche fino alla Vigilia o a Capodanno, e su Tomte, Snemand, Julnatt e Glob un altro dato può prendere il posto del conto alla rovescia quando le feste sono passate.
@@ -76,6 +80,10 @@ Nessuno è un quadrante a colori rimpicciolito alla meglio: ognuno è ridisegnat
 ## Provalo prima
 
 Ognuno ha un'edizione di prova gratuita sul Connect IQ Store: il quadrante completo per due giorni, sul tuo orologio, prima di acquistarlo.
+
+## Come scaricare un quadrante su un Instinct 3
+
+Apri l'app Connect IQ Store sul telefono con il tuo Instinct selezionato in alto, cerca Kol, Gitter o Flyg e scegli Installa: ognuno ha un'edizione di prova gratuita accanto a quella a pagamento. Sull'orologio, tieni premuto il pulsante Menu, scegli Quadrante e selezionalo. [[garmin-instinct-watch-faces|Quadranti per il Garmin Instinct]] dice su quali Instinct funziona ciascuno.
 """,
 
     "halloween": """

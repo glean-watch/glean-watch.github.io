@@ -971,40 +971,134 @@ Chaque cadran Glean vous permet de désactiver ses données une à une dans ses 
     {
         "slug": "garmin-christmas-tree-watch-face",
         "date": "2026-12-11",
-        "title": "Cadrans sapin de Noël pour Garmin, avec compte à rebours · Glean",
-        "h1": "Cadrans sapin de Noël pour Garmin",
-        "description": "Un sapin de Noël sur votre Garmin : un épicéa qui s'illumine avec vos pas, un sapin géant sur une "
-                       "place enneigée, une boule à neige à l'essai gratuit, avec compte à rebours.",
+        "updated": "2026-12-19",
+        "title": "Sapin de Noël Garmin : comment mettre un sapin sur votre montre Garmin · Glean",
+        "h1": "Comment mettre un sapin de Noël sur votre montre Garmin",
+        "description": "Un sapin de Noël sur votre Garmin en deux minutes : un cadran dont vous décorez le sapin en "
+                       "marchant, lumière après lumière, avec une étoile à votre objectif et le compte à rebours jusqu'à Noël.",
         "text": """
-Un sapin de Noël au poignet pour décembre, avec les jours jusqu'à Noël comptés dessous. Chacun de ces cadrans tourne sur les montres Garmin rondes, de la fēnix et de la Forerunner à la Venu et la vívoactive, et fait le compte à rebours tout seul.
+Un sapin de Noël sur votre Garmin, c'est un cadran : vous l'installez depuis votre téléphone, et la montre le porte jusqu'à ce que vous en choisissiez un autre. Celui-ci fait plus que rester là : c'est vous qui le décorez, à chaque pas.
 
-## Un sapin qui s'allume avec vos pas
+## Étape par étape
 
-[[gran]] est un épicéa décoré par une nuit de neige. Ses 24 lumières s'allument une à une à mesure que vos pas s'additionnent, et l'étoile au sommet s'allume quand vous atteignez votre objectif, avec les jours restant avant Noël sous le sapin.
+1. Sur votre téléphone, ouvrez l'appli Connect IQ Store et vérifiez que votre montre est sélectionnée en haut.
+2. Cherchez Gran, ou ouvrez [[gran]] ici et choisissez le bouton du store.
+3. Choisissez Installer. Gran se paie une fois, via Garmin ; gardez la montre près du téléphone pendant la synchronisation.
+4. Sur la montre, maintenez le bouton Menu, choisissez Cadran de montre et sélectionnez Gran. Sur une Venu ou une vívoactive tactile, maintenez plutôt le doigt sur le cadran lui-même.
 
-## Un sapin géant sur la place
+[[cards:gran]]
 
-[[julnatt]] pose de grands chiffres faciles à lire sur une veille de Noël magique : un sapin géant illuminé sur une place enneigée, un compte à rebours jusqu'à Noël, une donnée de votre choix et une barre d'objectif.
+## Décorez le sapin en bougeant
 
-[[cards:gran,julnatt]]
+[[gran]] est un épicéa par une nuit de neige, avec 24 lumières dans ses branches. Éteintes le matin, elles s'allument une à une à mesure que vos pas s'additionnent, et l'étoile au sommet s'allume quand vous atteignez votre objectif du jour. Marchez davantage et le sapin est entièrement décoré ; reposez-vous et il vous attend. Dans ses réglages, les lumières peuvent suivre votre Body Battery, vos minutes intensives ou vos étages au lieu de vos pas.
 
-## Une boule à neige à essayer gratuitement
+## Les jours jusqu'à Noël sous le sapin
 
-[[glob]] est une boule à neige au poignet : une maisonnette enneigée, son sapin de Noël et le traîneau du père Noël sous des paillettes dorées, avec une grande heure, un compte à rebours jusqu'à Noël et vos données. Ce cadran a une édition d'essai gratuite : installez-la depuis le store et le cadran complet tourne deux jours avant que vous ne décidiez. Pour le garder, achetez-le dans le store ou obtenez un [[unlock|code de déblocage]] ici.
+Gran compte les jours jusqu'au jour de Noël sous le sapin, à côté des cadeaux. Il peut aussi compter jusqu'au réveillon de Noël ou à la Saint-Sylvestre, ou se passer du compte à rebours, et ses quatre valeurs affichent la fréquence cardiaque, la météo, la Body Battery et plus encore.
 
-[[cards:glob]]
+## À votre goût
 
-## Comment mettre un cadran sapin de Noël sur votre Garmin
+- Cinq thèmes : Midnight, Snowfall, Nordic, Gold et Candy
+- Des lumières multicolores, blanc chaud, or ou bleu
+- Une neige qui tombe légère, dense ou pas du tout, et de la neige sur les branches ou non
+- 12 ou 24 heures, les secondes et la date affichées ou non
 
-1. Sur votre téléphone, ouvrez l'appli Connect IQ Store, votre montre sélectionnée en haut.
-2. Cherchez le cadran par son nom, ou ouvrez-le depuis sa page ici et choisissez le bouton du store.
-3. Installez-le, gardez la montre près du téléphone pendant la synchronisation, puis choisissez-le sur la montre dans sa liste de cadrans.
+## Un sapin géant, ou un sapin dans une boule à neige
 
-[[install-garmin-watch-face|Comment installer un cadran]] détaille chaque étape.
+[[julnatt]] place de grands chiffres bien lisibles au-dessus d'un sapin géant illuminé sur une place enneigée. [[glob]] enferme une maisonnette, son sapin et le traîneau du père Noël dans une boule à neige, et a une édition d'essai gratuite : installez-la et le cadran entier fonctionne deux jours avant que vous décidiez. Pour le garder, achetez-le dans le store ou obtenez ici un [[unlock|code de déverrouillage]].
+
+[[cards:julnatt,glob]]
+
+## Quand le sapin n'apparaît pas
+
+Un cadran qui reste en file d'attente, ou n'apparaît jamais sur la montre, ne l'a pas encore atteinte : [[garmin-watch-face-not-showing|un cadran qui ne s'installe pas ou ne s'affiche pas]] passe en revue les solutions, et [[install-garmin-watch-face|comment installer un cadran]] chaque étape.
 
 ## Plus pour les fêtes
 
-Le traîneau du père Noël devant la lune, le père Noël lui-même, une famille de bonshommes de neige et un pull de Noël : la page des [[christmas|cadrans de Noël]] les montre tous.
+Le traîneau du père Noël devant la lune, le père Noël lui-même, une famille de bonshommes de neige et un pull de Noël qui se tricote pendant que vous marchez : la page des [[christmas|cadrans de Noël]] les montre tous.
+""",
+    },
+    {
+        "slug": "garmin-new-year-countdown-watch-face",
+        "date": "2026-12-19",
+        "title": "Cadrans Garmin avec compte à rebours du Nouvel An : feux d'artifice, champagne, minuit · Glean",
+        "h1": "Cadrans Garmin avec compte à rebours du Nouvel An",
+        "description": "Comptez jusqu'au Nouvel An sur votre Garmin : des feux d'artifice qui s'allument avec vos pas, une "
+                       "tour de champagne, une horloge en chiffres romains pour minuit et un cadran pour vos bonnes résolutions.",
+        "text": """
+À la Saint-Sylvestre, votre montre compte pour vous : les jours jusqu'au Nouvel An tout le mois de décembre, puis, sur la plupart de ces cadrans, les heures et les minutes le dernier jour et les dernières secondes avant minuit. Ils fonctionnent sur les montres Garmin rondes, de la fēnix et la Forerunner à la Venu et la vívoactive.
+
+## Des feux d'artifice qui sont vos données
+
+[[salva]] tire trois feux d'artifice au-dessus d'une ville la nuit, et chacun est une jauge : ses rayons s'allument un à un à mesure que vos pas, votre Body Battery ou votre fréquence cardiaque montent, et il s'épanouit d'un second anneau d'étincelles à votre objectif. Le compte à rebours se tient sur les toits, sous une grande heure bien affirmée.
+
+[[nyar]] place de grands chiffres bien lisibles sous les feux d'artifice de la Saint-Sylvestre au-dessus d'une vieille ville enneigée, avec les jours jusqu'au Nouvel An, une valeur de votre choix et une barre d'objectif.
+
+[[cards:salva,nyar]]
+
+## Du champagne à minuit
+
+[[bubbel]] est un cadran Art déco, or sur noir : une tour de coupes de champagne qui se remplit coupe après coupe avec vos pas, quatre valeurs, une heure élégante et le compte à rebours du Nouvel An à côté d'une bouteille de bulles.
+
+## Un clocher à minuit
+
+[[tolv]] est un cadran analogique classique pour minuit : des chiffres romains avec un XII doré, des aiguilles dorées, un sous-cadran qui compte jusqu'au Nouvel An, et des confettis qui tombent sur le cadran de minuit moins dix à une heure du matin.
+
+[[cards:bubbel,tolv]]
+
+## Un cierge magique qui brûle avec votre journée
+
+[[bloss]] courbe un cierge magique le long du bord, qui se consume au fil de la journée, sous une heure au néon lumineux, avec trois pastilles pour le compte à rebours, votre fréquence cardiaque et vos pas.
+
+## Tenez votre résolution
+
+[[lofte]] déroule toute l'année comme une horloge : douze calendriers mensuels où chaque jour où vous atteignez votre objectif s'allume, avec votre série et les jours réussis au centre. Choisissez les pas, les étages ou les minutes intensives comme résolution. Jusqu'à minuit, il compte jusqu'au Nouvel An ; le 1er janvier, une nouvelle année commence.
+
+[[cards:bloss,lofte]]
+
+## Après minuit
+
+Le jour de l'An, Salva, Bubbel, Tolv et Bloss affichent les chiffres de la nouvelle année. Si vous préférez voir autre chose, la place du compte à rebours accueille toute l'année une autre de leurs valeurs. Parmi les [[christmas|cadrans de Noël]], [[gran]], [[tomte]] et [[snemand]] peuvent aussi compter jusqu'à la Saint-Sylvestre.
+
+## Comment en installer un
+
+Ouvrez l'appli Connect IQ Store sur votre téléphone, votre montre sélectionnée, cherchez le cadran par son nom ou ouvrez-le depuis sa page ici, et choisissez Installer. [[install-garmin-watch-face|Comment installer un cadran]] détaille chaque étape.
+""",
+    },
+    {
+        "slug": "chinese-new-year-garmin-watch-face",
+        "date": "2026-12-19",
+        "title": "Cadran Nouvel An chinois pour Garmin : compte à rebours du Nouvel An lunaire 2027 · Glean",
+        "h1": "Un cadran du Nouvel An chinois pour Garmin",
+        "description": "Comptez sur votre Garmin jusqu'au Nouvel An lunaire du 6 février 2027, l'année de la Chèvre, "
+                       "sous des lanternes rouges, avec de grands chiffres, vos données et une barre d'objectif.",
+        "text": """
+Le Nouvel An lunaire 2027 tombe le samedi 6 février, premier jour de l'année de la Chèvre. [[varfest]] compte jusqu'à lui sur votre Garmin, sous des lanternes rouges tendues au-dessus d'une vieille rue, la nuit.
+
+[[cards:varfest]]
+
+## Le compte à rebours
+
+Une petite lanterne et les jours restants se tiennent à côté de l'heure. Pendant la fête, du jour de l'An jusqu'à la fête des Lanternes, le quinzième jour, la lanterne s'affiche seule ; ensuite le cadran compte jusqu'à celui de l'année suivante, avec les dates intégrées jusqu'en 2038 : il est prêt pour chaque fête du Printemps à venir.
+
+## Une heure qui se lit
+
+L'heure tient sur une ligne, aussi large que l'écran rond le permet : les heures en blanc, les minutes dans la couleur de votre thème, chaque chiffre cerné pour rester net sur les lanternes. La date est dans la langue de votre montre, les secondes à côté de l'heure et la batterie en haut.
+
+## Vos données
+
+- Deux valeurs : le compte à rebours, la fréquence cardiaque, la météo, les pas, la Body Battery, le score de sommeil et plus, parmi vingt sources
+- Une barre d'objectif pour les pas, les étages, les minutes intensives, la Body Battery, la batterie ou le stress
+- Quatre thèmes, Gold, Red, Jade et Blossom, ou l'image désactivée pour un cadran noir et sobre
+- 12 ou 24 heures, °C ou °F
+
+## Comment l'installer
+
+Ouvrez l'appli Connect IQ Store sur votre téléphone, votre montre sélectionnée, cherchez Varfest ou ouvrez-le depuis sa page ici, et choisissez Installer. [[install-garmin-watch-face|Comment installer un cadran]] détaille chaque étape.
+
+## Plus de cadrans de fête
+
+Les [[christmas|cadrans de Noël]] comptent jusqu'à Noël, et [[garmin-new-year-countdown-watch-face|les cadrans avec compte à rebours du Nouvel An]] jusqu'à minuit le 31 décembre.
 """,
     },
 ]
